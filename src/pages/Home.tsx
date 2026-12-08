@@ -239,7 +239,7 @@ export function Home() {
             <div className="text-center py-16 bg-white rounded-2xl border border-dashed border-[#eaeaea]">
               <Stethoscope className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-[#06474a] mb-2">
-                سيتم إضافة الحالات قريباً
+                مفيش حالات منشورة
               </h3>
               <p className="text-[#717171]">
                 الحالات البيطرية ستظهر هنا بمجرد إضافتها
@@ -312,32 +312,6 @@ export function Home() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="section-padding bg-[#06474a]">
-        <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-            <Badge className="bg-white/10 text-white mb-4">آراء المستخدمين</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              ماذا يقول عنا مستخدمونا
-            </h2>
-            <p className="text-white/70">
-              آراء حقيقية من طلاب وخريجي الطب البيطري الذين استفادوا من منصتنا
-            </p>
-          </div>
-
-          {/* سيتم عرض الآراء هنا عند إضافتها */}
-          <div className="text-center py-16 bg-white/5 rounded-2xl border border-dashed border-white/20">
-            <Users className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-white mb-2">
-              سيتم إضافة آراء المستخدمين قريباً
-            </h3>
-            <p className="text-white/70">
-              آراء الطلاب والخريجين ستظهر هنا
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* Latest Articles Section */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
@@ -381,7 +355,7 @@ export function Home() {
             <div className="text-center py-16 bg-[#f9f9fa] rounded-2xl border border-dashed border-[#eaeaea]">
               <BookIcon className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-[#06474a] mb-2">
-                سيتم إضافة المقالات قريباً
+                مفيش مقالات منشورة
               </h3>
               <p className="text-[#717171]">
                 المقالات التعليمية ستظهر هنا بمجرد إضافتها

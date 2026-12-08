@@ -178,53 +178,6 @@ export function About() {
         </div>
       </section>
 
-      {/* Team Section */}
-      <section className="section-padding bg-white">
-        <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">فريقنا</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-4">
-              نخبة من الأطباء البيطريين
-            </h2>
-            <p className="text-[#717171]">
-              فريقنا مكون من أطباء بيطريين متخصصين ذوي خبرة واسعة في مختلف المجالات
-            </p>
-          </div>
-
-          {teamMembers.length > 0 ? (
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {teamMembers.map((member, index) => (
-                <Card
-                  key={index}
-                  className="reveal card-hover overflow-hidden border-[#eaeaea]"
-                  style={{ animationDelay: `${index * 0.1}s` }}
-                >
-                  <div className="relative h-64 overflow-hidden">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
-                    />
-                  </div>
-                  <CardContent className="p-6 text-center">
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-1">
-                      {member.name}
-                    </h3>
-                    <p className="text-[#49c48c] text-sm mb-1">{member.role}</p>
-                    <p className="text-[#717171] text-sm">{member.specialty}</p>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          ) : (
-            <div className="text-center py-16 bg-[#f9f9fa] rounded-2xl">
-              <Users className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
-              <p className="text-[#717171]">سيتم إضافة فريق العمل قريباً</p>
-            </div>
-          )}
-        </div>
-      </section>
-
       {/* Why Choose Us */}
       <section className="section-padding bg-[#f9f9fa]">
         <div className="container-custom mx-auto">
