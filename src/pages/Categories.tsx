@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronLeft, Stethoscope, Bone, Sparkles, Activity, Zap, Ear, Heart, Brain, Eye, type LucideIcon } from 'lucide-react';
+import { ChevronLeft, Stethoscope, Bone, Sparkles, Activity, Zap, Ear, Heart, Brain, Eye, Dog, Cat, Bird, Rabbit, Squirrel, PawPrint, Footprints, Droplets, Droplet, Baby, Wind, type LucideIcon } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -10,24 +10,37 @@ import { veterinaryCases, animalTypes, bodySystems, categories, difficultyLevels
 
 const countBy = (pick: (c: (typeof veterinaryCases)[number]) => boolean) => veterinaryCases.filter(pick).length;
 
-const animalEmoji: Record<string, string> = {
-  dog: '🐕', cat: '🐈', cattle: '🐄', buffalo: '🐃', sheep: '🐑', goat: '🐐',
-  horse: '🐴', camel: '🐪', bird: '🦜', rabbit: '🐇', exotic: '🦁', other: '🐾',
+// أيقونات من نفس مجموعة الأيقونات اللي الموقع بيستخدمها، بنفس الحجم والوزن.
+// المجموعة فيها أيقونات لكلب وقطة وطير وأرنب وسنجاب، ومفيش أيقونة مخصوصة للحيوانات
+// الكبيرة (بقر، جاموس، أغنام، ماعز، جمال)، فبتاخد علامة حوافر، والحصان بصمة حوافر.
+const animalIcons: Record<string, LucideIcon> = {
+  dog: Dog,
+  cat: Cat,
+  cattle: PawPrint,
+  buffalo: PawPrint,
+  sheep: PawPrint,
+  goat: PawPrint,
+  horse: Footprints,
+  camel: PawPrint,
+  bird: Bird,
+  rabbit: Rabbit,
+  exotic: Squirrel,
+  other: PawPrint,
 };
 
 const systemIcons: Record<string, LucideIcon> = {
-  'Urinary System': Activity,
+  'Urinary System': Droplets,
   'Musculoskeletal System': Bone,
   'Integumentary System': Sparkles,
   'Digestive System': Stethoscope,
   'Endocrine System': Zap,
   'Auditory System': Ear,
-  'Reproductive System': Stethoscope,
-  'Respiratory System': Stethoscope,
+  'Reproductive System': Baby,
+  'Respiratory System': Wind,
   'Cardiovascular System': Heart,
   'Nervous System': Brain,
   'Ocular System': Eye,
-  'Haemopoietic System': Stethoscope,
+  'Haemopoietic System': Droplet,
 };
 
 const systemDescriptions: Record<string, string> = {
@@ -57,7 +70,7 @@ const animalCards = animalTypes
   .map((a) => ({
     name: a.label,
     nameEn: a.labelEn,
-    icon: animalEmoji[a.value] ?? '🐾',
+    icon: animalIcons[a.value] ?? PawPrint,
     count: countBy((c) => c.animalType === a.value),
   }));
 
@@ -150,7 +163,9 @@ export function Categories() {
               >
                 <Card className="card-hover border-[#eaeaea] h-full">
                   <CardContent className="p-6 text-center">
-                    <div className="text-4xl mb-3">{animal.icon}</div>
+                    <div className="flex justify-center mb-3">
+                      <animal.icon className="w-8 h-8 text-[#49c48c]" />
+                    </div>
                     <h3 className="font-semibold text-[#06474a] mb-1">{animal.name}</h3>
                     <p className="text-xs text-[#717171]">{animal.nameEn}</p>
                     <p className="text-sm text-[#49c48c] mt-2">{animal.count} حالة</p>
