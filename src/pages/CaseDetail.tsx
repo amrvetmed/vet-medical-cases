@@ -363,7 +363,7 @@ export function CaseDetail() {
                   <div>
                     <p className="text-sm text-[#717171]">الجنس</p>
                     <p className="font-semibold text-[#06474a]">
-                      {caseItem.gender === 'male' ? 'ذكر' : 'أنثى'}
+                      {caseItem.gender === 'male' ? 'ذكر' : caseItem.gender === 'female' ? 'أنثى' : 'غير محدد'}
                     </p>
                   </div>
                   <Separator />

@@ -1,0 +1,108 @@
+import type { Article } from '@/types';
+
+// كل مقال هنا ملخص مكتوب بأسلوبنا من مقال منشور، ولينك المصدر تحت كل مقال.
+// مفيش مقال من تأليفنا، ومفيش نص منسوخ من المقال الأصلي.
+export const articles: Article[] = [
+  {
+    id: '1',
+    title: 'ماذا يتغير في أيض القطط المصابة بأمراض الكلى المزمنة؟',
+    titleEn:
+      'Metabolomics reveals alterations in gut-derived uremic toxins and tryptophan metabolism in feline chronic kidney disease',
+    excerpt:
+      'A metabolomics comparison of 94 cats with chronic kidney disease and 84 healthy cats found markedly raised gut-derived uremic toxins and disrupted tryptophan, tyrosine and carnitine metabolism.',
+    content:
+      'Chronic kidney disease is one of the most common conditions in cats, yet the metabolic changes behind it are still poorly mapped, which holds back the search for biomarkers and treatment targets. This study set out to describe those changes across the pathways that matter, and to see how they shift as the disease advances. Serum and urine from 94 cats with chronic kidney disease and 84 healthy controls were analysed with ultra-high-performance liquid chromatography and high-resolution mass spectrometry.\n\nThe comparison found significant disruption in tryptophan metabolism (indole, kynurenine and serotonin pathways), in tyrosine and carnitine metabolism, and in the urea cycle. Circulating gut-derived uremic toxins were markedly increased, including indoxyl sulfate, p-cresyl sulfate and trimethylamine-N-oxide. The authors attribute most of that rise to impaired renal excretion, while noting they could not rule out greater bacterial formation from dietary precursors such as tryptophan, tyrosine, carnitine and betaine.\n\nClinically, the interest is twofold. These metabolites are candidate biomarkers for following cats with kidney disease, and they are candidate treatment targets. The finding that several of them are gut-derived also gives a biochemical reason behind the interest in renal diets and in gut-directed strategies, rather than leaving it as clinical habit.\n\nThe limits are worth stating plainly: this is a comparison of cats at one point in time. It shows association and a plausible mechanism, not proof that lowering any single metabolite changes the course of the disease.',
+    category: 'أمراض الكلى والجهاز البولي',
+    categoryEn: 'Urinary disorders',
+    system: 'Urinary System',
+    systemEn: 'Urinary System',
+    animalType: 'cat',
+    author: 'Van Mulders; Vanden Broecke; De Paepe; Mortier; Vanhaecke; Daminet',
+    date: '2025',
+    image: '',
+    tags: ['كلاب', 'كلى', 'أيض'],
+    readMinutes: 4,
+    sourceTitle:
+      'Metabolomics reveals alterations in gut-derived uremic toxins and tryptophan metabolism in feline chronic kidney disease',
+    sourceAuthors: 'Van Mulders; Vanden Broecke; De Paepe; Mortier; Vanhaecke; Daminet',
+    sourceJournal: 'The Veterinary Quarterly',
+    sourceYear: '2025',
+    sourceDoi: '10.1080/01652176.2024.2447601',
+    sourceUrl: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11703532/',
+  },
+  {
+    id: '2',
+    title: 'كيف يُدار مرض الكلى المزمن في القطط داخل العيادة فعلياً؟',
+    titleEn: 'Clinical management of feline chronic kidney disease in Portugal: a questionnaire-based study',
+    excerpt:
+      'A survey of 409 Portuguese practitioners found almost everyone follows the IRIS guidelines and advises a renal diet, but fewer than one in five measures blood pressure in every patient.',
+    content:
+      'Guidelines describe how feline chronic kidney disease should be managed. This study asked a different question: what practitioners actually do. A questionnaire was sent to veterinarians in Portugal who had diagnosed and treated at least one cat with chronic kidney disease in the previous year, and 409 responded.\n\nAlmost all of them, 379 (92.7 percent), reported using the International Renal Interest Society guidelines, and 406 (99.3 percent) advised a renal diet. The gap appeared in the details. Only 78 (19.1 percent) measured systolic blood pressure systematically in all of their patients. Renal diets were often prescribed regardless of disease stage (298 respondents, 73.4 percent) and without a proper gradual transition, and 150 (36.9 percent) judged that the diet made up less than 75 percent of daily food intake for most of their patients. Appetite stimulants were frequently prescribed, by 366 respondents (89.5 percent).\n\nThat pattern is worth teaching because the weak points sit exactly where outcome is decided. Blood pressure is both a common complication of kidney disease and a treatable one, and a renal diet only does its work if the cat actually eats it. Prescribing a diet without a transition plan is one of the usual reasons a cat refuses it.\n\nOne caveat: this is self-reported practice in one country, not a review of medical records. It tells you what veterinarians say they do, which is a fair measure of where guidelines and habits drift apart, but not a measure of patient outcomes.',
+    category: 'أمراض الكلى والجهاز البولي',
+    categoryEn: 'Urinary disorders',
+    system: 'Urinary System',
+    systemEn: 'Urinary System',
+    animalType: 'cat',
+    author: 'Magalhães; Lourenço; Corbee; Queiroga',
+    date: '2023',
+    image: '',
+    tags: ['قطط', 'كلى', 'طب قائم على الأدلة'],
+    readMinutes: 4,
+    sourceTitle: 'Clinical management of feline chronic kidney disease in Portugal: a questionnaire-based study',
+    sourceAuthors: 'Magalhães; Lourenço; Corbee; Queiroga',
+    sourceJournal: 'Journal of Feline Medicine and Surgery',
+    sourceYear: '2023',
+    sourceDoi: '10.1177/1098612X231206125',
+    sourceUrl: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10811999/',
+  },
+  {
+    id: '3',
+    title: 'عوامل الخطر والنجاة في التهاب الأمعاء البارفو في الكلاب بمصر',
+    titleEn: 'Epidemiological and molecular investigation of canine parvovirus-2 infection in Egypt',
+    excerpt:
+      'A case-control study of 47 infected and 47 control dogs in Egypt found unvaccinated dogs were about eight times more likely to be infected, and dogs that roamed about 2.3 times.',
+    content:
+      'Canine parvovirus enteritis is a common and often fatal disease of dogs, and the virus evolves quickly, which makes local data worth having. This Egyptian study looked at two things at once: which factors raise a dog\'s risk of infection and of death, and which virus genotypes are circulating in the country. It used an age-matched case-control design with 47 infected dogs and 47 controls, conditional logistic regression for risk factors, survival analysis for the infected dogs, and sequencing of the VP2 gene from 13 faecal samples.\n\nTwo risk factors stood out. Unvaccinated dogs had about eight times the risk of infection compared with vaccinated dogs, and dogs allowed to roam had about 2.3 times the risk of dogs that did not roam. The risk of death was higher in dogs that did not make routine visits to a veterinary clinic, and also in non-roaming dogs. Molecular work confirmed the identity of the CPV-2 genotypes circulating in the sampled dogs, and the paper sets out the sequence and phylogenetic detail.\n\nThe clinical message is blunt and useful: vaccination is the lever that matters most, and regular contact with a clinic is associated with surviving the disease. For a student in Egypt, that is a public health argument you can make to an owner in one sentence.\n\nAs always with a hospital-based case-control study in one country, these are associations from a sample rather than proof of cause, and the genotype picture is limited to the 13 samples sequenced.',
+    category: 'أمراض الجهاز الهضمي',
+    categoryEn: 'Digestive disorders',
+    system: 'Digestive System',
+    systemEn: 'Digestive System',
+    animalType: 'dog',
+    author: 'Ammar; Hegazy; Al-gaabary; Mosad; Salem; Marzok; Housawi; Al-ali; Alhaider; Tahoun',
+    date: '2024',
+    image: '',
+    tags: ['كلاب', 'بارفو', 'مصر', 'وبائيات'],
+    readMinutes: 4,
+    sourceTitle: 'Epidemiological, and molecular investigation of Canine parvovirus-2 infection in Egypt',
+    sourceAuthors: 'Ammar; Hegazy; Al-gaabary; Mosad; Salem; Marzok; Housawi; Al-ali; Alhaider; Tahoun',
+    sourceJournal: 'Journal of Veterinary Science',
+    sourceYear: '2024',
+    sourceDoi: '10.4142/jvs.23270',
+    sourceUrl: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11291436/',
+  },
+  {
+    id: '4',
+    title: 'التهاب الضرع في الأبقار: الصورة الحالية وأين يتجه العلاج',
+    titleEn: 'Combating bovine mastitis: current insights and future directions for a global dairy challenge',
+    excerpt:
+      'A 2026 review of bovine mastitis covers the main pathogens, the cost to milk yield, why antibiotics alone are running out of road, and the alternatives under study.',
+    content:
+      'This review takes bovine mastitis as a whole: how it is classified into clinical and subclinical forms, which bacteria cause it (with Staphylococcus species as the predominant group), what it does to milk yield and composition, and what it costs the dairy industry and food safety.\n\nTwo newer threads run through it. The first is diagnostics: emerging biomarkers that could identify mastitis earlier or distinguish its forms. The second is the immune side of the disease, including work on melatonin and its role in regulating immune and antioxidant responses during infection.\n\nThe control section is the part a student should read closely. The review sets out the limits of traditional antibiotic treatment under pressure from antimicrobial resistance, then works through the alternatives being studied: better herd management, nutrition, vaccination, essential oil therapy, bacteriophage therapy and nanotechnology. It is careful to present these as options under investigation, not as settled replacements.\n\nIt closes on the gaps: genetic susceptibility of the host, the role of the mammary and gut microbiomes, and the absence of standardised clinical trials for the new therapies. That last point is the honest summary of the field: plenty of promising candidates, not yet enough trials to rank them.',
+    category: 'أمراض تناسلية',
+    categoryEn: 'Reproductive disorders',
+    system: 'Reproductive System',
+    systemEn: 'Reproductive System',
+    animalType: 'cattle',
+    author: 'Ahmad; Zhao; Feng; Lu; Zhong; Han; Jan; Khan; Yang; Chen',
+    date: '2026',
+    image: '',
+    tags: ['أبقار', 'ضرع', 'مقاومة المضادات'],
+    readMinutes: 5,
+    sourceTitle: 'Combating bovine mastitis: current insights and future directions for a global dairy challenge',
+    sourceAuthors: 'Ahmad; Zhao; Feng; Lu; Zhong; Han; Jan; Khan; Yang; Chen',
+    sourceJournal: 'Archives Animal Breeding',
+    sourceYear: '2026',
+    sourceDoi: '10.5194/aab-69-157-2026',
+    sourceUrl: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13118532/',
+  },
+];

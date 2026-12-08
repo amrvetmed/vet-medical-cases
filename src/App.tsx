@@ -7,6 +7,10 @@ import { Cases } from '@/pages/Cases';
 import { CaseDetail } from '@/pages/CaseDetail';
 import { Categories } from '@/pages/Categories';
 import { Articles } from '@/pages/Articles';
+import { ArticleDetail } from '@/pages/ArticleDetail';
+import { Companies } from '@/pages/Companies';
+import { CompanyDetail } from '@/pages/CompanyDetail';
+import { Support } from '@/pages/Support';
 import { Contact } from '@/pages/Contact';
 import { ScrollToTop } from '@/components/ScrollToTop';
 
@@ -24,7 +28,11 @@ function App() {
             <Route path="/cases/:id" element={<CaseDetail />} />
             <Route path="/categories" element={<Categories />} />
             <Route path="/articles" element={<Articles />} />
+            <Route path="/articles/:id" element={<ArticleDetail />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/companies" element={<Companies />} />
+            <Route path="/companies/:id" element={<CompanyDetail />} />
+            <Route path="/support" element={<Support />} />
           </Routes>
         </main>
         <Footer />

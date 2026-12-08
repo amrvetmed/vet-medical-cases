@@ -18,7 +18,7 @@ export interface VeterinaryCase {
   animalTypeAr: string;
   breed: string;
   age: string;
-  gender: 'male' | 'female';
+  gender: 'male' | 'female' | 'unknown';
   // Case bodies are written in English. The Arabic body fields stay optional so a
   // case can be written in Arabic later without changing the model.
   history?: string;
@@ -57,15 +57,29 @@ export interface VeterinaryCase {
 
 export interface Article {
   id: string;
+  // Arabic title, with the English title beside it on the page. The body is English.
   title: string;
   titleEn: string;
   excerpt: string;
   content: string;
   category: string;
+  categoryEn: string;
+  system?: string;
+  systemEn?: string;
+  animalType?: string;
+  // The published authors, as printed on the article.
   author: string;
   date: string;
   image: string;
   tags: string[];
+  readMinutes?: number;
+  // Citation of the published article this page summarises.
+  sourceTitle: string;
+  sourceAuthors?: string;
+  sourceJournal: string;
+  sourceYear: string;
+  sourceDoi?: string;
+  sourceUrl: string;
 }
 
 export interface Category {
@@ -84,4 +98,28 @@ export interface Testimonial {
   content: string;
   image: string;
   rating: number;
+}
+
+// شركات الأعلاف والأدوية. القسم بيقرأ من src/data/companies.ts
+export type CompanyType = 'feed' | 'pharma' | 'supplies' | 'other';
+
+export interface CompanyProduct {
+  name: string;
+  nameEn?: string;
+  description: string;
+}
+
+export interface Company {
+  id: string;
+  name: string;
+  nameEn: string;
+  type: CompanyType;
+  typeAr: string;
+  description: string;
+  descriptionEn?: string;
+  // مسار اللوجو أو لينكه. سيبها '' لو مفيش لوجو، والصفحة هتعرض أول حرف من الاسم.
+  logo: string;
+  website?: string;
+  contact?: string;
+  products: CompanyProduct[];
 }

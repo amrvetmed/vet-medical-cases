@@ -4,6 +4,8 @@ import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 import { inspectAttr } from 'kimi-plugin-inspect-react'
 import { veterinaryCases } from "./src/data/cases"
+import { articles } from "./src/data/articles"
+import { companies } from "./src/data/companies"
 
 // The site address lives in site.config.json, so renaming the repo or moving to
 // a custom domain means editing that one file instead of several.
@@ -39,6 +41,17 @@ const ROUTES: { path: string; title: string; description: string }[] = [
     description: "مقالات تعليمية في الطب البيطري للطلاب والخريجين، بتتضاف تدريجياً.",
   },
   {
+    path: "companies",
+    title: "شركات الأعلاف والأدوية | VetMed",
+    description:
+      "دليل شركات الأعلاف والأدوية والمستلزمات البيطرية، وكل شركة بصفحة فيها وصفها ومنتجاتها.",
+  },
+  {
+    path: "support",
+    title: "الدعم | VetMed",
+    description: "ابعت سؤالك أو ملاحظتك لفريق VetMed من خلال فورم الدعم.",
+  },
+  {
     path: "contact",
     title: "تواصل معنا | VetMed",
     description: "طرق التواصل مع فريق VetMed للأسئلة والاقتراحات.",
@@ -65,6 +78,18 @@ function seoFiles(): Plugin {
       url: routeUrl(r.path),
       title: r.title,
       description: r.description,
+    })),
+    ...companies.map((company) => ({
+      dir: `companies/${company.id}`,
+      url: routeUrl(`companies/${company.id}`),
+      title: `${company.name} | VetMed`,
+      description: `${company.name} (${company.nameEn}) — ${company.typeAr}: ${company.description}`,
+    })),
+    ...articles.map((a) => ({
+      dir: `articles/${a.id}`,
+      url: routeUrl(`articles/${a.id}`),
+      title: `${a.title} | VetMed`,
+      description: `${a.excerpt} — ملخص تعليمي من ${a.sourceJournal} (${a.sourceYear}) مع لينك المصدر.`,
     })),
     ...veterinaryCases.map((c) => ({
       dir: `cases/${c.id}`,

@@ -1,0 +1,39 @@
+{
+  "id": "25",
+  "title": "العنوان بالعربي هنا",
+  "titleEn": "The published case title in English here",
+  "animalType": "dog",
+  "animalTypeAr": "كلاب",
+  "breed": "Breed as reported",
+  "age": "5 years",
+  "gender": "female",
+  "historyEn": "Write the history in your own words, in English, from the published report only.",
+  "clinicalSignsEn": [
+    "First clinical sign as reported",
+    "Second clinical sign as reported"
+  ],
+  "diagnosisEn": "The final diagnosis and how it was confirmed.",
+  "differentialDiagnosisEn": [
+    "First differential",
+    "Second differential"
+  ],
+  "treatmentProtocolEn": "The treatment given, as described in the report.",
+  "outcomeEn": "What happened to the animal, as reported.",
+  "practicalTipsEn": "One practical point a student can use at the clinic.",
+  "educationalNotesEn": "One teaching point about this case.",
+  "images": [],
+  "category": "أمراض الجهاز الهضمي",
+  "categoryEn": "Digestive disorders",
+  "system": "Digestive System",
+  "systemEn": "Digestive System",
+  "date": "2025",
+  "veterinarian": "University or hospital, country",
+  "difficulty": "intermediate",
+  "origin": "egypt",
+  "sourceTitle": "Exact published title of the article",
+  "sourceAuthors": "First author, Second author, Third author",
+  "sourceJournal": "Journal name",
+  "sourceYear": "2025",
+  "sourceDoi": "10.xxxx/xxxxxxx",
+  "sourceUrl": "https://example.org/the-published-article"
+}

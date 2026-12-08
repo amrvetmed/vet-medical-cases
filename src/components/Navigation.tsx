@@ -9,7 +9,9 @@ const navLinks = [
   { path: '/cases', label: 'الحالات البيطرية' },
   { path: '/categories', label: 'التصنيفات' },
   { path: '/articles', label: 'المقالات' },
+  { path: '/companies', label: 'الشركات' },
   { path: '/contact', label: 'تواصل معنا' },
+  { path: '/support', label: 'الدعم' },
 ];
 
 export function Navigation() {

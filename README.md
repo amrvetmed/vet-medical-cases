@@ -1,3 +1,27 @@
+# VetMed — منصة التعليم البيطري
+
+موقع تعليمي بيطري: حالات سريرية منشورة مع مصدرها، ومقالات، وقسم لشركات الأعلاف والأدوية.
+
+## إضافة حالة جديدة
+
+كل الحالات في ملف واحد: `src/data/cases.json`. الخطوات كاملة (من الموبايل كمان) في:
+
+**➡️ [docs/ADD-A-CASE.md](docs/ADD-A-CASE.md)**
+
+## تشغيل الموقع محلياً
+
+```bash
+npm install
+npm run dev      # تشغيل للتطوير
+npm run build    # بناء الموقع في مجلد dist
+```
+
+## النشر
+
+الموقع بينشر تلقائياً على GitHub Pages مع كل تعديل على `main` (شوف `.github/workflows`).
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
