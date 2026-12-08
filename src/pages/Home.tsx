@@ -156,8 +156,8 @@ export function Home() {
               },
               {
                 icon: Award,
-                title: 'شهادات معتمدة',
-                description: 'احصل على شهادات إتمام للدورات التعليمية',
+                title: 'محتوى متجدد',
+                description: 'حالات ومقالات جديدة بتتضاف باستمرار من أحدث ما اتنشر علميًا',
               },
             ].map((service, index) => (
               <Card
@@ -270,7 +270,7 @@ export function Home() {
               <p className="text-[#717171] leading-relaxed">
                 VetMed هي منصة تعليمية متخصصة تهدف إلى نشر المعرفة البيطرية للطلاب
                 والخريجين. نقدم حالات سريرية حقيقية مع تفاصيل تشخيصية وعلاجية شاملة،
-                بالإضافة إلى نصائح عملية من خبراء في المجال.
+                بالإضافة إلى نصائح عملية للتعامل مع المواقف السريرية.
               </p>
               <p className="text-[#717171] leading-relaxed">
                 نؤمن بأن التعلم العملي هو المفتاح لبناء جيل من الأطباء البيطريين
@@ -284,7 +284,7 @@ export function Home() {
                   </div>
                   <div>
                     <p className="font-semibold text-[#06474a]">محتوى موثوق</p>
-                    <p className="text-sm text-[#717171]">من خبراء معتمدين</p>
+                    <p className="text-sm text-[#717171]">من مصادر علمية موثقة</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
