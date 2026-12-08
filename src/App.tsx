@@ -13,13 +13,11 @@ import { CompanyDetail } from '@/pages/CompanyDetail';
 import { Support } from '@/pages/Support';
 import { Contact } from '@/pages/Contact';
 import { ScrollToTop } from '@/components/ScrollToTop';
-import { VisitCounter } from '@/components/VisitCounter';
 
 function App() {
   return (
     <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <ScrollToTop />
-      <VisitCounter />
       <div className="min-h-screen bg-white flex flex-col">
         <Navigation />
         <main className="flex-1">
