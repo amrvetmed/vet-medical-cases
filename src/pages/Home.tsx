@@ -84,7 +84,7 @@ export function Home() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="border-white/30 text-white hover:bg-white/10 font-semibold px-8 py-6 text-lg"
+                  className="border-[#06474a]/30 bg-white text-[#06474a] hover:bg-[#06474a] hover:text-white font-semibold px-8 py-6 text-lg"
                 >
                   <Link to="/about">تعرف علينا</Link>
                 </Button>
