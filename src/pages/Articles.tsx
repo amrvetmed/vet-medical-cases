@@ -14,7 +14,7 @@ import {
 } from '@/components/ui/select';
 
 // استورد مقالاتك هنا
-// import { articles } from '@/data/cases';
+import { articles } from '@/data/cases';
 
 const articleCategories = [
   { value: 'all', label: 'جميع التصنيفات' },
@@ -23,9 +23,6 @@ const articleCategories = [
   { value: 'تعليمي', label: 'تعليمي' },
   { value: 'صحة عامة', label: 'صحة عامة' },
 ];
-
-// بيانات مؤقتة - استبدلها ببياناتك
-const articles: any[] = [];
 
 export function Articles() {
   const [searchQuery, setSearchQuery] = useState('');

@@ -2,7 +2,19 @@ export interface VeterinaryCase {
   id: string;
   title: string;
   titleEn: string;
-  animalType: 'dog' | 'cat' | 'rabbit' | 'bird' | 'horse' | 'other';
+  animalType:
+    | 'dog'
+    | 'cat'
+    | 'cattle'
+    | 'buffalo'
+    | 'sheep'
+    | 'goat'
+    | 'horse'
+    | 'camel'
+    | 'bird'
+    | 'rabbit'
+    | 'exotic'
+    | 'other';
   animalTypeAr: string;
   breed: string;
   age: string;

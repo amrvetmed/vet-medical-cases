@@ -6,8 +6,8 @@ export const veterinaryCases: VeterinaryCase[] = [
     id: '1',
     title: 'التهاب الخصية والبربخ بالسالمونيلا في ثور هولشتاين',
     titleEn: 'Salmonella Typhimurium epididymo-orchitis in a Holstein bull',
-    animalType: 'other',
-    animalTypeAr: 'ثور (أبقار)',
+    animalType: 'cattle',
+    animalTypeAr: 'أبقار',
     breed: 'Holstein-Friesian',
     age: '1.5 years',
     gender: 'male',
@@ -393,9 +393,15 @@ export const animalTypes = [
   { value: 'all', label: 'جميع الحيوانات', labelEn: 'All Animals' },
   { value: 'dog', label: 'كلاب', labelEn: 'Dogs' },
   { value: 'cat', label: 'قطط', labelEn: 'Cats' },
-  { value: 'rabbit', label: 'أرانب', labelEn: 'Rabbits' },
-  { value: 'bird', label: 'طيور', labelEn: 'Birds' },
+  { value: 'cattle', label: 'أبقار', labelEn: 'Cattle' },
+  { value: 'buffalo', label: 'جاموس', labelEn: 'Buffalo' },
+  { value: 'sheep', label: 'أغنام', labelEn: 'Sheep' },
+  { value: 'goat', label: 'ماعز', labelEn: 'Goats' },
   { value: 'horse', label: 'خيول', labelEn: 'Horses' },
+  { value: 'camel', label: 'جمال', labelEn: 'Camels' },
+  { value: 'bird', label: 'طيور ودواجن', labelEn: 'Birds & Poultry' },
+  { value: 'rabbit', label: 'أرانب', labelEn: 'Rabbits' },
+  { value: 'exotic', label: 'حيوانات برية وغريبة', labelEn: 'Exotic & Zoo' },
   { value: 'other', label: 'أخرى', labelEn: 'Other' },
 ];
 
@@ -415,4 +421,14 @@ export const bodySystems = [
   { value: 'Endocrine System', label: 'الجهاز الصمائي', labelEn: 'Endocrine System' },
   { value: 'Auditory System', label: 'الجهاز السمعي', labelEn: 'Auditory System' },
   { value: 'Reproductive System', label: 'الجهاز التناسلي', labelEn: 'Reproductive System' },
+  { value: 'Respiratory System', label: 'الجهاز التنفسي', labelEn: 'Respiratory System' },
+  { value: 'Cardiovascular System', label: 'الجهاز القلبي الوعائي', labelEn: 'Cardiovascular System' },
+  { value: 'Nervous System', label: 'الجهاز العصبي', labelEn: 'Nervous System' },
+  { value: 'Ocular System', label: 'الجهاز البصري', labelEn: 'Ocular System' },
+  { value: 'Haemopoietic System', label: 'جهاز الدم واللمف', labelEn: 'Haemopoietic / Lymphatic' },
 ];
+
+// عدد الحالات في كل تصنيف، محسوب من الحالات نفسها بدل ما يكون رقم ثابت
+categories.forEach((category) => {
+  category.count = veterinaryCases.filter((c) => c.category === category.name).length;
+});

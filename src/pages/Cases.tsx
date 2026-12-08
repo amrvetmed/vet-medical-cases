@@ -43,12 +43,25 @@ export function Cases() {
   useEffect(() => {
     let filtered = veterinaryCases;
 
-    if (searchQuery) {
-      filtered = filtered.filter(
-        (caseItem) =>
-          caseItem.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          caseItem.diagnosis.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          caseItem.category.toLowerCase().includes(searchQuery.toLowerCase())
+    const q = searchQuery.trim().toLowerCase();
+    if (q) {
+      // Search everything a visitor can see on the card. Body fields are optional
+      // (Arabic ones may be absent), so nothing here may be assumed present.
+      filtered = filtered.filter((caseItem) =>
+        [
+          caseItem.title,
+          caseItem.titleEn,
+          caseItem.diagnosis,
+          caseItem.diagnosisEn,
+          caseItem.category,
+          caseItem.categoryEn,
+          caseItem.system,
+          caseItem.systemEn,
+          caseItem.animalTypeAr,
+          caseItem.breed,
+        ]
+          .filter(Boolean)
+          .some((value) => String(value).toLowerCase().includes(q))
       );
     }
 
@@ -201,7 +214,7 @@ export function Cases() {
               {filteredCases.map((caseItem, index) => (
                 <Card
                   key={caseItem.id}
-                  className="reveal opacity-0 card-hover overflow-hidden border-0 shadow-lg bg-white"
+                  className="card-hover overflow-hidden border-0 shadow-lg bg-white"
                   style={{ animationDelay: `${index * 0.05}s` }}
                 >
                   {caseItem.images.length > 0 && (

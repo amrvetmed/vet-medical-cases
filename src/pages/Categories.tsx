@@ -1,131 +1,96 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronLeft, Stethoscope, Bone, Sparkles, Activity, Zap, Ear, Heart, Brain, Eye } from 'lucide-react';
+import { ChevronLeft, Stethoscope, Bone, Sparkles, Activity, Zap, Ear, Heart, Brain, Eye, type LucideIcon } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 
 // استورد بياناتك هنا
-// import { veterinaryCases } from '@/data/cases';
+import { veterinaryCases, animalTypes, bodySystems, categories, difficultyLevels } from '@/data/cases';
 
-const systemCategories = [
-  {
-    id: '1',
-    name: 'الجهاز البولي',
-    nameEn: 'Urinary System',
-    description: 'أمراض الكلى والمثانة والمسالك البولية',
-    icon: Activity,
-    count: 0,
-  },
-  {
-    id: '2',
-    name: 'الجهاز الحركي',
-    nameEn: 'Musculoskeletal System',
-    description: 'عظام، مفاصل، عضلات، وأربطة',
-    icon: Bone,
-    count: 0,
-  },
-  {
-    id: '3',
-    name: 'الجهاز اللحافي',
-    nameEn: 'Integumentary System',
-    description: 'جلد، فراء، ومشاكل الأظافر',
-    icon: Sparkles,
-    count: 0,
-  },
-  {
-    id: '4',
-    name: 'الجهاز الهضمي',
-    nameEn: 'Digestive System',
-    description: 'معدة، أمعاء، كبد، وبنكرياس',
-    icon: Stethoscope,
-    count: 0,
-  },
-  {
-    id: '5',
-    name: 'الجهاز الصمائي',
-    nameEn: 'Endocrine System',
-    description: 'غدد صماء وهرمونات',
-    icon: Zap,
-    count: 0,
-  },
-  {
-    id: '6',
-    name: 'الجهاز السمعي',
-    nameEn: 'Auditory System',
-    description: 'أذن، أنف، وحنجرة',
-    icon: Ear,
-    count: 0,
-  },
-  {
-    id: '7',
-    name: 'الجهاز القلبي',
-    nameEn: 'Cardiovascular System',
-    description: 'قلب وأوعية دموية',
-    icon: Heart,
-    count: 0,
-  },
-  {
-    id: '8',
-    name: 'الجهاز العصبي',
-    nameEn: 'Nervous System',
-    description: 'دماغ، نخاع شوكي، وأعصاب',
-    icon: Brain,
-    count: 0,
-  },
-  {
-    id: '9',
-    name: 'الجهاز البصري',
-    nameEn: 'Ocular System',
-    description: 'عيون ومشاكل الرؤية',
-    icon: Eye,
-    count: 0,
-  },
-];
 
-const diseaseCategories = [
-  {
-    id: '1',
-    name: 'أمراض الكلى',
-    nameEn: 'Nephrology',
-    description: 'الفشل الكلوي، التهاب الكلى، الحصيات',
-    count: 0,
-  },
-  {
-    id: '2',
-    name: 'جراحة العظام',
-    nameEn: 'Orthopedic Surgery',
-    description: 'كسور العظام، خلع المفاصل، استبدال المفاصل',
-    count: 0,
-  },
-  {
-    id: '3',
-    name: 'أمراض الجلد',
-    nameEn: 'Dermatology',
-    description: 'التهاب الجلد، الفطريات، الحساسية',
-    count: 0,
-  },
-  {
-    id: '4',
-    name: 'أمراض الجهاز الهضمي',
-    nameEn: 'Gastroenterology',
-    description: 'التهاب المعدة، الانسداد، التهاب البنكرياس',
-    count: 0,
-  },
-  {
-    id: '5',
-    name: 'أمراض الغدد الصماء',
-    nameEn: 'Endocrinology',
-    description: 'السكري، أمراض الغدة الدرقية، متلازمة كوشينغ',
-    count: 0,
-  },
-  {
-    id: '6',
-    name: 'أمراض الأذن',
-    nameEn: 'Otolaryngology',
-    description: 'التهاب الأذن، جسم غريب، الصمم',
-    count: 0,
-  },
-];
+const countBy = (pick: (c: (typeof veterinaryCases)[number]) => boolean) => veterinaryCases.filter(pick).length;
+
+const animalEmoji: Record<string, string> = {
+  dog: '🐕', cat: '🐈', cattle: '🐄', buffalo: '🐃', sheep: '🐑', goat: '🐐',
+  horse: '🐴', camel: '🐪', bird: '🦜', rabbit: '🐇', exotic: '🦁', other: '🐾',
+};
+
+const systemIcons: Record<string, LucideIcon> = {
+  'Urinary System': Activity,
+  'Musculoskeletal System': Bone,
+  'Integumentary System': Sparkles,
+  'Digestive System': Stethoscope,
+  'Endocrine System': Zap,
+  'Auditory System': Ear,
+  'Reproductive System': Stethoscope,
+  'Respiratory System': Stethoscope,
+  'Cardiovascular System': Heart,
+  'Nervous System': Brain,
+  'Ocular System': Eye,
+  'Haemopoietic System': Stethoscope,
+};
+
+const systemDescriptions: Record<string, string> = {
+  'Urinary System': 'أمراض الكلى والمثانة والمسالك البولية',
+  'Musculoskeletal System': 'عظام، مفاصل، عضلات، وأربطة',
+  'Integumentary System': 'جلد، فراء، ومشاكل الأظافر',
+  'Digestive System': 'معدة، أمعاء، كبد، وبنكرياس',
+  'Endocrine System': 'غدد صماء وهرمونات',
+  'Auditory System': 'أذن، أنف، وحنجرة',
+  'Reproductive System': 'تكاثر، حمل، وولادة',
+  'Respiratory System': 'رئة ومجاري تنفسية',
+  'Cardiovascular System': 'قلب وأوعية دموية',
+  'Nervous System': 'دماغ، نخاع شوكي، وأعصاب',
+  'Ocular System': 'عيون ومشاكل الرؤية',
+  'Haemopoietic System': 'دم، طحال، وعقد لمفاوية',
+};
+
+const levelMeta: Record<string, { description: string; color: string }> = {
+  beginner: { description: 'حالات مناسبة للطلاب في بداية التدريب', color: 'bg-green-100 text-green-700' },
+  intermediate: { description: 'حالات تتطلب بعض الخبرة السريرية', color: 'bg-yellow-100 text-yellow-700' },
+  advanced: { description: 'حالات معقدة للأطباء ذوي الخبرة', color: 'bg-red-100 text-red-700' },
+};
+
+// كل الأرقام هنا محسوبة من الحالات نفسها، فبتزيد وتنقص لوحدها
+const animalCards = animalTypes
+  .filter((a) => a.value !== 'all')
+  .map((a) => ({
+    name: a.label,
+    nameEn: a.labelEn,
+    icon: animalEmoji[a.value] ?? '🐾',
+    count: countBy((c) => c.animalType === a.value),
+  }));
+
+const systemCategories = bodySystems
+  .filter((s) => s.value !== 'all')
+  .map((s, index) => ({
+    id: String(index + 1),
+    name: s.label,
+    nameEn: s.labelEn,
+    description: systemDescriptions[s.value] ?? '',
+    icon: systemIcons[s.value] ?? Stethoscope,
+    count: countBy((c) => c.system === s.value),
+  }));
+
+const diseaseCategories = categories.map((c) => ({
+  id: c.id,
+  name: c.name,
+  nameEn: c.nameEn,
+  description: c.description,
+  count: countBy((v) => v.category === c.name),
+}));
+
+const levelCards = difficultyLevels
+  .filter((l) => l.value !== 'all')
+  .map((l) => ({
+    level: l.label,
+    levelEn: l.labelEn,
+    description: levelMeta[l.value]?.description ?? '',
+    color: levelMeta[l.value]?.color ?? 'bg-gray-100 text-gray-700',
+    count: countBy((c) => c.difficulty === l.value),
+  }));
+
+
 
 export function Categories() {
   useEffect(() => {
@@ -176,14 +141,7 @@ export function Categories() {
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            {[
-              { name: 'كلاب', nameEn: 'Dogs', icon: '🐕', count: 0 },
-              { name: 'قطط', nameEn: 'Cats', icon: '🐈', count: 0 },
-              { name: 'أرانب', nameEn: 'Rabbits', icon: '🐇', count: 0 },
-              { name: 'طيور', nameEn: 'Birds', icon: '🦜', count: 0 },
-              { name: 'خيول', nameEn: 'Horses', icon: '🐴', count: 0 },
-              { name: 'أخرى', nameEn: 'Other', icon: '🐾', count: 0 },
-            ].map((animal, index) => (
+            {animalCards.map((animal, index) => (
               <Link
                 key={index}
                 to="/cases"
@@ -307,29 +265,7 @@ export function Categories() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
-            {[
-              {
-                level: 'مبتدئ',
-                levelEn: 'Beginner',
-                description: 'حالات مناسبة للطلاب والخريجين الجدد',
-                color: 'bg-green-100 text-green-700',
-                count: 0,
-              },
-              {
-                level: 'متوسط',
-                levelEn: 'Intermediate',
-                description: 'حالات تتطلب بعض الخبرة السريرية',
-                color: 'bg-yellow-100 text-yellow-700',
-                count: 0,
-              },
-              {
-                level: 'متقدم',
-                levelEn: 'Advanced',
-                description: 'حالات معقدة للأطباء ذوي الخبرة',
-                color: 'bg-red-100 text-red-700',
-                count: 0,
-              },
-            ].map((item, index) => (
+            {levelCards.map((item, index) => (
               <Link
                 key={index}
                 to="/cases"

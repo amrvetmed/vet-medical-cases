@@ -37,6 +37,11 @@ export function Home() {
     students: 0, // مفيش مصدر حقيقي للرقم ده لسه، فبيفضل صفر
   };
 
+  // أحدث الحالات المنشورة، الأحدث الأول
+  const latestCases = [...veterinaryCases]
+    .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+    .slice(0, 3);
+
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -194,16 +199,53 @@ export function Home() {
             </Link>
           </div>
 
-          {/* سيتم عرض الحالات هنا عند إضافتها */}
-          <div className="text-center py-16 bg-white rounded-2xl border border-dashed border-[#eaeaea]">
-            <Stethoscope className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-[#06474a] mb-2">
-              سيتم إضافة الحالات قريباً
-            </h3>
-            <p className="text-[#717171]">
-              الحالات البيطرية ستظهر هنا بمجرد إضافتها
-            </p>
-          </div>
+          {latestCases.length > 0 ? (
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {latestCases.map((caseItem) => (
+                <Card
+                  key={caseItem.id}
+                  className="card-hover overflow-hidden border-0 shadow-lg bg-white"
+                >
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-2 mb-3 flex-wrap">
+                      <Badge className="bg-[#06474a] text-white">{caseItem.animalTypeAr}</Badge>
+                      <Badge variant="outline" className="text-[#06474a] border-[#06474a]">
+                        {caseItem.system}
+                      </Badge>
+                      {caseItem.sourceYear && (
+                        <Badge variant="outline" className="text-[#717171] border-[#eaeaea]">
+                          {caseItem.origin === 'egypt' ? 'مصر' : 'دولي'} · {caseItem.sourceYear}
+                        </Badge>
+                      )}
+                    </div>
+                    <h3 className="text-lg font-semibold text-[#06474a] mb-1 line-clamp-2">
+                      {caseItem.title}
+                    </h3>
+                    <p className="text-sm text-[#717171] mb-3 line-clamp-2 text-right" dir="ltr">
+                      {caseItem.titleEn}
+                    </p>
+                    <Link
+                      to={`/cases/${caseItem.id}`}
+                      className="text-[#49c48c] hover:text-[#3db37d] text-sm font-medium inline-flex items-center gap-1"
+                    >
+                      عرض التفاصيل
+                      <ChevronLeft className="w-4 h-4" />
+                    </Link>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          ) : (
+            <div className="text-center py-16 bg-white rounded-2xl border border-dashed border-[#eaeaea]">
+              <Stethoscope className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
+              <h3 className="text-xl font-semibold text-[#06474a] mb-2">
+                سيتم إضافة الحالات قريباً
+              </h3>
+              <p className="text-[#717171]">
+                الحالات البيطرية ستظهر هنا بمجرد إضافتها
+              </p>
+            </div>
+          )}
         </div>
       </section>
 
@@ -315,16 +357,36 @@ export function Home() {
             </Link>
           </div>
 
-          {/* سيتم عرض المقالات هنا عند إضافتها */}
-          <div className="text-center py-16 bg-[#f9f9fa] rounded-2xl border border-dashed border-[#eaeaea]">
-            <BookIcon className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
-            <h3 className="text-xl font-semibold text-[#06474a] mb-2">
-              سيتم إضافة المقالات قريباً
-            </h3>
-            <p className="text-[#717171]">
-              المقالات التعليمية ستظهر هنا بمجرد إضافتها
-            </p>
-          </div>
+          {articles.length > 0 ? (
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {articles.slice(0, 3).map((article) => (
+                <Card key={article.id} className="card-hover border-0 shadow-lg bg-white">
+                  <CardContent className="p-6">
+                    <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">{article.category}</Badge>
+                    <h3 className="text-lg font-semibold text-[#06474a] mb-2">{article.title}</h3>
+                    <p className="text-sm text-[#717171] line-clamp-3">{article.excerpt}</p>
+                    <Link
+                      to="/articles"
+                      className="mt-4 inline-flex items-center gap-1 text-[#49c48c] hover:text-[#3db37d] text-sm font-medium"
+                    >
+                      اقرأ المقال
+                      <ChevronLeft className="w-4 h-4" />
+                    </Link>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          ) : (
+            <div className="text-center py-16 bg-[#f9f9fa] rounded-2xl border border-dashed border-[#eaeaea]">
+              <BookIcon className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
+              <h3 className="text-xl font-semibold text-[#06474a] mb-2">
+                سيتم إضافة المقالات قريباً
+              </h3>
+              <p className="text-[#717171]">
+                المقالات التعليمية ستظهر هنا بمجرد إضافتها
+              </p>
+            </div>
+          )}
         </div>
       </section>
 
