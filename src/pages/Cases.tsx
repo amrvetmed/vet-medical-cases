@@ -129,7 +129,7 @@ export function Cases() {
             {/* Filters */}
             <div className="flex flex-wrap gap-3">
               <Select value={selectedAnimal} onValueChange={setSelectedAnimal}>
-                <SelectTrigger className="w-[140px] border-[#eaeaea]">
+                <SelectTrigger className="w-full sm:w-[140px] border-[#eaeaea]">
                   <Filter className="w-4 h-4 ml-2" />
                   <SelectValue placeholder="نوع الحيوان" />
                 </SelectTrigger>
@@ -143,7 +143,7 @@ export function Cases() {
               </Select>
 
               <Select value={selectedSystem} onValueChange={setSelectedSystem}>
-                <SelectTrigger className="w-[160px] border-[#eaeaea]">
+                <SelectTrigger className="w-full sm:w-[160px] border-[#eaeaea]">
                   <Stethoscope className="w-4 h-4 ml-2" />
                   <SelectValue placeholder="الجهاز" />
                 </SelectTrigger>
@@ -157,7 +157,7 @@ export function Cases() {
               </Select>
 
               <Select value={selectedDifficulty} onValueChange={setSelectedDifficulty}>
-                <SelectTrigger className="w-[140px] border-[#eaeaea]">
+                <SelectTrigger className="w-full sm:w-[140px] border-[#eaeaea]">
                   <SelectValue placeholder="المستوى" />
                 </SelectTrigger>
                 <SelectContent>

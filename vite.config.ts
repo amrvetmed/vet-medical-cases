@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 import { inspectAttr } from 'kimi-plugin-inspect-react'
+import { veterinaryCases } from "./src/data/cases"
 
 // The site address lives in site.config.json, so renaming the repo or moving to
 // a custom domain means editing that one file instead of several.
@@ -10,8 +11,11 @@ const site = JSON.parse(readFileSync(new URL("./site.config.json", import.meta.u
 const SITE_URL = String(site.siteUrl).replace(/\/+$/, "")
 const BASE = String(site.base).endsWith("/") ? String(site.base) : String(site.base) + "/"
 
-// Every public route the router actually has. Add a line here when you add a page.
+// Every fixed public route the router actually has. Add a line here when you add a page.
+// Case pages are not listed by hand: they come from src/data/cases.ts below, so a new
+// case shows up in the sitemap on the next build without touching this file.
 const ROUTES = ["", "about", "cases", "categories", "articles", "contact"]
+const caseRoutes = veterinaryCases.map((c) => `cases/${c.id}`)
 
 // Builds robots.txt, sitemap.xml and the canonical / social tags in <head>,
 // all from SITE_URL + BASE, so the /vet-medical-cases path is never missed.
@@ -45,7 +49,9 @@ function seoFiles(): Plugin {
         fileName: "robots.txt",
         source: `User-agent: *\nAllow: /\n\nSitemap: ${abs("sitemap.xml")}\n`,
       })
-      const urls = ROUTES.map((r) => `  <url><loc>${abs(r)}</loc></url>`).join("\n")
+      const urls = [...ROUTES, ...caseRoutes]
+        .map((r) => `  <url><loc>${abs(r)}</loc></url>`)
+        .join("\n")
       this.emitFile({
         type: "asset",
         fileName: "sitemap.xml",
