@@ -47,7 +47,7 @@ export function Home() {
         {/* Background Image with Overlay */}
         <div className="absolute inset-0">
           <img
-            src="/hero-vet.jpg"
+            src={`${import.meta.env.BASE_URL}hero-vet.jpg`}
             alt="Veterinary care"
             className="w-full h-full object-cover"
           />
