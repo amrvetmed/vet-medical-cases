@@ -123,3 +123,21 @@ export interface Company {
   contact?: string;
   products: CompanyProduct[];
 }
+
+// الوظائف: كل وظيفة بتتنشر بعد المراجعة، والبيانات دي هي اللي بتظهر في صفحة /jobs/
+export type JobType = 'full-time' | 'part-time' | 'locum' | 'internship';
+
+export interface Job {
+  id: string;
+  // عنوان الوظيفة
+  title: string;
+  // جهة العمل: عيادة، مستشفى، شركة
+  employer: string;
+  city: string;
+  type: JobType;
+  typeAr: string;
+  description: string;
+  // طريقة التواصل اللي صاحب الوظيفة كتبها
+  contact: string;
+  postedDate: string;
+}

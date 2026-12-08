@@ -10,6 +10,7 @@ const navLinks = [
   { path: '/categories', label: 'التصنيفات' },
   { path: '/articles', label: 'المقالات' },
   { path: '/companies', label: 'الشركات' },
+  { path: '/jobs', label: 'الوظائف' },
   { path: '/contact', label: 'تواصل معنا' },
   { path: '/support', label: 'الدعم' },
 ];
@@ -56,7 +57,7 @@ export function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden xl:flex items-center gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
@@ -73,7 +74,7 @@ export function Navigation() {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden md:block">
+          <div className="hidden xl:block">
             <Button
               asChild
               className="bg-[#49c48c] hover:bg-[#3db37d] text-white font-medium px-6"
@@ -85,7 +86,7 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 rounded-lg text-[#06474a] hover:bg-[#f0f9f4] transition-colors"
+            className="xl:hidden p-2 rounded-lg text-[#06474a] hover:bg-[#f0f9f4] transition-colors"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -93,7 +94,7 @@ export function Navigation() {
 
         {/* Mobile Navigation */}
         <div
-          className={`md:hidden overflow-hidden transition-all duration-300 ${
+          className={`xl:hidden overflow-hidden transition-all duration-300 ${
             isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
           }`}
         >

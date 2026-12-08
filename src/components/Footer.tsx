@@ -8,6 +8,7 @@ const quickLinks = [
   { path: '/categories', label: 'التصنيفات' },
   { path: '/articles', label: 'المقالات' },
   { path: '/companies', label: 'الشركات' },
+  { path: '/jobs', label: 'الوظائف' },
 ];
 
 const categories = [
