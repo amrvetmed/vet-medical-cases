@@ -5,6 +5,11 @@
 @tailwind utilities;
 
 @layer base {
+  /* الكلام الإنجليزي بيتقرأ ويتحاذى شمال، حتى جوه صفحة عربية RTL */
+  [dir='ltr'] {
+    text-align: left;
+  }
+
   :root {
     --background: 0 0% 100%;
     --foreground: 0 0% 16%;

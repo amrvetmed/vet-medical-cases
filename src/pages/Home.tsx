@@ -365,7 +365,7 @@ export function Home() {
                     <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">{article.category}</Badge>
                     <h3 className="text-lg font-semibold text-[#06474a] mb-2">{article.title}</h3>
                     <p className="text-xs text-[#717171] mb-2 line-clamp-2" dir="ltr">{article.titleEn}</p>
-                    <p className="text-sm text-[#717171] line-clamp-3">{article.excerpt}</p>
+                    <p className="text-sm text-[#717171] line-clamp-3 text-left" dir="ltr">{article.excerpt}</p>
                     <Link
                       to={`/articles/${article.id}`}
                       className="mt-4 inline-flex items-center gap-1 text-[#49c48c] hover:text-[#3db37d] text-sm font-medium"

@@ -105,7 +105,7 @@ export function CaseDetail() {
             <h1 className="text-2xl md:text-3xl font-bold text-[#06474a] mb-2">
               {caseItem.title}
             </h1>
-            <p className="text-lg text-[#717171] mb-4 text-right" dir="ltr">
+            <p className="text-lg text-[#717171] mb-4 text-left" dir="ltr">
               {caseItem.titleEn}
             </p>
 

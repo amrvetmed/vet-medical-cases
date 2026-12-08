@@ -130,7 +130,7 @@ export function Articles() {
                 <p className="text-[#717171] mb-4" dir="ltr">
                   {featuredArticle.titleEn}
                 </p>
-                <p className="text-[#717171] mb-6 leading-relaxed">{featuredArticle.excerpt}</p>
+                <p className="text-[#717171] mb-6 leading-relaxed text-left" dir="ltr">{featuredArticle.excerpt}</p>
                 <div className="flex flex-wrap items-center gap-5 mb-6 text-sm text-[#717171]">
                   <span className="inline-flex items-center gap-2">
                     <User className="w-4 h-4" />
@@ -179,7 +179,7 @@ export function Articles() {
                       <p className="text-sm text-[#717171] mb-3 line-clamp-2" dir="ltr">
                         {article.titleEn}
                       </p>
-                      <p className="text-[#717171] text-sm mb-4 line-clamp-3">{article.excerpt}</p>
+                      <p className="text-[#717171] text-sm mb-4 line-clamp-3 text-left" dir="ltr">{article.excerpt}</p>
                       <div className="flex items-center justify-between">
                         <span className="text-xs text-[#717171] line-clamp-1" dir="ltr">
                           {article.sourceJournal}
