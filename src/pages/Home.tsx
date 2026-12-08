@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
 // استورد بياناتك هنا
-// import { veterinaryCases, articles, testimonials } from '@/data/cases';
+import { veterinaryCases, articles } from '@/data/cases';
 
 export function Home() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -30,11 +30,11 @@ export function Home() {
     return () => observer.disconnect();
   }, []);
 
-  // عدل هذه البيانات حسب المحتوى المتاح
+  // الأرقام بتتحسب من المحتوى الفعلي، فبتزيد وتنقص لوحدها مع الحالات والمقالات
   const stats = {
-    cases: 0,
-    articles: 0,
-    students: 0,
+    cases: veterinaryCases.length,
+    articles: articles.length,
+    students: 0, // مفيش مصدر حقيقي للرقم ده لسه، فبيفضل صفر
   };
 
   return (

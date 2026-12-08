@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Target, Eye, Heart, Users, Award, BookOpen } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
+import { veterinaryCases, articles } from '@/data/cases';
 
 // أضف أعضاء فريقك هنا
 interface TeamMember {
@@ -157,8 +158,8 @@ export function About() {
         <div className="container-custom mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { number: '0', label: 'حالة بيطرية' },
-              { number: '0', label: 'مقال تعليمي' },
+              { number: String(veterinaryCases.length), label: 'حالة بيطرية' },
+              { number: String(articles.length), label: 'مقال تعليمي' },
               { number: '0', label: 'طالب مستفيد' },
               { number: '0', label: 'طبيب بيطري' },
             ].map((stat, index) => (
