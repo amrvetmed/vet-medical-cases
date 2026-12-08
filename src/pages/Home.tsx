@@ -34,7 +34,6 @@ export function Home() {
   const stats = {
     cases: veterinaryCases.length,
     articles: articles.length,
-    students: 0, // مفيش مصدر حقيقي للرقم ده لسه، فبيفضل صفر
   };
 
   // أحدث الحالات المنشورة، الأحدث الأول
@@ -67,12 +66,12 @@ export function Home() {
                 منصة تعليمية بيطرية
               </Badge>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-                أفضل مصدر تعليمي
-                <span className="block text-[#49c48c]">للطلاب البيطريين</span>
+                مرجعك في
+                <span className="block text-[#49c48c]">الحالات البيطرية</span>
               </h1>
               <p className="text-lg md:text-xl text-white/80 max-w-xl leading-relaxed">
-                نقدم حالات بيطرية حقيقية مفصلة للطلاب والخريجين، مع بروتوكولات
-                علاجية شاملة ونصائح عملية لتطوير مهاراتك المهنية.
+                نقدم حالات بيطرية حقيقية مفصلة للطلاب والخريجين، مع بروتوكول
+                العلاج كما ورد في المصدر الأصلي ورابطه، ونصائح عملية لتطوير مهاراتك المهنية.
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
                 <Button
@@ -96,24 +95,18 @@ export function Home() {
               </div>
 
               {/* Stats */}
-              <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">
+              <div className="grid grid-cols-2 gap-6 pt-8 border-t border-white/20">
                 <div>
                   <p className="text-3xl md:text-4xl font-bold text-[#49c48c]">
-                    +{stats.cases}
+                    {stats.cases}
                   </p>
                   <p className="text-white/70 text-sm">حالة بيطرية</p>
                 </div>
                 <div>
                   <p className="text-3xl md:text-4xl font-bold text-[#49c48c]">
-                    +{stats.articles}
+                    {stats.articles}
                   </p>
                   <p className="text-white/70 text-sm">مقال تعليمي</p>
-                </div>
-                <div>
-                  <p className="text-3xl md:text-4xl font-bold text-[#49c48c]">
-                    +{stats.students}
-                  </p>
-                  <p className="text-white/70 text-sm">طالب مستفيد</p>
                 </div>
               </div>
             </div>
@@ -133,7 +126,7 @@ export function Home() {
               خدماتنا التعليمية المتخصصة
             </h2>
             <p className="text-[#717171]">
-              نقدم محتوى تعليمي شامل يغطي جميع جوانب الطب البيطري للطلاب والخريجين
+              نقدم محتوى تعليمي في تخصصات بيطرية متعددة للطلاب والخريجين
             </p>
           </div>
 
@@ -142,17 +135,17 @@ export function Home() {
               {
                 icon: Stethoscope,
                 title: 'حالات سريرية',
-                description: 'حالات بيطرية حقيقية مع تفاصيل تشخيصية وعلاجية شاملة',
+                description: 'حالات بيطرية حقيقية مع تفاصيل التشخيص والعلاج كما وردت في المصدر',
               },
               {
                 icon: BookOpen,
                 title: 'محتوى تعليمي',
-                description: 'مقالات ودروس تعليمية في جميع تخصصات الطب البيطري',
+                description: 'مقالات تعليمية من أحدث ما نُشر في الأدبيات البيطرية',
               },
               {
                 icon: Users,
                 title: 'نصائح عملية',
-                description: 'نصائح من خبراء للتعامل مع المواقف السريرية',
+                description: 'نصائح عملية مستخلصة من الحالات المنشورة',
               },
               {
                 icon: Award,
@@ -269,7 +262,7 @@ export function Home() {
               </h2>
               <p className="text-[#717171] leading-relaxed">
                 VetMed هي منصة تعليمية متخصصة تهدف إلى نشر المعرفة البيطرية للطلاب
-                والخريجين. نقدم حالات سريرية حقيقية مع تفاصيل تشخيصية وعلاجية شاملة،
+                والخريجين. نقدم حالات سريرية حقيقية مع تفاصيل التشخيص والعلاج كما وردت في المصادر،
                 بالإضافة إلى نصائح عملية للتعامل مع المواقف السريرية.
               </p>
               <p className="text-[#717171] leading-relaxed">
@@ -292,8 +285,8 @@ export function Home() {
                     <Users className="w-6 h-6 text-[#49c48c]" />
                   </div>
                   <div>
-                    <p className="font-semibold text-[#06474a]">مجتمع نشط</p>
-                    <p className="text-sm text-[#717171]">تفاعل وتعلم مع الآخرين</p>
+                    <p className="font-semibold text-[#06474a]">متاح للجميع</p>
+                    <p className="text-sm text-[#717171]">مجاني وبدون تسجيل</p>
                   </div>
                 </div>
               </div>
@@ -378,8 +371,7 @@ export function Home() {
                 هل أنت مستعد لتطوير مهاراتك البيطرية؟
               </h2>
               <p className="text-white/80 mb-8 text-lg">
-                انضم إلى آلاف الطلاب والخريجين الذين يستخدمون منصتنا لتعلم
-                المزيد عن الحالات البيطرية
+                ابدأ من أول حالة، وتُضاف حالات جديدة بانتظام
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button

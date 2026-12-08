@@ -156,12 +156,10 @@ export function About() {
       {/* Stats Section */}
       <section className="section-padding bg-[#06474a]">
         <div className="container-custom mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-2 gap-8">
             {[
               { number: String(veterinaryCases.length), label: 'حالة بيطرية' },
               { number: String(articles.length), label: 'مقال تعليمي' },
-              { number: '0', label: 'طالب مستفيد' },
-              { number: '0', label: 'طبيب بيطري' },
             ].map((stat, index) => (
               <div
                 key={index}
@@ -193,7 +191,7 @@ export function About() {
                     icon: BookOpen,
                     title: 'محتوى شامل ومفصل',
                     description:
-                      'كل حالة تشمل التاريخ المرضي، الأعراض السريرية، التشخيص، التشخيص التفريقي، وبروتوكول العلاج.',
+                      'كل حالة تشمل التاريخ المرضي، الأعراض السريرية، التشخيص، التشخيص التفريقي، وبروتوكول العلاج كما ورد في المصدر.',
                   },
                   {
                     icon: Award,
@@ -205,7 +203,7 @@ export function About() {
                     icon: Users,
                     title: 'مناسب للطلاب والخريجين',
                     description:
-                      'نقدم محتوى يناسب جميع المستويات من المبتدئين إلى المتقدمين.',
+                      'نقدم محتوى يناسب مستويات مختلفة، من المبتدئين إلى المتقدمين.',
                   },
                 ].map((item, index) => (
                   <div key={index} className="flex gap-4">
