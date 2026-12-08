@@ -1,5 +1,5 @@
 import path from "path"
-import { readFileSync } from "node:fs"
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 import { inspectAttr } from 'kimi-plugin-inspect-react'
@@ -11,18 +11,88 @@ const site = JSON.parse(readFileSync(new URL("./site.config.json", import.meta.u
 const SITE_URL = String(site.siteUrl).replace(/\/+$/, "")
 const BASE = String(site.base).endsWith("/") ? String(site.base) : String(site.base) + "/"
 
-// Every fixed public route the router actually has. Add a line here when you add a page.
-// Case pages are not listed by hand: they come from src/data/cases.ts below, so a new
-// case shows up in the sitemap on the next build without touching this file.
-const ROUTES = ["", "about", "cases", "categories", "articles", "contact"]
-const caseRoutes = veterinaryCases.map((c) => `cases/${c.id}`)
+// Every fixed route the router has, with the <head> text that route should carry.
+// Case pages are not listed by hand: they come from src/data/cases.ts below, so a
+// new case gets its own page, title and sitemap entry on the next build.
+const ROUTES: { path: string; title: string; description: string }[] = [
+  {
+    path: "about",
+    title: "عن الموقع | VetMed – منصة التعليم البيطري",
+    description:
+      "تعرّف على VetMed: منصة تعليمية بيطرية للطلاب والخريجين، حالات سريرية حقيقية منشورة مع مصدرها، وشرح تشخيصي وعلاجي لكل حالة.",
+  },
+  {
+    path: "cases",
+    title: "الحالات البيطرية | VetMed",
+    description:
+      "حالات بيطرية سريرية منشورة ومصدرها موثّق: التاريخ المرضي والأعراض والتشخيص والعلاج والنتيجة، مصنّفة حسب الحيوان والجهاز.",
+  },
+  {
+    path: "categories",
+    title: "التصنيفات | VetMed",
+    description:
+      "تصنيفات الحالات البيطرية حسب الجهاز والحيوان، اختار التصنيف اللي يهمك ووصل للحالات المنشورة فيه.",
+  },
+  {
+    path: "articles",
+    title: "المقالات | VetMed",
+    description: "مقالات تعليمية في الطب البيطري للطلاب والخريجين، بتتضاف تدريجياً.",
+  },
+  {
+    path: "contact",
+    title: "تواصل معنا | VetMed",
+    description: "طرق التواصل مع فريق VetMed للأسئلة والاقتراحات.",
+  },
+]
 
-// Builds robots.txt, sitemap.xml and the canonical / social tags in <head>,
-// all from SITE_URL + BASE, so the /vet-medical-cases path is never missed.
+type Page = { dir: string; url: string; title: string; description: string }
+
+// Builds robots.txt, sitemap.xml, the canonical / social tags in <head>, and one
+// real index.html per route, so every address answers 200 instead of the GitHub
+// Pages 404 fallback. All of it from SITE_URL + BASE, so the /vet-medical-cases
+// path is never missed.
 function seoFiles(): Plugin {
   const abs = (p = "") => `${SITE_URL}${BASE}${p}`
+  // Routes are served from a folder with its own index.html, so the live address
+  // ends with a slash. Canonical, og:url and the sitemap all use that form.
+  const routeUrl = (p: string) => `${SITE_URL}${BASE}${p ? p + "/" : ""}`
+  const esc = (s: string) =>
+    s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+
+  const pages = (): Page[] => [
+    ...ROUTES.map((r) => ({
+      dir: r.path,
+      url: routeUrl(r.path),
+      title: r.title,
+      description: r.description,
+    })),
+    ...veterinaryCases.map((c) => ({
+      dir: `cases/${c.id}`,
+      url: routeUrl(`cases/${c.id}`),
+      title: `${c.title} | VetMed`,
+      description: `حالة سريرية منشورة: ${c.title} — ${c.animalTypeAr}، ${c.category}. ملخص تعليمي بالتاريخ المرضي والأعراض والتشخيص والعلاج والنتيجة، مع مصدرها المنشور.`,
+    })),
+  ]
+
+  const withMeta = (html: string, url: string, title: string, description: string) => {
+    const t = esc(title)
+    const d = esc(description)
+    const swap = (source: string, pattern: RegExp, value: string) =>
+      source.replace(pattern, (_m, a: string, b: string) => a + value + b)
+    let out = html.replace(/<title>[^<]*<\/title>/, () => `<title>${t}</title>`)
+    out = swap(out, /(<meta name="description" content=")[^"]*(")/, d)
+    out = swap(out, /(<link rel="canonical" href=")[^"]*(")/, url)
+    out = swap(out, /(<meta property="og:url" content=")[^"]*(")/, url)
+    out = swap(out, /(<meta property="og:title" content=")[^"]*(")/, t)
+    out = swap(out, /(<meta property="og:description" content=")[^"]*(")/, d)
+    out = swap(out, /(<meta name="twitter:title" content=")[^"]*(")/, t)
+    out = swap(out, /(<meta name="twitter:description" content=")[^"]*(")/, d)
+    return out
+  }
+
   return {
     name: "vetmed-seo",
+    apply: "build",
     transformIndexHtml(html) {
       const title = /<title>([^<]*)<\/title>/.exec(html)?.[1] ?? "VetMed"
       const desc = /<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? ""
@@ -49,14 +119,34 @@ function seoFiles(): Plugin {
         fileName: "robots.txt",
         source: `User-agent: *\nAllow: /\n\nSitemap: ${abs("sitemap.xml")}\n`,
       })
-      const urls = [...ROUTES, ...caseRoutes]
-        .map((r) => `  <url><loc>${abs(r)}</loc></url>`)
+      const urls = [routeUrl(""), ...pages().map((p) => p.url)]
+        .map((u) => `  <url><loc>${u}</loc></url>`)
         .join("\n")
       this.emitFile({
         type: "asset",
         fileName: "sitemap.xml",
         source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
       })
+    },
+    // Runs after dist/index.html is written, so each route gets a real file with
+    // its own <head>. The 404.html fallback the workflow adds still covers typos.
+    closeBundle() {
+      const dist = path.resolve(__dirname, "dist")
+      let template: string
+      try {
+        template = readFileSync(path.join(dist, "index.html"), "utf-8")
+      } catch {
+        return
+      }
+      for (const page of pages()) {
+        const dir = path.join(dist, page.dir)
+        mkdirSync(dir, { recursive: true })
+        writeFileSync(
+          path.join(dir, "index.html"),
+          withMeta(template, page.url, page.title, page.description),
+          "utf-8",
+        )
+      }
     },
   }
 }
