@@ -1,6 +1,7 @@
 {
   "siteUrl": "https://amrvetmed.github.io",
   "base": "/vet-medical-cases/",
-  "supportEndpoint": "",
-  "supportEndpointNote": "حط هنا لينك خدمة استقبال رسايل الدعم (Formspree أو أي خدمة فورمز بتاخد POST). سيبه فاضي دلوقتي: الفورم هيبان للزائر بس هيقول له إن الإرسال مش متاح، ومش هيضيع رسالة في السر."
+  "supportEndpoint": "https://api.web3forms.com/submit",
+  "supportEndpointNote": "خدمة استقبال رسايل الدعم (Web3Forms). المفتاح ده alias عام آمن ومش بيبان فيه إيميل حد. غيّر المفتاح هنا لو عملت فورم جديد، ومش محتاج تلمس أي كود.",
+  "web3formsAccessKey": "acbe949e-f1e5-4297-b625-4e7b54211110"
 }

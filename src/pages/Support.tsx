@@ -8,7 +8,12 @@ import siteConfig from '../../site.config.json';
 
 // لينك استقبال رسايل الدعم في site.config.json (supportEndpoint).
 // طالما فاضي، الفورم بيقول للزائر بصراحة إن الإرسال مش متاح، ومش بيدّي إحساس كاذب إن الرسالة وصلت.
-const SUPPORT_ENDPOINT = (siteConfig as { supportEndpoint?: string }).supportEndpoint?.trim() ?? '';
+const CONFIG = siteConfig as { supportEndpoint?: string; web3formsAccessKey?: string };
+const SUPPORT_ENDPOINT = CONFIG.supportEndpoint?.trim() ?? '';
+const ACCESS_KEY = CONFIG.web3formsAccessKey?.trim() ?? '';
+// subject و from_name بيبينوا لصاحب الموقع في الإيميل، والـreplyto بيرجّع الرد على الزائر
+const SUPPORT_SUBJECT = 'رسالة دعم من موقع VetMed';
+const SUPPORT_FROM_NAME = 'VetMed';
 
 type Errors = { name?: string; contact?: string; message?: string };
 type Status = 'idle' | 'sending' | 'sent' | 'failed';
@@ -34,7 +39,7 @@ export function Support() {
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<Status>('idle');
 
-  const configured = SUPPORT_ENDPOINT !== '';
+  const configured = SUPPORT_ENDPOINT !== '' && ACCESS_KEY !== '';
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -47,13 +52,28 @@ export function Support() {
     if (!configured) return;
 
     setStatus('sending');
+    const trimmedContact = contact.trim();
+    const payload: Record<string, string> = {
+      access_key: ACCESS_KEY,
+      subject: SUPPORT_SUBJECT,
+      from_name: SUPPORT_FROM_NAME,
+      name: name.trim(),
+      contact: trimmedContact,
+      message: message.trim(),
+      // حقل مصيدة السبام: المستخدم الحقيقي مش بيشوفه ومش بيوصله، والبوت بيملاه
+      botcheck: '',
+    };
+    if (emailPattern.test(trimmedContact)) payload.replyto = trimmedContact;
+
     try {
       const response = await fetch(SUPPORT_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name: name.trim(), contact: contact.trim(), message: message.trim() }),
+        body: JSON.stringify(payload),
       });
-      if (!response.ok) throw new Error('bad status');
+      const data = (await response.json().catch(() => null)) as { success?: boolean } | null;
+      // بنعلن النجاح بس لما الخدمة نفسها تأكد إنها استلمت الرسالة
+      if (!response.ok || !data || data.success !== true) throw new Error('not accepted');
       setStatus('sent');
       setName('');
       setContact('');
@@ -119,6 +139,16 @@ export function Support() {
                 </div>
 
                 <form onSubmit={handleSubmit} noValidate>
+                  {/* مصيدة السبام: مخفية عن الزائر وعن قارئ الشاشة */}
+                  <input
+                    type="checkbox"
+                    name="botcheck"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    className="hidden"
+                    style={{ display: 'none' }}
+                  />
                   <div className="mb-5">
                     <label htmlFor="support-name" className="block text-sm font-medium text-[#06474a] mb-2">
                       الاسم <span className="text-[#8a1f1f]">*</span>
