@@ -204,36 +204,44 @@ export function Cases() {
                   className="reveal opacity-0 card-hover overflow-hidden border-0 shadow-lg bg-white"
                   style={{ animationDelay: `${index * 0.05}s` }}
                 >
-                  <div className="relative h-48 overflow-hidden">
-                    <img
-                      src={caseItem.images[0]}
-                      alt={caseItem.title}
-                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
-                    />
-                    <div className="absolute top-4 right-4 flex gap-2">
+                  {caseItem.images.length > 0 && (
+                    <div className="relative h-48 overflow-hidden">
+                      <img
+                        src={caseItem.images[0]}
+                        alt={caseItem.title}
+                        className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                      />
+                    </div>
+                  )}
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-2 mb-3 flex-wrap">
                       <Badge className="bg-[#06474a] text-white">
                         {caseItem.animalTypeAr}
                       </Badge>
                       <Badge className={getDifficultyColor(caseItem.difficulty)}>
                         {getDifficultyLabel(caseItem.difficulty)}
                       </Badge>
-                    </div>
-                  </div>
-                  <CardContent className="p-6">
-                    <div className="flex items-center gap-2 mb-3 flex-wrap">
                       <Badge variant="outline" className="text-[#49c48c] border-[#49c48c]">
                         {caseItem.category}
                       </Badge>
                       <Badge variant="outline" className="text-[#06474a] border-[#06474a]">
                         {caseItem.system}
                       </Badge>
+                      {caseItem.origin && (
+                        <Badge variant="outline" className="text-[#717171] border-[#eaeaea]">
+                          {caseItem.origin === 'egypt' ? 'مصر' : 'دولي'}
+                          {caseItem.sourceYear ? ` · ${caseItem.sourceYear}` : ''}
+                        </Badge>
+                      )}
                     </div>
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-2 line-clamp-2">
+                    <h3 className="text-lg font-semibold text-[#06474a] mb-1 line-clamp-2">
                       {caseItem.title}
                     </h3>
-                    <p className="text-[#717171] text-sm mb-2">
-                      <span className="font-medium">التشخيص:</span>{' '}
-                      {caseItem.diagnosis}
+                    <p className="text-sm text-[#717171] mb-2 line-clamp-2 text-right" dir="ltr">
+                      {caseItem.titleEn}
+                    </p>
+                    <p className="text-[#717171] text-sm mb-2 text-left" dir="ltr">
+                      {caseItem.diagnosisEn ?? caseItem.diagnosis}
                     </p>
                     <div className="flex items-center justify-between mt-4 pt-4 border-t border-[#eaeaea]">
                       <div className="text-sm text-[#717171]">

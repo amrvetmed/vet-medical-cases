@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, Calendar, User, Stethoscope, Activity, Pill, Lightbulb, BookOpen, AlertCircle } from 'lucide-react';
+import { ArrowLeft, Calendar, User, Stethoscope, Activity, Pill, Lightbulb, BookOpen, AlertCircle, ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -102,9 +102,12 @@ export function CaseDetail() {
               </Badge>
             </div>
 
-            <h1 className="text-2xl md:text-3xl font-bold text-[#06474a] mb-4">
+            <h1 className="text-2xl md:text-3xl font-bold text-[#06474a] mb-2">
               {caseItem.title}
             </h1>
+            <p className="text-lg text-[#717171] mb-4 text-right" dir="ltr">
+              {caseItem.titleEn}
+            </p>
 
             <div className="flex flex-wrap items-center gap-6 text-sm text-[#717171]">
               <div className="flex items-center gap-2">
@@ -135,13 +138,15 @@ export function CaseDetail() {
             {/* Main Content */}
             <div className="lg:col-span-2 space-y-6">
               {/* Case Image */}
-              <Card className="reveal opacity-0 overflow-hidden border-0 shadow-lg">
-                <img
-                  src={caseItem.images[0]}
-                  alt={caseItem.title}
-                  className="w-full h-64 md:h-96 object-cover"
-                />
-              </Card>
+              {caseItem.images.length > 0 && (
+                <Card className="reveal opacity-0 overflow-hidden border-0 shadow-lg">
+                  <img
+                    src={caseItem.images[0]}
+                    alt={caseItem.title}
+                    className="w-full h-64 md:h-96 object-cover"
+                  />
+                </Card>
+              )}
 
               {/* History */}
               <Card className="reveal opacity-0 border-0 shadow-lg">
@@ -152,8 +157,8 @@ export function CaseDetail() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <p className="text-[#282828] leading-relaxed">
-                    {caseItem.history}
+                  <p className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                    {caseItem.historyEn ?? caseItem.history}
                   </p>
                 </CardContent>
               </Card>
@@ -167,36 +172,17 @@ export function CaseDetail() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-3">العربية</h4>
-                      <ul className="space-y-2">
-                        {caseItem.clinicalSigns.map((sign, index) => (
-                          <li
-                            key={index}
-                            className="flex items-start gap-2 text-[#282828]"
-                          >
-                            <span className="w-2 h-2 rounded-full bg-[#49c48c] mt-2 flex-shrink-0" />
-                            {sign}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-3">English</h4>
-                      <ul className="space-y-2">
-                        {caseItem.clinicalSignsEn.map((sign, index) => (
-                          <li
-                            key={index}
-                            className="flex items-start gap-2 text-[#717171] text-sm"
-                          >
-                            <span className="w-2 h-2 rounded-full bg-[#06474a] mt-2 flex-shrink-0" />
-                            {sign}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
+                  <ul className="space-y-2 text-left" dir="ltr">
+                    {(caseItem.clinicalSignsEn ?? caseItem.clinicalSigns ?? []).map((sign, index) => (
+                      <li
+                        key={index}
+                        className="flex items-start gap-2 text-[#282828]"
+                      >
+                        <span className="w-2 h-2 rounded-full bg-[#49c48c] mt-2 flex-shrink-0" />
+                        {sign}
+                      </li>
+                    ))}
+                  </ul>
                 </CardContent>
               </Card>
 
@@ -209,17 +195,9 @@ export function CaseDetail() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <div className="space-y-4">
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-2">التشخيص النهائي</h4>
-                      <p className="text-[#282828]">{caseItem.diagnosis}</p>
-                    </div>
-                    <Separator />
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-2">Final Diagnosis</h4>
-                      <p className="text-[#717171] text-sm">{caseItem.diagnosisEn}</p>
-                    </div>
-                  </div>
+                  <p className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                    {caseItem.diagnosisEn ?? caseItem.diagnosis}
+                  </p>
                 </CardContent>
               </Card>
 
@@ -232,36 +210,17 @@ export function CaseDetail() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-3">العربية</h4>
-                      <ul className="space-y-2">
-                        {caseItem.differentialDiagnosis.map((diff, index) => (
-                          <li
-                            key={index}
-                            className="flex items-start gap-2 text-[#282828]"
-                          >
-                            <span className="w-2 h-2 rounded-full bg-[#f57c00] mt-2 flex-shrink-0" />
-                            {diff}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-3">English</h4>
-                      <ul className="space-y-2">
-                        {caseItem.differentialDiagnosisEn.map((diff, index) => (
-                          <li
-                            key={index}
-                            className="flex items-start gap-2 text-[#717171] text-sm"
-                          >
-                            <span className="w-2 h-2 rounded-full bg-[#f57c00] mt-2 flex-shrink-0" />
-                            {diff}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
+                  <ul className="space-y-2 text-left" dir="ltr">
+                    {(caseItem.differentialDiagnosisEn ?? caseItem.differentialDiagnosis ?? []).map((diff, index) => (
+                      <li
+                        key={index}
+                        className="flex items-start gap-2 text-[#282828]"
+                      >
+                        <span className="w-2 h-2 rounded-full bg-[#f57c00] mt-2 flex-shrink-0" />
+                        {diff}
+                      </li>
+                    ))}
+                  </ul>
                 </CardContent>
               </Card>
 
@@ -274,27 +233,28 @@ export function CaseDetail() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <div className="space-y-6">
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-3">بروتوكول العلاج</h4>
-                      <div className="bg-white rounded-lg p-4 border border-[#eaeaea]">
-                        <pre className="text-[#282828] whitespace-pre-wrap font-sans text-sm leading-relaxed">
-                          {caseItem.treatmentProtocol}
-                        </pre>
-                      </div>
-                    </div>
-                    <Separator />
-                    <div>
-                      <h4 className="font-semibold text-[#06474a] mb-3">Treatment Protocol</h4>
-                      <div className="bg-[#f9f9fa] rounded-lg p-4 border border-[#eaeaea]">
-                        <pre className="text-[#717171] whitespace-pre-wrap font-sans text-sm leading-relaxed">
-                          {caseItem.treatmentProtocolEn}
-                        </pre>
-                      </div>
-                    </div>
+                  <div className="bg-[#f9f9fa] rounded-lg p-4 border border-[#eaeaea]">
+                    <pre dir="ltr" className="text-[#282828] whitespace-pre-wrap font-sans text-sm leading-relaxed text-left">
+                      {caseItem.treatmentProtocolEn ?? caseItem.treatmentProtocol}
+                    </pre>
                   </div>
                 </CardContent>
               </Card>
+
+              {/* Outcome */}
+              {caseItem.outcomeEn && (
+                <Card className="reveal opacity-0 border-0 shadow-lg">
+                  <CardHeader className="bg-[#e8f5e9] border-b border-[#a5d6a7]">
+                    <CardTitle className="flex items-center gap-2 text-[#2e7d32]">
+                      <Activity className="w-5 h-5" />
+                      النتيجة (Outcome)
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent className="p-6">
+                    <p className="text-[#282828] leading-relaxed text-left" dir="ltr">{caseItem.outcomeEn}</p>
+                  </CardContent>
+                </Card>
+              )}
 
               {/* Practical Tips */}
               <Card className="reveal opacity-0 border-0 shadow-lg">
@@ -307,8 +267,8 @@ export function CaseDetail() {
                 <CardContent className="p-6">
                   <Alert className="bg-[#e3f2fd] border-[#90caf9]">
                     <Lightbulb className="w-5 h-5 text-[#1565c0]" />
-                    <AlertDescription className="text-[#282828] leading-relaxed">
-                      {caseItem.practicalTips}
+                    <AlertDescription className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                      {caseItem.practicalTipsEn ?? caseItem.practicalTips}
                     </AlertDescription>
                   </Alert>
                 </CardContent>
@@ -325,8 +285,52 @@ export function CaseDetail() {
                 <CardContent className="p-6">
                   <Alert className="bg-[#f3e5f5] border-[#ce93d8]">
                     <BookOpen className="w-5 h-5 text-[#7b1fa2]" />
-                    <AlertDescription className="text-[#282828] leading-relaxed">
-                      {caseItem.educationalNotes}
+                    <AlertDescription className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                      {caseItem.educationalNotesEn ?? caseItem.educationalNotes}
+                    </AlertDescription>
+                  </Alert>
+                </CardContent>
+              </Card>
+              {/* Source */}
+              <Card className="reveal opacity-0 border-0 shadow-lg">
+                <CardHeader className="bg-[#f9f9fa] border-b border-[#eaeaea]">
+                  <CardTitle className="flex items-center gap-2 text-[#06474a]">
+                    <ExternalLink className="w-5 h-5 text-[#49c48c]" />
+                    المصدر (Source)
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="p-6 space-y-3">
+                  {caseItem.sourceTitle && (
+                    <p className="text-[#282828] font-medium leading-relaxed" dir="ltr">
+                      {caseItem.sourceTitle}
+                    </p>
+                  )}
+                  {caseItem.sourceAuthors && (
+                    <p className="text-sm text-[#717171] leading-relaxed" dir="ltr">
+                      {caseItem.sourceAuthors}
+                    </p>
+                  )}
+                  <p className="text-sm text-[#717171]" dir="ltr">
+                    {[caseItem.sourceJournal, caseItem.sourceYear].filter(Boolean).join(', ')}
+                    {caseItem.sourceDoi ? ` · doi:${caseItem.sourceDoi}` : ''}
+                  </p>
+                  {caseItem.sourceUrl && (
+                    <a
+                      href={caseItem.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-[#49c48c] hover:text-[#3db37d] text-sm font-medium"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      اقرأ التقرير الأصلي (Read the original report)
+                    </a>
+                  )}
+                  <Alert className="bg-[#fff8e1] border-[#ffe082]">
+                    <AlertCircle className="w-5 h-5 text-[#f57c00]" />
+                    <AlertDescription className="text-[#282828] text-sm leading-relaxed">
+                      This page is an educational summary written from the published case
+                      report linked above. It is not the original article, and it is not
+                      medical advice. Read the source before applying anything clinically.
                     </AlertDescription>
                   </Alert>
                 </CardContent>
