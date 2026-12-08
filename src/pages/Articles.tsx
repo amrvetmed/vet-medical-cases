@@ -59,7 +59,7 @@ export function Articles() {
     <div className="min-h-screen pt-20">
       <section className="section-padding bg-[#06474a] text-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-3xl mx-auto reveal opacity-0">
+          <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">المقالات التعليمية</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">مقالات تعليمية في الطب البيطري</h1>
             <p className="text-lg text-white/80 leading-relaxed">

@@ -127,7 +127,7 @@ export function Home() {
       {/* Services Section */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16 reveal opacity-0">
+          <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">ما نقدمه</Badge>
             <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-4">
               خدماتنا التعليمية المتخصصة
@@ -162,7 +162,7 @@ export function Home() {
             ].map((service, index) => (
               <Card
                 key={index}
-                className="reveal opacity-0 card-hover border-[#eaeaea] bg-white"
+                className="reveal card-hover border-[#eaeaea] bg-white"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardContent className="p-6 text-center">
@@ -184,7 +184,7 @@ export function Home() {
       <section className="section-padding bg-[#f9f9fa]">
         <div className="container-custom mx-auto">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
-            <div className="reveal opacity-0">
+            <div className="reveal">
               <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">حالات مميزة</Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
                 أحدث الحالات البيطرية
@@ -192,7 +192,7 @@ export function Home() {
             </div>
             <Link
               to="/cases"
-              className="reveal opacity-0 inline-flex items-center gap-2 text-[#49c48c] hover:text-[#3db37d] font-medium mt-4 md:mt-0"
+              className="reveal inline-flex items-center gap-2 text-[#49c48c] hover:text-[#3db37d] font-medium mt-4 md:mt-0"
             >
               عرض جميع الحالات
               <ChevronLeft className="w-5 h-5" />
@@ -253,7 +253,7 @@ export function Home() {
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="reveal opacity-0 relative">
+            <div className="reveal relative">
               <div className="relative rounded-3xl overflow-hidden bg-[#f0f9f4] h-[500px] flex items-center justify-center">
                 <Award className="w-32 h-32 text-[#49c48c]" />
               </div>
@@ -262,7 +262,7 @@ export function Home() {
               <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-[#06474a]/10 rounded-full" />
             </div>
 
-            <div className="reveal opacity-0 space-y-6">
+            <div className="reveal space-y-6">
               <Badge className="bg-[#f0f9f4] text-[#06474a]">من نحن</Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
                 نحن نسعى لرفع مستوى التعليم البيطري
@@ -315,7 +315,7 @@ export function Home() {
       {/* Testimonials Section */}
       <section className="section-padding bg-[#06474a]">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16 reveal opacity-0">
+          <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <Badge className="bg-white/10 text-white mb-4">آراء المستخدمين</Badge>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
               ماذا يقول عنا مستخدمونا
@@ -342,7 +342,7 @@ export function Home() {
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
-            <div className="reveal opacity-0">
+            <div className="reveal">
               <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">المقالات</Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
                 أحدث المقالات التعليمية
@@ -350,7 +350,7 @@ export function Home() {
             </div>
             <Link
               to="/articles"
-              className="reveal opacity-0 inline-flex items-center gap-2 text-[#49c48c] hover:text-[#3db37d] font-medium mt-4 md:mt-0"
+              className="reveal inline-flex items-center gap-2 text-[#49c48c] hover:text-[#3db37d] font-medium mt-4 md:mt-0"
             >
               عرض جميع المقالات
               <ChevronLeft className="w-5 h-5" />
@@ -394,7 +394,7 @@ export function Home() {
       {/* CTA Section */}
       <section className="section-padding bg-[#f0f9f4]">
         <div className="container-custom mx-auto">
-          <div className="reveal opacity-0 bg-[#06474a] rounded-3xl p-8 md:p-16 text-center relative overflow-hidden">
+          <div className="reveal bg-[#06474a] rounded-3xl p-8 md:p-16 text-center relative overflow-hidden">
             {/* Decorative Elements */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-[#49c48c]/10 rounded-full -translate-y-1/2 translate-x-1/2" />
             <div className="absolute bottom-0 left-0 w-48 h-48 bg-[#49c48c]/10 rounded-full translate-y-1/2 -translate-x-1/2" />

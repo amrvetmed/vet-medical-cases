@@ -111,7 +111,7 @@ export function Cases() {
       {/* Hero Section */}
       <section className="section-padding bg-[#06474a] text-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-3xl mx-auto reveal opacity-0">
+          <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">الحالات البيطرية</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               استكشف الحالات السريرية

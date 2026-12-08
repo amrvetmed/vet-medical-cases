@@ -77,7 +77,7 @@ export function CaseDetail() {
       {/* Header */}
       <section className="bg-white border-b border-[#eaeaea]">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="reveal opacity-0">
+          <div className="reveal">
             <Button
               asChild
               variant="ghost"
@@ -139,7 +139,7 @@ export function CaseDetail() {
             <div className="lg:col-span-2 space-y-6">
               {/* Case Image */}
               {caseItem.images.length > 0 && (
-                <Card className="reveal opacity-0 overflow-hidden border-0 shadow-lg">
+                <Card className="reveal overflow-hidden border-0 shadow-lg">
                   <img
                     src={caseItem.images[0]}
                     alt={caseItem.title}
@@ -149,7 +149,7 @@ export function CaseDetail() {
               )}
 
               {/* History */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
                   <CardTitle className="flex items-center gap-2 text-[#06474a]">
                     <BookOpen className="w-5 h-5 text-[#49c48c]" />
@@ -164,7 +164,7 @@ export function CaseDetail() {
               </Card>
 
               {/* Clinical Signs */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
                   <CardTitle className="flex items-center gap-2 text-[#06474a]">
                     <Activity className="w-5 h-5 text-[#49c48c]" />
@@ -187,7 +187,7 @@ export function CaseDetail() {
               </Card>
 
               {/* Diagnosis */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#06474a] text-white">
                   <CardTitle className="flex items-center gap-2">
                     <Stethoscope className="w-5 h-5 text-[#49c48c]" />
@@ -202,7 +202,7 @@ export function CaseDetail() {
               </Card>
 
               {/* Differential Diagnosis */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#fff8e1] border-b border-[#ffe082]">
                   <CardTitle className="flex items-center gap-2 text-[#f57c00]">
                     <AlertCircle className="w-5 h-5" />
@@ -225,7 +225,7 @@ export function CaseDetail() {
               </Card>
 
               {/* Treatment Protocol */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#e8f5e9] border-b border-[#a5d6a7]">
                   <CardTitle className="flex items-center gap-2 text-[#2e7d32]">
                     <Pill className="w-5 h-5" />
@@ -243,7 +243,7 @@ export function CaseDetail() {
 
               {/* Outcome */}
               {caseItem.outcomeEn && (
-                <Card className="reveal opacity-0 border-0 shadow-lg">
+                <Card className="reveal border-0 shadow-lg">
                   <CardHeader className="bg-[#e8f5e9] border-b border-[#a5d6a7]">
                     <CardTitle className="flex items-center gap-2 text-[#2e7d32]">
                       <Activity className="w-5 h-5" />
@@ -257,7 +257,7 @@ export function CaseDetail() {
               )}
 
               {/* Practical Tips */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#e3f2fd] border-b border-[#90caf9]">
                   <CardTitle className="flex items-center gap-2 text-[#1565c0]">
                     <Lightbulb className="w-5 h-5" />
@@ -275,7 +275,7 @@ export function CaseDetail() {
               </Card>
 
               {/* Educational Notes */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#f3e5f5] border-b border-[#ce93d8]">
                   <CardTitle className="flex items-center gap-2 text-[#7b1fa2]">
                     <BookOpen className="w-5 h-5" />
@@ -292,7 +292,7 @@ export function CaseDetail() {
                 </CardContent>
               </Card>
               {/* Source */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#f9f9fa] border-b border-[#eaeaea]">
                   <CardTitle className="flex items-center gap-2 text-[#06474a]">
                     <ExternalLink className="w-5 h-5 text-[#49c48c]" />
@@ -340,7 +340,7 @@ export function CaseDetail() {
             {/* Sidebar */}
             <div className="space-y-6">
               {/* Case Info */}
-              <Card className="reveal opacity-0 border-0 shadow-lg sticky top-28">
+              <Card className="reveal border-0 shadow-lg sticky top-28">
                 <CardHeader className="bg-[#06474a] text-white">
                   <CardTitle>معلومات الحالة</CardTitle>
                 </CardHeader>
@@ -387,7 +387,7 @@ export function CaseDetail() {
               </Card>
 
               {/* Related Cases */}
-              <Card className="reveal opacity-0 border-0 shadow-lg">
+              <Card className="reveal border-0 shadow-lg">
                 <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
                   <CardTitle className="text-[#06474a]">حالات ذات صلة</CardTitle>
                 </CardHeader>

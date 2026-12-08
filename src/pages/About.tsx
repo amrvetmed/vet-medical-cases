@@ -69,7 +69,7 @@ export function About() {
       {/* Hero Section */}
       <section className="section-padding bg-[#06474a] text-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-3xl mx-auto reveal opacity-0">
+          <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">عن الموقع</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               نحن نبني مستقبل التعليم البيطري
@@ -87,7 +87,7 @@ export function About() {
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
           <div className="grid md:grid-cols-2 gap-8">
-            <Card className="reveal opacity-0 border-[#eaeaea] overflow-hidden">
+            <Card className="reveal border-[#eaeaea] overflow-hidden">
               <CardContent className="p-8">
                 <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mb-6">
                   <Target className="w-8 h-8 text-[#49c48c]" />
@@ -101,7 +101,7 @@ export function About() {
               </CardContent>
             </Card>
 
-            <Card className="reveal opacity-0 border-[#eaeaea] overflow-hidden">
+            <Card className="reveal border-[#eaeaea] overflow-hidden">
               <CardContent className="p-8">
                 <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mb-6">
                   <Eye className="w-8 h-8 text-[#49c48c]" />
@@ -121,7 +121,7 @@ export function About() {
       {/* Our Values */}
       <section className="section-padding bg-[#f9f9fa]">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16 reveal opacity-0">
+          <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">قيمنا</Badge>
             <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-4">
               المبادئ التي نؤمن بها
@@ -135,7 +135,7 @@ export function About() {
             {values.map((value, index) => (
               <Card
                 key={index}
-                className="reveal opacity-0 card-hover border-[#eaeaea] bg-white"
+                className="reveal card-hover border-[#eaeaea] bg-white"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardContent className="p-6 text-center">
@@ -165,7 +165,7 @@ export function About() {
             ].map((stat, index) => (
               <div
                 key={index}
-                className="reveal opacity-0 text-center"
+                className="reveal text-center"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <p className="text-4xl md:text-5xl font-bold text-[#49c48c] mb-2">
@@ -181,7 +181,7 @@ export function About() {
       {/* Team Section */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16 reveal opacity-0">
+          <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">فريقنا</Badge>
             <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-4">
               نخبة من الأطباء البيطريين
@@ -196,7 +196,7 @@ export function About() {
               {teamMembers.map((member, index) => (
                 <Card
                   key={index}
-                  className="reveal opacity-0 card-hover overflow-hidden border-[#eaeaea]"
+                  className="reveal card-hover overflow-hidden border-[#eaeaea]"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
                   <div className="relative h-64 overflow-hidden">
@@ -229,7 +229,7 @@ export function About() {
       <section className="section-padding bg-[#f9f9fa]">
         <div className="container-custom mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="reveal opacity-0">
+            <div className="reveal">
               <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">لماذا نحن</Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-6">
                 لماذا تختار منصتنا؟
@@ -270,7 +270,7 @@ export function About() {
               </div>
             </div>
 
-            <div className="reveal opacity-0 relative">
+            <div className="reveal relative">
               <div className="relative rounded-3xl overflow-hidden bg-[#f0f9f4] h-[500px] flex items-center justify-center">
                 <Award className="w-32 h-32 text-[#49c48c]" />
               </div>

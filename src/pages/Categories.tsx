@@ -130,7 +130,7 @@ export function Categories() {
       {/* Hero Section */}
       <section className="section-padding bg-[#06474a] text-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-3xl mx-auto reveal opacity-0">
+          <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">التصنيفات</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               تصفح الحالات حسب التصنيف
@@ -146,7 +146,7 @@ export function Categories() {
       {/* Animal Types */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
-          <div className="mb-12 reveal opacity-0">
+          <div className="mb-12 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">نوع الحيوان</Badge>
             <h2 className="text-3xl font-bold text-[#06474a]">
               تصفح حسب نوع الحيوان
@@ -158,7 +158,7 @@ export function Categories() {
               <Link
                 key={index}
                 to="/cases"
-                className="reveal opacity-0 group"
+                className="reveal group"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
                 <Card className="card-hover border-[#eaeaea] h-full">
@@ -180,7 +180,7 @@ export function Categories() {
       {/* Body Systems */}
       <section className="section-padding bg-[#f9f9fa]">
         <div className="container-custom mx-auto">
-          <div className="mb-12 reveal opacity-0">
+          <div className="mb-12 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">الأجهزة العضوية</Badge>
             <h2 className="text-3xl font-bold text-[#06474a]">
               تصفح حسب الجهاز العضوي
@@ -192,7 +192,7 @@ export function Categories() {
               <Link
                 key={system.id}
                 to="/cases"
-                className="reveal opacity-0 group"
+                className="reveal group"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
                 <Card className="card-hover border-[#eaeaea] h-full">
@@ -230,7 +230,7 @@ export function Categories() {
       {/* Disease Categories */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
-          <div className="mb-12 reveal opacity-0">
+          <div className="mb-12 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">نوع المرض</Badge>
             <h2 className="text-3xl font-bold text-[#06474a]">
               تصفح حسب نوع المرض
@@ -242,7 +242,7 @@ export function Categories() {
               <Link
                 key={disease.id}
                 to="/cases"
-                className="reveal opacity-0 group"
+                className="reveal group"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
                 <Card className="card-hover border-[#eaeaea] h-full">
@@ -272,7 +272,7 @@ export function Categories() {
       {/* Difficulty Levels */}
       <section className="section-padding bg-[#f9f9fa]">
         <div className="container-custom mx-auto">
-          <div className="mb-12 reveal opacity-0">
+          <div className="mb-12 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">مستوى الصعوبة</Badge>
             <h2 className="text-3xl font-bold text-[#06474a]">
               تصفح حسب مستوى الصعوبة
@@ -284,7 +284,7 @@ export function Categories() {
               <Link
                 key={index}
                 to="/cases"
-                className="reveal opacity-0 group"
+                className="reveal group"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <Card className="card-hover border-[#eaeaea] h-full">

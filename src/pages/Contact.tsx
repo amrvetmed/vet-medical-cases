@@ -71,7 +71,7 @@ export function Contact() {
       {/* Hero Section */}
       <section className="section-padding bg-[#06474a] text-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-3xl mx-auto reveal opacity-0">
+          <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">تواصل معنا</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               نحن هنا لمساعدتك
@@ -116,7 +116,7 @@ export function Contact() {
             ].map((item, index) => (
               <Card
                 key={index}
-                className="reveal opacity-0 card-hover border-[#eaeaea] text-center"
+                className="reveal card-hover border-[#eaeaea] text-center"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardContent className="p-6">
@@ -140,7 +140,7 @@ export function Contact() {
         <div className="container-custom mx-auto">
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Form */}
-            <div className="reveal opacity-0">
+            <div className="reveal">
               <Card className="border-0 shadow-xl">
                 <CardContent className="p-8">
                   {isSubmitted ? (
@@ -255,7 +255,7 @@ export function Contact() {
             </div>
 
             {/* Info */}
-            <div className="reveal opacity-0 space-y-8">
+            <div className="reveal space-y-8">
               <div>
                 <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">
                   لماذا تتواصل معنا؟
@@ -310,7 +310,7 @@ export function Contact() {
       {/* FAQ Section */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-12 reveal opacity-0">
+          <div className="text-center max-w-2xl mx-auto mb-12 reveal">
             <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">الأسئلة الشائعة</Badge>
             <h2 className="text-3xl font-bold text-[#06474a] mb-4">
               أسئلة متكررة
@@ -341,7 +341,7 @@ export function Contact() {
             ].map((faq, index) => (
               <Card
                 key={index}
-                className="reveal opacity-0 border-[#eaeaea]"
+                className="reveal border-[#eaeaea]"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardContent className="p-6">
