@@ -12,7 +12,7 @@ import { ScrollToTop } from '@/components/ScrollToTop';
 
 function App() {
   return (
-    <Router basename="/vet-medical-cases">
+    <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <ScrollToTop />
       <div className="min-h-screen bg-white flex flex-col">
         <Navigation />
