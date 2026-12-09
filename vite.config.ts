@@ -142,7 +142,7 @@ function seoFiles(): Plugin {
     })),
   ]
 
-  const withMeta = (html: string, url: string, title: string, description: string) => {
+  const withMeta = (html: string, url: string, title: string, description: string, noindex = false) => {
     const t = esc(title)
     const d = esc(description)
     const swap = (source: string, pattern: RegExp, value: string) =>
@@ -155,6 +155,10 @@ function seoFiles(): Plugin {
     out = swap(out, /(<meta property="og:description" content=")[^"]*(")/, d)
     out = swap(out, /(<meta name="twitter:title" content=")[^"]*(")/, t)
     out = swap(out, /(<meta name="twitter:description" content=")[^"]*(")/, d)
+    if (noindex) {
+      // صفحات الكورسات مستثناة من الفهرسة لحد ما نص الدروس يتراجع.
+      out = out.replace(/<meta name="robots" content="[^"]*"[^>]*>/, () => '<meta name="robots" content="noindex, nofollow" />')
+    }
     return out
   }
 
@@ -200,7 +204,7 @@ function seoFiles(): Plugin {
         fileName: "robots.txt",
         source: `User-agent: *\nAllow: /\n\nSitemap: ${abs("sitemap.xml")}\n`,
       })
-      const urls = [routeUrl(""), ...pages().map((p) => p.url)]
+      const urls = [routeUrl(""), ...pages().filter((p) => !p.dir.startsWith("courses")).map((p) => p.url)]
         .map((u) => `  <url><loc>${u}</loc></url>`)
         .join("\n")
       this.emitFile({
@@ -224,7 +228,7 @@ function seoFiles(): Plugin {
         mkdirSync(dir, { recursive: true })
         writeFileSync(
           path.join(dir, "index.html"),
-          withMeta(template, page.url, page.title, page.description),
+          withMeta(template, page.url, page.title, page.description, page.dir.startsWith("courses")),
           "utf-8",
         )
       }
