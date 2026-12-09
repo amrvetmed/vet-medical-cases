@@ -219,7 +219,6 @@
 }
 
 .lesson-list > li {
-  unicode-bidi: plaintext;
   position: relative;
   line-height: 1.95;
   margin-bottom: 0.6rem;

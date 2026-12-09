@@ -24,15 +24,35 @@ const isMixed = (text: string) => count(text, ARABIC) > count(text, LATIN);
 /** Runs of Latin words, so a term like "pulmonary edema" stays one unit. */
 const TERM = /\(?[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+[A-Za-z][A-Za-z0-9.+\-/'’]*)*\)?/g;
 
-/** Set the Latin terms apart from the Arabic sentence without recolouring the page. */
+/**
+ * Numeric ranges ("3–12", "1-2") inside an RTL sentence. The dash is a neutral
+ * character, so bidi swaps the two numbers unless the run is marked LTR.
+ */
+const RANGE = /\d+(?:\s*[–—-]\s*\d+)+/g;
+const COMBINED = new RegExp(`(${RANGE.source})|(${TERM.source})`, 'g');
+
+/** Set the Latin terms apart and keep numeric ranges in reading order. */
 export function withTerms(text: string): ReactNode {
-  if (!isMixed(text)) return text;
+  const mixed = isMixed(text);
+  if (!mixed && !RANGE.test(text)) return text;
+  RANGE.lastIndex = 0;
   const parts: ReactNode[] = [];
   let last = 0;
   let key = 0;
-  for (const match of text.matchAll(TERM)) {
+  for (const match of text.matchAll(COMBINED)) {
     const run = match[0];
     const start = match.index ?? 0;
+    if (match[1] !== undefined) {
+      if (start > last) parts.push(<Fragment key={`t${key++}`}>{text.slice(last, start)}</Fragment>);
+      parts.push(
+        <bdi key={`r${key++}`} dir="ltr">
+          {run}
+        </bdi>,
+      );
+      last = start + run.length;
+      continue;
+    }
+    if (!mixed) continue;
     const words = run.trim().split(/\s+/).length;
     if (words > 8 || run.length > 45) continue;
     if (start > last) parts.push(<Fragment key={`t${key++}`}>{text.slice(last, start)}</Fragment>);
@@ -85,9 +105,9 @@ function toBlocks(body: string[]): Item[] {
 /** A numbered series with the number laid out as text, not as a font glyph. */
 export function LessonList({ items }: { items: { number: number; text: string }[] }) {
   return (
-    <ol className="lesson-list">
+    <ol className="lesson-list" dir="rtl">
       {items.map((item, i) => (
-        <li key={i} dir="auto">
+        <li key={i} dir="rtl">
           <span className="lesson-list-num" dir="ltr">
             {item.number}.
           </span>

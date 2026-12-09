@@ -27,7 +27,7 @@ export function LessonDetail() {
 
   return (
     <div className="min-h-screen pt-20">
-      <section className="pt-8 pb-10 md:pt-12 md:pb-14 bg-[#06474a] text-white">
+      <section className="pt-8 pb-5 md:pt-10 md:pb-6 bg-[#06474a] text-white">
         <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6">
           <nav className="text-sm text-white/60 mb-4 flex items-center gap-1 flex-wrap">
             <Link to="/courses" className="hover:text-white">الكورسات</Link>
