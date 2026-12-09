@@ -2499,7 +2499,7 @@ const lessonsRaw: CourseLesson[] = [
           "الشكل البصلي (onion like appearance) في الأغنام (مش في الماعز)، والصديد لونه أخضر.",
           "السبب: الميكروب بيتخانق مع خلايا neutrophils، والجسم بيعمل capsule، وبعدين جزء من الميكروب يطلع ويتخانق مع شوية تاني ويعمل capsule تاني، فتبقى طبقات زي البصلة.",
           "في الحالات اللي بتموت: ممكن تلاقي panophthalmitis & nasal discharge وحاجات تانية غريبة. لكن الأساس إن الحالة كانت موجودة والحيوان كان عايش بيها زي الفل، يعني مش هي اللي موتته.",
-          "وCLA مش بيموت أصلًا: chronic disease، incubation period طويل و course طويل.",
+          "ومرض CLA مش بيموت أصلًا: مرض مزمن (chronic disease)، وفترة الحضانة طويلة ومساره طويل.",
           "ويأكد تاني: المرض في 3 حيوانات sheep & goat & camel، لكن cattle مش بتحيلها CLA، والجاموس بيجيله Suppurative Lymphangitis، ولو هيّا هي، بيجيله Lumpy skin disease.",
         ],
       },
