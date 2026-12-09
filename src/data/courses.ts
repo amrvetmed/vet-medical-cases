@@ -51,7 +51,7 @@ const coursesRaw: Course[] = [
     titleEn: "Canine & Feline Diseases",
     descriptionAr: "كورس أمراض الكلاب والقطط: الفيروسية زي Parvovirus & Distemper & Rabies، والبكتيرية زي Leptospirosis & Kennel cough، والفطرية، وأمراض القطط زي Panleukopenia & FIP & FeLV، والطفيليات الخارجية والداخلية والأمراض المنقولة بالقراد.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
-    lessonsCount: 28,
+    lessonsCount: 31,
   },
 ];
 
@@ -5117,6 +5117,360 @@ const lessonsRaw: CourseLesson[] = [
           "- المآل كويس لو اتعالج بدري في الطور الحاد (good prognosis if treated early in the acute phase).",
           "- متحفظ في الحالات المزمنة بسبب المضاعفات الشديدة (guarded in chronic cases)، والانتكاس ممكن (relapses possible) وبيحتاج متابعة على المدى الطويل (long-term monitoring).",
           "- الإرليخيا مرض مهدد للحياة بينقله القراد وبيصيب كريات الدم البيضا وبيعمل مرض شديد على مستوى الجسم، والتشخيص المبكر وعلاج الدوكسيسيكلين أساسيين للشفاء، ومنع إصابة الكلب بالقراد أحسن طريقة لحمايته.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "anaplasmosis",
+    courseSlug: "pets-diseases",
+    order: 26,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الأنابلازما في الكلاب (Anaplasmosis)",
+    titleEn: "Anaplasmosis",
+    sourcePages: "الجزء التاني، صفحات 52–54",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- الأنابلازما (anaplasmosis) مرض بكتيري بينقله القراد (tick-borne bacterial disease)، ومسببه أنواع الأنابلازما (Anaplasma spp.).",
+          "- بيصيب كريات الدم البيضا أو الصفائح الدموية (WBCs or platelets)، وده بيودي لحرارة وألم في المفاصل وخمول واضطرابات نزفية (bleeding disorders).",
+          "- المرض منتشر في أمريكا الشمالية وأوروبا وآسيا، وخصوصًا في المناطق اللي فيها أعداد قراد كبيرة (areas with a high tick population).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- النوع (Anaplasma phagocytophilum) بيصيب الخلايا المتعادلة والخلايا الأحادية (neutrophils & monocytes).",
+          "- النوع (Anaplasma platys) بيصيب الصفائح الدموية (platelets).",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة وإحداث المرض Life cycle & pathogenesis",
+        body: [
+          "- القراد بيتغذى على كلب مصاب (infected dog)، والبكتيريا بتوصل للقراد وبتتكاثر في بطانة الأمعاء الوسطى (midgut epithelium).",
+          "- البكتيريا بتتحول لطور معدٍ (infective stage) وبتتجمع في الغدة اللعابية (salivary gland).",
+          "- العدوى بتنتقل للكلب الجديد مع لعاب القراد (saliva)، والبكتيريا بتدخل مجرى الدم (blood stream) وبتصيب الخلايا الأحادية (monocytes).",
+          "- الكلب بيفضل حامل مزمن للعدوى (chronic carrier)، والبكتيريا بتفضل في الطحال والخلايا الأحادية بمستوى قليل (at low level)، والانتكاس ممكن (relapse).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الطور الحاد (acute phase) من أسبوع لـ 3 أسابيع بعد العدوى: حرارة وفقدان شهية وتضخم الغدد الليمفاوية (swollen lymph nodes).",
+          "- خمول ولثة شاحبة (pale gums) بسبب الأنيميا، وألم في المفاصل (joint pain).",
+          "- نقط نزفية (petechiae): نقط صغيرة حمرا أو بنفسجية في الجلد بسبب النزيف.",
+          "- الطور المزمن (chronic phase): الكلب بيفضل حامل للعدوى وممكن ترجع الأعراض تاني.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- تشخيص الأنابلازما في الكلاب محتاج مجموعة من الأعراض والتحاليل وتاريخ تعرض الكلب للقراد (tick exposure history).",
+          "- مسحة دم (blood smear): كشف المورولا (morulae) وهي تجمعات البكتيريا جوه الخلايا الأحادية تحت الميكروسكوب، والطريقة دي سريعة بس حساسيتها مش عالية (quick but not very sensitive).",
+          "- سيرولوجي (serology) باختبارات (IFA & ELISA): الأجسام المضادة بتدل على التعرض للعدوى بس مش بالضرورة عدوى نشطة (exposure but not necessarily an active infection).",
+          "- اختبار الـ PCR: حساس ومحدد جدًا لكشف حمض نووي الأنابلازما في الدم (highly sensitive & specific).",
+          "- صورة دم كاملة (CBC) وتحاليل كيمياء حيوية: نقص الصفائح (thrombocytopenia)، وأنيميا (low RBCs count)، وزيادة إنزيمات الكبد (elevated liver enzymes) لو حصلت إصابة للأعضاء.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- دوكسيسيكلين (doxycycline) بجرعة 5 مجم/كجم من وزن الجسم بالفم (PO = per os) لمدة 14–28 يوم، والتحسن بيبان في خلال 24–48 ساعة.",
+          "- رعاية داعمة (supportive care): تسكين الألم بمضادات الالتهاب غير الستيرويدية (NSAIDs) زي ميلوكسيكام (meloxicam).",
+          "- نقل دم (blood transfusion) في الأنيميا الشديدة أو النزيف.",
+          "- محاليل بالوريد ودعم تغذية (IV fluids & nutritional support).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "roundworms",
+    courseSlug: "pets-diseases",
+    order: 27,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الديدان الأسطوانية في الكلاب (Roundworms)",
+    titleEn: "Roundworms",
+    sourcePages: "الجزء التاني، صفحات 55–61",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- الديدان الأسطوانية (roundworms) نوعين: دودة (Toxocara canis & Toxascaris leonina).",
+          "- من أكتر الديدان شيوعًا في الكلاب، وخصوصًا في الجراء (puppies).",
+        ],
+      },
+      {
+        headingAr: "شكل البيضة Egg characteristics",
+        body: [
+          "- البيضة جدارها مزدوج (double wall eggshell).",
+          "- جواها الجنين (ovum) اللي بيتطور لطور يرقى قبل ما البيضة تبقى معدية.",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- الدودة البالغة (adult) بتعيش في الأمعاء الدقيقة (small intestine) وبتخرج بيض مع البراز.",
+          "- جوه البيضة الجنين بيتطور (embryo development)، والبيضة اللي فيها الطور اليرقي الأول (L1) مابتفسش بره العائل (not hatch outside host).",
+          "- البيضة بتتحول لبيضة فيها الطور اليرقي التاني (L2)، وهو الطور المعدي (infective stage).",
+          "- الفقس بيحصل جوه العائل (hatching inside the host)، وبيتأثر بضغط الأكسجين وثاني أكسيد الكربون والأس الهيدروجيني (CO2 & O2 tension & pH).",
+          "- الطريق التاني: البيضة بتتاكل من عائل ناقل (paratenic host) زي القوارض والطيور وديدان الأرض والبط والأرانب، والطور اليرقي التالت (L3) بيتخزن في أنسجة العائل الناقل.",
+          "- لما الكلب ياكل العائل الناقل ده، اليرقات بتفقس جوه الكلب وتكمل لحد الدودة البالغة، وده بيكمل الدورة المباشرة (direct life cycle).",
+        ],
+      },
+      {
+        headingAr: "طور البيضة في البيئة Egg stage in the environment",
+        body: [
+          "- الأنثى البالغة جوه أمعاء الكلب المصاب بتحط آلاف البيض.",
+          "- البيض بيتخرج في البراز وبيلوث التربة والمياه والأسطح (soil, water or surfaces).",
+          "- البيض بيبقى معدي بعد 2–4 أسابيع في البيئة، بعد ما يتطور جواه الطور اليرقي التاني (L2 larval stage inside the egg).",
+        ],
+      },
+      {
+        headingAr: "طرق العدوى الأربعة Infection routes",
+        body: [
+          "- 1) بلع البيض المعدي مباشرة (direct ingestion of infective eggs)، وهو الأكثر شيوعًا في الجراء: الكلب بياكل البيض من تربة أو أكل أو أدوات ملوثة، واليرقات بتفقس في الأمعاء الدقيقة وتهاجر في الجسم.",
+          "- 2) الانتقال عبر المشيمة (transplacental transmission) من الأم للجراء.",
+          "- 3) الانتقال عبر اللبن (trans-mammary transmission): اليرقات بتدخل أمعاء الجرو مع لبن الأم وبتتطور لدودة بالغة.",
+          "- 4) بلع العائل الناقل المصاب (ingestion of infected paratenic hosts) زي القوارض والطيور، ولما الكلب ياكل قارض أو طير مصاب اليرقات بتنضج في أمعائه.",
+        ],
+      },
+      {
+        headingAr: "هجرة اليرقات Larval migration",
+        body: [
+          "- بعد العدوى اليرقات بتسلك مسارات هجرة مختلفة حسب عمر الكلب وحالة مناعته (age & immune status).",
+          "- المسار: الأمعاء ثم الكبد ثم القلب ثم الرئة، وفي الرئة بتتحول للطور اليرقي الرابع (L4).",
+          "- الكلب بيكح ويبلع اليرقات (coughing up & swallowing)، وترجع تاني للأمعاء وتكمل لحد الدودة البالغة.",
+          "- في الأنثى الحامل اليرقات بتعدي حاجز المشيمة (placental barrier) وبتوصل للجنين.",
+        ],
+      },
+      {
+        headingAr: "الأنثى الكامنة Latent bitch",
+        body: [
+          "- اليرقات بتتحوصل في أنسجة الأنثى على شكل أكياس نسيجية (tissue cysts) وبتفضل كامنة (latent).",
+          "- مع الحمل بتتنشط وبتوصل للرحم الحامل (gravid uterus) وبتنتقل للجراء قبل الولادة.",
+          "- وكمان بتتفرز في اللبن (colostrum & milk) عن طريق الغدة اللبنية (udder barrier)، وده بيعمل عدوى بعد الولادة (post natal infection).",
+        ],
+      },
+      {
+        headingAr: "ملاحظات مهمة Key factors",
+        body: [
+          "- الفترة قبل ظهور البيض في البراز (prepatent period) من 4 لـ 5 أسابيع من لحظة العدوى.",
+          "- البيض بيعيش في البيئة لسنين في الظروف المناسبة (survive for years under favorable conditions).",
+          "- العدوى شائعة في الجراء بسبب الانتقال عبر المشيمة وعبر اللبن (transplacental & trans-mammary transmission).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- دودة (Toxocara canis) من الديدان الشائعة اللي بتصيب الكلاب وخصوصًا الجراء، والأعراض بتختلف حسب شدة العدوى.",
+          "- أعراض الجهاز الهضمي (GIT symptoms): قيء وأحيانًا بيكون فيه ديدان، وإسهال أو إمساك، وانتفاخ البطن (pot-belly)، ونقص وزن أو ضعف في زيادة الوزن.",
+          "- أعراض تنفسية (respiratory symptoms) بسبب هجرة اليرقات للرئة: كحة وإفرازات من الأنف (nasal discharge)، والالتهاب الرئوي (pneumonia) في الحالات الشديدة.",
+          "- أعراض عامة (general signs): شعر باهت (dull coat)، وخمول، وتأخر النمو (stunted growth) في الجراء الصغيرة.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- اختبار تعويم البراز (fecal flotation test) للكشف عن بيض الديدان في البراز.",
+          "- رؤية الديدان بالعين في القيء أو البراز (direct visualization of worms).",
+          "- تحاليل دم (blood tests): زيادة الحمضات (eosinophilia) ممكن تظهر في الحالات الشديدة.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- أدوية الديدان (deworming medications) زي (EVATRI tab) بجرعة قرص لكل 10 كجم من وزن الجسم، و(Parazitabs)، و(Drontal).",
+          "- المواد الفعالة فيها (febendazol & praziquantel & pyrantel)، وبتشتغل على الديدان الأسطوانية والديدان الشريطية (roundworm & tape worm).",
+          "- رعاية داعمة (supportive care) للكلب الضعيف أو المصاب بأنيميا.",
+        ],
+      },
+      {
+        headingAr: "الوقاية Prevention",
+        body: [
+          "- تديديب دوري (routine deworming).",
+          "- فحص براز منتظم (regular fecal exam).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "hookworms",
+    courseSlug: "pets-diseases",
+    order: 28,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الديدان الخطافية في الكلاب (Hookworms)",
+    titleEn: "Hookworms",
+    sourcePages: "الجزء التاني، صفحة 62",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- الديدان الخطافية (hookworms) ديدان أسطوانية (nematodes) صغيرة واسمها (Ancylostoma caninum).",
+          "- ديدان بتتغذى على الدم (small blood-feeding parasites) وبتلتصق بجدار أمعاء الكلب (intestinal wall).",
+        ],
+      },
+      {
+        headingAr: "الضرر والأعراض Pathogenesis & clinical signs",
+        body: [
+          "- امتصاص الدم بيودي لأنيميا (anemia) ونقص وزن (weight loss) وإسهال (diarrhea).",
+          "- خطيرة جدًا في الجراء، لأن النزيف الشديد ممكن يكون قاتل (severe blood loss can be fatal).",
+        ],
+      },
+      {
+        headingAr: "طريقة الدخول Route of infection",
+        body: [
+          "- الطور اليرقي التالت (L3) بيخترق جلد الكلب (penetrates the skin).",
+          "- اليرقة بتمشي في الدورة الدموية (circulatory) وبتوصل للأمعاء.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- فحص البراز بالميكروسكوب للكشف عن البيض (fecal microscopic exam for eggs).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- أدوية الديدان (dewormers).",
+          "- دعم تغذية (nutritional support).",
+          "- نقل دم (blood transfusion) في الأنيميا الشديدة.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "dipylidium",
+    courseSlug: "pets-diseases",
+    order: 29,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الدودة الشريطية للبراغيث (Dipylidium caninum)",
+    titleEn: "Dipylidium caninum",
+    sourcePages: "الجزء التاني، صفحة 63",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- الديدان الشريطية (tape worms) من الديدان اللي بتصيب الكلاب، ومنها الدودة الشريطية للبراغيث (Dipylidium caninum).",
+          "- الدودة دي معروفة باسم الدودة الشريطية للبراغيث (flea tape worm)، والاسم ده جاي من عائلها الوسيط.",
+        ],
+      },
+      {
+        headingAr: "العائل الوسيط وطريقة العدوى Intermediate host & transmission",
+        body: [
+          "- العائل الوسيط (intermediate host) هو البرغوث (flea).",
+          "- العدوى بتبدأ بالبرغوث، لأنه بيحمل الطور اليرقي (larval stage) بتاع الدودة.",
+          "- الكلب بياخد العدوى لما يبلع البرغوث الحامل للطور اليرقي.",
+          "- الطور اليرقي بيكمل نموه (development) جوه الكلب لحد ما يبقى دودة بالغة في الأمعاء.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "echinococcus",
+    courseSlug: "pets-diseases",
+    order: 30,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الإكينوكوكس: الدودة الشريطية الكيسية (Echinococcus spp.)",
+    titleEn: "Echinococcus spp.",
+    sourcePages: "الجزء التاني، صفحات 64–65",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- الإكينوكوكس (Echinococcus spp.) دودة شريطية معروفة باسم الدودة الشريطية الكيسية (hydatid tape worm).",
+          "- خطيرة جدًا على الإنسان، لأنها بتعمل مرض الكيس المائي (hydatid disease).",
+        ],
+      },
+      {
+        headingAr: "شكل الدودة في الكلب Adult in dogs",
+        body: [
+          "- الدودة البالغة بتعيش في الكلب وبتتكون من 3 حلقات (3 segments).",
+          "- الرأس (head) ملتصق بجدار الأمعاء.",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- الحلقات (segments) بتخرج مع البراز وبتلوث البيئة والنجيل (environment & grasses).",
+          "- البيض مع النجيل (egg + grasses) بيتاخد من العائل الوسيط (IMH)، والإنسان واحد من العوائل الوسيطة دي.",
+          "- جوه العائل الوسيط بيتكون الكيس المائي (hydatid cyst) في الأنسجة الرخوة (soft tissue) زي الرئة والكبد والمخ (lungs, liver, brain).",
+          "- الدورة بتكمل لما الكلب ياكل حيوانات المزرعة (farm animals) المصابة بالأكياس دي.",
+        ],
+      },
+      {
+        headingAr: "الخطورة على الإنسان Risk to humans",
+        body: [
+          "- الإنسان بيمرض بداء الكيس المائي (hydatidosis) لما ياخد البيض من النجيل أو البيئة الملوثة.",
+          "- الكيس بيتكون في الأنسجة الرخوة زي الرئة والكبد والمخ، وده اللي بيخلي الدودة دي من أخطر الديدان اللي بتصيب الكلاب.",
+        ],
+      },
+      {
+        headingAr: "العلاج والوقاية Treatment & prevention",
+        body: [
+          "- تديديب بالبرازيكوانتيل (praziquantel) كل 4–6 أسابيع في المناطق عالية الخطورة (high risk areas).",
+          "- منع الكلاب من أكل اللحوم النيئة (raw meat).",
+          "- نظافة جيدة وغسل الإيدين بعد التعامل مع الكلاب أو التربة (wash hands after handling dogs or soil).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "heartworm",
+    courseSlug: "pets-diseases",
+    order: 31,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "دودة القلب في الكلاب (Heartworm Disease)",
+    titleEn: "Heartworm Disease",
+    sourcePages: "الجزء التاني، صفحة 65",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- دودة القلب (heartworm disease) حالة مرضية خطيرة وممكن تكون قاتلة (serious and potentially fatal condition).",
+          "- المسبب دودة طفيلية اسمها (Dirofilaria immitis)، وهي من الديدان الأسطوانية (nematode).",
+        ],
+      },
+      {
+        headingAr: "طريقة الانتقال Transmission",
+        body: [
+          "- بتنتقل بالبعوض (mosquitoes).",
+        ],
+      },
+      {
+        headingAr: "الضرر Damage",
+        body: [
+          "- الدودة بتعيش في القلب والرئة والأوعية الدموية (heart, lungs & blood vessels).",
+          "- وجودها في الأماكن دي بيعمل تلف شديد مع الوقت (severe damage over time).",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- الدودة البالغة (adult worm) بتعيش في القلب والرئة والأوعية الدموية الكبيرة (heart, lung & large blood vessels).",
+          "- اليرقات بتتحول لميكروفيلاريا (microfilaria) بتدور في الدم (in circulation).",
+          "- البعوضة بتاخد وجبة دم (blood meal) من الكلب المصاب وبتاخد الميكروفيلاريا معاها.",
+          "- الميكروفيلاريا بتكمل تطورها (development) جوه البعوضة، وبتوصل لأجزاء فم البعوضة (mouth part) على شكل طور يرقى تالت (L3).",
+          "- البعوضة بتعض كلب جديد وتنقل له الطور المعدي، والدورة بتبدأ من جديد.",
         ],
       },
     ],
