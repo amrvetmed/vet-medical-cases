@@ -134,6 +134,14 @@ function seoFiles(): Plugin {
         description: `${l.titleAr}${l.titleEn ? ` (${l.titleEn})` : ""} — ${l.lectureAr} من كورس ${c?.titleAr}: التعريف والأسباب والأعراض والتشخيص والعلاج والوقاية ونقاط الامتحان.`,
       }
     }),
+    // كل كورس ليه امتحان في آخر القسم. من غير الصفح دي الرابط بيرجع 404 من
+    // GitHub Pages (الصفحة كانت بتشتغل جوه المتصفح بس لأن الـ SPA كان بيقوم بالدور).
+    ...courses.map((c) => ({
+      dir: `courses/${c.animalSlug}/${c.slug}/exam`,
+      url: routeUrl(`courses/${c.animalSlug}/${c.slug}/exam`),
+      title: `امتحان كورس ${c.titleAr} | VetMed`,
+      description: `امتحان كورس ${c.titleAr}: ${lessons.filter((l) => l.courseSlug === c.slug).length} درس، و20 سؤال اختيار من متعدد بالإنجليزي، كل سؤال مربوط بدرسه وشرح بيرجّعك لصفحته.`,
+    })),
     ...veterinaryCases.map((c) => ({
       dir: `cases/${c.id}`,
       url: routeUrl(`cases/${c.id}`),
