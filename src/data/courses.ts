@@ -1582,7 +1582,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Mange — Etiology (Mites)",
         body: [
           "الأنواع: Sarcoptic و Psoroptic و Chorioptic و Demodex و Otodex.",
-          "Demodex بيعيش في بصيلات الشعر، و Otodex في الأذن.",
+          "الحلم Demodex بيعيش في بصيلات الشعر، والحلم Otodex في الأذن.",
         ],
       },
       {
