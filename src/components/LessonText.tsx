@@ -122,6 +122,10 @@ export function LessonParagraphs({ body }: { body: string[] }) {
 }
 
 /** Table cells: circled series become separate lines so each point reads on its own. */
+/** Circled glyphs become plain numbers so they do not depend on the font. */
+const plainNumber = (text: string) =>
+  text.replace(/([①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])/g, (glyph) => `${circledNumber(glyph)}.`);
+
 export function LessonCell({ text }: { text: string }) {
   const pieces = text.split(/\s*(?=[①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])/).filter((p) => p.trim());
   if (pieces.length > 1) {
@@ -129,13 +133,13 @@ export function LessonCell({ text }: { text: string }) {
       <span className="block space-y-[0.45rem]">
         {pieces.map((piece, i) => (
           <span key={i} className="block">
-            {withTerms(piece.trim())}
+            {withTerms(plainNumber(piece.trim()))}
           </span>
         ))}
       </span>
     );
   }
-  return <>{withTerms(text)}</>;
+  return <>{withTerms(plainNumber(text))}</>;
 }
 
 export function LessonHeading({ heading }: { heading: { ar: string; en: string | null } }) {
