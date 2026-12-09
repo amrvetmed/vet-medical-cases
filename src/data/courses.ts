@@ -51,7 +51,6 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الحصان مهم كـ working animal وكمان له esthetic value (سباقات و.)racing & showing industry و Strangles من أخطر الأمراض اللي تأثر على الاتنين.",
           "سمي «حضبة الخيل» لأن الحيوان اللي بيعدي عليه المرض مرة واحدة بياخد solid immunity لطول عمره والمرض. self-limiting الـ 4 علامات الأساسية:",
-          "① Coughing.",
           "② Nasal discharge.",
           "③ Difficulty in swallowing.",
           "④ Swelling in the throat region.",
@@ -157,7 +156,6 @@ const lessonsRaw: CourseLesson[] = [
           "① الميكروب بياخد الـ cycle بتاعه وبيعمل التهابات.",
           "② لو الحيوان اتعرض لـ metastasis ممكن يحصل stress.",
           "ملاحظة من المراجعة: ممكني ستخدم Tylosin, Doxycycline, Oxytetracycline",
-          "Supportive ③",
           "Glucose. + Multivitamins",
           "Surgical ④ لو حصل abscessation → تدخل جراحي/ تصريف؛ والـ metastasis ممكن يحصل وقت الـ. ripening",
         ],
@@ -170,7 +168,6 @@ const lessonsRaw: CourseLesson[] = [
           "long acting preparation of antibiotics: للحيوانات المعر ضة Prophylactic treatment.5.",
           "Vaccination..6 إدارة التفشي Outbreak — تقسيم الحيوانات إلى 3 مجموعات",
           "ولاي سمح بـ nose-to-nose contact ولا الاشتراك في أوعية الماء والأكل بين المجموعات.",
-          "Vaccines",
           "① (Killed vaccine من)young cultures لأنها بتحتوي على البروتين (young cultures من Streptococcus equi للـ careful killing:التحضير بيقل فيها) immunogen الـ old culture والكبسولة؛ الـ.",
           "ثم جرعة سنوية، أسبوع من العمر 12 تبدأ عند، يوم 14–10 بفاصل injections 3:الجرعات.",
           "ولا تعطي حماية، وشدة المرض فقط incidence؛ بتقلل الـ diffuse edema at the site of injection:العيوب كاملة.",
@@ -293,7 +290,6 @@ const lessonsRaw: CourseLesson[] = [
           "الـ lymph vessels الخارجة من القرحة بتتخن وبتتكون عليها nodules ← الـ nodules بتـ rupture وتنزل thick creamy pus.",
           "الـ local lymph node بتتضخم وممكن تفتح. مع thickening of the skin فوق المنطقة و swelling of the رجل الفيل whole limb.",
           "أحيان ا lesions على الـ nasal mucosa بسبب nibbling الـ lesions — وممكن تكون في الـ septum nasi وبتشبه",
-          "Glander.",
           "عامة الـ lesions painless (لأن السبب فطري؛ لكن لو مع بكتيريا بيبقى فيه ألم شديد.)",
           "Course طويل 12–3: شهر — فبيأثر على قيمة الحيوان في العمل وقيمته الجمالية، ولذلك المرض مؤذي جد ا.",
         ],
@@ -319,7 +315,6 @@ const lessonsRaw: CourseLesson[] = [
           "Sporothrix. (Sporotrichum) schenkii فطر:Etiology من scanty بتنزل كمية قليلة nodules؛ الـ lower limbs في الـ Clinical signs: multiple nodular lesions lymph nodes NOT involved و lymph vessels أسابيع؛ 4؛ الشفاء خلال serous discharge.",
           "Diagnosis.: clinical signs، direct microscopy، culture of pus، intra-dermal inoculation in rats بيستجيب للعلاج Treatment: local dressing with iodine + systemic iodides.",
           "Control.: dressing of abrasions، disinfection of bedding، isolation and treatment of clinical cases قاعدة عامة في الملزمة: أي حاجة بتحصل في الجلد وتعمل جرح → أي جرح جديد بيبقى. portal of entry وأي إصابة جلدية ممكن يكون فيها:",
-          "① exudate.",
           "② involvement of lymph vessel.",
           "③ involvement of lymph node وعلى.",
           "التلاتة دي بنفرق بين الأمراض..",
@@ -367,10 +362,7 @@ const lessonsRaw: CourseLesson[] = [
           "Infectious not contagious — مفيش انتقال من حيوان لحيوان.",
           "أي stimulus بسيط (حتى لمسة) الحيوان بيرد عليه برد فعل عضلي مبالغ فيه.",
           "Tetanus بيدخل في مجموعة الأمراض اللي بتنتقل عن طريق الجلد:",
-          "① Glander.",
           "② Epizootic lymphangitis.",
-          "③ Tetanus.",
-          "The organism",
           "Clostridium tetani — Gram +ve، anaerobic، rod shape with rounded ends، spore former at its drum-stick(وده بيديها شكل subterminal أو terminal)terminal end.",
           "الـ spore بتفضل في التربة سنوات؛ و Tr. iodine و H2O2 بيقتلوا الـ spores في خلال ساعات قليلة.",
           "الميكروب بيفرز exotoxins نوعين Tetanolysin — hemolysis of RBCs in vitro:",
@@ -417,10 +409,8 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "Clinical. signs:",
           "① ساعات بتبقى الحالة tetanus ومفيش جرح ظاهر:idiopathic tetanus → ممكن الجرح في internal organ، أو حصل healing للجرح خلال الـ. incubation period.",
-          "② History.",
           "Incubation period: 20–40 يوم؛ والـ incubation الطويلة بتدل على prognosis أحسن، ولو مكان الجرح قريب من الـ CNS → incubation قصيرة. bad prognosis →",
           "Lock jaws، Short incubation period، Rise of body temperature (fever)،: في Prognosis bad",
-          "Ruminants.",
           "هل بنعمل Isolation & Identification؟ لا. لأن الميكروب non-invasive وموجود بس في الـ portal of هو tetanospasmin والـ، anaerobic microenvironment بتحصل في الـ multiplication والـ،الجرح entry اللي بيروح للـ. synaptic junction",
           "Zoonotic ✓ لكن مش بالمعنى العملي: لو الحصان مريض ووقفت جنبه مش هتاخد العدوى. والـ spores بتنتقل بالتلوث من التربة، مش بعدوى مباشرة — ولذلك مش. contagious",
         ],
@@ -430,7 +420,6 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الأهداف الثلاثة Elimination:",
           "① للميكروب في الجرح Neutralization.",
-          "② للـ toxin.",
           "③ Muscle relaxant (لأن.",
           "IV or stomach tube feeding، rectal enema، back raking،: ومعه.)spasm بيعمل tetanospasmin catheterization، و dark place — نمنع الضجة والضوء.",
           "Elimination of the cause (M.O.) ① ما toxin عشان الـ، toxin اللي فيه الـ necrotic tissue (تنظيف الجرح وشيل الـ Trimming of the wound توصلش للـ.)nerve ending",
@@ -498,7 +487,6 @@ const lessonsRaw: CourseLesson[] = [
           "Rapid. respiration.3",
           "Cessation. of suckling.4",
           "Coma.5 والموت خلال 24 ساعة (ومن هنا اسم Sleepy foal — البلادة/الـ.)coma أيام 7–2 والموت خلال renal cortex → lameness والـ joints في الـ septicemia → localization لو حصل.6.",
-          "P.M.",
           "Enteritis؛ Visceral congestion (بسبب الـ septicemia)؛ Petechial hemorrhage؛ Arthritis with small abscesses in renal cortex؛ turbid synovia.",
         ],
       },
@@ -539,7 +527,6 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "It is a highly fatal infectious disease affecting horses, mules and donkeys. It is caused by a number of strains of viscerotropic virus. It is transmitted by insects.",
           "AHS. — ومنها الاسم Homeland: Africa مش:contagious مش بيتنقل من حصان لحصان، لأن العدوى بتتنقل بالـ. Culicoides فيه برنامج تحصين ضد AHS في الدول الموبوءة، لكن الـ vaccine مش مسموح بيه في مصر/شمال أفريقيا لأنه live attenuated vaccine وبيعتبر خطر إنه ينتقل للحيوانات ويسبب المرض (خصوصا قرب حدود السودان.)",
-          "The organism",
           "Viscerotropic virus، arbovirus — Family: Reoviridae، Genus: Orbivirus، Species: AHSV — 9 sub-strains 2 و serotypes.",
           "بينمو على T. C (tissue culture) و ECE (embryonated chicken egg) و brain of mice. Ether resistant و. acid labile vaccine polyvalent → لازم serotypes → no antigenic cross protection 9.",
           "intra-؛ وممكني حقن CPE بيدي TC على الـ. Arbovirus = arthropod borne virus (Culicoides) الـ identification (ودهي ستخدم في death of embryo بيعمل ECE؛ وعلى الـ baby mice في cranially )strains.",
@@ -568,7 +555,6 @@ const lessonsRaw: CourseLesson[] = [
           "الشرح: الـ minor b. vs of heart هي اللي بتعمل الـ illness، ووظيفة القلب بتضعف edema → في الأماكن الـ peripheral (supra cardiac form هو العرض المميز للـ edema فـ الـ. orbital fossa، lips، eyelids).",
           "Horse sickness fever (Mild form) ③",
           "Reduced. appetite؛ Moderate dyspnea؛ Non-purulent conjunctivitis أيام؛ Mild fever lasting 3",
-          "P.M. lesions",
         ],
         table: {
           head: ["Acute (Pulmonary) form", "Sub-acute (Cardiac) form"],
@@ -641,7 +627,6 @@ const lessonsRaw: CourseLesson[] = [
           "أسابيع (الحيوان 3 وبتستمر بعد الشفاء حوالي، والعرض المميز هو الكحة — Epidemic Cough:الاسم الشائع أيام–أسبوع لكن الكحة تفضل) 2 بيتحسن في.",
           "وباقي الأنواع قليلة، بينتشر بسرعة عالية جدا بين الخيول والحمير.",
           "بيعمل خسائر اقتصادية outbreak والـ، وأعداد كبيرة من الإصابات في المزارع 1987، اتسجل في مصر سنة والمرض بيوقف الحياة الرياضية، ماشية تانية/وممكن يتنقل لخيول، كبيرة.",
-          "The organism",
           "Orthomyxovirus — Type A وفيه نوعان:antigenically distinct",
           "① (. A equi 1 → H7N7.",
           "② A equi 2 → H3N8)H = Haemagglutinin، N = Neuraminidase :مثال. antigenic نوع الـ /السنة /البلد /رقم العزلة / type / host:التسمية حسب منظمة الصحة العالمية بالترتيب.",
@@ -769,7 +754,6 @@ const lessonsRaw: CourseLesson[] = [
           "Rhinitis. with watery nasal discharge",
           "Edema: peri-orbital / in legs / in ventral abdominal wall / lung (→ resp. distress) / intestine (→ colic with diarrhea).",
           "Abortion بنسبة%50 وبيحصل بعد الأعراض التنفسية.",
-          "P.M.",
           "Degeneration of small arteries in all organs؛. Congestion of visceral organs and L. n؛ S/C edema قد تحتوي على سوائل Thoracic and abdominal cavities (؛ gross + histopathology).",
         ],
         table: {
@@ -825,12 +809,6 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "(EVR)",
-        ],
-      },
-      {
-        headingAr: "التعريف",
-        body: [
           "It is an acute febrile contagious disease affecting equine. Caused by virus. Characterized",
           "by: Resp. signs — Neonatal deaths — Abortion — Neurological signs.",
           "الأمراض التنفسية في الخيل (من الملزمة Strangles • Glanders • AHS • EI • EVA • EVR:) — وكلها بتأثر على الـ training والـ showing والـ. racing",
@@ -858,12 +836,10 @@ const lessonsRaw: CourseLesson[] = [
           "Respiratory form ①",
           "Fever؛ Conjunctivitis؛ Coughing؛ Serous nasal discharge؛. Slight enlargement of L. n. of throat",
           "Course 3–5 أيام (المرض نفسه بيقعد 3–1 أسابيع.)",
-          "Abortion ②",
           "Abortion بدون premonitory signs (من غير علامات إنذارية) — وده اللي بيميزه عن الـ. EVA",
           "Outbreak of abortion بنسبة%90، وبيحصل 4–1 شهور بعد الأعراض التنفسية.",
           "Neonatal septicemia ③ بعض الـ foals المصابة in utero بتظهر عليها severe mental depression:، resp. signs، والموت خلال 3 أيام.",
           "Paralytic syndrome ④ ممكن يستمر عدة أسابيع course؛ والـ Recumbence and death؛ Paresis؛ Slight to severe ataxia.",
-          "P.M.",
           "Congestion. of respiratory tract and lungs",
           "Aborted fetus: severe pulmonary congestion، focal hepatic necrosis، intranuclear acidophilic ودي أهم حاجة في الـ alveolar and bronchial epithelium في الـ inclusion bodies (IB) histopathology.",
           "Encephalomyelopathy.",
@@ -961,7 +937,6 @@ const lessonsRaw: CourseLesson[] = [
           "Clinical signs (viremia)بسبب الـ Fever، depression and anorexia.",
           "transient excitement،،مع تشنجات Early nervous signs: hypersensitivity to touch and sound tremors in muscles of the shoulders، restlessness، walking blindly in a circle، severe mental depression.",
           "ثم. Stage of Paralysis",
-          "P.M.",
           "حول infiltration of lymphocytes(brain: Perivascular cuffing للـ No gross lesions. Histopathology أوعية الـ)meninges، cerebral hemorrhage، liquefactive necrosis، damage of neurons — وكلها gross مش microscopic.",
         ],
       },
@@ -1022,7 +997,6 @@ const lessonsRaw: CourseLesson[] = [
           "5 الـ Ag-Ab complex بتترسب على الـ RBCs والـ glomeruli وأماكن مختلفة..",
           "Clinical signs",
           "Petechiation. of mucosa؛ Severe anemia؛ Depression؛ Intermittent fever الـ acute form بيستمر 5–3 أيام وينتهي بالموت أو يتحول لـ subacute؛ والـ relapse بيحصل بعد 2–1 أسبوع أو 2–1 شهر.",
-          "P.M.",
           "+ thrombocytopenia: والنزيف مرتبط بالأنيميا. Liver، Spleen، Kidney في Petechial hemorrhage نقص. clotting factors",
         ],
       },
@@ -1210,9 +1184,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "العلاج",
         body: [
           "→ غير مناسب للخيول Treatment: Ivermectin 0.2 mg/kg oral (Equivil). NB: injectable Ivomec",
-          "Macrolides.",
           "periodical؛ faecal control؛ control of larvae by treatment؛ Control: control of flies by repellent medication.",
-          "Dourine ④",
         ],
       },
       {
@@ -1256,12 +1228,6 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "Mange ①",
-        ],
-      },
-      {
-        headingAr: "التعريف",
-        body: [
           "It's a highly contagious disease affecting equine. It is caused by different genera of mites.",
           "It is characterized by skin lesions in the form of irregular area of erythema، alopecia، crusts and itchy reaction.",
         ],
@@ -1276,7 +1242,6 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "طريقة الحدوث",
         body: [
           "Adult M or F → Adult (Female) → descend eggs → hatch → Larvae → molt → nymph → molt →",
-          "Adult.",
           "طريقة عمل الـ mites الـ mite بتخترق جسم الحيوان وتمارس نشاطها عن طريق deep burrowing = تخترق جدار الـ epidermis وتعمل. tunnels مثال. Sarcoptic → severe irritation:",
           "وفي حالة:superficial بتشتغل على سطح الشعر/الـ superficial layer → irritation → مثال Psoroptic:",
           "و. Chorioptic :Psoroptic in sheep خطير جدا لدرجة إنه notifiable disease في العالم ، لأنه مباشر بيصيب الحيوانات+ بيموت بسرعة في الشمس.",
