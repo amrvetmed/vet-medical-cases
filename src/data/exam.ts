@@ -1,4 +1,6 @@
 import type { ExamQuestion } from './exam-types';
+import { lessons } from './courses';
+import { validateExam } from './validateExam';
 
 /**
  * The horses course exam: twenty questions drawn from the fifteen lessons, English
@@ -15,7 +17,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Which organism causes strangles in the horse?",
     options: ["Streptococcus equi subsp. equi", "Streptococcus equi subsp. zooepidemicus", "Rhodococcus equi", "Actinobacillus equuli"],
     answerHash: '61a9d6b2fa96cf47fdc33ce1154ea0ba3d887ae2258b1119cec2bfa73468addf',
-    explanationB64: 'SGlzIG5vdGVzIGRlc2NyaWJlIFMuIGVxdWkgc3Vic3AuIGVxdWkgYXMgYSBjYXBzdWxhdGVkIEdyYW0tcG9zaXRpdmUgY29jY3VzIGluIGxvbmcgY2hhaW5zLCBiZXRhLWhhZW1vbHl0aWMgb24gYmxvb2QgYWdhci4=',
+    explanationB64: 'Uy4gZXF1aSBzdWJzcC4gZXF1aSBpcyBhIGNhcHN1bGF0ZWQgR3JhbS1wb3NpdGl2ZSBjb2NjdXMgaW4gbG9uZyBjaGFpbnMsIGJldGEtaGFlbW9seXRpYyBvbiBibG9vZCBhZ2FyLg==',
   },
   {
     id: "q2",
@@ -24,7 +26,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "In strangles, which animal is the most serious source of infection?",
     options: ["The diseased animal shedding copious nasal discharge", "The carrier animal, a hidden source", "Contaminated damp bedding", "Recently vaccinated horses"],
     answerHash: '07613893df841b9fdb50dad2fc26be86050a25d44ed21cd2370e4c40d7fc42f8',
-    explanationB64: 'VGhlIGRpc2Vhc2VkIGFuaW1hbCBpcyB0aGUgbWFqb3Igc291cmNlIGJ5IHZvbHVtZSwgYnV0IGhpcyBub3RlcyBjYWxsIHRoZSBjYXJyaWVyIHRoZSBtb3N0IHNlcmlvdXMgc291cmNlIGJlY2F1c2UgaXQgc2hlZHMgaW50ZXJtaXR0ZW50bHkgYW5kIHVuc2Vlbi4=',
+    explanationB64: 'VGhlIGRpc2Vhc2VkIGFuaW1hbCBpcyB0aGUgbWFqb3Igc291cmNlIGJ5IHZvbHVtZSwgYnV0IHRoZSBjYXJyaWVyIGlzIHRoZSBtb3N0IHNlcmlvdXMgc291cmNlIGJlY2F1c2UgaXQgc2hlZHMgaW50ZXJtaXR0ZW50bHkgYW5kIHVuc2Vlbi4=',
   },
   {
     id: "q3",
@@ -33,7 +35,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "The nasal discharge of glanders is described in his notes as:",
     options: ["Blood stained", "Copious and purulent", "Serous", "Foamy and profuse"],
     answerHash: '0bbbd4d2730c4da2f4adb7df2ed4ebcafc4f1b1dc9ad1f725b0ebb1378a8aac0',
-    explanationB64: 'VGhlIG5vdGVzIHNlcGFyYXRlIHRoZSBkaXNjaGFyZ2VzOiBnbGFuZGVycyBpcyBibG9vZCBzdGFpbmVkLCBzdHJhbmdsZXMgY29waW91cyBwdXJ1bGVudCwgaW5mbHVlbnphIHNlcm91cywgYW5kIEFmcmljYW4gaG9yc2Ugc2lja25lc3MgZm9hbXkgcHJvZnVzZS4=',
+    explanationB64: 'VGhlIGRpc2NoYXJnZXMgYXJlIHNlcGFyYXRlZCBieSBkaXNlYXNlOiBnbGFuZGVycyBibG9vZCBzdGFpbmVkLCBzdHJhbmdsZXMgY29waW91cyBwdXJ1bGVudCwgaW5mbHVlbnphIHNlcm91cywgQWZyaWNhbiBob3JzZSBzaWNrbmVzcyBmb2FteSBwcm9mdXNlLg==',
   },
   {
     id: "q4",
@@ -42,7 +44,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Ulcerative lymphangitis is separated from pseudoglanders because:",
     options: ["The lymph node is not involved and healing takes about two weeks", "It always kills the animal", "It affects only the head", "It is caused by a virus"],
     answerHash: 'b3e3f70bb606e275c850154ec8920ed7b4ecc2388a9898e4d7939820c8050846',
-    explanationB64: 'RnJvbSB0aGUgY29tcGFyaXNvbiB0YWJsZSBpbiBoaXMgbGVjdHVyZTogaW4gdWxjZXJhdGl2ZSBseW1waGFuZ2l0aXMgdGhlIGx5bXBoIG5vZGUgaXMgbm90IGludm9sdmVkIGFuZCBoZWFsaW5nIHRha2VzIGFib3V0IHR3byB3ZWVrcy4=',
+    explanationB64: 'SW4gdWxjZXJhdGl2ZSBseW1waGFuZ2l0aXMgdGhlIGx5bXBoIG5vZGUgaXMgbm90IGludm9sdmVkIGFuZCBoZWFsaW5nIHRha2VzIGFib3V0IHR3byB3ZWVrczsgdGhhdCBpcyB3aGF0IHNlcGFyYXRlcyBpdCBmcm9tIHBzZXVkb2dsYW5kZXJzLg==',
   },
   {
     id: "q5",
@@ -69,7 +71,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Sleepy foal disease (shigellosis) is caused by:",
     options: ["Actinobacillus equuli", "Streptococcus equi", "Escherichia coli", "Salmonella abortus-equi"],
     answerHash: '52ae1708598a38ab74a8843103d8b0be04ae274d1bb970af6bb5371dc884e6d3',
-    explanationB64: 'SGlzIG5vdGVzIG5hbWUgQWN0aW5vYmFjaWxsdXMgZXF1dWxpLCB3aXRoIGxvY2FsaXNhdGlvbiBpbiB0aGUgam9pbnQgYW5kIHJlbmFsIGNvcnRleCBhbmQgYSBmYXRhbGl0eSByYXRlIG9mIDEwMCUu',
+    explanationB64: 'QWN0aW5vYmFjaWxsdXMgZXF1dWxpIGxvY2FsaXNlcyBpbiB0aGUgam9pbnQgYW5kIHJlbmFsIGNvcnRleCBhbmQgY2FycmllcyBhIGZhdGFsaXR5IHJhdGUgb2YgMTAwJS4=',
   },
   {
     id: "q8",
@@ -87,7 +89,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Why is the African horse sickness vaccine polyvalent?",
     options: ["Because there are nine serotypes with no cross protection", "Because the virus changes every season", "Because it is an inactivated vaccine", "Because it is used in several species"],
     answerHash: '3da8947bc231bcf28eb1948496caa9f41a74e9495af0df63422177241a7acecf',
-    explanationB64: 'TmluZSBzZXJvdHlwZXMgd2l0aG91dCBjcm9zcyBwcm90ZWN0aW9uIGFyZSB0aGUgcmVhc29uIGhpcyBub3RlcyBnaXZlIGZvciBhIHBvbHl2YWxlbnQgdmFjY2luZS4=',
+    explanationB64: 'TmluZSBzZXJvdHlwZXMgd2l0aG91dCBjcm9zcyBwcm90ZWN0aW9uIGFyZSB0aGUgcmVhc29uIHRoZSB2YWNjaW5lIGlzIHBvbHl2YWxlbnQu',
   },
   {
     id: "q10",
@@ -105,7 +107,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Where does the carrier state persist in the stallion that keeps equine viral arteritis going?",
     options: ["In the seminal vesicle", "In the nasal mucosa", "In the liver", "In the hoof laminae"],
     answerHash: '69c76d38d8c384e9f6369f680917ed0084f5cf656a4ed3d5316f8a3ccb0e9d5d',
-    explanationB64: 'VmVuZXJlYWwgdHJhbnNtaXNzaW9uIGZyb20gdGhlIGNhcnJpZXIgc3RhbGxpb24sIHdpdGggdGhlIGNhcnJpZXIgc3RhdGUgaW4gdGhlIHNlbWluYWwgdmVzaWNsZSwgaXMgd2hhdCBtYWludGFpbnMgRVZBIGluIGhpcyBub3Rlcy4=',
+    explanationB64: 'VmVuZXJlYWwgdHJhbnNtaXNzaW9uIGZyb20gdGhlIGNhcnJpZXIgc3RhbGxpb24sIHdpdGggdGhlIGNhcnJpZXIgc3RhdGUgaW4gdGhlIHNlbWluYWwgdmVzaWNsZSwgaXMgd2hhdCBtYWludGFpbnMgRVZBLg==',
   },
   {
     id: "q12",
@@ -114,7 +116,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Which finding in an aborted fetus points to equine viral rhinopneumonitis?",
     options: ["Intranuclear acidophilic inclusion bodies", "Cigar-shaped yeast", "Gram-negative bacilli in the renal cortex", "Perivascular cuffing in the brain"],
     answerHash: '89dd68e4c0981e604786863f62d951ecd98c6eaa80e8e884bd93d831e28b070a',
-    explanationB64: 'VGhlIG5vdGVzIGdpdmUgaW50cmFudWNsZWFyIGFjaWRvcGhpbGljIGluY2x1c2lvbiBib2RpZXMgYXMgdGhlIGNoYXJhY3RlcmlzdGljIHNpZ24gaW4gdGhlIGFib3J0ZWQgZmV0dXMu',
+    explanationB64: 'SW50cmFudWNsZWFyIGFjaWRvcGhpbGljIGluY2x1c2lvbiBib2RpZXMgaW4gdGhlIGFib3J0ZWQgZmV0dXMgYXJlIHRoZSBjaGFyYWN0ZXJpc3RpYyBzaWduLg==',
   },
   {
     id: "q13",
@@ -132,7 +134,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Why is there no vaccine against equine infectious anaemia?",
     options: ["Because of antigenic drift", "Because the virus will not grow in cell culture", "Because it is a DNA virus", "Because the disease is never fatal"],
     answerHash: '609e3af0e270db815919f72cfc07d90234b439649e6c9d9cd4adda1307f8ec87',
-    explanationB64: 'QW50aWdlbmljIGRyaWZ0IGlzIHRoZSByZWFzb24gaGlzIG5vdGVzIGdpdmUgZm9yIHRoZSBhYnNlbmNlIG9mIGEgdmFjY2luZTsgdGhlIHZpcnVzIGRvZXMgZ3JvdyBvbiBjZWxsIGN1bHR1cmUu',
+    explanationB64: 'QW50aWdlbmljIGRyaWZ0IGlzIHdoeSB0aGVyZSBpcyBubyB2YWNjaW5lOyB0aGUgdmlydXMgZG9lcyBncm93IG9uIGNlbGwgY3VsdHVyZS4=',
   },
   {
     id: "q15",
@@ -150,7 +152,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Moldy corn poisoning in the horse is caused by:",
     options: ["Fusarium", "Aspergillus", "Claviceps", "Penicillium"],
     answerHash: '8b3baaa0d51614055208a8588dbfee166d7a559e621a4b4b3839d94f6dbcdcad',
-    explanationB64: 'RnVzYXJpdW0gaW4gbW9sZHkgY29ybiBwcm9kdWNlcyBlcXVpbmUgZW5jZXBoYWxvbWFsYWNpYTsgdGhlIHRyZWF0bWVudCBpbiBoaXMgbm90ZXMgaXMgY2hhcmNvYWwgYW5kIGRleGFtZXRoYXNvbmUu',
+    explanationB64: 'RnVzYXJpdW0gaW4gbW9sZHkgY29ybiBwcm9kdWNlcyBlcXVpbmUgZW5jZXBoYWxvbWFsYWNpYTsgdGhlIHRyZWF0bWVudCBpcyBjaGFyY29hbCBhbmQgZGV4YW1ldGhhc29uZS4=',
   },
   {
     id: "q17",
@@ -168,7 +170,7 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "Which dose of ivermectin is used in strongylosis?",
     options: ["0.2 mg/kg", "66 mg/kg", "5-10 mg/kg", "40 mg/kg"],
     answerHash: '6cecd248b38a0328726f5437fef90c5db14ec314cd85f6e16ca9ecb8d0aedc63',
-    explanationB64: 'SXZlcm1lY3RpbiAwLjIgbWcva2c7IHRoaWFiZW5kYXpvbGUgNjYgbWcva2cgYW5kIG1lYmVuZGF6b2xlIDUtMTAgbWcva2cgYXJlIHRoZSBvdGhlciB0d28gZG9zZXMgaW4gaGlzIG5vdGVzLg==',
+    explanationB64: 'SXZlcm1lY3RpbiAwLjIgbWcva2c7IHRoaWFiZW5kYXpvbGUgNjYgbWcva2cgYW5kIG1lYmVuZGF6b2xlIDUtMTAgbWcva2cgYXJlIHRoZSBvdGhlciB0d28gZG9zZXMu',
   },
   {
     id: "q19",
@@ -186,6 +188,8 @@ export const HORSES_EXAM: ExamQuestion[] = [
     prompt: "In the horse, which mite causes the form of mange found on the head?",
     options: ["Sarcoptic variety equi", "Psoroptic mite", "Chorioptic mite", "Demodex"],
     answerHash: '843a340d628bfc702b0e22b8333dd1e48ad9e01a72763a7f30ee180ef428f184',
-    explanationB64: 'SGVhZDogU2FyY29wdGljIHZhci4gZXF1aTsgYm9keTogUHNvcm9wdGljOyBsZWcgYW5kIHRhaWw6IENob3Jpb3B0aWMsIGFzIGhpcyBub3RlcyBzZXQgdGhlbSBvdXQu',
+    explanationB64: 'SGVhZDogU2FyY29wdGljIHZhci4gZXF1aTsgYm9keTogUHNvcm9wdGljOyBsZWcgYW5kIHRhaWw6IENob3Jpb3B0aWMu',
   },
 ];
+
+validateExam(HORSES_EXAM, lessons.map((l) => l.slug));
