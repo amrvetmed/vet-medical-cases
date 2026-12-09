@@ -7,6 +7,7 @@ const navLinks = [
   { path: '/', label: 'الرئيسية' },
   { path: '/about', label: 'عن الموقع' },
   { path: '/cases', label: 'الحالات البيطرية' },
+  { path: '/courses', label: 'الكورسات' },
   { path: '/categories', label: 'التصنيفات' },
   { path: '/articles', label: 'المقالات' },
   { path: '/discussion', label: 'النقاش العام' },

@@ -14,6 +14,10 @@ import { Support } from '@/pages/Support';
 import { Contact } from '@/pages/Contact';
 import { Jobs } from '@/pages/Jobs';
 import { Discussion } from '@/pages/Discussion';
+import { Courses } from '@/pages/Courses';
+import { AnimalCourses } from '@/pages/AnimalCourses';
+import { CourseLessons } from '@/pages/CourseLessons';
+import { LessonDetail } from '@/pages/LessonDetail';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { VisitCounter } from '@/components/VisitCounter';
 
@@ -30,6 +34,10 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/cases" element={<Cases />} />
             <Route path="/cases/:id" element={<CaseDetail />} />
+            <Route path="/courses" element={<Courses />} />
+            <Route path="/courses/:animal" element={<AnimalCourses />} />
+            <Route path="/courses/:animal/:course" element={<CourseLessons />} />
+            <Route path="/courses/:animal/:course/:lesson" element={<LessonDetail />} />
             <Route path="/categories" element={<Categories />} />
             <Route path="/articles" element={<Articles />} />
             <Route path="/articles/:id" element={<ArticleDetail />} />

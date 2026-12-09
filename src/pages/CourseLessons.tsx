@@ -1,0 +1,81 @@
+import { Link, useParams } from 'react-router-dom';
+import { ChevronLeft, ChevronRight, ListOrdered } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
+import { Card, CardContent } from '@/components/ui/card';
+import { getAnimal, getCourse, lessonsOfCourse } from '@/data/courses-index';
+
+export function CourseLessons() {
+  const { animal: animalSlug, course: courseSlug } = useParams();
+  const animal = getAnimal(animalSlug);
+  const course = getCourse(courseSlug);
+  const lessons = lessonsOfCourse(courseSlug);
+
+  if (!animal || !course) {
+    return (
+      <div className="min-h-screen pt-24 pb-16">
+        <div className="container-custom mx-auto text-center">
+          <h1 className="text-2xl font-bold text-[#06474a] mb-4">الكورس ده مش موجود</h1>
+          <Link to="/courses" className="text-[#49c48c] hover:underline">رجوع لكل الكورسات</Link>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen pt-20">
+      <section className="section-padding bg-[#06474a] text-white">
+        <div className="container-custom mx-auto">
+          <nav className="text-sm text-white/60 mb-4 flex items-center gap-1 flex-wrap">
+            <Link to="/courses" className="hover:text-white">الكورسات</Link>
+            <span>/</span>
+            <Link to={`/courses/${animal.slug}`} className="hover:text-white">{animal.nameAr}</Link>
+            <span>/</span>
+            <span className="text-white">{course.titleAr}</span>
+          </nav>
+          <Badge className="bg-white/10 text-white mb-4">{course.titleEn}</Badge>
+          <h1 className="text-3xl md:text-4xl font-bold mb-3">{course.titleAr}</h1>
+          <p className="text-white/80 leading-relaxed max-w-2xl">{course.descriptionAr}</p>
+          <p className="text-white/60 text-sm mt-3">{lessons.length} درس بالترتيب</p>
+        </div>
+      </section>
+
+      <section className="section-padding">
+        <div className="container-custom mx-auto max-w-3xl">
+          <h2 className="text-xl font-bold text-[#06474a] mb-6 flex items-center gap-2">
+            <ListOrdered className="w-5 h-5 text-[#49c48c]" />
+            الدروس
+          </h2>
+          <ol className="space-y-3">
+            {lessons.map((lesson) => (
+              <li key={lesson.slug}>
+                <Link to={`/courses/${animal.slug}/${course.slug}/${lesson.slug}`} className="group block">
+                  <Card className="border border-[#e6e6e6] hover:border-[#49c48c] hover:shadow-md transition-all duration-300">
+                    <CardContent className="p-4 flex items-center gap-4">
+                      <span className="w-9 h-9 shrink-0 rounded-full bg-[#f0f9f4] text-[#06474a] flex items-center justify-center text-sm font-bold group-hover:bg-[#49c48c] group-hover:text-white transition-colors">
+                        {lesson.order}
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="font-semibold text-[#06474a] leading-snug">{lesson.titleAr}</p>
+                        <p className="text-xs text-[#717171] mt-0.5">
+                          {lesson.lectureAr}
+                          {lesson.titleEn ? ` · ${lesson.titleEn}` : ''}
+                        </p>
+                      </div>
+                      <ChevronLeft className="w-5 h-5 shrink-0 text-[#49c48c] opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </CardContent>
+                  </Card>
+                </Link>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-8 flex items-center justify-between text-sm">
+            <Link to={`/courses/${animal.slug}`} className="inline-flex items-center gap-1 text-[#06474a] hover:text-[#49c48c]">
+              <ChevronRight className="w-4 h-4" />
+              كل كورسات {animal.nameAr}
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

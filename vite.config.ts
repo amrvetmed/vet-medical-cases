@@ -6,6 +6,7 @@ import { inspectAttr } from 'kimi-plugin-inspect-react'
 import { veterinaryCases } from "./src/data/cases"
 import { articles } from "./src/data/articles"
 import { companies } from "./src/data/companies"
+import { animals, courses, lessons } from "./src/data/courses"
 
 // The site address lives in site.config.json, so renaming the repo or moving to
 // a custom domain means editing that one file instead of several.
@@ -28,6 +29,12 @@ const ROUTES: { path: string; title: string; description: string }[] = [
     title: "الحالات البيطرية | VetMed",
     description:
       "حالات بيطرية سريرية منشورة ومصدرها موثّق: التاريخ المرضي والأعراض والتشخيص والعلاج والنتيجة، مصنّفة حسب الحيوان والجهاز.",
+  },
+  {
+    path: "courses",
+    title: "الكورسات | VetMed",
+    description:
+      "ملخصات محاضرات مرتبة حيوان ← كورس ← درس: أمراض الخيل وأمراض الأغنام والماعز، كل درس بعلاماته وتشخيصه وعلاجه ونقاط الامتحان.",
   },
   {
     path: "categories",
@@ -103,6 +110,30 @@ function seoFiles(): Plugin {
       title: `${a.title} | VetMed`,
       description: `${a.excerpt} — ملخص تعليمي من ${a.sourceJournal} (${a.sourceYear}) مع لينك المصدر.`,
     })),
+    ...animals.map((a) => ({
+      dir: `courses/${a.slug}`,
+      url: routeUrl(`courses/${a.slug}`),
+      title: `${a.nameAr} | كورسات VetMed`,
+      description: `${a.descriptionAr} الكورسات المتاحة: ${courses
+        .filter((c) => c.animalSlug === a.slug)
+        .map((c) => c.titleAr)
+        .join("، ")}.`,
+    })),
+    ...courses.map((c) => ({
+      dir: `courses/${c.animalSlug}/${c.slug}`,
+      url: routeUrl(`courses/${c.animalSlug}/${c.slug}`),
+      title: `${c.titleAr} | كورسات VetMed`,
+      description: `${c.descriptionAr} ${lessons.filter((l) => l.courseSlug === c.slug).length} درس بالترتيب.`,
+    })),
+    ...lessons.map((l) => {
+      const c = courses.find((x) => x.slug === l.courseSlug)
+      return {
+        dir: `courses/${c?.animalSlug}/${l.courseSlug}/${l.slug}`,
+        url: routeUrl(`courses/${c?.animalSlug}/${l.courseSlug}/${l.slug}`),
+        title: `${l.titleAr} | ${c?.titleAr} | VetMed`,
+        description: `${l.titleAr}${l.titleEn ? ` (${l.titleEn})` : ""} — ${l.lectureAr} من كورس ${c?.titleAr}: التعريف والأسباب والأعراض والتشخيص والعلاج والوقاية ونقاط الامتحان.`,
+      }
+    }),
     ...veterinaryCases.map((c) => ({
       dir: `cases/${c.id}`,
       url: routeUrl(`cases/${c.id}`),
