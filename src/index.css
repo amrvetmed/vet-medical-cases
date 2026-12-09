@@ -272,5 +272,6 @@
   background: #f4faf6;
   border-radius: 3px;
   padding: 0 0.2em;
-  white-space: nowrap;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }

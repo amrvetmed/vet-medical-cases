@@ -28,7 +28,7 @@ export function LessonDetail() {
   return (
     <div className="min-h-screen pt-20">
       <section className="pt-8 pb-10 md:pt-12 md:pb-14 bg-[#06474a] text-white">
-        <div className="container-custom mx-auto max-w-3xl">
+        <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6">
           <nav className="text-sm text-white/60 mb-4 flex items-center gap-1 flex-wrap">
             <Link to="/courses" className="hover:text-white">الكورسات</Link>
             <span>/</span>
@@ -47,7 +47,7 @@ export function LessonDetail() {
       </section>
 
       <article className="py-8 md:py-12">
-        <div className="container-custom mx-auto max-w-3xl">
+        <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6">
           {lesson.sections.map((section, i) => (
             <section key={i} className="mb-8">
               <LessonHeading
