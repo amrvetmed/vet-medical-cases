@@ -1869,8 +1869,11 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف Definition",
         body: [
-          "طاعون المجترات الصغيرة: مرض فيروسي شديد العدوى، أهم أعراضه التلاتة stomatitis + diarrhea + fever.",
-          "Highly contagious viral disease بيصيب الماعز والأغنام، وبيتميز بـ: 1. Fever، 2. Diarrhea، 3. Stomatitis.",
+          "طاعون المجترات الصغيرة: مرض فيروسي شديد العدوى، بيصيب الماعز والأغنام (Highly contagious viral disease).",
+          "أهم أعراضه التلاتة:",
+          "1. Fever",
+          "2. Diarrhea",
+          "3. Stomatitis",
           "أسماء تانية: Goat plague، وطاعون المجترات الصغيرة. أول ما تسمع PPR اعرف إن فيه stomatitis، يعني هفتح بق الحيوان هالقي erosion و ulcer، والأونر بيقول «الغنم البق بقى مطبوخ».",
           "الماعز أولًا ثم الأغنام. مش موجود في فرنسا، لكن اتعرف في المستعمرات الفرنسية بالمغرب، وهو من أهم أمراض الماعز.",
         ],
@@ -1954,6 +1957,195 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
       "PPR = stomatitis + diarrhea + fever، و panleukopenia، وعزل من buffy coat",
       "cattle / buffalo / camel / pig = dead-end host (inapparent infection من غير shedding)",
+    ],
+  },
+  {
+    slug: "blue-tongue",
+    courseSlug: "sheep-diseases",
+    order: 4,
+    lectureAr: "المحاضرة 2",
+    titleAr: "اللسان الأزرق (Blue tongue)",
+    titleEn: "Blue tongue disease (BT) / PseudoFMD",
+    sourcePages: "صفحات 8–9",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض فيروسي بينتقل بالحشرات: تقرحات في الفم، و coronitis وعرج، وإجهاض وتشوهات جنينية، وأشهر علامة فيه نزيف عند قاعدة الشريان الرئوي.",
+          "Infectious non-contagious insect borne viral disease، بيصيب أساسًا الأغنام وأحيانًا الأبقار والماعز، وبيتميز بـ:",
+          "1. Erosion and ulcers in the mouth",
+          "2. Coronitis and lameness",
+          "3. Abortion and congenital abnormalities",
+          "ليه الاسم؟ blue tongue = cyanosis في اللسان، بس مش شرط تلاقيها. وعلامة تانية إنه بيعمل edema في منطقة head فتلقى الراس منفوخة، وده اللي يخلي حد يخلط بينه وبين big head disease؛ وحد تاني يقول الحيوان بياكل عادي فمفيش مشكلة، وحد تالت يقول كان فيه تعبانين في المنطقة والحيوان اتقرص.",
+        ],
+      },
+      {
+        headingAr: "السبب Etiology",
+        body: [
+          "Family: Reoviridae، Genus: Orbivirus.",
+          "الفيروس RNA ومقسم لـ 10 segments، ولما يحصل multiplication لأكتر من نوع في نفس الوقت بيحصل reassortment بين segments فيطلع serotype جديد.",
+          "عدد serotypes وصل 28، وكل سنة بيطلع نوع جديد بسبب reassortment. عشان كده مش بنلاقي vaccine شامل: الهند بتحصن ضد 5 serotypes، وفي مصر مفيش vaccine.",
+          "للمقارنة: FMD كان 7 serotypes، لكن BT بيكوّن 28 serotype.",
+        ],
+      },
+      {
+        headingAr: "الوبائية والنقل Epidemiology & transmission",
+        body: [
+          "Infectious وليس contagious، مفيش direct contact، وبينتشر في فصول الحشرات.",
+          "النقل مش بالبعوض Aedes، لكن بـ Culicoides (الهاموش)، وهو نفس اللي كان ناقل Akabane.",
+          "Biological transmission: Culicoides تعض الحيوان وتاخد infection، لكن مش قادرة تنقل الفيروس للحيوان اللي جنبها إلا بعد ما تقعد جواها فترة propagation من 10 لـ 12 يوم. والبعوض بينقل mechanically في 10-14 يوم.",
+          "Trans-placental transmission: أيوه، عشان كده بيعمل abortion و congenital anomalies. وممكن كمان ينتقل venereal.",
+        ],
+      },
+      {
+        headingAr: "الأنواع والمراضة Species & morbidity",
+        body: [
+          "الأغنام هي اللي بتظهر عليها أعراض شديدة (severe signs).",
+          "الماعز والأبقار والجاموس والجمال: sub-clinical disease. والماعز بتاخد المرض من الأبقار لأن مناعتها قليلة، ولو ظهر عليها بيكون بشكل ضعيف وممكن متموتش.",
+          "Mortality عالية قد تصل 50%، و morbidity بتعتمد على وجود الحشرات: فيه حشرات = نسبة إصابة عالية، مفيش حشرات = قليلة. والاتنين عاليين في الأغنام.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "1. Fever",
+          "2. Facial edema",
+          "3. Fetus abortion",
+          "4. Fetus congenital anomalies",
+          "5. Foot lameness بسبب Coronitis (severe hyperemic coronary pad)",
+          "وممكن blue tongue / cyanosis / ulcer / congestion في face، بس في حالات كتير (حوالي 90%) ممكن متتلاقيهاش.",
+          "وممكن Oral area of necrosis و salivation.",
+          "edema بتاع head ممكن في head كله، وممكن في منطقة lips.",
+          "coronitis بتتشاف كتير مع الأغنام البيضا (مارينو): منطقة الحافر كلها محمرة وفيها severe lameness.",
+        ],
+      },
+      {
+        headingAr: "الصفة التشريحية Postmortem",
+        body: [
+          "أشهر وأهم حاجة: hemorrhage at the base of the pulmonary artery. تفتح فتحة في بداية الشريان الرئوي عند دخوله مع القلب، تلاقي 4 أو 5 نقط حمرا كأن حد ضرب المكان ده، ودي pathognomonic lesion.",
+          "Congestion في كل الأعضاء.",
+          "المرض بيأثر على vascular endothelium، و endothelial cells بتاعة الأوعية هي target organs.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والتفريق Diagnosis & differential",
+        body: [
+          "1. Case history و PM lesion",
+          "2. Clinical signs",
+          "3. epidemiology",
+          "Differential Diagnosis: FMD · PPR · Contagious pustular dermatitis · ORF · Foot rot.",
+          "وكذلك SE deficiency: المواليد الصغيرة بتقف كأنها واقفة على جمر، ومش قادرة تقف على رجلها (laminitis)، وده اللي ممكن حد يشخصه غلط، وعشان كده مينفعش تشخص من صورة؛ لازم تروح بنفسك وتفحص الحيوان.",
+        ],
+      },
+      {
+        headingAr: "العلاج والسيطرة Treatment & control",
+        body: [
+          "No specific treatment، symptomatic بس.",
+          "Vaccination على حسب serotype (28 serotype = مش بنلاقي تغطية كاملة).",
+          "insect control: insecticide · housing · repellant، لأنه بينتقل بالحشرات.",
+        ],
+      },
+    ],
+    examPoints: [
+      "BT = hemorrhage at the base of the pulmonary artery (pathognomonic)",
+      "النقل بـ Culicoides biological transmission، 10-12 يوم بعد",
+      "serotype 28 · infectious not contagious",
+    ],
+  },
+  {
+    slug: "sheep-goat-pox",
+    courseSlug: "sheep-diseases",
+    order: 5,
+    lectureAr: "المحاضرة 3",
+    titleAr: "جُدري الأغنام والماعز (POX)",
+    titleEn: "Sheep & Goat POX",
+    sourcePages: "صفحات 9–10",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض جلدي حاد شديد العدوى: lesions بتمر بـ 5 مراحل، وفي الصغار بيدخل الأعضاء الداخلية ونسبة الوفاة عالية.",
+          "Acute highly contagious skin disease، بيتميز بـ typical POX lesions على الشفايف والوش أو أي جزء من الجلد.",
+          "وساعات ممكن يقتل (sometimes it can cause death)، لأن lesion مش بس على الجلد: في الصورة الشديدة بيدخل internal organs ويعمل pneumonia في الرئة و enteritis في GIT.",
+        ],
+      },
+      {
+        headingAr: "السبب Etiology",
+        body: [
+          "Family: Poxviridae، Genus: Capripoxvirus (قريب من LSD = Lumpy skin disease).",
+          "DNA virus، وبيعمل intracytoplasmic inclusion bodies (acidophilic).",
+          "Resistant: قادر يعيش في البيئة لمدة قد تصل لسنة، فبالتالي هو large virus ومقاوم.",
+          "ومن عائلة Poxviridae: Orthopoxvirus (Cow pox / Buffalo pox / Bovine papular dermatitis) و Parapoxvirus (ORF / Pseudocowpox) و Capripoxvirus (Sheep & Goat pox / LSD).",
+        ],
+      },
+      {
+        headingAr: "الوبائية وطرق العدوى Epidemiology & transmission",
+        body: [
+          "Direct and indirect contact عن طريق:",
+          "1. skin abrasions",
+          "2. Insect",
+          "3. Inhalation",
+          "إزاي ينتقل بـ inhalation؟ lesion اللي على الجلد من برا موجود كمان جوا، فأول ما الحيوان يعطس الفيروس بيطلع في nasal discharge، ودي نقطة مهمة.",
+        ],
+      },
+      {
+        headingAr: "الأنواع اللي بتصاب Susceptible animals",
+        body: [
+          "الأغنام والماعز والجاموس والبقر (ودي من الأساسيات). وكل الأعمار susceptible، بس على حسب العمر بياخد إما severe form أو mild form.",
+          "الأعمار الصغيرة (أغنام أو غيرها) highly susceptible وبتاخد enteric form، والمرض قاتل في العمر الصغير. أما adult sheep and goat فالمرض ممكن ميبقاش ملحوظ فيهم.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "الصورة بتختلف بالعمر: mild form في adult، و severe form في الصغير.",
+        ],
+        table: {
+          head: ["الصورة", "العمر", "التفاصيل"],
+          rows: [
+            ["Mild form", "Adult", "Lesions في fatty tail و perineum و face، وممكن حوالين العين، وممكن جوه الفم، وممكن على الضرع. حرارة الحيوان طبيعية وبيأكل طبيعي"],
+            ["Severe form", "Young", "Skin lesions + respiratory signs (pneumonia) + GIT (مش منتشر) ← systemic. نسبة الوفاة عالية قد تصل 90%"],
+          ],
+        },
+      },
+      {
+        headingAr: "الباثوجينيسيس: مراحل تكوّن الآفة (lesion)",
+        body: [
+          "1. Macule (حتة حمرا، erythema)",
+          "2. Papule (بترتفع شوية، elevated)",
+          "3. Vesicle",
+          "4. Pustule (فيها fluid)",
+          "5. Scab ثم Scar، وبيدخلها neutrophils (pus)",
+          "Incubation period: 3-15 يوم.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "Clinical signs · PM lesion · Virus isolation · Ab detection · Epidemiology.",
+          "Histopathological lesions: large intracytoplasmic acidophilic inclusion bodies، وكمان electron microscope.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "Mild form: topical treatment، topical antiseptic + topical antibiotic spray، وغسل lesion بأي مياه فاترة أو دافية، وبعدين أي mild antiseptic وبعده antibiotic spray.",
+          "Severe form: systemic treatment، anti-inflammatory + antibiotic + رافعات مناعة. ولو فيه coughing فاتأكد إن fatality هتبقى عالية جدًا.",
+        ],
+      },
+      {
+        headingAr: "السيطرة والتحصين Control & vaccination",
+        body: [
+          "الفيروس resistant وبيقعد فترة طويلة في التربة، فـ disinfection مهمة جدًا: sodium hypochlorite (NaOCl) و bleach.",
+          "Vaccine: live attenuated، نفس اللي بنستخدمه في Lumpy (sheep and goat pox vaccine)، بيتاخد intra-dermal في fatty tail، ومدته سنة.",
+          "Differential diagnosis: أهم حاجة نفرقه عن ORF (التنين بيعملوا skin lesions).",
+        ],
+      },
+    ],
+    examPoints: [
+      "POX = 5 مراحل لـ lesion: macule → papule → vesicle → pustule → scab/scar",
+      "الصغير severe form = fatality تصل 90%، والكبير mild",
+      "التحصين intra-dermal في fatty tail · وفرق العلاج بين mild و severe مهم جدًا لما تتسأل عن عالجات POX",
     ],
   },
 ];
