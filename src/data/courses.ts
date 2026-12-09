@@ -25,7 +25,7 @@ const coursesRaw: Course[] = [
     animalSlug: "horses",
     titleAr: "أمراض الخيل",
     titleEn: "Equine Diseases",
-    descriptionAr: "كورس أمراض الخيل: الأمراض البكتيرية زي خناق الخيل والرعام والكزاز، والفيروسية زي الأنفلونزا والـ EVA والـ EVR، والطفيلية زي السترونجيلس والجرب.",
+    descriptionAr: "كورس أمراض الخيل: الأمراض البكتيرية زي خناق الخيل والرعام والكزاز، والفيروسية زي الأنفلونزا و EVA و EVR، والطفيلية زي السترونجيلس والجرب.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
   },
 ];
@@ -1105,7 +1105,7 @@ const lessonsRaw: CourseLesson[] = [
       "Def: acute febrile contagious + 4 مميزات (resp. signs، neonatal deaths، abortion، neurological signs).",
       "EHV-1 و EHV-4؛ ينمو على T.C و ECE و hamster.",
       "Pathogenesis: viremia → lung / nervous tissue / feto-maternal junction (3 نتائج).",
-      "4 صور الإكلينيكية: respiratory، abortion، neonatal septicemia، paralytic syndrome.",
+      "الصور الإكلينيكية الأربعة: respiratory، abortion، neonatal septicemia، paralytic syndrome.",
       "intranuclear acidophilic inclusion bodies = العلامة المميزة في aborted fetus.",
       "الفرق عن EVA: 90% مقابل 50%، و abortion بدون علامات إنذارية، وبيحصل 1–4 شهور بعد الأعراض.",
       "ليه التحصين short term وكل 3–4 شهور؟ (Herpes مابيعملش long standing immunity).",
