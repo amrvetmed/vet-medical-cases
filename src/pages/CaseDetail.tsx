@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { veterinaryCases } from '@/data/cases';
+import { Comments } from '@/components/Comments';
 
 export function CaseDetail() {
   const { id } = useParams<{ id: string }>();
@@ -418,6 +419,10 @@ export function CaseDetail() {
                 </CardContent>
               </Card>
             </div>
+          </div>
+
+          <div className="mt-12 reveal">
+            <Comments caseId={caseItem.id} />
           </div>
         </div>
       </section>

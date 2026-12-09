@@ -3,5 +3,18 @@
   "base": "/vet-medical-cases/",
   "supportEndpoint": "https://api.web3forms.com/submit",
   "supportEndpointNote": "خدمة استقبال رسايل الدعم (Web3Forms). المفتاح ده alias عام آمن ومش بيبان فيه إيميل حد. غيّر المفتاح هنا لو عملت فورم جديد، ومش محتاج تلمس أي كود.",
-  "web3formsAccessKey": "acbe949e-f1e5-4297-b625-4e7b54211110"
+  "web3formsAccessKey": "acbe949e-f1e5-4297-b625-4e7b54211110",
+  "comments": {
+    "enabled": false,
+    "firebase": {
+      "apiKey": "",
+      "authDomain": "",
+      "projectId": "",
+      "storageBucket": "",
+      "messagingSenderId": "",
+      "appId": ""
+    },
+    "adminUid": "",
+    "note": "تعليقات الطلبة والأطباء تحت كل حالة. بتشتغل بـ Firebase (جوجل) ومحتاجة الحساب بتاعك. سيب enabled على false لحد ما الإعدادات تتحط، وقتها التعليقات مش هتظهر خالص. القيم دي مش أسرار، عادي تتحط في الكود."
+  }
 }
