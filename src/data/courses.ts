@@ -2098,7 +2098,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الأعراض Clinical signs",
         body: [
-          "الصورة بتختلف بالعمر: mild form في adult & severe form في الصغير.",
+          "الصورة بتختلف بالعمر: في الـ adult بيبقى mild form، وفي الصغير severe form.",
         ],
         table: {
           head: ["الصورة", "العمر", "التفاصيل"],
