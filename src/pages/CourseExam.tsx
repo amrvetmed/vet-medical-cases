@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { EXAM_SALT, HORSES_EXAM } from '../data/exam';
 import { SHEEP_EXAM, SHEEP_EXAM_SALT } from '../data/sheep-exam';
+import { PETS_EXAM, PETS_EXAM_SALT } from '../data/pets-exam';
 import { getAnimal, getCourse } from '@/data/courses-index';
 
 /**
@@ -35,8 +36,9 @@ export function CourseExam() {
   const { animal = 'horses', course = 'horse-diseases' } = useParams();
   const base = `/courses/${animal}/${course}`;
   const isSheep = course === 'sheep-diseases';
-  const questions = isSheep ? SHEEP_EXAM : HORSES_EXAM;
-  const salt = isSheep ? SHEEP_EXAM_SALT : EXAM_SALT;
+  const isPets = course === 'pets-diseases';
+  const questions = isSheep ? SHEEP_EXAM : isPets ? PETS_EXAM : HORSES_EXAM;
+  const salt = isSheep ? SHEEP_EXAM_SALT : isPets ? PETS_EXAM_SALT : EXAM_SALT;
   const animalRec = getAnimal(animal);
   const courseRec = getCourse(course);
 
