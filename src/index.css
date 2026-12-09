@@ -237,11 +237,12 @@
 }
 
 .lesson-bullets > li {
-  unicode-bidi: plaintext;
+  direction: rtl;
+  text-align: right;
   position: relative;
   line-height: 1.95;
   margin-bottom: 0.6rem;
-  padding-inline-start: 1.5rem;
+  padding-right: 1.25rem;
 }
 
 .lesson-bullets > li:last-child {
@@ -249,14 +250,11 @@
 }
 
 .lesson-bullets > li::before {
-  content: '';
+  content: '•';
   position: absolute;
-  inset-inline-start: 0.25rem;
-  top: 0.9rem;
-  width: 0.4rem;
-  height: 0.4rem;
-  border-radius: 9999px;
-  background: #49c48c;
+  right: 0;
+  color: #49c48c;
+  font-weight: 700;
 }
 
 .lesson-list-num {
