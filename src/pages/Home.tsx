@@ -396,6 +396,7 @@ export function Home() {
               const lessonCount = lessons.filter((l) =>
                 animalCourses.some((c) => c.slug === l.courseSlug)
               ).length;
+              if (lessonCount === 0) return null;
               return (
                 <Card key={animal.slug} className="card-hover border-0 shadow-lg bg-white">
                   <CardContent className="p-6">
