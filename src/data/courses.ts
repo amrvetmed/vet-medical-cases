@@ -27,6 +27,13 @@ const coursesRaw: Course[] = [
     titleEn: "Equine Diseases",
     descriptionAr: "كورس أمراض الخيل: الأمراض البكتيرية زي خناق الخيل والرعام والكزاز، والفيروسية زي الأنفلونزا و EVA & EVR، والطفيلية زي السترونجيلس والجرب.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+  },  {
+    slug: "sheep-diseases",
+    animalSlug: "sheep-goats",
+    titleAr: "أمراض الأغنام والماعز",
+    titleEn: "Sheep & Goat Diseases",
+    descriptionAr: "كورس أمراض الأغنام والماعز: الفيروسية زي Border disease و RVF و PPR و Blue tongue، والبكتيرية زي CLA والبروسيلا والتسمم المعوي، والطفيلية زي Coenurosis و Oestrus ovis.",
+    creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
   },
 ];
 
@@ -1676,6 +1683,277 @@ const lessonsRaw: CourseLesson[] = [
       "ليه recurrency بتحصل؟ والحل: frequent medication + surrounding area",
       "Topical (Diazinon، Pyrethrin) + systemic (Ivermectin مرة كل 14 يوم مرتين)، و 21 يوم",
       "Oxyuris: female 8 سم، anal irritation، cement material، والتشخيص بشريط اللزق على perineum",
+    ],
+  },
+  {
+    slug: "border-disease",
+    courseSlug: "sheep-diseases",
+    order: 1,
+    lectureAr: "المحاضرة 1",
+    titleAr: "مرض الحدود (Border disease)",
+    titleEn: "Border disease (BD) / Hairy Shaker",
+    sourcePages: "صفحات 3–4",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "Border disease هو congenital viral disease في الأغنام، بيتميز بـ abortion و stillbirth وولادة حملان صغيرة وضعيفة (small weak lambs)، ونسبة متغيرة منهم بيظهر عليها tremor و abnormal body conformation و hairy fleece، ودي اللي بنسميها «hairy shaker» أو «fuzzy lambs».",
+          "ليه الاسم؟ اكتشفوا المرض على حدود بريطانيا فسموه Border disease، والحمل بيتولد بـ hairy fleece (شعر مش صوف)، وعنده tremors in head مستمرة كأن راسه هزاز، فبقى Hairy Shaker.",
+          "المرض زمان كان معروف إنه بيعمل congenital anomalies و abortion في calf، لكن في الأغنام congenital anomalies قليلة، ومعاه BD واحد منها، ومعاه Akabane.",
+        ],
+      },
+      {
+        headingAr: "السبب Etiology",
+        body: [
+          "pestivirus من عائلة togaviridae — Border disease virus (BDV).",
+          "قريب جدًا من فيروس hog cholera وفيروس bovine viral diarrhea (BVD).",
+        ],
+      },
+      {
+        headingAr: "طريقة الحدوث Pathogenesis",
+        body: [
+          "مدة الحمل في الأغنام 5 شهور (150 يوم)، ومقسومة 3 مراحل: من 0 لـ 60، ومن 60 لـ 85، ومن 85 لـ 150 (وقت الولادة). وحسب ما العدوى تحصل في أنهي مرحلة، النتيجة بتختلف تمامًا.",
+        ],
+        table: {
+          head: ["مرحلة العدوى", "حالة جهاز المناعة للجنين", "النتيجة"],
+          rows: [
+            ["0 – 60 يوم", "الجنين لسه من غير جهاز مناعي (مناعة لسه ما اتكوّنش)", "Early embryonic death · poor conception · repeat breeder؛ ولو الجنين اتكوّن خالص بعد fertilization: fetal death / fetal resorption / fetal mummification / abortion. وأهم نتيجة: PI (Persistently Infected) lamb"],
+            ["60 – 85 يوم", "الجهاز المناعي ابتدى يتكوّن بس لسه مش كامل", "Small weak lamb, unthrifty · congenital tremors + camel long legs + domed head · hairy fleece deeply pigmented · ويموت خلال أسبوع · وممكن fetal mummification"],
+            ["بعد 85 يوم", "المناعة اتعملت خلاص", "Lambing immunocompetent lambs containing Ab، الحمل بيتولد طبيعي من غير أي مشاكل"],
+          ],
+        },
+      },
+      {
+        headingAr: "أهم نقطة: الحمل المصاب PI",
+        body: [
+          "PI = persistently infected = immune-tolerant lamb = persistent viremic lamb: الحمل بيتولد عادي من غير abortion، بس شايل الفيروس طول عمره.",
+          "أول بيحصل امتى؟ لو العدوى حصلت في أول 60 يوم والجنين لسه معندوش مناعة، الفيروس بيدخل والجهاز المناعي بيعتبره جزء من الجسم، فمش بيعمل Ab ضده، عشان كده بنقول عليه immune-tolerant.",
+          "يعني إيه persistent viremic؟ يعني الفيروس موجود في الدم على طول، فالحيوان ده مصدر عدوى لباقي القطيع.",
+          "Super infection: لو الحيوان immune tolerant اتعرض لعدوى تانية، بيبقى زي mucosal disease، وبيظهر عليه oral lesions و fever و diarrhea.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "diagnosis بيعتمد على clinical signs، ولو فيه PM.",
+          "و confirmation: virus isolation أو detection of Ab.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "Symptomatic treatment بس.",
+        ],
+      },
+      {
+        headingAr: "التحكم والوقاية Control and prevention",
+        body: [
+          "No vaccine.",
+          "تحصين BVD بتاع البقر مش مستخدم في الغنم: الاتنين من نفس العائلة (pestivirus) بس أنواع مختلفة، ولازم نفرق عشان محدش يتلخبط.",
+        ],
+      },
+    ],
+    examPoints: [
+      "العدوى في أول 60 يوم = persistent viremic / immune-tolerant lamb، وده مصدر العدوى للقطيع، و BD بيعمل abortion + congenital anomalies",
+      "RVF بيعمل abortion بس من غير anomalies",
+    ],
+  },
+  {
+    slug: "rift-valley-fever",
+    courseSlug: "sheep-diseases",
+    order: 2,
+    lectureAr: "المحاضرة 1",
+    titleAr: "حمى الوادي المتصدع (RVF)",
+    titleEn: "Rift Valley Fever (RVF) / Infectious Enzootic Hepatitis",
+    sourcePages: "صفحات 4–6",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض فيروسي حاد بينتقل بالحشرات: hepatitis وموت عالي في الصغار، وإجهاض في الحوامل، ومرض شبيه بالإنفلونزا في الإنسان.",
+          "Acute febrile arthropod-borne viral disease، بيصيب الأغنام والماعز والأبقار والإنسان وأنواع حيوانية تانية.",
+          "بيتميز بـ hepatitis و high mortality في الصغار، و abortion في الحيوانات الحامل، وفي الإنسان influenza-like disease.",
+          "مش موجود أصلًا في مصر. اسمه من منطقة Rift Valley في كينيا اللي اكتشفوه فيها. ودخل مصر سنة 1977 وكان بيعمل مشاكل كبيرة في «البني آدم» مش الحيوانات: حوالي 600 شخص حصلهم عمى لأن المرض بيعمل retinal hemorrhage.",
+          "سنة 1993 استخدموا التحصين الحي في مصر فحصل abortion في الحيوانات الحوامل.",
+          "وسنة 2000 المرض طلع من أفريقيا لليمن وجنوب السعودية.",
+        ],
+      },
+      {
+        headingAr: "السبب Etiology",
+        body: [
+          "RVF virus: phlebovirus من عائلة Bunyaviridae، single stranded RNA virus.",
+          "Stable outside the host: بيفضل محتفظ بقدرته على العدوى في الظروف البيئية القاسية.",
+          "بيتعطل بـ strong solutions of sodium or calcium hypochlorite.",
+        ],
+      },
+      {
+        headingAr: "الحيوانات اللي بتصاب",
+        body: [
+          "clinical disease اتشافت بس في: sheep, goats, cattle, buffalo, camel, man.",
+          "فيه age-related innate resistance واضحة: نسبة الوفاة في الحملان أقل من أسبوع تعدي 90%، لكن في الحملان أكبر من أسبوع تنزل لـ 20%.",
+          "غير abortion، العدوى في الحيوانات البالغة subacute.",
+        ],
+      },
+      {
+        headingAr: "الانتقال Transmission",
+        body: [
+          "epidemics بتبدأ بعضة بعوض مصاب، غالبًا من جنس Aedes.",
+          "RVF insect-borne = infectious وليس contagious بالنسبة للحيوانات. لكن في الإنسان بيتنقل بـ direct contact.",
+        ],
+      },
+      {
+        headingAr: "طريقة الحدوث Pathogenesis",
+        body: [
+          "Trans-ovarian transmission في بعوضة Aedes: البعوضة تاخد دم فيه الفيروس، وتحط الفيروس في egg بتاعها؛ ولو الجو مناسب يحصل hatching فالبيض ينزل infected، ولو الجو مش مناسب eggs تفضل موجودة سنة أو سنتين من غير ما تفقس.",
+          "عشان كده المرض دايًما مرتبط بـ severe climatic conditions: أمطار شديدة، انهيار سدود، فيضان، وكل مياه راكدة (حصل قبل كده في السنغال). وده اللي يخلي water management مهم في control.",
+          "الفيروس بيدخل بالقرصة: liver → spleen → replication → viremia → يرجع تاني على الكبد.",
+          "في الحيوان الصغير: كمية الفيروس كبيرة → massive hepatic necrosis → death.",
+          "في الحيوان الكبير وصحته كويسة: كمية الفيروس قليلة → focal hepatic necrosis → jaundice → من غير موت. وطالما فيه infection في الكبد، لازم يبقى فيه jaundice associated.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "Abortion ممكن يحصل في أي مرحلة من مراحل الحمل.",
+          "الجنين المجهض autolyzed (متحلل) ومنفوخ leathery، على عكس Brucella.",
+        ],
+        table: {
+          head: ["الصورة", "الأعراض"],
+          rows: [
+            ["Per acute — Newborn أقل من أسبوع", "Fever · Stops suckling · Abdominal pain · Incoordination ثم Death"],
+            ["Acute — Calves / lambs أكبر من أسبوع (عمر 3–4 شهور)", "Fever · Abdominal pain · Diarrhea (ممكن bloody) · وممكن stomatitis و erosion و ulcer في الفم (مش دايًما، يعني مش عرض ثابت)"],
+            ["Sub acute — Adult", "Abortion · Jaundice · Drop of milk yield · Mild anorexia"],
+          ],
+        },
+      },
+      {
+        headingAr: "الصفة التشريحية Necropsy",
+        body: [
+          "لو شكيت في حيوان عنده RVF متعملش تشريح، لأن المرض بينتقل للإنسان بـ direct contact وبـ inhalation. والدفن هنا مهم جدًا عشان مناخدش العدوى.",
+          "Microscopic: foci محددة (well defined primary foci) من severe coagulative necrosis مع acidophilic intracytoplasmic inclusion bodies في خلايا الكبد.",
+          "Basic lesions: extensive hepatic necrosis؛ والكبد bright yellow وعليه sub-capsular hemorrhage؛ ونزيف في معظم الأعضاء والأنسجة.",
+          "بالعين: الكبد enlarged و friable (لو مسكته يتقطع)، وفيه necrotic area لونها أبيض.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "Case history و PM.",
+          "confirmation: virus isolation أو Ag detection / Ab detection. Ag detection شغال حتى لو الحيوان ميت.",
+        ],
+      },
+      {
+        headingAr: "الوقاية والسيطرة Control and prevention",
+        body: [
+          "مرض خطير، فهو notifiable disease (زي Glanders)، و notification مهم.",
+          "Insect control، وممنوع نطلع الحيوانات برا بالليل بعد المغرب لأن دي فترة نشاط الحشرات.",
+          "Repellents زي الليمون (طارد للحشرات).",
+          "Water management: الأمطار الشديدة، البرك، المستنقعات، وأي مياه راكدة.",
+          "Vaccination: الأفضل التحصين الميت وليس الحي. عيوب الحي: ممكن يعمل infection، ولو حقنته لحيوان حامل يعمل abortion، وميزته إنه بيقعد 3 سنين من غير ما نحصّن. أما الميت فأخطر عيوبه إنه مش بيقعد فترة طويلة، و interval بين التحصين والتاني قليل.",
+        ],
+      },
+    ],
+    examPoints: [
+      "RVF highly zoonotic، متشرحش. والفرق بينه وبين Infectious Necrotic Hepatitis: التسمية متشابهة بس واحد Enzootic والتاني Necrotic، والاتنين بيأثروا على الكبد",
+    ],
+  },
+  {
+    slug: "ppr-stomatitis",
+    courseSlug: "sheep-diseases",
+    order: 3,
+    lectureAr: "المحاضرة 2",
+    titleAr: "طاعون المجترات الصغيرة (PPR)",
+    titleEn: "Pest des Petits Ruminants (PPR) / Stomatitis",
+    sourcePages: "صفحات 6–7",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "طاعون المجترات الصغيرة: مرض فيروسي شديد العدوى، أهم أعراضه التلاتة stomatitis + diarrhea + fever.",
+          "Highly contagious viral disease بيصيب الماعز والأغنام، وبيتميز بـ: 1. Fever، 2. Diarrhea، 3. Stomatitis.",
+          "أسماء تانية: Goat plague، وطاعون المجترات الصغيرة. أول ما تسمع PPR اعرف إن فيه stomatitis، يعني هفتح بق الحيوان هالقي erosion و ulcer، والأونر بيقول «الغنم البق بقى مطبوخ».",
+          "الماعز أولًا ثم الأغنام. مش موجود في فرنسا، لكن اتعرف في المستعمرات الفرنسية بالمغرب، وهو من أهم أمراض الماعز.",
+        ],
+      },
+      {
+        headingAr: "السبب Etiology",
+        body: [
+          "Family: paramyxoviridae، Genus: morbillivirus.",
+          "نفس genus فيه: PPR · Phocine Distemper (داء الفقمة) · Measles · Canine Distemper.",
+          "وأهمية الكلام ده: لو استخدمت تحصين Measles (بتاع الإنسان) وحصنت بيه الغنم، هل يدي مناعة؟ أيوه ممكن، لأنهم كلهم نفس genus.",
+        ],
+      },
+      {
+        headingAr: "الوبائية Epidemiology",
+        body: [
+          "Transmitted by direct contact بس، مفيش أي علاقة بالحشرات.",
+          "High fatality rate: 90-100% في الماعز، و80% في الأغنام، ومنتشر جدًا في الخليج.",
+          "الفيروس highly fragile: بينتقل في مسافة لا تزيد عن 12 متر، عشان كده في control بناخد الحيوانات السليمة ونبعدها عن المريضة بمسافة لا تقل عن 12 متر (على عكس FMD اللي بيعدي 300 كيلو).",
+          "Incubation period: 4-10 أيام، ومش أكتر من 10 أيام.",
+          "الأنواع اللي بتصاب: clinical disease في الماعز والأغنام وبعض المجترات الصغيرة البرية الأسيرة.",
+          "الأبقار والجاموس والجمال والخنازير بيعملوا inapparent infection من غير shedding للفيروس، يعني dead-end host.",
+          "الماعز الأول وبعدين الأغنام، وكل ما حجم الحيوان يصغر severity تزيد، والحيوانات الصغيرة (5 شهور أو أقل) أكثر عرضة.",
+          "المرض موجود في مصر ودخل سنة 1987 أو 1989 عن طريق غزالة في حديقة الحيوان، وعشان كده control بيعتمد على تحصين الغزلان كمان مش بس الحيوانات بتاعتنا.",
+        ],
+      },
+      {
+        headingAr: "طريقة الحدوث Pathogenesis",
+        body: [
+          "المرض cell associated virus، بيهاجم leukocytes وتحديدًا lymphocytes → panleukopenia → immunosuppression.",
+          "عشان كده لو حد عمل CBC هيلاقي عدد قليل من leukocytes وتحديدًا lymphocytes (lymphopenia).",
+          "أحسن مكان لعزل الفيروس: buffy coat، بناخد عينة دم ونعملها centrifugation فبتتقسم 3 طبقات، والطبقة اللي فيها WBCs هي buffy coat.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "يوم 1: Fever (حرارة عالية) والحيوان مش بياكل.",
+          "يوم 2: Erosion في الفم (oral lesion / stomatitis)، لسه مفيش diarrhea.",
+          "يوم 4: الحرارة تنزل ويبدأ diarrhea (وممكن يبقى bloody).",
+          "في الفترة الأولى: lacrimation و salivation و nasal discharge (وممكن يبقى mucopurulent).",
+          "Dehydration بسبب diarrhea، ودي اللي بتقتل الحيوان.",
+          "Pneumonia (respiratory manifestation)، والحيوان بيعطس.",
+          "وممكن يحصل abortion، والاسم القديم للمرض Stomatitis–Pneumo–Enteritis Syndrome.",
+          "نسبة الوفاة تصل 100% في الماعز.",
+          "أهم توقيت لعزل الفيروس: في الأول ممكن نعزله من buffy coat أو من nasal discharge أو ocular discharge. المهم نعزل في اليوم 4 أو 5، قبل ما mucopurulent البكتيريا تدخل والبيئة تبقى غير مناسبة لنمو الفيروس.",
+        ],
+      },
+      {
+        headingAr: "الصفة التشريحية Postmortem",
+        body: [
+          "من بعيد: منطقة anus حواليها fecal matter (كان فيه diarrhea) و emaciation.",
+          "تفتح الفم: oral lesions.",
+          "الأمعاء: zebra striping، و abomasum: area of congestion.",
+          "Congestion في كل GIT والجهاز التنفسي، و pneumonia في الرئة (لأنه بيعمل septicemia).",
+          "zebra striping مش pathognomonic، موجودة كمان في BD، ونادرًا في بعض الأمراض التانية.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والتفريق Diagnosis & differential",
+        body: [
+          "Clinical signs · CBC · Epidemiology · high morbidity و high mortality · Case history.",
+          "لو عايز تعمل تأكيد: virus isolation أو antibody detection، ويفضل Agar Gel Immunodiffusion (AGID).",
+          "Differential Diagnosis: FMD (بيعمل oral lesions) · HS (بيعمل pneumonia) · RVF (ساعات بيعمل stomatitis و diarrhea) · POX · ORF.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "No specific treatment، symptomatic بس: 1. Antibiotic spray لـ oral lesion · 2. Anti-inflammatory · 3. Fluid therapy، لأن الحيوان بيموت من dehydration.",
+        ],
+      },
+      {
+        headingAr: "التحصين والسيطرة Vaccination & control",
+        body: [
+          "التحصين بيكرر كل سنة. لو الأم محصنة، colostrum بيحمي الصغير لحد 4 شهور.",
+          "التحصين ضد PPR مينفعش قبل 4 شهور؛ والصح إنه يتاخد بعد 6 شهور ويتكرر كل سنة، وده فعال.",
+          "لو حصل outbreak: 1. العزل (quarantine) ومنع الدخول والخروج · 2. قياس الحرارات، الحرارة الطبيعية معناها إما سليم أو لسه في incubation period · 3. Emergency vaccination للحيوانات السليمة، والتحصين هنا بيشتغل من اليوم التالت.",
+        ],
+      },
+    ],
+    examPoints: [
+      "PPR = stomatitis + diarrhea + fever، و panleukopenia، وعزل من buffy coat",
+      "cattle / buffalo / camel / pig = dead-end host (inapparent infection من غير shedding)",
     ],
   },
 ];
