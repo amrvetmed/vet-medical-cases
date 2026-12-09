@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Bovine ear in section: external canal, tympanic bulla and the route to the brainstem</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 210 160 C 150 260 152 400 206 486 C 252 560 330 566 372 508 C 412 452 404 320 356 232 C 322 170 258 126 210 160 Z"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 430 C 400 470 500 500 588 512" fill="none" stroke="#06474a" stroke-width="84" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 430 C 400 470 500 500 588 512" fill="none" stroke="#f0f9f4" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 560 440 C 640 400 740 412 786 470 C 830 526 800 600 720 620 C 640 640 566 596 552 528 Z"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="640" cy="500" r="10"/>
+    <circle cx="690" cy="528" r="9"/>
+    <circle cx="660" cy="566" r="8"/>
+    <circle cx="720" cy="486" r="7"/>
+    <circle cx="700" cy="586" r="7"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 786 470 C 830 430 862 400 900 380"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 900 300 C 960 300 1000 350 1000 410 C 1000 470 960 520 900 520 C 840 520 800 470 800 410 C 800 350 840 300 900 300 Z"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 880 380 C 900 372 916 386 910 402 C 904 418 884 420 872 408 C 862 396 868 386 880 380 Z"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12">
+    <path d="M 806 452 C 850 470 900 468 936 444"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 936 444 L 918 448"/>
+    <path d="M 936 444 L 930 460"/>
+  </g>
+</svg>

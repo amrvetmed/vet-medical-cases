@@ -564,7 +564,17 @@
     "sourceJournal": "Acta Veterinaria Scandinavica",
     "sourceYear": "2026",
     "sourceDoi": "10.1186/s13028-026-00883-4",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563786/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563786/",
+    "heroImage": {
+      "src": "images/diagrams/cat-integumentary-nodules.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لرأس قطة بعقد جلدية بارزة على الوجه وقاعدة الأذن.",
+      "caption": "رأس القطة منظر جانبي: عقد جلدية بارزة على الوجه وقاعدة الأذن.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Integumentary System"
+    }
   },
   {
     "id": "13",
@@ -605,7 +615,17 @@
     "sourceJournal": "Veterinary Research Communications",
     "sourceYear": "2026",
     "sourceDoi": "10.1007/s11259-026-11557-x",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652933/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652933/",
+    "heroImage": {
+      "src": "images/diagrams/dog-musculoskeletal-muscle.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في طرف كلب يوضح عيبا كبيرا في إحدى عضلات الطرف.",
+      "caption": "مقطع مبسط في الطرف: فقدان كبير في حجم العضلة، ورقعة تغطي موضع العيب.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Musculoskeletal System"
+    }
   },
   {
     "id": "14",
@@ -646,7 +666,17 @@
     "sourceJournal": "Veterinary Research Forum",
     "sourceYear": "2022",
     "sourceDoi": "10.30466/vrf.2021.539776.3237",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548230/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548230/",
+    "heroImage": {
+      "src": "images/diagrams/horse-ocular-globe.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في عين الحصان يوضح الجسم الزجاجي والعدسة والغلالة الوعائية.",
+      "caption": "مقطع مبسط في عين الحصان: الغلالة الوعائية والعدسة والجسم الزجاجي.",
+      "depictsSpecies": "horse",
+      "depictsSystem": "Ocular System"
+    }
   },
   {
     "id": "15",
@@ -687,7 +717,17 @@
     "sourceJournal": "Veterinary Sciences",
     "sourceYear": "2025",
     "sourceDoi": "10.3390/vetsci12121155",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737749/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737749/",
+    "heroImage": {
+      "src": "images/diagrams/cattle-haemopoietic-lymph-node.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في عقدة لمفية بقري بمحتوى جبني في المركز.",
+      "caption": "عقدة لمفية في مقطع: محتوى جبني في المركز، وأوعية لمفية داخلة وخارجة.",
+      "depictsSpecies": "cattle",
+      "depictsSystem": "Haemopoietic System"
+    }
   },
   {
     "id": "16",
@@ -729,7 +769,17 @@
     "sourceJournal": "Frontiers in Veterinary Science",
     "sourceYear": "2026",
     "sourceDoi": "10.3389/fvets.2026.1765651",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054804/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054804/",
+    "heroImage": {
+      "src": "images/diagrams/bird-respiratory-air-sacs.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لجهاز التنفس في الطيور: القصبة الهوائية والمزمور والرئتان والأكياس الهوائية.",
+      "caption": "جهاز التنفس في الطيور: قصبة هوائية ثم مزمور ثم رئتان وأكياس هوائية بطنية.",
+      "depictsSpecies": "bird",
+      "depictsSystem": "Respiratory System"
+    }
   },
   {
     "id": "17",
@@ -772,7 +822,17 @@
     "sourceJournal": "Transboundary and Emerging Diseases",
     "sourceYear": "2026",
     "sourceDoi": "10.1155/tbed/9374702",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045287/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045287/",
+    "heroImage": {
+      "src": "images/diagrams/rabbit-integumentary-myxoma.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لرأس أرنب بعقد جلدية على الأذنين والوجه.",
+      "caption": "رأس الأرنب منظر مبسط: عقد جلدية على الأذنين والوجه.",
+      "depictsSpecies": "rabbit",
+      "depictsSystem": "Integumentary System"
+    }
   },
   {
     "id": "18",
@@ -814,7 +874,17 @@
     "sourceJournal": "Journal of Veterinary Diagnostic Investigation",
     "sourceYear": "2024",
     "sourceDoi": "10.1177/10406387241292346",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11559879/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11559879/",
+    "heroImage": {
+      "src": "images/diagrams/exotic-integumentary-skin.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في الجلد يوضح تقرح البشرة وأميبا داخل الأدمة.",
+      "caption": "مقطع مبسط في الجلد: تقرح في البشرة وأميبا داخل الأدمة والنسيج تحت الجلد.",
+      "depictsSpecies": "exotic",
+      "depictsSystem": "Integumentary System"
+    }
   },
   {
     "id": "19",
@@ -857,7 +927,17 @@
     "sourceJournal": "Journal of Veterinary Internal Medicine",
     "sourceYear": "2024",
     "sourceDoi": "10.1111/jvim.16991",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937483/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937483/",
+    "heroImage": {
+      "src": "images/diagrams/dog-endocrine-pancreas.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي للبنكرياس في الكلب مع جزر لانجرهانز والقناة البنكرياسية.",
+      "caption": "البنكرياس في الكلب: جزر لانجرهانز والقناة البنكرياسية.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Endocrine System"
+    }
   },
   {
     "id": "20",
@@ -897,7 +977,17 @@
     "sourceAuthors": "Mastrangelo",
     "sourceJournal": "The Canadian Veterinary Journal",
     "sourceYear": "2025",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770607/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770607/",
+    "heroImage": {
+      "src": "images/diagrams/cat-endocrine-thyroid.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي للغدة الدرقية في القطة حول القصبة الهوائية مع الحويصلات.",
+      "caption": "الغدة الدرقية في القطة حول القصبة الهوائية، وحويصلاتها.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Endocrine System"
+    }
   },
   {
     "id": "21",
@@ -941,7 +1031,17 @@
     "sourceJournal": "Veterinary Sciences",
     "sourceYear": "2023",
     "sourceDoi": "10.3390/vetsci10060398",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303663/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303663/",
+    "heroImage": {
+      "src": "images/diagrams/cattle-auditory-ear.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في أذن بقرة يوضح القناة السمعية والطبل والطريق إلى جذع الدماغ.",
+      "caption": "مقطع مبسط في الأذن: القناة السمعية الخارجية والطبل، والطريق إلى جذع الدماغ.",
+      "depictsSpecies": "cattle",
+      "depictsSystem": "Auditory System"
+    }
   },
   {
     "id": "22",
@@ -984,7 +1084,17 @@
     "sourceJournal": "Journal of Veterinary Diagnostic Investigation",
     "sourceYear": "2024",
     "sourceDoi": "10.1177/10406387241236751",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110776/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110776/",
+    "heroImage": {
+      "src": "images/diagrams/goat-respiratory-nasal.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لرأس ماعز في مقطع يوضح تجويف الأنف والقرينات وفطرا في الأنسجة.",
+      "caption": "رأس الماعز في مقطع: تجويف الأنف والقرينات، وخيوط الفطر داخل الأنسجة.",
+      "depictsSpecies": "goat",
+      "depictsSystem": "Respiratory System"
+    }
   },
   {
     "id": "23",
@@ -1028,7 +1138,17 @@
     "sourceJournal": "Veterinary Medicine and Science",
     "sourceYear": "2024",
     "sourceDoi": "10.1002/vms3.70093",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11610155/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11610155/",
+    "heroImage": {
+      "src": "images/diagrams/sheep-nervous-brain.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمخ خروف في منظر جانبي بكيس مائي داخل نصف الكرة المخية.",
+      "caption": "مخ الخروف منظر جانبي: كيس مائي داخل نصف الكرة المخية.",
+      "depictsSpecies": "sheep",
+      "depictsSystem": "Nervous System"
+    }
   },
   {
     "id": "24",
@@ -1070,7 +1190,17 @@
     "sourceJournal": "BMC Veterinary Research",
     "sourceYear": "2026",
     "sourceDoi": "10.1186/s12917-026-05750-y",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13401306/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13401306/",
+    "heroImage": {
+      "src": "images/diagrams/sheep-integumentary-orf.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لطرف خروف سفلي بتكاثرات جلدية عند الرسغ.",
+      "caption": "طرف الخروف السفلي: تكاثرات جلدية عند منطقة الرسغ.",
+      "depictsSpecies": "sheep",
+      "depictsSystem": "Integumentary System"
+    }
   },
   {
     "id": "25",
@@ -1169,7 +1299,17 @@
     "sourceJournal": "Animals",
     "sourceYear": "2026",
     "sourceDoi": "10.3390/ani16213327",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761150/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761150/",
+    "heroImage": {
+      "src": "images/diagrams/cat-musculoskeletal-femur.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لعظم الفخذ في القطة: رأس طبيعي على اليسار ورأس منزلق على اليمين.",
+      "caption": "عظم الفخذ في القطة: رأس طبيعي (يسار) ورأس منزلق عن مشاشته (يمين).",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Musculoskeletal System"
+    }
   },
   {
     "id": "27",
@@ -1215,7 +1355,17 @@
     "sourceJournal": "Australian Veterinary Journal",
     "sourceYear": "2026",
     "sourceDoi": "10.1111/avj.70138",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821473/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821473/",
+    "heroImage": {
+      "src": "images/diagrams/dog-ocular-globe.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في عين كلب مع إفراز يملأ التجويف الخلفي.",
+      "caption": "مقطع مبسط في عين الكلب: إفراز يملأ التجويف الخلفي حول الجسم الزجاجي.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Ocular System"
+    }
   },
   {
     "id": "28",
@@ -1253,6 +1403,16 @@
     "sourceJournal": "Veterinary Medicine and Science",
     "sourceYear": "2026",
     "sourceDoi": "10.1002/vms3.71155",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13635479/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13635479/",
+    "heroImage": {
+      "src": "images/diagrams/dog-cardiovascular-mitral-valve.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في قلب كلب يوضح الصمام المترالي وارتجاع الدم إلى الأذين.",
+      "caption": "مقطع مبسط في القلب: الصمام المترالي مغلق، وارتجاع الدم إلى الأذين الأيسر.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Cardiovascular System"
+    }
   }
 ]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Bovine lymph node in section with a caseous centre</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 380 250 C 520 210 700 260 760 400 C 812 522 740 640 600 654 C 460 668 360 580 350 460 C 344 380 352 292 380 250 Z"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 402 292 C 520 258 668 300 720 408 C 764 502 700 596 588 608 C 476 620 398 552 388 460 C 380 392 386 322 402 292 Z"/>
+  </g>
+<g fill="#ffffff" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 520 400 C 570 360 660 372 686 428 C 712 486 668 540 600 540 C 540 540 496 500 496 456 C 496 430 504 412 520 400 Z"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="560" cy="448" r="9"/>
+    <circle cx="608" cy="432" r="8"/>
+    <circle cx="632" cy="478" r="7"/>
+    <circle cx="574" cy="492" r="7"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 120 320 L 350 380" fill="none" stroke="#06474a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 120 320 L 350 380" fill="none" stroke="#f0f9f4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 120 470 L 348 470" fill="none" stroke="#06474a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 120 470 L 348 470" fill="none" stroke="#f0f9f4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 760 470 L 1010 500" fill="none" stroke="#06474a" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 760 470 L 1010 500" fill="none" stroke="#f0f9f4" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 940 490 L 1010 500 L 950 522"/>
+  </g>
+</svg>

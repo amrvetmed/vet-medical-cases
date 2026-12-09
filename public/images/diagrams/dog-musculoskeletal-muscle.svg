@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog limb in section: a volumetric muscle defect in one muscle belly</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 160 L 600 720" fill="none" stroke="#06474a" stroke-width="74" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 600 160 L 600 720" fill="none" stroke="#f0f9f4" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="452" cy="440" rx="128" ry="236" transform="rotate(6 452 440)"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 748 220 C 856 262 892 404 868 528 C 844 646 762 700 700 664 L 700 566 C 744 540 756 470 734 420 C 712 368 690 340 700 300 Z"/>
+  </g>
+<g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 700 566 C 742 540 754 470 732 420 C 710 368 688 340 700 300"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12">
+    <path d="M 736 372 C 800 380 838 424 840 486 C 842 548 812 590 764 606"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 764 606 L 780 590"/>
+    <path d="M 764 606 L 782 614"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="470" cy="300" r="9"/>
+    <circle cx="430" cy="420" r="8"/>
+    <circle cx="468" cy="540" r="7"/>
+  </g>
+</svg>
