@@ -2449,7 +2449,7 @@ const lessonsRaw: CourseLesson[] = [
           "خراريج في lymph nodes السطحية، صديدها أخضر وشبه الجبنة، ومرض مزمن صعب يخرج من القطيع.",
           "مرض بكتيري مزمن (chronic infectious disease) بيصيب الأغنام والماعز والجمال، وبيتميز بتكوين خراريج (Abscess formation) أساسًا في واحد أو أكتر من superficial lymph nodes (Superficial form)، ونادرًا في visceral lymph nodes (Internal form) والأعضاء.",
           "سببه Corynebacterium pseudotuberculosis biotype 1 (Ovine biotype).",
-          "والزم تفرقه عن اسمه كمان: السل الكاذب Pseudotuberculosis & Ulcerative lymphangitis اللي سببه نفس البكتيريا بـ biotype 2 & biotype 2 ده بيعمل كمان edematous skin disease في الجاموس.",
+          "والزم تفرقه عن اسمه كمان: السل الكاذب Pseudotuberculosis، والنوع التاني Ulcerative lymphangitis اللي سببه نفس البكتيريا لكن biotype 2، والنوع ده بيعمل كمان edematous skin disease في الجاموس.",
           "الأونر بييجي يشتكي إن جسم الغنمة مليان خراريج، وتحديدًا في lymph nodes السطحية. وأشهر الخراريج الداخلية في Bronchial lymph node أو Hepatic lymph node.",
           "مهم جدًا بسبب كترته: غنمة واحدة كفاية، خلال أسبوع أو اتنين يكون انتشر في القطيع كله.",
           "abscess بتبقى عاملة زي الجبنة، وفي المراحل الأخيرة لونها أخضر شوية (greenish).",
@@ -2588,7 +2588,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الباثوجينيسيس Pathogenesis",
         body: [
-          "المرحلة المعدية (infective stage) اللي بتنتقل من حيوان لحيوان هي elementary body (EB). والـ EB بتدخل جسم الحيوان وتقعد تتكاثر وتتشعب وتعمل reticulate body (شبكية)، وده هو طريقة حدوث العدوى (mode of infection).",
+          "المرحلة المعدية (infective stage) اللي بتنتقل من حيوان لحيوان هي elementary body (EB). و EB بتدخل جسم الحيوان وتقعد تتكاثر وتتشعب وتعمل reticulate body (شبكية)، وده هو طريقة حدوث العدوى (mode of infection).",
         ],
       },
       {
@@ -2617,7 +2617,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
-          "العزل (Isolation) وهو الـ gold standard · السيرولوجي (Serology, ELISA) أحسن حاجة بس محتاج حد متخصص · اختبار التثبيت (Complete fixation test).",
+          "العزل (Isolation) وهو المعيار الذهبي (gold standard) · السيرولوجي (Serology, ELISA) أحسن حاجة بس محتاج حد متخصص · اختبار التثبيت (Complete fixation test).",
           "Differential diagnosis: Brucella · Rift valley fever · Border disease · Listeriosis · Leptospirosis.",
         ],
       },
@@ -2631,6 +2631,229 @@ const lessonsRaw: CourseLesson[] = [
       },
     ],
     examPoints: [
+    ],
+  },
+  {
+    slug: "foot-rot",
+    courseSlug: "sheep-diseases",
+    order: 14,
+    lectureAr: "المحاضرة 6",
+    titleAr: "تعفن القدم (Foot rot)",
+    titleEn: "Foot rot / Pododermatitis",
+    sourcePages: "صفحات 18–20",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض شديد العدوى بين البينتين: بكتيريا التربة بتهيئ الجلد، والبكتيريا المعدية هي اللي بتعمل المرض الحقيقي، وأشهر علامة فيه ريحة كريهة جدًا.",
+          "مرض شديد العدوى (highly contagious) بيصيب الأغنام والماعز، وبيتميز بحاجتين: التهاب في sensitive laminae، والتهاب جلدي بين الأصابع (interdigital dermatitis) اللي بيعمل عرج (lameness) ونقص في الحالة والوزن (loss of condition).",
+          "دايمًا مرتبط بمنطقة interdigital space، وفيه ريحة كريهة جدًا (very offensive odor)، وممكن يبقى في رجل واحدة أو أكتر. والحيوان مش قادر يمشي على رجليه فبيحاول يمشي على knee.",
+          "ومن أسمائه التانية: pododermatitis.",
+        ],
+      },
+      {
+        headingAr: "المسبب: بكتيريتين مش واحدة Etiology",
+        body: [
+          "Fusobacterium necrophorum: قريبة من Clostridia، وموجودة في التربة كـ normal inhabitant، ومفيش أي مشكلة فيها. يعني هي مش الأساس في المرض.",
+          "Dichelobacter nodosus (أو Bacteroides nodosus): دي معدية (contagious)، ومش saprophytic، مش بتعيش في التربة، وأقصاها يومين-تلاتة في التربة وبعدين تتكسر. فالزم يكون فيه حيوان مصاب carrier.",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathogenesis",
+        body: [
+          "رطوبة في التربة (dampness / moisture) → softening في الجلد → Fusobacterium necrophorum تدخل جوه → تعمل تورم (swelling) والتهاب بين الأصابع (interdigital dermatitis) والتهاب في المنطقة وعرج، ودي بنسميها Foot scald، ودي عدوى بسيطة (mild infection).",
+          "ولو Dichelobacter nodosus دخلت بعدها، بوظت الدنيا وزوّدت الشدة (severity) → Foot rot.",
+          "فكلمة Foot rot معناها إن الالتهاب والتورم مش بيحصلوا إلا لو البكتيريا التانية دخلت. والتنين مع بعض بيعملوا الريحة الكريهة في Foot rot.",
+          "وفيه benign & malignant Foot rot على حسب strain بتاع Dichelobacter nodosus.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "الفرق بين الصورتين في الجدول:",
+        ],
+        table: {
+          head: ["Benign Foot rot", "Malignant Foot rot"],
+          rows: [
+            ["التهاب بين الأصابع (Interdigital dermatitis)", "التهاب بين الأصابع (Interdigital dermatitis)"],
+            ["عرج (Lameness)", "ريحة كريهة جدًا من بين الأصابع (Very bad offensive odor)"],
+            ["انفصال جزئي في horny hoof & sole", "تساقط hoof (Sloughing of hoof)"],
+          ],
+        },
+      },
+      {
+        headingAr: "ملاحظات على الصورتين",
+        body: [
+          "Benign شبه Foot scald بس أصعب شوية، فيه انفصال جزئي (partial sloughing) لـ hoof لكنه برضه بسيط.",
+          "Malignant أهم حاجة فيه: ريحة كريهة جدًا بين 2 claws، ودي أهم حاجة لازم تتذكرها.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والتفريق Diagnosis",
+        body: [
+          "تاريخ الحالة (Case history) · العلامات الإكلينيكية (Clinical signs) · العزل (Isolation) وهو التأكيد.",
+          "التفريق (Differential diagnosis): FMD · Laminitis · Blue tongue · ORF / CPD (Contagious pustular dermatitis)، بس ده بيعمل dermatitis مش عرج.",
+        ],
+      },
+      {
+        headingAr: "العلاج: 4 خطوات Treatment",
+        body: [
+          "1. تحط الحيوان في مكان جاف (dry place)، وده مهم جدًا قبل ما الحيوان ياخد العلاج.",
+          "2. تقليم (Trimming) لـ dead tissue.",
+          "3. علاج جهازي (Systemic treatment): Penicillin 70 ألف IU/kg + Streptomycin 70 mg لمدة 3 أيام، أو Oxytetracycline 20 mg/kg (long acting).",
+          "4. علاج موضعي (Topical treatment) = مغسلة للرجل (foot bathing) نص ساعة بـ formalin 5% أو copper sulfate 10% أو zinc sulfate 10%، والمغسلة تغطي رجل الغنمة بس.",
+          "ملاحظة: ده bathing مش dipping.",
+        ],
+      },
+      {
+        headingAr: "السيطرة Control",
+        body: [
+          "جفاف كامل (Complete dryness) للحيوان ونظافة (hygiene).",
+          "تحصين (Vaccination) بس مش شائع.",
+        ],
+      },
+    ],
+    examPoints: [
+      "Foot rot = Fusobacterium necrophorum (بكتيريا التربة) & Dichelobacter nodosus (البكتيريا المعدية) · البكتيريا الأولية لوحدها = Foot scald · الريحة الكريهة = malignant · العلاج 4 خطوات: Penicillin 70 ألف IU/kg & Streptomycin 70 mg لمدة 3 أيام",
+    ],
+  },
+  {
+    slug: "dermatophilosis",
+    courseSlug: "sheep-diseases",
+    order: 15,
+    lectureAr: "المحاضرة 6",
+    titleAr: "الدرماتوفيلوسيس (Dermatophilosis)",
+    titleEn: "Dermatophilosis / Lumpy wool",
+    sourcePages: "صفحة 20",
+    sections: [
+      {
+        headingAr: "التعريف والمسبب Definition & etiology",
+        body: [
+          "التهاب جلدي إفرازي (exudative dermatitis): قشور وتحت القشرة قرحة حمرا، وشكل الميكروب في الصبغة زي السكة الحديد.",
+          "عدوى حادة أو مزمنة في طبقة epidermis (an acute or chronic infection of the epidermis) سببها Dermatophilus congolensis.",
+          "بكتيريا بتصيب skin، وشكلها في الصبغة زي السكة الحديد (Railroad appearance).",
+          "البكتيريا بتدخل في skin وتكسره، فيطلع إفراز (exudation) بكمية كبيرة فيعمل جفاف و scab أو crust، ولما تشيلهم هتلاقي تحتهم منطقة نازفة (hemorrhagic area).",
+          "وطالما فيه exudation، يبقى ده exudative dermatitis، وهو معدٍ (contagious)، ولو شلت القشرة دي بتسيب مكانها قرحة حمرا.",
+          "وفي الأغنام اسمه Lumpy wool (وعلى فكرة ده مش زي LSD اللي هو lumpy skin disease).",
+          "فرق مهم: ring worms اللي بنسميها dermatophytosis أو dermatomycosis حاجة تانية خالص، و dermatophilosis مش مرض فطري.",
+        ],
+      },
+      {
+        headingAr: "عوامل الخطر Risk factors",
+        body: [
+          "الرطوبة (Moisture) بتعمل softening في skin وتدخل البكتيريا، زي Foot rot بالظبط.",
+          "القراد والطفيليات الخارجية (Ticks / external parasites) بتعمل abrasions في skin وتدخل البكتيريا.",
+          "يعني: رطوبة (Humidity) · خدوش في الجلد (Skin abrasions) · طراوة في الجلد (Softening of the skin).",
+          "والمهم: الميكروب مش بيدخل في intact skin، لازم يكون فيه abrasion أو softening.",
+          "والمرض ده واللي قبله بيمشوا على 3 مراحل: عوامل الخطر (abrasions & dampness) → التعرض للميكروب (exposure to pathogen) → العدوى (infection).",
+        ],
+      },
+      {
+        headingAr: "الأنواع اللي بتصاب والأعراض Species & signs",
+        body: [
+          "الأنواع القابلة للإصابة (Susceptible host): الأغنام · الماعز · الخيل · الأبقار · الجاموس، وكل الأعمار، لكن الصغيرين أكثر عرضة (highly susceptible).",
+          "أشهر مكان في الأغنام: الضهر (the back)، ودي من الحاجات المميزة.",
+          "Lumpy wool: بيحصل إفراز (exudation)، والصوف أو الشعر يتلم على بعضه ويعمل شكل فرشاة ملتوية (bent brush)، وبعدين scab.",
+          "Strawberry foot rot: نفس الفكرة بالظبط، بس في منطقة fetlock، من تحت، من أول coronet أو coronary band لحد hoof، حتة حمرا زي الفراولة، ناشفة، كوّنت crust، وسابت تحتها قرحة عميقة (deep ulcer). و strawberry foot rot مقصور على منطقة fetlock بس، ومش موجود في أي جزء تاني من الجسم.",
+          "الصورة في الوش (Face form): ممكن تلاقيه في face، وفي 3 حاجات دي مفيش أي نوع من أنواع itching.",
+          "وفي الأبقار: نفس الكلام + جفاف واحتقان (dryness & hypremia) في skin & hair، وبعدين crust & wart like lesion؛ وساعات من كتر exudate بيبقى عامل زي papilloma الصغيرة.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Histopathology",
+        body: [
+          "لو عملت كحت من الجلد (skin scraping) وصبغت بـ Giemsa stain، هتلاقي شكل السكة الحديد (Railroad) اللي قلنا عليه.",
+        ],
+      },
+      {
+        headingAr: "العلاج والسيطرة Treatment & control",
+        body: [
+          "Penicillin + Streptomycin: 70 ألف IU/kg و 70 mg لمدة 3 أيام.",
+          "الحيوان في مكان جاف (dry place)، وكمان غسيل لـ skin (washing).",
+          "وفي نفس الصفحة: علاج موضعي بكبريتات الزنك 0.5% لغسيل الجلد (Skin washing by zinc sulfate 0.5%)، ودي تركيز مختلف عن اللي في Foot rot اللي كان 10%.",
+          "وممكن نستخدم الشبّة (Alum) كمادة قابضة (astringent).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "ccpp",
+    courseSlug: "sheep-diseases",
+    order: 16,
+    lectureAr: "المحاضرة 7",
+    titleAr: "الالتهاب الرئوي والجنبي المعدي في الماعز (CCPP)",
+    titleEn: "Contagious Caprine Pleuropneumonia (CCPP)",
+    sourcePages: "صفحات 21–22",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض الماعز: التهاب رئوي وجنبي ليفيني، رئة واحدة بس، وموت في أيام قليلة.",
+          "مرض شديد العدوى وسريع (highly contagious peracute to acute) سببه Mycoplasma capricolum (var. capri pneumonia).",
+          "بيصيب الماعز أساسًا، والأغنام بشكل محدود.",
+          "الترم اللي فات خدنا CBPP (Contagious Bovine Pleuropneumonia)، ودلوقتي CCPP (Caprine).",
+          "لو عندنا مزرعة فيها مجموعة غنم ومجموعة ماعز، المرض ده بيموت كل الماعز اللي موجود وميأثرش في الأغنام نهائيًا. وده بيفكرنا بـ Blue tongue اللي كان بيموت الغنم والماعز أل، التنين عكس بعض.",
+          "وعلى عكس CBPP اللي كان مزمن (chronic)، CCPP بيدخل المزرعة وخلال أسبوع يموت كل الماعز في القطيع. فهو per-acute to acute.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "حمى عالية (High fever) · إفرازات أنفية (Nasal discharge) · التهاب رئوي وجنبي (Pneumonia and pleurisy).",
+          "ألم شديد عند الضغط على الصدر (severe pain on palpation of the thoracic cavity)، ومجرد ما تضغط على صدر الحيوان ممكن يموت من الألم.",
+          "الموت (Death) ممكن يحصل خلال أيام قليلة لأسبوع في الحالات الحادة.",
+          "وليه اسمه pleuropneumonia؟ لأن القفص الصدري فيه حاجتين عاملين زي البلونتين: parietal pleura & visceral pleura، وبيحصل فيهم تسمك شديد (severe thickening) وألم شديد في المنطقة.",
+        ],
+      },
+      {
+        headingAr: "الوبائية Epidemiology",
+        body: [
+          "نسبة نفوق عالية في الماعز (High mortality rate).",
+          "الأغنام أقل عرضة (less susceptible)، وغالبًا بتفضل إصابة تحت إكلينيكية (subclinical): يا إما مش بتاخد المرض من أساسه، يا إما بتاخده بصورة بسيطة وخفيفة، ومفيش موت. (لكل قاعدة شواذ، لكن الأساس إنه مش بيعمل مشاكل كبيرة في الأغنام).",
+          "طريقة العدوى أساسًا بالاستنشاق (mainly by inhalation).",
+        ],
+      },
+      {
+        headingAr: "الصفة التشريحية Postmortem",
+        body: [
+          "مجرد ما حد يقولك إن الماعز بس هي اللي بتموت والغنم أل، اشك في CCPP، لأنك لو فتحت abdomen مش هتلاقي مشاكل.",
+          "لو فتحت الرئة: ناحية سليمة والناحية التانية متضررة، وتحس كأنها مقسومة نصين؛ النص المتضرر مليان سائل (fluid) كأنه كتلة صديد أو كورة صديد مغمورة في سائل مصلي دموي (serosanguinous fluid)، والكمية ممكن توصل 5 لتر.",
+          "و fluid ده مليان خيوط من fibrin.",
+          "و pleura، اللي المفروض يكونوا منفصلين عن بعض، هتلاقي فيهم تسمك شديد: اللي برا الزق في القفص الصدري واللي جوا الزق في القلب والرئة.",
+          "وبيحصل التصاق (adhesion) بنسبة 99%، وفيه fluid & fibrin، وفي رئة واحدة بس (one lung).",
+          "وده على عكس Pasteurella (HS) اللي بتدمر الرئة كلها.",
+        ],
+      },
+      {
+        headingAr: "الآفات Lesions",
+        body: [
+          "الآفات عادة محدودة في الجهاز التنفسي (التجويف الصدري) · التهاب رئوي وجنبي ليفيني (fibrinous pleuropneumonia) · عادة رئة واحدة بس هي المتأثرة · التجويف البلوري فيه سائل مصلي دموي مع خيوط fibrin · ترسيب fibrin ممكن يغطي الرئة و pleura · التصاقات (adhesions) بين pleura والرئة و pericardium، وأحيانًا thoracic wall.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والتفريق Diagnosis",
+        body: [
+          "العزل (Isolation) · اختبار سريع (Rapid test) · السيرولوجي (Serology) · PCR.",
+          "rapid test شبه rose Bengal بتاع Brucella: نقطة من السيروم على نقطة من Ag، وبتعمل mixing، والنتيجة بتبان في لحظتها، واسمه latex agglutination test.",
+          "ولو عايز تعزل الميكروب: من الرئة المتضررة، أو من fluid اللي فيها.",
+          "التفريق (Differential diagnosis): HS · PPR، وهنفرق بينه وبين كل الأمراض اللي بتعمل respiratory manifestations.",
+        ],
+      },
+      {
+        headingAr: "العلاج والسيطرة Treatment & control",
+        body: [
+          "Tylosin هو drug of choice، ولو مش لقيته Oxytetracycline.",
+          "ومضاد التهاب (Anti-inflammatory) زي finadyne عشان pneumonia.",
+          "وممكن رافعات مناعة (immune stimulants)، وفيه vaccine.",
+          "السيطرة: لو ده أول مرة المرض يظهر في قطيع → برنامج استئصال (Stamping-out / Eradication Program): تعزل المصاب، تعمل حجر (quarantine)، تمنع الدخول والخروج، وتتخلص من الحيوانات المصابة وتعدمها، وده في منطقة خالية من المرض (disease free area).",
+          "لكن في المناطق endemic (زي بلاد الخليج) بتعالج. ومع إن الحالة بتبقى متضررة وتموت قدامك، فالمرض per acute فعلًا وبيحصل وفيات سريعة جدًا، لكن لما تيجي تشرح متلاقيش أي حاجة، لأن هنا المرض per acute وفي أمراض تانية per acute برضه بتعمل وفيات سريعة من غير ما تشوف حاجة.",
+        ],
+      },
+    ],
+    examPoints: [
+      "CCPP = one lung (99%) & fibrinous pleuropneumonia & serosanguineous fluid with fibrin & Tylosin · بيموت الماعز والأغنام subclinical (عكس BT) · parietal & visceral pleura ملزوقين بـ adhesion",
     ],
   },
 ];
