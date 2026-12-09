@@ -3663,7 +3663,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "إزاي الفيروس بيهرب من المناعة How rabies evades immunity",
         body: [
           "- انتشاره جوه الأعصاب (intraneuronal spread) بيخليه بعيد عن الجهاز المناعي.",
-          "- بروتين P بتاعه بيثبط الإنترفيرون ألفا وبيتا (IFN-α/β suppression by P protein).",
+          "- بروتين بتاعه بيثبط الإنترفيرون ألفا وبيتا (interferon alpha & beta suppression by P protein).",
           "- الأجسام المضادة بتتكون ببطء (slow antibody response).",
         ],
       },
