@@ -111,7 +111,7 @@ export function LessonList({ items }: { items: { number: number; text: string }[
           <span className="lesson-list-num" dir="ltr">
             {item.number}.
           </span>
-          {withTerms(item.text)}
+          <span className="lesson-list-text">{withTerms(item.text)}</span>
         </li>
       ))}
     </ol>

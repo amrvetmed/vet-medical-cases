@@ -219,10 +219,16 @@
 }
 
 .lesson-list > li {
-  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
   line-height: 1.95;
   margin-bottom: 0.6rem;
-  padding-inline-start: 2rem;
+}
+
+.lesson-list-text {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .lesson-list > li:last-child {
@@ -257,10 +263,8 @@
 }
 
 .lesson-list-num {
-  position: absolute;
-  inset-inline-start: 0;
-  top: 0;
-  width: 1.5rem;
+  flex: 0 0 auto;
+  min-width: 1.5rem;
   color: var(--vet-primary, #06474a);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
