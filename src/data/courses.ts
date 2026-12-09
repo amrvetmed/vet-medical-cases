@@ -1426,7 +1426,6 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "It's an infectious disease affecting equine. Caused by Habronema spp., characterized by granulomatous lesions in skin & mild gastritis.",
           "Etiology: H. musca, H. microstoma, H. megastoma.",
-          "Etiology: H. musca، H. microstoma، H. megastoma.",
         ],
       },
       {
@@ -1464,8 +1463,6 @@ const lessonsRaw: CourseLesson[] = [
           "Diagnosis: clinical picture, seasonal incidence, skin biopsy.",
           "Treatment: Ivermectin 0.2 mg/kg (Equivil); Trichlorphon 40 mg/kg; surgical interference; local antibiotic + corticosteroid to reduce the granulomatous lesion.",
           "Prevention: control of flies, treatment of wounds, disposal of manure.",
-          "Treatment: Ivermectin 0.2 mg/kg (Equivil)؛ Trichlorphon 40 mg/kg؛ surgical interference؛ local antibiotic + corticosteroid لتقليل granulomatous lesion.",
-          "Prevention: control of flies، treatment of wounds، disposal of manure.",
         ],
       },
       {
@@ -1473,7 +1470,6 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "It's a parasitic disease of equine caused by Gastrophilus larvae, characterized by poor condition & frequent attacks of colic.",
           "Etiology: G. nasalis, G. haemorrhoidalis, G. intestinalis.",
-          "Etiology: G. nasalis، G. haemorrhoidalis، G. intestinalis.",
         ],
       },
       {
@@ -1537,7 +1533,7 @@ const lessonsRaw: CourseLesson[] = [
           "في الأنثى: edema في genitalia و vulva و udder، وممكن يمتد لـ abdominal wall.",
           "في الذكر: edema في scrotum و prepuce، وممكن يمتد لـ abdominal wall.",
           "- Ulceration of the genital mucosa & ulcerative plaques في منطقة flank",
-          "- Invasion to CNS → nervous signs: incoordination، ataxia، paralysis (terminal paralysis)",
+          "- Invasion to CNS → nervous signs: incoordination, ataxia, paralysis (terminal paralysis)",
         ],
       },
       {
@@ -1548,8 +1544,6 @@ const lessonsRaw: CourseLesson[] = [
           "Treatment: Quinapyramine sulphate & Diminazene aceturate.",
           "مع الحرص من خطر anaphylaxis.",
           "Control: detection of infected animal; castration of stallion & elimination of mares; control of breeding.",
-          "Treatment: Quinapyramine sulphate & Diminazene aceturate — مع الحرص من anaphylaxis.",
-          "Control: detection of infected animal؛ castration of stallion & elimination of mares؛ control of breeding.",
         ],
       },
     ],
