@@ -3841,6 +3841,62 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
+  {
+    slug: "feline-uri-fhv1",
+    courseSlug: "pets-diseases",
+    order: 8,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "عدوى الجهاز التنفسي العلوي في القطط وفيروس الهربس (Feline upper respiratory infections & FHV-1)",
+    titleEn: "Feline upper respiratory infections and FHV-1",
+    sourcePages: "صفحات 54–55",
+    sections: [
+      {
+        headingAr: "مقدمة: عدوى الجهاز التنفسي العلوي في القطط Feline upper respiratory infections (URI)",
+        body: [
+          "- الأعراض الشائعة (common clinical signs) في عدوى الجهاز التنفسي العلوي في القطط:",
+          "- العطس (sneezing).",
+          "- إفرازات من الأنف (nasal discharge): مصلية (serous) أو مخاطية (mucoid) أو صديدية (purulent).",
+          "- إفرازات من العين (ocular discharge).",
+          "- الكحة (coughing)، وهي أقل شيوعًا (less common).",
+          "- ضيق التنفس (dyspnea / difficulty breathing).",
+          "- صوت تنفس عالي (stridor or stertor / noisy breathing).",
+          "- الخمول (lethargy) & الحمى (fever) & فقدان الشهية (inappetence).",
+          "- شدة الأعراض بتختلف حسب شدة العدوى: ممكن تكون بسيطة أو متوسطة أو شديدة.",
+          "- المسبب (cause) فيروسي في الأساس (viral)، وأشهر فيروسين: فيروس الهربس في القطط (Feline Herpesvirus-1 / FHV-1) وفيروس الكاليسي (Feline Calicivirus / FCV).",
+          "- العدوى دي بتميل إنها تتكرر (recurrence).",
+        ],
+      },
+      {
+        headingAr: "فيروس الهربس في القطط Feline Herpesvirus-1 (FHV-1)",
+        body: [
+          "- النوع (type): فيروس DNA محاط بغلاف (enveloped DNA virus).",
+          "- العائلة (family): Herpesviridae.",
+          "- الانتقال (transmission): تلامس مباشر مع الإفرازات (direct contact with secretions)، يعني اللعاب (saliva) وإفرازات الأنف (nasal) وإفرازات العين (ocular).",
+          "- أدوات وأشياء ملوثة (fomites).",
+        ],
+      },
+      {
+        headingAr: "طريقة الإمراض Pathogenesis",
+        body: [
+          "- الفيروس بيدخل ويضاعف نفسه في خلايا (infects and replicates in) الغشاء المخاطي للأنف والعين والمسالك التنفسية العلوية (nasal, ocular and upper airway epithelium)، ومن هنا بييجي التأثير المرضي (pathogenic effect).",
+          "- بيعمل كمون (establishes latency) في العقدة الثلاثية التوائم (trigeminal ganglia)، وده اللي بيخلي الـ herpes دايًما latent جوه الجسم.",
+          "- بيتنشط تاني (reactivated) مع الإجهاد (stress) أو كبت المناعة (immunosuppression).",
+        ],
+      },
+      {
+        headingAr: "الأعراض الإكلينيكية Clinical signs",
+        body: [
+          "- عطس (sneezing).",
+          "- إفراز أنفي من مصلي لمخاطي صديدي (serous to mucopurulent nasal discharge).",
+          "- التهاب ملتحمة (conjunctivitis) & التهاب قرنية (keratitis) & تقرحات القرنية (corneal ulcers).",
+          "- فقدان الشهية (anorexia) & حمى (fever).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
