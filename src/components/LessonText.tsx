@@ -29,7 +29,15 @@ const TERM = /\(?[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+(?:[&/][ \t]+)?[A-Za-z][A
  * character, so bidi swaps the two numbers unless the run is marked LTR.
  */
 const RANGE = /\d+(?:\s*[–—-]\s*\d+)+/g;
-const COMBINED = new RegExp(`(${RANGE.source})|(${TERM.source})`, 'g');
+
+/**
+ * A whole bracketed run with no Arabic inside it, e.g. "(oral ulcer: tongue, gum,
+ * hard palate)". Punctuation such as "," and ":" breaks the word runs below, so
+ * without this the bracket and its contents get scattered across the line.
+ */
+const BRACKET = /\([^()\u0600-\u06FF]*[A-Za-z][^()\u0600-\u06FF]*\)/g;
+
+const COMBINED = new RegExp(`(${BRACKET.source})|(${RANGE.source})|(${TERM.source})`, 'g');
 
 /** Set the Latin terms apart and keep numeric ranges in reading order. */
 export function withTerms(text: string): ReactNode {
@@ -42,7 +50,7 @@ export function withTerms(text: string): ReactNode {
   for (const match of text.matchAll(COMBINED)) {
     const run = match[0];
     const start = match.index ?? 0;
-    if (match[1] !== undefined) {
+    if (match[1] !== undefined || match[2] !== undefined) {
       if (start > last) parts.push(<Fragment key={`t${key++}`}>{text.slice(last, start)}</Fragment>);
       parts.push(
         <bdi key={`r${key++}`} dir="ltr">
