@@ -1237,7 +1237,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Epidemiology",
         body: [
-          "S.O.I: diseased animals + carrier animals — والأهم في نشر العدوى هو carrier.",
+          "S.O.I: diseased animals & carrier animals؛ وأهم مصدر للعدوى هو carrier.",
           "M.O.I: Flies and mosquitoes، IU (intra-uterine)، milk to foals، instruments.",
           "كل السلالات والأعمار susceptible، لكن underfed & parasitized أكثر عرضة.",
         ],
