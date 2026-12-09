@@ -4291,6 +4291,76 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
 
+  {
+    slug: "feline-leukemia-virus",
+    courseSlug: "pets-diseases",
+    order: 15,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "سرطان الدم الفيروسي في القطط (Feline Leukemia Virus / FeLV)",
+    titleEn: "Feline Leukemia Virus",
+    sourcePages: "الجزء التاني، صفحات 7–8",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- فيروس ريترو معدي (contagious retrovirus / onco-virus) بيصيب القطط، وبيثبط جهاز المناعة بتاعها (suppressing their immune system).",
+          "- التثبيط ده بيخلي القطة عرضة لمجموعة كبيرة من الأمراض (vulnerable to a variety of diseases)، ومنها السرطان (cancer) والأنيميا (anemia) والعدوى (infections).",
+          "- وهو من أشهر أسباب المرض والموت المعدية في القطط على مستوى العالم (one of the most common infectious causes of illness and death in cats worldwide).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- فيروس سرطان الدم في القطط (Feline Leukemia Virus / FeLV).",
+          "- العائلة (family): Retroviridae.",
+          "- فيروس ورمي (onco-virus) بمجموعات A و B و C (group A, B, C).",
+        ],
+      },
+      {
+        headingAr: "الانتقال Transmission",
+        body: [
+          "- التلامس المباشر هو أشهر طريق للعدوى (direct contact, the most common route)، وبيحصل من خلال التنظيف المتبادل (grooming) وتبادل أطباق الأكل والشرب (sharing food and water bowls).",
+          "- اللعاب وإفرازات الأنف والبول والبراز واللبن ممكن ينقلوا الفيروس (saliva, nasal secretions, urine, feces and milk can carry the virus).",
+          "- القطط الصغيرة ممكن تتعدي وهي في الرحم (in utero) أو أثناء الرضاعة من أم مصابة (during nursing from an infected mother).",
+          "- العض والتلامس القريب المطول (bites and close, prolonged contact)، وده أهم حاجة في البيوت اللي فيها قطط كتير (multi-cat households) أو الملاجئ (shelters).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Signs",
+        body: [
+          "- ليمفوما (lymphoma)، وبتظهر في صور منها: ليمفوما الجهاز الهضمي (alimentary lymphoma) & ليمفوما التيموس (thymus) & ليمفوما الكلى (renal) & ليمفوما متعددة المراكز (multicentric).",
+          "- الليمفوما بتتشاف بالأشعة التلفزيونية (sonography).",
+          "- سرطان الدم (leukemia)، وبيبان في الباثولوجي الإكلينيكي (clinical pathology) على شكل زيادة في كريات الدم البيضاء (increase in WBCs).",
+          "- أمراض غير سرطانية (non-cancerous diseases) بتحصل بسبب تثبيط المناعة (due to suppression of immunity).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- تاريخ الحالة (case history).",
+          "- الأعراض الإكلينيكية (clinical signs).",
+          "- الصفة التشريحية (post mortem / PM).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- العلاج غير موصى به (not recommended).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- فحص كل القطط بمقايسة الامتصاص المناعي المرتبط بالإنزيم (ELISA)، والقطط الإيجابية بتتشال من التربية (positive cats are culled).",
+          "- التطهير (disinfection).",
+          "- التحصين (vaccination).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
