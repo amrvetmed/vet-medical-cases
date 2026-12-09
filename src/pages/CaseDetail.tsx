@@ -336,6 +336,12 @@ export function CaseDetail() {
                   </Alert>
                 </CardContent>
               </Card>
+
+              {/* النقاش قبل الحالات ذات الصلة: الكلام على الحالة جزء منها،
+                  والحالات المشابهة دعوة للقراءة بعد ما يخلص. */}
+              <div className="reveal mt-8">
+                <Comments caseId={caseItem.id} />
+              </div>
             </div>
 
             {/* Sidebar */}
@@ -419,10 +425,6 @@ export function CaseDetail() {
                 </CardContent>
               </Card>
             </div>
-          </div>
-
-          <div className="mt-12 reveal">
-            <Comments caseId={caseItem.id} />
           </div>
         </div>
       </section>
