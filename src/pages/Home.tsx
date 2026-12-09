@@ -35,6 +35,7 @@ export function Home() {
   const stats = {
     cases: veterinaryCases.length,
     articles: articles.length,
+    lessons: lessons.length,
   };
 
   // أحدث الحالات المنشورة، الأحدث الأول
@@ -96,18 +97,24 @@ export function Home() {
               </div>
 
               {/* Stats */}
-              <div className="grid grid-cols-2 gap-6 pt-8 border-t border-white/20">
+              <div className="grid grid-cols-3 gap-3 sm:gap-6 pt-8 border-t border-white/20">
                 <div>
-                  <p className="text-3xl md:text-4xl font-bold text-[#49c48c]">
+                  <p className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#49c48c]">
                     {stats.cases}
                   </p>
-                  <p className="text-white/70 text-sm">حالة بيطرية</p>
+                  <p className="text-white/70 text-xs sm:text-sm leading-snug">حالة بيطرية</p>
                 </div>
                 <div>
-                  <p className="text-3xl md:text-4xl font-bold text-[#49c48c]">
+                  <p className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#49c48c]">
                     {stats.articles}
                   </p>
-                  <p className="text-white/70 text-sm">مقال تعليمي</p>
+                  <p className="text-white/70 text-xs sm:text-sm leading-snug">مقال تعليمي</p>
+                </div>
+                <div>
+                  <p className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#49c48c]">
+                    {stats.lessons}
+                  </p>
+                  <p className="text-white/70 text-xs sm:text-sm leading-snug">درس تعليمي</p>
                 </div>
               </div>
             </div>
