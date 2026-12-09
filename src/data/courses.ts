@@ -2434,6 +2434,205 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
+  {
+    slug: "caseous-lymphadenitis",
+    courseSlug: "sheep-diseases",
+    order: 11,
+    lectureAr: "المحاضرة 5",
+    titleAr: "الالتهاب العقدي الجبني (CLA)",
+    titleEn: "Caseous lymphadenitis (CLA) / Pseudotuberculosis",
+    sourcePages: "صفحات 15–17",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "خراريج في lymph nodes السطحية، صديدها أخضر وشبه الجبنة، ومرض مزمن صعب يخرج من القطيع.",
+          "Chronic infectious disease بيصيب الأغنام والماعز والجمال، وبيتميز بـ Abscess formation أساسًا في واحد أو أكتر من superficial lymph nodes (Superficial form)، ونادرًا في visceral lymph nodes (Internal form) والأعضاء.",
+          "سببه Corynebacterium pseudotuberculosis biotype 1 (Ovine biotype).",
+          "والزم تفرقه عن اسمه كمان: السل الكاذب Pseudotuberculosis & Ulcerative lymphangitis اللي سببه نفس البكتيريا بـ biotype 2 & biotype 2 ده بيعمل كمان edematous skin disease في الجاموس.",
+          "الأونر بييجي يشتكي إن جسم الغنمة مليان خراريج، وتحديدًا في lymph nodes السطحية. وأشهر الخراريج الداخلية في Bronchial lymph node أو Hepatic lymph node.",
+          "مهم جدًا بسبب كترته: غنمة واحدة كفاية، خلال أسبوع أو اتنين يكون انتشر في القطيع كله.",
+          "abscess بتبقى عاملة زي الجبنة، وفي المراحل الأخيرة لونها أخضر شوية (greenish).",
+        ],
+      },
+      {
+        headingAr: "المسبب والتوكسين (Toxin)",
+        body: [
+          "Corynebacterium دي gram +ve bacteria، وبتطلع exotoxin اسمه phospholipase D، وده المسؤول عن pathogenesis، وموجود كمان في التحصين.",
+        ],
+      },
+      {
+        headingAr: "طرق العدوى Routes of infection",
+        body: [
+          "1. Skin wounds and abrasions: Shearing · Docking · Lambing · Surgical operations · Castration",
+          "2. Ingestion and inhalation",
+          "ليه ينتقل بـ ingestion أو inhalation؟ لأن lymph nodes السطحية مش بس هي المتأثرة، بتأثر على الداخلية كمان، فممكن تلاقي خراريج في الرئة.",
+          "في بعض الحالات ممكن تدخل في internal tissue نفسه: مش بس hepatic lymph node، أل وكمان liver نفسه فيه كور، ولما تفتحها تلاقي صديد لونه أخضر، ونفس الكلام في lung.",
+          "Incubation period: طويل، لحد 90 يوم.",
+        ],
+      },
+      {
+        headingAr: "الصور Forms",
+        body: [
+          "ثلاث صور، والفرق بينهم في مكان localization:",
+        ],
+        table: {
+          head: ["الصورة", "التفاصيل"],
+          rows: [
+            ["External forms", "Abscess في lymph node أو أكتر من superficial / external. No fever"],
+            ["Internal / Visceral forms", "بتدخل internal lymph node والأعضاء الداخلية (lung, kidney, liver) → Pneumonia · Thin ewe syndrome"],
+            ["Mixed form", "External + Internal"],
+          ],
+        },
+      },
+      {
+        headingAr: "Pneumonia & Thin ewe syndrome",
+        body: [
+          "Pneumonia بتحصل لو localization في bronchial lymph node أو الرئة، و transmission ممكن يبقى بـ inhalation، والحيوان حرارته بتروح وتيجي.",
+          "Thin ewe syndrome: النعجة تيجي كأنها سنة ما أكلتش، نحيفة جدًا، وده بيحصل لو localization في hepatic lymph node.",
+          "ومن ضمن الحاجات اللي بتسبب thin ewe syndrome كمان: TB (الحقيقي) & ParaTB & CLA & Parasitic gastroenteritis.",
+        ],
+      },
+      {
+        headingAr: "الصفة التشريحية Postmortem",
+        body: [
+          "Onion like appearance في الأغنام (مش في الماعز) & pus لونه أخضر.",
+          "السبب: الميكروب بيتخانق مع خلايا neutrophils، والجسم بيعمل capsule، وبعدين جزء من الميكروب يطلع ويتخانق مع شوية تاني ويعمل capsule تاني، فتبقى طبقات زي البصلة.",
+          "في الحالات اللي بتموت: ممكن تلاقي panophthalmitis & nasal discharge وحاجات تانية غريبة. لكن الأساس إن الحالة كانت موجودة والحيوان كان عايش بيها زي الفل، يعني مش هي اللي موتته.",
+          "وCLA مش بيموت أصلًا: chronic disease، incubation period طويل و course طويل.",
+          "ويأكد تاني: المرض في 3 حيوانات sheep & goat & camel، لكن cattle مش بتحيلها CLA، والجاموس بيجيله Suppurative Lymphangitis، ولو هيّا هي، بيجيله Lumpy skin disease.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "Case history · Clinical signs · Necropsy findings · Serology.",
+          "confirmation بيعتمد على perforation بتاع Corynebacterium.",
+          "Strauss reaction: لو عندي sample اللي أنا جيبها وحقنتها في male guinea pig بـ intraperitoneal → يحصل strawberry orchitis (خصية شكلها زي الفراولة بسبب الالتهاب، بتبقى حمرا مع نقط تخليها شبه الفراولة).",
+          "ولو اتسألت في الشفوي: إيه الميكروبات اللي بتعمل Strauss reaction؟ → Corynebacterium · Brucella · Glanders.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "Penicillin هو drug of choice، بس فيه مشكلة: في in vitro بتلاقيه highly sensitive ويموت على طول، لكن في الحيوان نفسه الميكروب بيتخانق مع خلايا الجسم ويعمل capsule، فقوة دخول (penetration power) Penicillin ضعيفة.",
+          "Corynebacterium pseudotuberculosis محاطة بـ capsule & caseous material، وده بيعمل حاجز بيمنع Penicillin يوصل للميكروب، فحتى لو الدوا قوي مش هيعرف يدخل للهدف.",
+          "Erythromycin: فيه ناس قالت إن قوة دخولها في tissue أحسن من Penicillin، فممكن تديها معاه، لكن الأساس هو Penicillin.",
+          "العلاج = surgical + medicinal: تقعد تعمل surgical interference لحد ما abscess يستوي (ripening)، وبعد ما يفتح تنضفه وتعمل complete sterilization للمكان.",
+          "و control مش بس علاج: المرض ده صعب جدًا خروجه من القطيع. لو دخل قطيع هتلاقي كله مصاب، فلو عندك حالة واحدة في مزرعة free، الأحسن تروح تتخلص منها بسرعة (مش بتتدبح وتتاكل).",
+        ],
+      },
+      {
+        headingAr: "السيطرة والتحصين Control & vaccination",
+        body: [
+          "تحصين فيه whole culture + phospholipase D، وفيه تحصين ثنائي بيجمع Clostridia & CLA، بس مش فعال كويس.",
+          "Shearing order: ابدأ دايًما بالحيوان الصغير، وبعدين الكبير، لأن الكبير غالبًا أخد العدوى أكتر من مرة. وكمان: الصغير ← السليم ← المصاب، عشان وإنت بتجز مش تقطع حتة من lymph node وتنقل العدوى لحيوان تاني.",
+          "Dipping قبل shearing: ابدأ بالغسيل الأول بعدين الجز، لأن insecticide & acaricide مش بتموت coryne، فلو جزيت الأول وعملت جروح وبعدين غطست، تلطش الدنيا.",
+          "تبعد الصغيرين عن الكبار، وتعقم surgical tools.",
+        ],
+      },
+    ],
+    examPoints: [
+      "CLA = onion like appearance (في الأغنام) + greenish pus + phospholipase D + Penicillin لكن penetration ضعيف + Strauss reaction (strawberry orchitis في guinea pig) + thin ewe syndrome لو hepatic lymph node",
+    ],
+  },
+  {
+    slug: "brucellosis",
+    courseSlug: "sheep-diseases",
+    order: 12,
+    lectureAr: "المحاضرة 5",
+    titleAr: "البروسيلا في الأغنام (Brucellosis)",
+    titleEn: "Brucellosis in sheep",
+    sourcePages: "صفحة 17",
+    sections: [
+      {
+        headingAr: "الأنواع والمهم Species",
+        body: [
+          "B. ovis بتعمل التهاب خصية من جانب واحد في الكباش (unilateral orchitis)، وهي غير zoonotic. و B. melitensis هي الخطيرة على الإنسان.",
+          "B. ovis في الغنم بتعمل ram epididymitis، يعني الكبش ييجي و testis واحدة كبيرة، والمرض ده non zoonotic.",
+          "B. melitensis & B. abortus هما اللي zoonotic.",
+          "هل ممكن الغنمة تصاب بـ B. melitensis أو B. abortus؟ أيوه، وممكن تعمل orchitis كمان.",
+          "B. melitensis هي المشهورة في الغنم والماعز، ورقم واحد، ودي زيها زي cattle: بتعمل unilateral orchitis، ومعاها abortion & retained placenta وكل الحاجات اللي اتكلمنا عنها.",
+          "اللي بيزيد في Brucella بتاعة الغنم هو B. ovis (unilateral orchitis) & ram epididymitis، وقلنا إنها بتعمل abortion كتير، وإنها non zoonotic.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "لو جاتلك حالة غنم عندها unilateral orchitis، مش شرط إنها B. ovis 100%.",
+          "Rose Bengal test (RBT) مش بيعمل detection لـ B. ovis، لكنه بيعمل detection لـ B. melitensis أو B. abortus. فلو عملت RBT وطلع +ve، يبقى دي واحدة من التنين اللي قلنا إنهم zoonotic، فالزم تتخلص منها.",
+          "أما لو طلعت -ve، يبقى B. ovis، ومع إنها non zoonotic، الأحسن برضه نتخلص من الحيوان، لأننا عارفين إن مفيش علاج لـ Brucella في العموم.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "chlamydiosis",
+    courseSlug: "sheep-diseases",
+    order: 13,
+    lectureAr: "المحاضرة 5",
+    titleAr: "الكلاميديا (Chlamydiosis)",
+    titleEn: "Chlamydiosis / Enzootic abortion of ewes",
+    sourcePages: "صفحات 17–18",
+    sections: [
+      {
+        headingAr: "التعريف والمسبب Definition & etiology",
+        body: [
+          "enzootic abortion of ewes: إجهاض في آخر أسبوعين من الحمل، والحيوان نفسه طبيعي تمامًا، ومفيش retained placenta.",
+          "Chlamydia بتسمى enzootic abortion of ewes.",
+          "المسبب: Chlamydia abortus، وده contagious، وبيعمل abortion & still birth.",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathogenesis",
+        body: [
+          "infective stage اللي بينتقل من حيوان لحيوان هو elementary body (EB). EB تدخل جسم الحيوان وتقعد تتكاثر وتتشعب وتعمل reticulate body (شبكية)، وده mode of infection.",
+        ],
+      },
+      {
+        headingAr: "أهم فروق مقابل Brucella",
+        body: [
+          "الاتنين بيعملوا abortion، والفرق بينهم في الجدول:",
+        ],
+        table: {
+          head: ["Brucellosis", "Chlamydiosis"],
+          rows: [
+            ["بتعمل abortion في التلت الأخير من الحمل (بنسبة 95%)", "بتعمل abortion في آخر أسبوعين من الحمل"],
+            ["مرتبطة بـ retained placenta", "(نادرًا) Not associated with retained placenta"],
+            ["في Brucella retained placenta موجودة", "في Chlamydia الحيوان بيبقى طبيعي ومش باين عليه أي حاجة، بيعمل abortion وبعدين ياكل ويشرب عادي وكأن حاجة محصلتش؛ واللي بتنزل بس شوية vaginal secretions & fetus"],
+          ],
+        },
+      },
+      {
+        headingAr: "الصفة التشريحية Postmortem lesions",
+        body: [
+          "Placenta: Brownish debris.",
+          "Fetus: Edematous & covered with brownish debris.",
+          "يعني كل اللي هتلاقيه هو brownish exudate موجودة على placenta وعلى fetus.",
+          "للمقارنة: في RVF الجنين كان بنسبة كبيرة mummified.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والتفريق Diagnosis & differential",
+        body: [
+          "Isolation (gold standard) · Serology (ELISA) أحسن حاجة بس محتاج حد متخصص · Complete fixation test.",
+          "Differential diagnosis: Brucella · Rift valley fever · Border disease · Listeriosis · Leptospirosis.",
+        ],
+      },
+      {
+        headingAr: "العلاج والسيطرة Treatment & control",
+        body: [
+          "Oxytetracycline (drug of choice).",
+          "وفي control: لو عندي حالات اتشخصت Chlamydia، كل الأغنام التانية تيجي في الشهر التالت من الحمل وتاخد جرعتين Oxytetracycline، وده بيمنع subsequent abortion. يعني Oxytetracycline ممكن يستخدم كوقاية لـ pregnant animal.",
+          "وفيه تحصين.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
