@@ -3390,7 +3390,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 12",
     titleAr: "اللبتوسبيرا في الكلاب (Canine leptospirosis)",
     titleEn: "Canine leptospirosis",
-    sourcePages: "صفحات 29–35",
+    sourcePages: "صفحات 29–35 + صفحة 41",
     sections: [
       {
         headingAr: "التعريف Definition",
@@ -3467,6 +3467,7 @@ const lessonsRaw: CourseLesson[] = [
           "- تفاعل البلمرة المتسلسل (PCR): بيكشف DNA البكتيريا في الدم والبول.",
           "- الإليزا (ELISA): بيكشف الأجسام المضادة.",
           "- ملحوظة عن الإليزا (ELISA) من الملزمة: طبق 96 بئر (96 well) مطلي بمولد الضد (Ag) بتاع اللبتوسبيرا، بنضيف السيرم (serum) ونحضنه في درجة حرارة الغرفة 30 دقيقة، فلو فيه أجسام مضادة في السيرم بترتبط بمولد الضد، وبعدها بنغسل (washing) علشان نشيل اللي مش مرتبط، وبنضيف جسم مضاد مرتبط بإنزيم (enzyme-conjugated Ab)، وبعدين المادة الأساسية (substrate) ولو الإنزيم موجود بيتكسر ويطلع لون (color) وده معناه نتيجة إيجابية (+ve).",
+          "- والغسيل (washing) بيشيل الجسم المضاد اللي مش مرتبط، والقراءة بتتعمل بقارئ الإليزا (ELISA reader).",
         ],
       },
       {
@@ -3494,6 +3495,109 @@ const lessonsRaw: CourseLesson[] = [
           "- التحكم البيئي (environmental management): تجنب مصادر المياه الراكدة (avoid stagnant water sources) والتحكم في تعداد القوارض (control rodent populations).",
           "- احتياطات الحيوانية المنشأ (zoonotic precautions): لبس جوانتي (gloves) عند التعامل مع بول الكلب المصاب، وتطهير الأماكن الملوثة كويس بمحلول الكلور (bleach solution).",
           "- خلاصة (conclusion): اللبتوسبيرا مرض خطير وممكن يكون قاتل وبيصيب أكتر من جهاز، والتشخيص والعلاج المبكر بيرفعوا نسبة النجاة، والتحصين والتحكم البيئي أساس الوقاية، ولأنه مرض حيواني المنشأ فالمالكين والأطباء لازم ياخدوا حذرهم عند التعامل مع الكلب المصاب.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "kennel-cough-cirdc",
+    courseSlug: "pets-diseases",
+    order: 5,
+    lectureAr: "المحاضرة 12 (تكملة)",
+    titleAr: "خناق الكلاب ومجمع أمراض الجهاز التنفسي المعدية (Kennel cough / CIRDC)",
+    titleEn: "Kennel cough (CIRDC)",
+    sourcePages: "صفحات 36–40",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- خناق الكلاب (kennel cough) اسم شائع بيتقال لأي كحة معدية في الكلاب، والاسم العلمي مجمع أمراض الجهاز التنفسي المعدية في الكلاب (Canine Infectious Respiratory Disease Complex, CIRDC).",
+          "- عدوى تنفسية شديدة العدوى (highly contagious respiratory infection) بتيجي للكلاب، وممكن تكون فيروسية أو بكتيرية أو الاتنين مع بعض.",
+          "- موجود بكثرة في الأماكن اللي الكلاب فيها قريبة من بعض (close contact) زي أماكن الإيواء (kennels) والملاجئ (shelters) وحدائق الكلاب (dog parks).",
+          "- غالبًا بيمشي لوحده وبيشفي (self-limiting)، لكن ممكن يعمل مضاعفات في الجراء (puppies) والكلاب الكبيرة في السن (older dogs) والكلاب ضعيفة المناعة (immunocompromised individuals).",
+        ],
+      },
+      {
+        headingAr: "المسببات Etiology",
+        body: [
+          "- المرض بيسببه أكتر من مسبب (multiple pathogens) مع بعض:",
+          "- مسببات بكتيرية (bacterial causes): البورديتيلا (Bordetella bronchiseptica) وهي أشهر مسبب بكتيري (most common bacterial agent) & الميكوبلازما (Mycoplasma spp.).",
+          "- مسببات فيروسية (viral causes): فيروس البارا إنفلونزا الكلبي (Canine parainfluenza virus) & أدينو فيروس الكلاب نوع 2 (Canine adenovirus type 2, CAV-2) & فيروس إنفلونزا الكلاب (Canine influenza virus) & فيروس الكورونا التنفسي (respiratory Coronavirus).",
+        ],
+      },
+      {
+        headingAr: "الوبائيات وطرق الانتشار Epidemiology & spread",
+        body: [
+          "- شديد العدوى (highly contagious) وبينتشر عن طريق:",
+          "- التلامس المباشر (direct contact) زي التلامس من أنف لأنف (nose to nose interaction).",
+          "- الرشاش المتطاير (aerosolized droplets) من الكحة والعطس (coughing, sneezing).",
+          "- الأسطح الملوثة (contaminated surfaces) زي الأطباق (bowls) & الحبال (leashes) & الألعاب (toys) & الإيدين (hands) & الهدوم (clothing).",
+        ],
+      },
+      {
+        headingAr: "عوامل الخطر Risk factors",
+        body: [
+          "- تجمعات الكلاب الكثيفة (high-density dog populations) زي أماكن الإيواء (kennels) & أماكن الحجز (boarding facilities) & معارض الكلاب (dog shows).",
+          "- الإجهاد وقلة التهوية (stress & poor ventilation).",
+          "- ضعف المناعة (immunosuppression) زي الجراء والكلاب الكبيرة والكلاب المريضة (young, elderly or sick dogs).",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathophysiology",
+        body: [
+          "- البورديتيلا والفيروسات بتهاجم الجزء العلوي من الجهاز التنفسي (upper respiratory tract) وبتتلف الأهداب (cilia) في القصبة الهوائية والشعب (trachea & bronchi).",
+          "- ده بيعمل التهاب (inflammation) وتجمع مخاط (mucus accumulation) وكحة جافة (dry cough).",
+          "- في الحالات البسيطة الجهاز المناعي بيقضي على العدوى في خلال 1–3 أسابيع.",
+          "- الحالات الشديدة ممكن توصل للالتهاب رئوي قصبي (bronchopneumonia) وخصوصًا في الجراء والكلاب ضعيفة المناعة.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الحالات البسيطة (mild cases) وهي الأشيع (most common):",
+          "- كحة جافة بخشونة (dry, honking cough) وبتتوصف بصوت الأوزة (goose honk).",
+          "- نوبات كحة بتتحفز بالإثارة أو بالضغط على الزور (coughing fits triggered by excitement or pressure on the throat).",
+          "- عطس وإفراز أنفي (sneezing, nasal discharge).",
+          "- خمول بسيط (mild lethargy) لكن الكلب غالبًا بيبقى منتبه ونشيط (alert and active).",
+          "- الحالات الشديدة أو المصحوبة بمضاعفات (severe / complicated infections):",
+          "- كحة منتجة ببلغم (productive cough with phlegm).",
+          "- حمى وخمول وفقدان شهية (fever, lethargy, loss of appetite).",
+          "- إفراز أنفي صديدي تخين أصفر أو أخضر (purulent thick yellow/green nasal discharge).",
+          "- صعوبة تنفس (difficulty breathing / dyspnea).",
+          "- ممكن يتطور لالتهاب رئوي في الكلاب عالية الخطورة (can progress to pneumonia in high-risk dogs).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- التاريخ المرضي والعلامات الإكلينيكية (history & clinical signs): تعرض حديث لكلاب تانية (kennels, boarding, dog parks) & كحة جافة مميزة.",
+          "- الفحص الإكلينيكي (physical examination): جس القصبة الهوائية (tracheal palpation) ممكن يحفز الكحة & أصوات الرئة طبيعية في الحالات البسيطة وغير طبيعية في حالات الالتهاب الرئوي.",
+          "- اختبارات تشخيصية في الحالات الشديدة أو المطولة (severe or prolonged cases): تفاعل البلمرة المتسلسل (PCR) لمسببات الجهاز التنفسي & مزرعة بكتيرية (bacterial culture) للكشف عن البورديتيلا & أشعة سينية على الصدر (chest X-rays) لاستبعاد الالتهاب الرئوي.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- أغلب الحالات بتشفي من غير علاج في خلال 7–14 يوم (resolve without treatment).",
+          "- الحالات البسيطة علاجها داعم (supportive care): راحة وعزل (rest & isolation) لمنع انتشار العدوى والمضاعفات.",
+          "- مهدئات كحة (cough suppressants) لو الكحة زيادة عن اللزوم، زي tusskan & All-vent.",
+          "- مرطبات أو علاج بالبخار (humidifiers or steam therapy) لتهدئة الممرات الهوائية.",
+          "- الحالات الشديدة (severe cases): مضادات حيوية (antibiotics) للعدوى البكتيرية زي doxycycline & amoxicillin-clavulanate.",
+          "- مضادات التهاب (anti-inflammatory drugs) زي مضادات الالتهاب غير الستيرويدية (NSAIDs) لو فيه حمى، وبحذر لأنها ممكن تعمل قرحة بالمعدة (peptic ulcers).",
+          "- علاج بالأكسجين (oxygen therapy) لو حصل التهاب رئوي.",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- التحصين (vaccination): لقاح البورديتيلا (Bordetella bronchiseptica vaccine) وبيتعطى بالفم (oral) أو بالأنف (intra nasal) أو بالحقن (injectable).",
+          "- لقاحات البارا إنفلونزا والأدينو فيروس (Canine parainfluenza & adeno virus vaccines) وهي داخلة في اللقاحات الأساسية (included in core vaccines).",
+          "- لقاح إنفلونزا الكلاب (Canine influenza vaccine) للكلاب عالية الخطورة (high-risk dogs).",
+          "- التحكم البيئي (environmental management): تطهير الأماكن المشتركة (disinfect shared spaces) زي أماكن الإيواء والأطباق والألعاب & تحسين التهوية في الأماكن المغلقة (improve ventilation) & تقليل التزاحم في أماكن الكلاب (reduce overcrowding).",
+          "- حجر الكلاب المصابة (quarantine infected dogs): عزل لمدة أسبوعين على الأقل (at least 2 weeks) & منع التلامس مع الجراء غير المحصنة أو الكلاب عالية الخطورة.",
+          "- خلاصة (conclusion): خناق الكلاب شديد العدوى لكنه غالبًا بيمشي لوحده وبيشفي، والتحصين والنظافة والتحكم البيئي هما أساس الوقاية، وأغلب الحالات بتشفي لوحدها لكن العدوى الشديدة محتاجة تدخل طبي.",
         ],
       },
     ],
