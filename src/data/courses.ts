@@ -1124,9 +1124,14 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "It is an infectious disease affecting equine، caused by virus، transmitted by mosquitoes، وبيتميز بـ mild fever، deranged consciousness، locomotor disturbance، وتنتهي بـ paralysis and death.",
+          "It is an infectious disease affecting equine، caused by virus، transmitted by mosquitoes.",
+          "وبيتميز بـ:",
+          "- Mild fever",
+          "- Deranged consciousness",
+          "- Locomotor disturbance",
+          "والنهاية: paralysis and death.",
           "المرض موجود في مصر وبيظهر في صورة حالات West Nile.",
-          "ملاحظة من الملزمة: كان بيسمى في الماضي moldy corn disease / mycotoxicosis، والـ Fusarium بيعمل equine encephalomalacia — وده مرض تاني بيشتبه بيه (آخر المحاضرة).",
+          "ملاحظة من الملزمة: كان بيسمى في الماضي moldy corn disease / mycotoxicosis، و Fusarium بيعمل equine encephalomalacia — وده مرض تاني بيشتبه بيه (آخر المحاضرة).",
         ],
       },
       {
@@ -1146,12 +1151,12 @@ const lessonsRaw: CourseLesson[] = [
           "- WEE → غربه وكندا",
           "- VEE → شمال أمريكا الجنوبية (أمريكا الوسطى والجنوبية)",
           "S.O.I: Swamp birds وبعض cold blooded animals (Crocodile، snakes، amphibians).",
-          "الخيل مش مصدر العدوى: الفيروس ما بينتقلش من الخيل للخيل، والخيل بيتصاب by the way = Accidental (عرضي)؛ الـ reservoir هو الطيور المائية والزواحف، والفيروس بيتضاعف في swamp mosquitoes.",
+          "الخيل مش مصدر العدوى: الفيروس ما بينتقلش من الخيل للخيل، والخيل بيتصاب by the way = Accidental (عرضي)؛ reservoir هو الطيور المائية والزواحف، والفيروس بيتضاعف في swamp mosquitoes.",
           "M.O.I: mainly by mosquitoes — الناقل البيولوجي.",
           "Morbidity: حوالي 20% وتختلف حسب الظروف المناخية وعدد mosquitoes.",
           "Fatality: EEE و VEE = 40–80%؛ WEE = 20–30%.",
           "Zoonotic importance ✓ (العدوى ممكن تتنقل للإنسان والقردة).",
-          "دورة الانتقال (كما رُسمت في الملزمة): Swamp birds و cold blooded animals → mosquitoes → Man / Horses / Monkeys → other birds → swamp mosquitoes. والدورة بتفضل قائمة في wildlife، والـ mosquito لو دخلت البيئة المستأنسة بتنقل الفيروس للخيل والإنسان والقردة بالصدفة.",
+          "دورة الانتقال (كما رُسمت في الملزمة): Swamp birds و cold blooded animals → mosquitoes → Man / Horses / Monkeys → other birds → swamp mosquitoes. والدورة بتفضل قائمة في wildlife، و mosquito لو دخلت البيئة المستأنسة بتنقل الفيروس للخيل والإنسان والقردة بالصدفة.",
         ],
       },
       {
@@ -1212,10 +1217,10 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "اسم آخر: Swamp fever — سُمي كده لأنه بيعمل أنيميا، والـ swamp fever من الأماكن اللي فيها مياه ومستنقعات.",
+          "اسم آخر: Swamp fever — سُمي كده لأنه بيعمل أنيميا، و swamp fever من الأماكن اللي فيها مياه ومستنقعات.",
           "Def: It is an acute, subacute or chronic infectious disease affecting equine. Caused by virus، وبيتميز بـ long relapsing illness.",
           "فيه 3 forms: Acute / Sub-acute / Chronic.",
-          "Infectious not contagious (محتاج وسيلة / عامل مساعد) — مش انتقال مباشر، زي الـ AIDS اللي هو immunodeficiency.",
+          "Infectious not contagious (محتاج وسيلة / عامل مساعد) — مش انتقال مباشر، زي AIDS اللي هو immunodeficiency.",
         ],
       },
       {
@@ -1223,13 +1228,13 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "Family: Retroviridae، Genus: Lentivirus، SPP: EIA — قريب من HIV.",
           "بينمو على TC.",
-          "الفيروس بيستمر لفترة طويلة (18 سنة)، و capable of antigenic drift زي الـ AIDS.",
+          "الفيروس بيستمر لفترة طويلة (18 سنة)، و capable of antigenic drift زي AIDS.",
         ],
       },
       {
         headingAr: "Epidemiology",
         body: [
-          "S.O.I: diseased animals + carrier animals — والـ carrier أهم في نشر العدوى.",
+          "S.O.I: diseased animals + carrier animals — و carrier أهم في نشر العدوى.",
           "M.O.I: Flies and mosquitoes، IU (intra-uterine)، milk to foals، instruments.",
           "كل السلالات والأعمار susceptible، لكن underfed و parasitized أكثر عرضة.",
         ],
@@ -1239,16 +1244,16 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "1. Primary entry and infection of macrophages → تحطيم الفيروس وعرض مكوناته (Ag presenting cell).",
           "2. Production of antibodies ضد المكونات antigenic → تكون Ag-Ab complexes في circulation.",
-          "3. الـ Ag-Ab reaction بتعمل fragility للـ RBCs مع hemolysis → أنيميا — مع إن الفيروس نفسه مش جوه RBCs، والأعراض مرتبطة بالـ Ag-Ab complex.",
-          "4. الـ Ab بت restraining للـ virus replication… لكن الفيروس بيعمل antigenic drift → variant جديد → الـ Ab القديمة مابقتش توقف الفيروس → new cycle و new clinical episode = النوبات المتكررة.",
-          "5. الـ Ag-Ab complex بتترسب على RBCs والـ glomeruli وأماكن مختلفة.",
+          "3. Ag-Ab reaction بتعمل fragility لـ RBCs مع hemolysis → أنيميا — مع إن الفيروس نفسه مش جوه RBCs، والأعراض مرتبطة بـ Ag-Ab complex.",
+          "4. Ab بت restraining لـ virus replication… لكن الفيروس بيعمل antigenic drift → variant جديد → Ab القديمة مابقتش توقف الفيروس → new cycle و new clinical episode = النوبات المتكررة.",
+          "5. Ag-Ab complex بتترسب على RBCs و glomeruli وأماكن مختلفة.",
         ],
       },
       {
         headingAr: "Clinical signs",
         body: [
           "Intermittent fever؛ Depression؛ Severe anemia؛ Petechiation of mucosa.",
-          "الـ acute form بيستمر 3–5 أيام وينتهي بالموت أو يتحول لـ subacute؛ والـ relapse بيحصل بعد 1–2 أسبوع أو 1–2 شهر.",
+          "acute form بيستمر 3–5 أيام وينتهي بالموت أو يتحول لـ subacute؛ و relapse بيحصل بعد 1–2 أسبوع أو 1–2 شهر.",
         ],
       },
       {
@@ -1261,7 +1266,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Diagnosis & Treatment & Prevention",
         body: [
-          "Diagnosis: الـ clinical picture صعبة / غير مميزة؛ Lab: hematology، virus isolation on TC، Serology: AGID و cELISA.",
+          "Diagnosis: clinical picture صعبة / غير مميزة؛ Lab: hematology، virus isolation on TC، Serology: AGID و cELISA.",
           "TT: no specific treatment، لكن antibiotics لمنع 2nd infection؛ blood transfusion و fluid therapy؛ supportive TT.",
           "Prevention: Insect control؛ disinfection of needles؛ لا يوجد vaccine بسبب antigenic drift.",
         ],

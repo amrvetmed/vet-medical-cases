@@ -60,7 +60,7 @@ export function LessonDetail() {
               />
               {section.body.length > 0 && <LessonParagraphs body={section.body} />}
               {section.table && (
-                <div className="mt-4 -mx-4 px-4 overflow-x-auto">
+                <div className="lesson-table-wrap mt-4 -mx-4 px-4">
                   <table className="w-full border-collapse text-xs sm:text-sm">
                     <thead>
                       <tr className="bg-[#f0f9f4]">
@@ -89,7 +89,7 @@ export function LessonDetail() {
           ))}
 
           {lesson.examPoints && lesson.examPoints.length > 0 && (
-            <section className="mb-8 rounded-xl border border-[#49c48c] bg-[#f0f9f4] p-5">
+            <section className="lesson-exam mb-8 rounded-xl border border-[#49c48c] bg-[#f0f9f4] p-5">
               <h2 className="lesson-heading !mt-0 !border-b-0 flex items-center gap-2">
                 <AlertCircle className="w-5 h-5 text-[#49c48c]" />
                 <span className="lesson-heading-ar">نقاط الامتحان</span>

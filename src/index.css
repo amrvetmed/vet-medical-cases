@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -191,8 +191,25 @@
    paragraphs and list items, and more space above a section heading than below
    it, so the eye can see where a section starts. */
 
+.lesson-body,
+.lesson-body .lesson-list,
+.lesson-body .lesson-bullets,
+.lesson-exam {
+  font-family: 'Cairo', 'Alexandria', sans-serif;
+}
+
 .lesson-body {
   color: #2f2f2f;
+}
+
+/* A wide table scrolls inside its own box; the page itself never does. */
+.lesson-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.lesson-table-wrap > table {
+  min-width: 100%;
 }
 
 .lesson-paragraph {
