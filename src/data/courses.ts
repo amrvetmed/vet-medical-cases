@@ -17,6 +17,12 @@ const animalsRaw: AnimalGroup[] = [
     nameEn: "Sheep & Goats",
     descriptionAr: "أمراض الأغنام والماعز، ملخصات محاضرات مرتبة درس ورا درس.",
   },
+  {
+    slug: "pets",
+    nameAr: "الكلاب والقطط",
+    nameEn: "Dogs & Cats",
+    descriptionAr: "أمراض الكلاب والقطط، ملخصات محاضرات مرتبة درس ورا درس.",
+  },
 ];
 
 const coursesRaw: Course[] = [
@@ -37,6 +43,15 @@ const coursesRaw: Course[] = [
     descriptionAr: "كورس أمراض الأغنام والماعز: الفيروسية زي Border disease & RVF & PPR & Blue tongue، والبكتيرية زي CLA والبروسيلا والتلاميديا، والطفيلية زي Coenurosis & Oestrus ovis.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
     lessonsCount: 20,
+  },
+  {
+    slug: "pets-diseases",
+    animalSlug: "pets",
+    titleAr: "أمراض الكلاب والقطط",
+    titleEn: "Canine & Feline Diseases",
+    descriptionAr: "كورس أمراض الكلاب والقطط: الفيروسية زي Parvovirus & Distemper & Rabies، والبكتيرية زي Leptospirosis & Kennel cough، والفطرية، وأمراض القطط زي Panleukopenia & FIP & FeLV، والطفيليات الخارجية والداخلية والأمراض المنقولة بالقراد.",
+    creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    lessonsCount: 26,
   },
 ];
 
@@ -3065,6 +3080,102 @@ const lessonsRaw: CourseLesson[] = [
           "- السبب: C. septicum toxin. gastritis بيعمل تحسين لظروف النمو بتاع البكتيريا (enhancing)، فتطلع toxin وتعمل التهاب abomasum & lesion الموجود فيه.",
           "- ونفس lesion ده هو بالظبط اللي موجود في Enterotoxaemia: التهاب معوي نزفي (hemorrhagic enteritis)، هتلاقيه في lamb dysentery & Struck & Pulpy kidney.",
           "- ملاحظة: gastritis من أشهر الأمراض اللي بتيجي للقطط والكالب برضه، وسببها إن الأكل يبقى ساقع جدًا وطالع من التلاجة والحيوان ياكله.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "canine-parvovirus",
+    courseSlug: "pets-diseases",
+    order: 1,
+    lectureAr: "المحاضرة 10",
+    titleAr: "فيروس البارفو في الكلاب (Parvovirus enteritis)",
+    titleEn: "Canine parvovirus enteritis",
+    sourcePages: "صفحات 1–12",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض فيروسي شديد العدوى (highly contagious) بيصيب الكلاب، وأشهر مظاهره إسهال وترجيع شديد، وأكتر اللي بيتأثروا الحملان الصغيرة (puppies) من عمر 6 أسابيع لحد 6 شهور، وبرضه الكلاب الكبيرة اللي مش متحصنة.",
+          "- من أخطر الأمراض اللي بتهدد حياة الكلب، وأول ما اترصد كان في الولايات المتحدة في آخر السبعينات واتعرف كمرض حديث، والنسبة الأكبر من الوفيات بتقع في الحملان غير المحصنة.",
+          "- التفريق الأساسي كان مع فيروس feline panleukopenia بتاع القطط، وبعد تحور (drift) طلع منه Parvo-2، والـ Parvo-2 هو اللي بيصيب الكلاب.",
+          "- بينتشر بسرعة بين الكلاب بطريقة مباشرة (direct) عن طريق الفم والبراز (fecal-oral route)، أو بطريقة غير مباشرة (indirect) عن طريق الأسطح والأدوات الملوثة (contaminated surfaces & utensils).",
+          "- الفيروس بيتنشر مع الترجيع والإسهال (virus shedding with vomiting & diarrhea).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- الفيروس من عائلة Parvoviridae: صغير جدًا (small)، من غير غلاف (non-enveloped)، وكبسولته عشرونية الوجه (icosahedral capsid) بقطر حوالي 23–28 نانومتر.",
+          "- المادة الوراثية DNA شريط واحد خطي (linear single-stranded DNA, ssDNA) بطول حوالي 5000 قاعدة (bases).",
+          "- التطور (Parvovirus evolution): الفيروس ظهر في آخر السبعينات، وأغلب الظن إنه اشتق من فيروس شبيه بـ feline panleukopenia واكتسب تحورات (mutations) خليته يصيب الكلاب (canines).",
+          "- بعد ظهوره فضل يتطور بسلالات جديدة وقدرة أحسن على الارتباط بـ canine transferrin receptor، والتطور السريع ده سببه معدل عالي من تبديل النيوكليوتيدات (high rate of nucleotide substitution).",
+          "- فيه دليل إن سلالات معينة من CPV بتصيب القطط: CPV-2a & CPV-2b بيصيبوا القطط، وساعات أكتر من FPV في مجتمعات معينة.",
+          "- في مصر: أول تسجيل كان سنة 1982 لما اتعزل من كلاب الشرطة العسكرية اللي كانت بتظهر عليها علامات CPV-2، ودراسات بعد كده سجلت وجود CPV-2a & CPV-2b & CPV-2c في مصر سنة 2000.",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathogenesis",
+        body: [
+          "- الفيروس بيستهدف الخلايا اللي بتقسم بسرعة (rapidly dividing cells) في تلات أماكن: خلايا الـ crypt في الاثني عشر والجيجونوم (crypt cells of distal duodenum & jejunum)، ونخاع العظم (bone marrow)، ونسيج عضلة القلب (myocardial tissue).",
+          "- فترة الحضانة (incubation period) من 3 لـ 7 أيام.",
+          "- العلامات الأولية مش نوعية (non-specific): فقدان شهية (anorexia) & اكتئاب (depression) & خمول (lethargy) & حمى (fever).",
+          "- في خلال 24 لـ 48 ساعة بتبدأ الترجيع (vomiting) وبعدها إسهال في الأمعاء الدقيقة (small bowel diarrhea) ممكن يكون مخاطي (mucoid) لحد نزفي (hemorrhagic).",
+          "- ومع الحالة: تسرع قلب (tachycardia) & أغشية مخاطية باهتة (pale mucous membranes) & ألم بطني (abdominal pain) & جفاف (dehydration).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- أعراض الجهاز الهضمي (gastrointestinal symptoms):",
+          "- إسهال شديد وممكن يكون دموي (severe / bloody diarrhea)، ريحته كريهة جدًا (foul-smelling) وممكن يكون فيه مخاط (mucus).",
+          "- ترجيع مستمر وشديد (persistent & severe vomiting) بيوصل للجفاف.",
+          "- فقدان الشهية (loss of appetite / anorexia): الكلب ممكن يرفض ياكل أو يشرب.",
+          "- ألم بطني (abdominal pain): الكلب بيبان مش مرتاح أو بيفرد ظهره (hunched posture).",
+          "- جفاف (dehydration): عين غايرة (sunken eye) & لثة ناشفة (dry gums) & اختبار شد الجلد (skin tenting).",
+          "- أعراض عامة (systemic symptoms): خمول (lethargy) & حمى أو انخفاض حرارة (fever or hypothermia)، والحمى بتكون عالية في الأول وبتنزل تحت الطبيعي كل ما المرض يتقدم (كل ما الإسهال يزيد الحرارة تنزل).",
+          "- نقص وزن سريع (weight loss) بسبب الترجيع والإسهال وقلة الأكل.",
+          "- أعراض القلب (cardiac symptoms) ونادرة (rare): التهاب عضلة القلب (myocarditis)، أشهر في الحملان الصغيرة جدًا، وممكن يسبب موت مفاجئ (sudden death).",
+          "- أعراض متعلقة بالدم (blood related symptoms): نقص كرات الدم البيضاء (leukopenia)، انخفاض واضح في WBCs بيخلي الكلب عرضة لعدوى بكتيرية ثانوية (secondary infections).",
+          "- أنيميا (anemia) بسبب فقد الدم من تلف الأمعاء (hemorrhagic enteritis).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- العلامات الإكلينيكية والعمر (clinical signs + age) من أقوى القرائن: خمول & فقدان شهية & ترجيع & إسهال غالبًا دموي & جفاف سريع & شدة الحالة في الحملان.",
+          "- اختبار المستضد في البراز (fecal antigen ELISA): بيكشف مستضدات الفيروس في براز الكلب، وسهل وسريع، لكن ممكن يدّي نتيجة سالبة غلط (false negative) لو اتعمل متأخر في مسار المرض لما إفراز الفيروس (viral shedding) يقل. ولو مفيش براز، مسحة من المستقيم (rectal swab) أفضل.",
+          "- الاختبار السريع (rapid test): شريحة كروماتوجرافي (slide chromatography)، بتحط العينة مع reference antisera، ولو فيه مستضد (Ag) خط بيظهر، والخط التاني خط تحكم (control)؛ ولو الخطين مش ظاهرين يبقى الاختبار باطل (invalid).",
+          "- تفاعل البلمرة المتسلسل (PCR): بيكشف وجود DNA الفيروس في عينة البراز، وأكثر حساسية من ELISA وبيكشف كميات أقل من الفيروس، وبيستخدموه لما ELISA يطلع سالب والحالة إكلينيكيًا مشبوهة.",
+          "- صورة الدم الكاملة (CBC): بتورّي نقص في كرات الدم البيضاء (leukopenia) وده شائع في العدوى، ومش تشخيص قاطع لوحده لكن بيدعم التشخيص مع العلامات ونتايج الاختبارات.",
+          "- التشخيص المبكر والدقيق مهم جدًا لبدء العلاج وتحسين فرص الشفا.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- مفيش دواء مضاد للفيروس نفسه (no specific antiviral)، والعلاج داعم (supportive care)، ومكوناته:",
+          "- تعويض السوائل (fluid therapy): الجفاف من الترجيع والإسهال أخطر حاجة، فبنعطي محاليل وريد (IV fluids) لاستعادة الترطيب وتصحيح اختلال الأملاح (electrolyte imbalance)، وممكن وريد + فم (IV + oral).",
+          "- مضادات القيء (antiemetics): زي maropitant أو metoclopramide لتقليل الغثيان ومنع فقد سوائل أكتر؛ والجرعات اللي في الملزمة: Primperan أمبول 1 mg/kg، و Danset أمبول 2–4 mg للحيوان.",
+          "- مضادات حيوية (antibiotics): تلف الأمعاء وضعف المناعة بيعرضوا الكلب لعدوى بكتيرية ثانوية، فبنستخدم مضاد حيوي واسع المجال (broad spectrum) زي Gentamicin & Epigent & Garamycin.",
+          "- دعم تغذوي (nutritional support): لازم الحيوان ياكل، ولو مش قادر بنستخدم تغذية مساعدة (assisted feeding) زي أنابيب التغذية (feeding tubes) لضمان سعرات كافية.",
+          "- تسكين الألم (pain management): مسكنات لتخفيف ألم البطن المصاحب للعدوى.",
+          "- في الالتهاب: مضادات الالتهاب غير الستيرويدية (NSAIDs) لازم بحرص لأنها ممكن تعمل قرحة معدة (peptic ulcer)؛ والأنسب في الكلاب Declophen، والمضاد الانتقائي لـ COX-2 هو Meloxicam.",
+          "- الحجز في العيادة (hospitalization) غالبًا ضروري للمتابعة والرعاية المركزة، وبيفضل كام يوم على حسب شدة الحالة.",
+        ],
+      },
+      {
+        headingAr: "الوقاية Prevention",
+        body: [
+          "- الوقاية = تحصين (vaccination) & نظافة (hygiene) & إدارة مسؤولة للحيوان (responsible pet management).",
+          "- التحصين في الحملان (puppies): يبدأ عند 6–8 أسابيع، وبعدها جرعات تنشيطية (boosters) كل 3 أسابيع لحد 16 أسبوع، وجرعة تنشيطية زيادة بعد سنة.",
+          "- الكلاب الكبيرة (adult dogs): لازم جرعات تنشيطية منتظمة.",
+          "- تقليل التعرض (limit exposure): ابعد الحملان والكلاب غير المحصنة عن الأماكن العامة (public areas) زي الحدائق (parks) وأماكن الإيواء (kennels) لحد ما سلسلة التحصين تخلص.",
+          "- النظافة (hygiene): نظف وطهّر الأماكن اللي الكلب بيقعد فيها بمحلول كلور مخفف 1:30 (bleach solution 1:30 dilution) أو مطهرات تجارية فعالة ضد CPV.",
+          "- متابعة الحالة (monitoring health): خلي بالك من أي علامة زي الخمول & فقدان الشهية & الترجيع & الإسهال، ولو ظهرت روح للطبيب البيطري فورًا.",
+          "- نصيحة لصاحب الحيوان (advise pet owner): منع التواصل بين الكلب والكلاب غير المحصنة أو الضالة (stray animals).",
         ],
       },
     ],
