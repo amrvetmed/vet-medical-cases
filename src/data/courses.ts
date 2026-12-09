@@ -1801,7 +1801,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "الانتقال Transmission",
         body: [
           "الأوبئة (epidemics) بتبدأ بعضة بعوض مصاب، غالبًا من جنس Aedes.",
-          "RVF بينتقل بالحشرات (insect-borne)، فهو معدٍ بين الأنواع (infectious) وليس بين الأفراد (contagious) بالنسبة للحيوانات. لكن في الإنسان بيتنقل بالاتصال المباشر (direct contact).",
+          "مرض RVF بينتقل بالحشرات (insect-borne)، فهو معدٍ بين الأنواع (infectious) وليس بين الأفراد (contagious) بالنسبة للحيوانات. لكن في الإنسان بيتنقل بالاتصال المباشر (direct contact).",
         ],
       },
       {
@@ -2190,7 +2190,7 @@ const lessonsRaw: CourseLesson[] = [
           "الفرق عن PPR: ORF مبيعملش إسهال، ودي أسهل حاجة تفرق بيهم.",
           "ومن التشخيص التفريقي: البابيلوما (papilloma).",
           "حالة نادرة: ممكن lesion يدخل جوه ويعمل حاجات شبه POX في الرئة و GIT، ودي حالات قليلة، عشان كده صعب أكلينيكيًا تفرق بين ORF & POX.",
-          "ORF مبيعملش مشاكل تحت الديل ولا في منطقة الشرج، على عكس POX.",
+          "ومرض ORF مبيعملش مشاكل تحت الديل ولا في منطقة الشرج، على عكس POX.",
         ],
       },
       {
@@ -2325,7 +2325,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج Treatment",
         body: [
-          "Penicillin هو الاختيار الأول بجرعة عالية: 44 ألف IU/kg أول أسبوع، وبعدين 22 ألف IU/kg الأسبوع التاني. وفيه حالات ممكن تدي أسبوع واحد بس وبتدي نتيجة كويسة.",
+          "الاختيار الأول هو Penicillin بجرعة عالية: 44 ألف IU/kg أول أسبوع، وبعدين 22 ألف IU/kg الأسبوع التاني. وفيه حالات ممكن تدي أسبوع واحد بس وبتدي نتيجة كويسة.",
           "السلفوناميدات (Borgal): أبحاث قالت إنها كانت أحسن دوا، وبتعتبر أحسن من ناحية النفاذية للـ blood-brain barrier.",
           "و Oxytetracycline هو الاختيار التالت.",
           "ومضاد الالتهاب مهم جدًا.",
@@ -2358,7 +2358,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "كيس في المخ من مرحلة يرقية لدودة الكلب: circling & blindness من غير حرارة، والعلاج ممكن ميجيبش نتيجة.",
           "غزو المخ والحبل الشوكي بالطور الوسطي بتاع Taenia multiceps (Coenurus cerebralis).",
-          "Coenurus cerebralis هو الطور الوسطي بتاع Taenia multiceps.",
+          "الطور الوسطي بتاع Taenia multiceps اسمه Coenurus cerebralis.",
         ],
       },
       {
@@ -2407,9 +2407,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "المسبب ودورة الحياة Etiology & life cycle",
         body: [
-          "Oestrus Ovis حشرة (ذبابة) بتعمل تأثير مرضي في الحيوان أو حتى في الإنسان.",
+          "الطفيل Oestrus Ovis حشرة (ذبابة) بتعمل تأثير مرضي في الحيوان أو حتى في الإنسان.",
           "الحشرة البالغة بتطير حوالين الحيوان أو الإنسان وتقعد تزن، فالحيوان مبيأكلش كويس خالص.",
-          "Oestrus Ovis مش بتحط بيض مباشرة: اليرقة بتنزل وهي L1، ولما توصل للـ nasal sinus تتحول لـ L2، وبيبقى ليها مخالب وبتيبقى مقسمة، وتقعد تقطع في الغشاء المخاطي.",
+          "الحشرة مش بتحط بيض مباشرة: اليرقة بتنزل وهي L1، ولما توصل للـ nasal sinus تتحول لـ L2، وبيبقى ليها مخالب وبتيبقى مقسمة، وتقعد تقطع في الغشاء المخاطي.",
         ],
       },
       {
@@ -2452,13 +2452,13 @@ const lessonsRaw: CourseLesson[] = [
           "والزم تفرقه عن اسمه كمان: السل الكاذب Pseudotuberculosis، والنوع التاني Ulcerative lymphangitis اللي سببه نفس البكتيريا لكن biotype 2، والنوع ده بيعمل كمان edematous skin disease في الجاموس.",
           "الأونر بييجي يشتكي إن جسم الغنمة مليان خراريج، وتحديدًا في lymph nodes السطحية. وأشهر الخراريج الداخلية في Bronchial lymph node أو Hepatic lymph node.",
           "مهم جدًا بسبب كترته: غنمة واحدة كفاية، خلال أسبوع أو اتنين يكون انتشر في القطيع كله.",
-          "abscess بتبقى عاملة زي الجبنة، وفي المراحل الأخيرة لونها أخضر شوية (greenish).",
+          "الخراج بتبقى عامل زي الجبنة، وفي المراحل الأخيرة لونه أخضر شوية (greenish).",
         ],
       },
       {
         headingAr: "المسبب والتوكسين (Toxin)",
         body: [
-          "Corynebacterium دي gram +ve bacteria، وبتطلع exotoxin اسمه phospholipase D، وده المسؤول عن pathogenesis، وموجود كمان في التحصين.",
+          "بكتيريا Corynebacterium دي جرام موجب (gram +ve)، وبتطلع سم خارجي (exotoxin) اسمه phospholipase D، وده المسؤول عن حدوث المرض (pathogenesis)، وموجود كمان في التحصين.",
         ],
       },
       {
@@ -2488,15 +2488,15 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Pneumonia & Thin ewe syndrome",
         body: [
-          "Pneumonia بتحصل لو localization في bronchial lymph node أو الرئة، و transmission ممكن يبقى بـ inhalation، والحيوان حرارته بتروح وتيجي.",
-          "Thin ewe syndrome: النعجة تيجي كأنها سنة ما أكلتش، نحيفة جدًا، وده بيحصل لو localization في hepatic lymph node.",
+          "الالتهاب الرئوي بيحصل لو المكان (localization) في bronchial lymph node أو الرئة، والانتقال ممكن يبقى بالاستنشاق (inhalation)، والحيوان حرارته بتروح وتيجي.",
+          "متلازمة النعجة النحيفة (thin ewe syndrome): النعجة تيجي كأنها سنة ما أكلتش، نحيفة جدًا، وده بيحصل لو المكان (localization) في hepatic lymph node.",
           "ومن ضمن الحاجات اللي بتسبب thin ewe syndrome كمان: TB (الحقيقي) & ParaTB & CLA & Parasitic gastroenteritis.",
         ],
       },
       {
         headingAr: "الصفة التشريحية Postmortem",
         body: [
-          "Onion like appearance في الأغنام (مش في الماعز) & pus لونه أخضر.",
+          "الشكل البصلي (onion like appearance) في الأغنام (مش في الماعز)، والصديد لونه أخضر.",
           "السبب: الميكروب بيتخانق مع خلايا neutrophils، والجسم بيعمل capsule، وبعدين جزء من الميكروب يطلع ويتخانق مع شوية تاني ويعمل capsule تاني، فتبقى طبقات زي البصلة.",
           "في الحالات اللي بتموت: ممكن تلاقي panophthalmitis & nasal discharge وحاجات تانية غريبة. لكن الأساس إن الحالة كانت موجودة والحيوان كان عايش بيها زي الفل، يعني مش هي اللي موتته.",
           "وCLA مش بيموت أصلًا: chronic disease، incubation period طويل و course طويل.",
@@ -2508,16 +2508,16 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "تاريخ الحالة (Case history) · العلامات الإكلينيكية (Clinical signs) · الصفة التشريحية (Necropsy findings) · السيرولوجي (Serology).",
           "التأكيد بيعتمد على اختبار perforation بتاع Corynebacterium.",
-          "Strauss reaction: لو عندي sample اللي أنا جيبها وحقنتها في male guinea pig بـ intraperitoneal → يحصل strawberry orchitis (خصية شكلها زي الفراولة بسبب الالتهاب، بتبقى حمرا مع نقط تخليها شبه الفراولة).",
+          "اختبار Strauss: لو عندي العينة اللي أنا جيبها وحقنتها في ذكر فار هندي (male guinea pig) داخل البريتون (intraperitoneal) → يحصل التهاب خصية بشكل الفراولة (strawberry orchitis)، يعني خصية حمرا عليها نقط تخليها شبه الفراولة.",
           "ولو اتسألت في الشفوي: إيه الميكروبات اللي بتعمل Strauss reaction؟ → Corynebacterium · Brucella · Glanders.",
         ],
       },
       {
         headingAr: "العلاج Treatment",
         body: [
-          "Penicillin هو drug of choice، بس فيه مشكلة: في in vitro بتلاقيه highly sensitive ويموت على طول، لكن في الحيوان نفسه الميكروب بيتخانق مع خلايا الجسم ويعمل capsule، فقوة دخول (penetration power) Penicillin ضعيفة.",
-          "Corynebacterium pseudotuberculosis محاطة بـ capsule & caseous material، وده بيعمل حاجز بيمنع Penicillin يوصل للميكروب، فحتى لو الدوا قوي مش هيعرف يدخل للهدف.",
-          "Erythromycin: فيه ناس قالت إن قوة دخولها في tissue أحسن من Penicillin، فممكن تديها معاه، لكن الأساس هو Penicillin.",
+          "الاختيار الأول هو Penicillin، بس فيه مشكلة: في المعمل (in vitro) بتلاقيه حساس جدًا ويموت على طول، لكن في الحيوان نفسه الميكروب بيتخانق مع خلايا الجسم ويعمل محفظة (capsule)، فقوة الدخول بتاعته (penetration power) ضعيفة.",
+          "بكتيريا Corynebacterium pseudotuberculosis محاطة بمحفظة (capsule) ومادة جبنية (caseous material)، وده بيعمل حاجز بيمنع الدوا (Penicillin) يوصل للميكروب، فحتى لو الدوا قوي مش هيعرف يدخل للهدف.",
+          "فيه ناس قالت إن قوة دخول Erythromycin في الأنسجة أحسن من Penicillin، فممكن تديها معاه، لكن الأساس هو Penicillin.",
           "العلاج = surgical + medicinal: تقعد تعمل surgical interference لحد ما abscess يستوي (ripening)، وبعد ما يفتح تنضفه وتعمل complete sterilization للمكان.",
           "و control مش بس علاج: المرض ده صعب جدًا خروجه من القطيع. لو دخل قطيع هتلاقي كله مصاب، فلو عندك حالة واحدة في مزرعة free، الأحسن تروح تتخلص منها بسرعة (مش بتتدبح وتتاكل).",
         ],
@@ -2526,8 +2526,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "السيطرة والتحصين Control & vaccination",
         body: [
           "تحصين فيه whole culture + phospholipase D، وفيه تحصين ثنائي بيجمع Clostridia & CLA، بس مش فعال كويس.",
-          "Shearing order: ابدأ دايًما بالحيوان الصغير، وبعدين الكبير، لأن الكبير غالبًا أخد العدوى أكتر من مرة. وكمان: الصغير ← السليم ← المصاب، عشان وإنت بتجز مش تقطع حتة من lymph node وتنقل العدوى لحيوان تاني.",
-          "Dipping قبل shearing: ابدأ بالغسيل الأول بعدين الجز، لأن insecticide & acaricide مش بتموت coryne، فلو جزيت الأول وعملت جروح وبعدين غطست، تلطش الدنيا.",
+          "ترتيب الجز (shearing order): ابدأ دايًما بالحيوان الصغير، وبعدين الكبير، لأن الكبير غالبًا أخد العدوى أكتر من مرة. وكمان: الصغير ← السليم ← المصاب، عشان وإنت بتجز مش تقطع حتة من الغدة (lymph node) وتنقل العدوى لحيوان تاني.",
+          "الغطس (dipping) قبل الجز: ابدأ بالغسيل الأول بعدين الجز، لأن المبيدات الحشرية ومبيدات القراد (insecticide & acaricide) مش بتموت الميكروب (coryne)، فلو جزيت الأول وعملت جروح وبعدين غطست، تلطش الدنيا.",
           "تبعد الصغيرين عن الكبار، وتعقم surgical tools.",
         ],
       },
@@ -2548,11 +2548,11 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الأنواع والمهم Species",
         body: [
-          "B. ovis بتعمل التهاب خصية من جانب واحد في الكباش (unilateral orchitis)، وهي غير zoonotic. و B. melitensis هي الخطيرة على الإنسان.",
-          "B. ovis في الغنم بتعمل ram epididymitis، يعني الكبش ييجي و testis واحدة كبيرة، والمرض ده non zoonotic.",
-          "B. melitensis & B. abortus هما اللي zoonotic.",
+          "بكتيريا B. ovis بتعمل التهاب خصية من جانب واحد في الكباش (unilateral orchitis)، وهي غير معدية للإنسان (non zoonotic). وبكتيريا B. melitensis هي الخطيرة على الإنسان.",
+          "بكتيريا B. ovis في الغنم بتعمل التهاب بربخ الكبش (ram epididymitis)، يعني الكبش ييجي والخصية (testis) واحدة كبيرة، والمرض ده غير معدٍ للإنسان.",
+          "بكتيريا B. melitensis و B. abortus هما اللي بينتقلوا للإنسان (zoonotic).",
           "هل ممكن الغنمة تصاب بـ B. melitensis أو B. abortus؟ أيوه، وممكن تعمل orchitis كمان.",
-          "B. melitensis هي المشهورة في الغنم والماعز، ورقم واحد، ودي زيها زي cattle: بتعمل unilateral orchitis، ومعاها abortion & retained placenta وكل الحاجات اللي اتكلمنا عنها.",
+          "بكتيريا B. melitensis هي المشهورة في الغنم والماعز، ورقم واحد، ودي زيها زي الأبقار (cattle): بتعمل التهاب خصية من جانب واحد، ومعاها إجهاض واحتباس المشيمة (retained placenta) وكل الحاجات اللي اتكلمنا عنها.",
           "اللي بيزيد في Brucella بتاعة الغنم هو B. ovis (unilateral orchitis) & ram epididymitis، وقلنا إنها بتعمل abortion كتير، وإنها non zoonotic.",
         ],
       },
@@ -2560,7 +2560,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التشخيص Diagnosis",
         body: [
           "لو جاتلك حالة غنم عندها unilateral orchitis، مش شرط إنها B. ovis 100%.",
-          "Rose Bengal test (RBT) مش بيعمل detection لـ B. ovis، لكنه بيعمل detection لـ B. melitensis أو B. abortus. فلو عملت RBT وطلع +ve، يبقى دي واحدة من التنين اللي قلنا إنهم zoonotic، فالزم تتخلص منها.",
+          "اختبار Rose Bengal (RBT) مش بيكشف B. ovis، لكنه بيكشف B. melitensis أو B. abortus. فلو عملت RBT وطلع إيجابي (+ve)، يبقى دي واحدة من التنين اللي قلنا إنهم بينتقلوا للإنسان، فالزم تتخلص منها.",
           "أما لو طلعت -ve، يبقى B. ovis، ومع إنها non zoonotic، الأحسن برضه نتخلص من الحيوان، لأننا عارفين إن مفيش علاج لـ Brucella في العموم.",
         ],
       },
@@ -2581,7 +2581,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف والمسبب Definition & etiology",
         body: [
           "المرض معروف كمان باسم enzootic abortion of ewes، وبيتميز بإجهاض في آخر أسبوعين من الحمل، والحيوان نفسه طبيعي تمامًا، ومفيش retained placenta.",
-          "Chlamydia بتسمى enzootic abortion of ewes.",
+          "بكتيريا Chlamydia هي المسبب، والمرض بتاعها اسمه enzootic abortion of ewes.",
           "المسبب بكتيريا Chlamydia abortus، وهي معدية (contagious)، وبتعمل abortion & still birth.",
         ],
       },
@@ -2608,8 +2608,8 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الصفة التشريحية Postmortem lesions",
         body: [
-          "Placenta: Brownish debris.",
-          "Fetus: Edematous & covered with brownish debris.",
+          "المشيمة (placenta): بقايا بنية (brownish debris).",
+          "الجنين (fetus): متورم (edematous) ومغطى ببقايا بنية.",
           "يعني كل اللي هتلاقيه هو brownish exudate موجودة على placenta وعلى fetus.",
           "للمقارنة: في RVF الجنين كان بنسبة كبيرة mummified.",
         ],
@@ -2624,7 +2624,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج والسيطرة Treatment & control",
         body: [
-          "Oxytetracycline (drug of choice).",
+          "الاختيار الأول هو Oxytetracycline.",
           "وفي control: لو عندي حالات اتشخصت Chlamydia، كل الأغنام التانية تيجي في الشهر التالت من الحمل وتاخد جرعتين Oxytetracycline، وده بيمنع subsequent abortion. يعني Oxytetracycline ممكن يستخدم كوقاية لـ pregnant animal.",
           "وفيه تحصين.",
         ],
@@ -2654,8 +2654,8 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "المسبب: بكتيريتين مش واحدة Etiology",
         body: [
-          "Fusobacterium necrophorum: قريبة من Clostridia، وموجودة في التربة كـ normal inhabitant، ومفيش أي مشكلة فيها. يعني هي مش الأساس في المرض.",
-          "Dichelobacter nodosus (أو Bacteroides nodosus): دي معدية (contagious)، ومش saprophytic، مش بتعيش في التربة، وأقصاها يومين-تلاتة في التربة وبعدين تتكسر. فالزم يكون فيه حيوان مصاب carrier.",
+          "بكتيريا Fusobacterium necrophorum: قريبة من عائلة Clostridia، وموجودة في التربة ككائن طبيعي (normal inhabitant)، ومفيش أي مشكلة فيها. يعني هي مش الأساس في المرض.",
+          "بكتيريا Dichelobacter nodosus (أو Bacteroides nodosus): دي معدية (contagious)، ومش سابروفيتية (saprophytic)، مش بتعيش في التربة، وأقصاها يومين-تلاتة في التربة وبعدين تتكسر. فالزم يكون فيه حيوان مصاب حامل (carrier).",
         ],
       },
       {
@@ -2684,8 +2684,8 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "ملاحظات على الصورتين",
         body: [
-          "Benign شبه Foot scald بس أصعب شوية، فيه انفصال جزئي (partial sloughing) لـ hoof لكنه برضه بسيط.",
-          "Malignant أهم حاجة فيه: ريحة كريهة جدًا بين 2 claws، ودي أهم حاجة لازم تتذكرها.",
+          "الصورة البسيطة (benign) شبه تعفن ما بين الأصابع (foot scald) بس أصعب شوية، فيه انفصال جزئي (partial sloughing) للحافر (hoof) لكنه برضه بسيط.",
+          "الصورة الخبيثة (malignant) أهم حاجة فيها: ريحة كريهة جدًا بين المخلبين (2 claws)، ودي أهم حاجة لازم تتذكرها.",
         ],
       },
       {
@@ -2753,8 +2753,8 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الأنواع القابلة للإصابة (Susceptible host): الأغنام · الماعز · الخيل · الأبقار · الجاموس، وكل الأعمار، لكن الصغيرين أكثر عرضة (highly susceptible).",
           "أشهر مكان في الأغنام: الضهر (the back)، ودي من الحاجات المميزة.",
-          "Lumpy wool: بيحصل إفراز (exudation)، والصوف أو الشعر يتلم على بعضه ويعمل شكل فرشاة ملتوية (bent brush)، وبعدين scab.",
-          "Strawberry foot rot: نفس الفكرة بالظبط، بس في منطقة fetlock، من تحت، من أول coronet أو coronary band لحد hoof، حتة حمرا زي الفراولة، ناشفة، كوّنت crust، وسابت تحتها قرحة عميقة (deep ulcer). و strawberry foot rot مقصور على منطقة fetlock بس، ومش موجود في أي جزء تاني من الجسم.",
+          "الصوف المتكتل (lumpy wool): بيحصل إفراز (exudation)، والصوف أو الشعر يتلم على بعضه ويعمل شكل فرشاة ملتوية (bent brush)، وبعدين قشرة (scab).",
+          "تعفن القدم بشكل الفراولة (strawberry foot rot): نفس الفكرة بالظبط، بس في منطقة الرسغ (fetlock)، من تحت، من أول coronet أو coronary band لحد الحافر (hoof)، حتة حمرا زي الفراولة، ناشفة، كوّنت قشرة، وسابت تحتها قرحة عميقة. والصورة دي مقصورة على منطقة الرسغ بس، ومش موجودة في أي جزء تاني من الجسم.",
           "الصورة في الوش (Face form): ممكن تلاقيه في face، وفي 3 حاجات دي مفيش أي نوع من أنواع itching.",
           "وفي الأبقار: نفس الكلام + جفاف واحتقان (dryness & hypremia) في skin & hair، وبعدين crust & wart like lesion؛ وساعات من كتر exudate بيبقى عامل زي papilloma الصغيرة.",
         ],
@@ -2768,7 +2768,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج والسيطرة Treatment & control",
         body: [
-          "Penicillin + Streptomycin: 70 ألف IU/kg و 70 mg لمدة 3 أيام.",
+          "العلاج: Penicillin و Streptomycin بجرعة 70 ألف IU/kg و 70 mg لمدة 3 أيام.",
           "الحيوان في مكان جاف (dry place)، وكمان غسيل لـ skin (washing).",
           "وفي نفس الصفحة: علاج موضعي بكبريتات الزنك 0.5% لغسيل الجلد (Skin washing by zinc sulfate 0.5%)، ودي تركيز مختلف عن اللي في Foot rot اللي كان 10%.",
           "وممكن نستخدم الشبّة (Alum) كمادة قابضة (astringent).",
@@ -2836,7 +2836,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التشخيص والتفريق Diagnosis",
         body: [
           "العزل (Isolation) · اختبار سريع (Rapid test) · السيرولوجي (Serology) · PCR.",
-          "rapid test شبه rose Bengal بتاع Brucella: نقطة من السيروم على نقطة من Ag، وبتعمل mixing، والنتيجة بتبان في لحظتها، واسمه latex agglutination test.",
+          "الاختبار السريع شبه rose Bengal بتاع Brucella: نقطة من السيروم على نقطة من المستضد (Ag)، وبتعمل خلط (mixing)، والنتيجة بتبان في لحظتها، واسمه اختبار التلزن باللاتكس (latex agglutination test).",
           "ولو عايز تعزل الميكروب: من الرئة المتضررة، أو من fluid اللي فيها.",
           "التفريق (Differential diagnosis): HS · PPR، وهنفرق بينه وبين كل الأمراض اللي بتعمل respiratory manifestations.",
         ],
@@ -2844,7 +2844,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج والسيطرة Treatment & control",
         body: [
-          "Tylosin هو drug of choice، ولو مش لقيته Oxytetracycline.",
+          "الاختيار الأول هو Tylosin، ولو مش لقيته Oxytetracycline.",
           "ومضاد التهاب (Anti-inflammatory) زي finadyne عشان pneumonia.",
           "وممكن رافعات مناعة (immune stimulants)، وفيه vaccine.",
           "السيطرة: لو ده أول مرة المرض يظهر في قطيع → برنامج استئصال (Stamping-out / Eradication Program): تعزل المصاب، تعمل حجر (quarantine)، تمنع الدخول والخروج، وتتخلص من الحيوانات المصابة وتعدمها، وده في منطقة خالية من المرض (disease free area).",
@@ -2868,7 +2868,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "المكان في التقسيم Classification",
         body: [
-          "Pasteurellosis في الأغنام والماعز أساسها Mannheimia haemolytica، وساعات بتيجي يا التهاب رئوي يا تسمم دموي.",
+          "مرض الباستيريلا (pasteurellosis) في الأغنام والماعز أساسه Mannheimia haemolytica، وساعات بتيجي يا التهاب رئوي يا تسمم دموي.",
           "خدنا Pasteurellosis الترم الأول وقولنا إن فيها نوعين: يا pneumonic Pasteurellosis (تدخل تعمل pneumonia) يا Hemorrhagic septicemia (تدخل تعمل septicemia).",
           "المرض ده في الأغنام والماعز بيختلف عن الأبقار: حمى النقل (shipping fever) في الأغنام والماعز أساسها Mannheimia haemolytica، والأبقار أساسها Pasteurella multocida & Pasteurella haemolytica اللي بنقول عليها Mannheimia وتحديدًا type A & type D.",
           "مثال: حد عنده غنم جابهم من السودان أو الصومال، وبعد أسبوع حصلت علامات تنفسية (respiratory manifestation) وابتدوا يقعوا واحد ورا واحد، ده احتمال يبقى shipping fever.",
@@ -2913,7 +2913,7 @@ const lessonsRaw: CourseLesson[] = [
           "مجموعة أمراض سببها سموم البكتيريا (toxins): lamb dysentery & Struck & Pulpy kidney، والتشخيص على toxin مش على الميكروب.",
           "المصطلح معناه الأمراض اللي سببها toxins بتاعة Clostridium perfringens.",
           "والكلمة نفسها: Entero (من intestine) + tox (من toxin) + emia (جاية من blood)، يعني toxin في الدم جاي من الأمعاء.",
-          "spores موجودة في التربة والحيوان بياخدها بـ ingestion، والمرض مش معدٍ (not contagious).",
+          "الحويصلات (spores) موجودة في التربة والحيوان بياخدها بالبلع (ingestion)، والمرض مش معدٍ.",
           "من Clostridia: Clostridium perfringens · Clostridium tetani · Clostridium novyi.",
         ],
       },
@@ -2921,7 +2921,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "الأنواع Types",
         body: [
           "ليها 5 أنواع من A لـ E، وكل واحد بيطلع نوع مختلف من toxin، وكل واحد بيعمل مرض معين، ومهم أوي في الشفوي إنك تقول السبب هو toxin وأنهي نوع في 5.",
-          "type A & type E مش شائعين (not common) ومش بيعملوا مشاكل كبيرة في الطب البيطري.",
+          "النوعين A و E مش شائعين (not common) ومش بيعملوا مشاكل كبيرة في الطب البيطري.",
           "اللي بيعمل مشاكل كبيرة: type B & type C & type D.",
         ],
         table: {
@@ -2965,7 +2965,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "2. Struck (Type C)",
         body: [
           "تسمم معوي حاد في الأغنام البالغة (وأحيانًا الماعز) بسبب التكاثر السريع لـ C. perfringens type C في الأمعاء، وبيسبب موت مفاجئ.",
-          "toxin: C. perfringens type C بطلع Alpha & Beta toxins.",
+          "السم: بكتيريا C. perfringens type C بتطلع نوعين من السموم، Alpha و Beta.",
           "الأكثر إصابة: الأغنام البالغة اللي حالتها كويسة.",
           "العلامات: موت مفاجئ (أشهر حاجة) · ألم بطني (abdominal pain) · تشنجات (convulsions)، وعادة مفيش أي أعراض قبل الموت.",
           "آفات ما بعد الموت: تقرح ونخر في الأمعاء (intestinal ulceration and necrosis) · التهاب بريتوني حاد (acute peritonitis) · سائل مصلي في التجويف البريتوني · التهاب شديد في الأمعاء مع احتقان وغرغرينا · العضلات الهيكلية تبان سودة لو التشريح اتأخر.",
@@ -3015,8 +3015,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التقسيم Classification",
         body: [
           "الاسم المشهور: راس منفوخة (big head). و Type B = black disease. و Type D = Bacillary hemoglobinuria المرتبطة بـ Fasciola.",
-          "Clostridium novyi ليها 3 أنواع: type A & type B & type D.",
-          "Type A بيعمل Big head disease · Type B بيعمل Black disease أو infectious necrotic hepatitis · Type D بيعمل Bacillary hemoglobinuria (وده خدناه في الترم الأول).",
+          "بكتيريا Clostridium novyi ليها 3 أنواع: A و B و D.",
+          "النوع A بيعمل مرض الراس الكبيرة (big head disease) · النوع B بيعمل المرض الأسود (black disease) أو التهاب الكبد النخري المعدي (infectious necrotic hepatitis) · النوع D بيعمل الهيموغلوبينيوميا العصوية (bacillary hemoglobinuria)، وده خدناه في الترم الأول.",
         ],
       },
       {
@@ -3024,7 +3024,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "لو جاتلك غنمة و head بتاعتها كبيرة زي الصورة، حد يقولك ده Big head disease، وحد تاني يقولك أل ده Blue tongue، وحد تالت يقولك ده allergy لأكل برسيم فيه allergen، أو عضة تعبان (snake bite). كل الحاجات دي بتعمل تورم في head.",
           "السبب: C. novyi type A toxin.",
-          "toxin اللي بيعمل المرض هو toxin، وعشان كده vaccine بتاعها bacterin وليس toxoid.",
+          "السم اللي بيعمل المرض هو السم نفسه، وعشان كده التحصين بتاعها بكتيرين (bacterin) وليس توكسويد (toxoid).",
           "الأعراض: موت مفاجئ (sudden death) بسبب التسمم (toxemia)، وزيادة في حجم الراس (swollen head).",
           "ولو دوّرت في جسم الحيوان هتلاقي جرح في منطقة الراس، وده شائع في الذكور بالتحديد لأنهم بينطحوا بعض (head butting) فبيعملوا جرح، والميكروب بيدخل الجرح من التربة، فالمرض أكثر في الذكور منه في الإناث بسبب السلوك، لكنه بييجي للإناث برضه.",
           "العلاج: الأهم hyper immune serum لو متاح (وهو غالبًا مش متاح في البلاد العربية) & Penicillin هو drug of choice في antibiotics.",
