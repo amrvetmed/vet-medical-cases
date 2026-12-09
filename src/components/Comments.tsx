@@ -153,11 +153,16 @@ export function Comments({ caseId }: { caseId: string }) {
   const [name, setName] = useState(readSavedName);
   // لو الدخول المؤقت نفسه فشل (مثلاً الإعداد مش مفعّل)، بنقولها بوضوح بدل صندوق ميت.
   const [authBlocked, setAuthBlocked] = useState('');
+  // المشرف: إما الـ UID اللي في ملف الإعدادات، أو مستند admins/<uid> في قاعدة البيانات.
+  const [adminDoc, setAdminDoc] = useState(false);
   // لو التحميل قعد كتير من غير رد (مثلاً قاعدة البيانات لسه ما اتعملتش)، بنقول الحقيقة بدل سبينر ما بيخلصش.
   const [stalled, setStalled] = useState(false);
 
   const isAdmin = Boolean(
-    user && ((adminUid && user.uid === adminUid) || (mockMode && user.uid === 'mock-admin'))
+    user &&
+      ((adminUid && user.uid === adminUid) ||
+        adminDoc ||
+        (mockMode && user.uid === 'mock-admin'))
   );
 
   const caseTitles = useMemo(() => {
@@ -227,6 +232,28 @@ export function Comments({ caseId }: { caseId: string }) {
       if (unsubscribe) unsubscribe();
     };
   }, [caseId]);
+
+  // المشرف بيتعرف عليه من مستند admins/<uid>، فمش لازم حد يعدل ملف الإعدادات من الموبايل.
+  useEffect(() => {
+    const uid = user?.uid;
+    if (!commentsReady || !uid) {
+      setAdminDoc(false);
+      return;
+    }
+    let alive = true;
+    (async () => {
+      try {
+        const backend = await getBackend();
+        const ok = await backend.isAdmin(uid);
+        if (alive) setAdminDoc(ok);
+      } catch {
+        if (alive) setAdminDoc(false);
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [user?.uid]);
 
   useEffect(() => {
     if (!loading || stalled) return;

@@ -71,6 +71,9 @@ export type CommentsBackend = {
   ban: (uid: string) => Promise<void>;
   unban: (uid: string) => Promise<void>;
   isBanned: (uid: string) => Promise<boolean>;
+  // المشرف بيتعرف عليه من مستند admins/<uid> في قاعدة البيانات، مش من ملف
+  // الإعدادات، عشان يبقى فيه مكان واحد بس يتعدل من الموبايل.
+  isAdmin: (uid: string) => Promise<boolean>;
 };
 
 const MAX_COMMENTS = 300;
@@ -190,6 +193,11 @@ async function createFirebaseBackend(): Promise<CommentsBackend> {
       const snap = await getDoc(doc(db, 'bans', uid));
       return snap.exists();
     },
+    async isAdmin(uid) {
+      if (!uid) return false;
+      const snap = await getDoc(doc(db, 'admins', uid));
+      return snap.exists();
+    },
   };
 }
 
@@ -290,6 +298,9 @@ function createMockBackend(): CommentsBackend {
     },
     async isBanned(uid) {
       return bans.has(uid);
+    },
+    async isAdmin(uid) {
+      return uid === 'mock-admin';
     },
   };
 }
