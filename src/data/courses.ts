@@ -3846,7 +3846,7 @@ const lessonsRaw: CourseLesson[] = [
     courseSlug: "pets-diseases",
     order: 8,
     lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
-    titleAr: "عدوى الجهاز التنفسي العلوي في القطط وفيروس الهربس (Feline upper respiratory infections & FHV-1)",
+    titleAr: "عدوى الجهاز التنفسي العلوي في القطط وفيروس الهربس (FHV-1)",
     titleEn: "Feline upper respiratory infections and FHV-1",
     sourcePages: "صفحات 54–55",
     sections: [
