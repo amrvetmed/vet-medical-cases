@@ -2467,7 +2467,7 @@ const lessonsRaw: CourseLesson[] = [
           "1. Skin wounds and abrasions: Shearing · Docking · Lambing · Surgical operations · Castration",
           "2. Ingestion and inhalation",
           "ليه ينتقل بـ ingestion أو inhalation؟ لأن lymph nodes السطحية مش بس هي المتأثرة، بتأثر على الداخلية كمان، فممكن تلاقي خراريج في الرئة.",
-          "في بعض الحالات ممكن تدخل في internal tissue نفسه: مش بس hepatic lymph node، أل وكمان liver نفسه فيه كور، ولما تفتحها تلاقي صديد لونه أخضر، ونفس الكلام في lung.",
+          "في بعض الحالات ممكن تدخل في internal tissue نفسه: مش بس hepatic lymph node، وكمان liver نفسه فيه كور، ولما تفتحها تلاقي صديد لونه أخضر، ونفس الكلام في lung.",
           "Incubation period: طويل، لحد 90 يوم.",
         ],
       },
