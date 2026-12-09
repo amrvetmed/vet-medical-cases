@@ -66,7 +66,7 @@ const lessonsRaw: CourseLesson[] = [
           "② Nasal discharge.",
           "③ Difficulty in swallowing.",
           "④ Swelling in the throat region.",
-          "Regurgitation of food & water in equine = علامة مميزة لـ severe pharyngitis.",
+          "ارتجاع الأكل والمية في الخيل (regurgitation of food & water) علامة مميزة لالتهاب البلعوم الشديد (severe pharyngitis).",
         ],
       },
       {
@@ -75,8 +75,8 @@ const lessonsRaw: CourseLesson[] = [
           "الميكروب هو Streptococcus equi subspecies equi، ولازم الاسم كامل. نفس species فيه subspecies تانية زي S. zooepidemicus اللي بتعمل endometritis & mastitis في الفرس.",
           "الشكل: Gram +ve، cocci مرتبة في long chains (حوالي 6 cocci)، capsulated، والكبسولة virulence factor مهم.",
           "على أجار الدم (blood agar): small colonies، β-hemolytic، looks like dew drops.",
-          "Belongs to group C of Lancefield classification، وده اللي بيخلي اختيار serology بيتم على مجموعة Strept.",
-          "Source of infection:",
+          "الميكروب بيتبع المجموعة C في تصنيف Lancefield، وده اللي بيخلي اختيار السيرولوجي بيتم على مجموعة Strept.",
+          "مصدر العدوى:",
           "1. Diseased animal = major source، لأنه بيـ shed كميات كبيرة من nasal discharge.",
           "2. Carrier animal = most serious source؛ الحيوان اللي اتشفي بيفضل يفرز الميكروب بصفة دورية لفترات متغيرة توصل لـ several months (hidden source).",
           "3. Contaminated environment: الميكروب بيقاوم environmental influences حوالي شهر، وأعلى نسبة عدوى بتبقى في الأماكن الرطبة (damp).",
@@ -88,8 +88,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "طريقة الحدوث",
         body: [
           "الميكروب بمساعدة capsule بيتثبت وبيستعمر (colonize) mucous membrane of nasopharynx ← severe inflammatory reaction ← acute rhinitis + severe pharyngitis، وبعد كده بيتصرف (drained) لـ regional lymph nodes: submandibular / retropharyngeal / parotid.",
-          "Acute rhinitis ← nasal discharge: يبدأ serous ← mucoid ← purulent.",
-          "Severe pharyngitis ← elevation of body temperature، difficulty in swallowing ← regurgitation & extension of head & neck (عشان يخفف الألم، وممكن يرفع رأسه لفوق فيرجع الأكل من nostrils).",
+          "التهاب الأنف الحاد (acute rhinitis) بيعمل إفرازات أنفية: تبدأ مائية (serous) ← مخاطية (mucoid) ← صديدية (purulent).",
+          "التهاب البلعوم الشديد (severe pharyngitis) بيسبب ارتفاع في درجة الحرارة وصعوبة في البلع، وبعدها ارتجاع الأكل ومد الرقبة (عشان يخفف الألم، وممكن يرفع رأسه لفوق فيرجع الأكل من nostrils).",
           "الغدد الليمفاوية (lymph nodes): swelling، redness، pain on touch، ثم abscessation (pyogenic in nature) ← ripening ← rupture & discharge of creamy yellowish pus.",
         ],
       },
@@ -231,29 +231,29 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "السبب",
         body: [
           "الميكروب: Burkholderia mallei (الاسم الجديد)، وله أسماء قديمة Pseudomonas mallei أو Actinobacillus mallei.",
-          "Gram negative bacillus، موجود أساسًا في infected host (diseased أو carrier).",
+          "الميكروب عصوية سالبة الجرام (gram negative bacillus)، موجود أساسًا في العائل المصاب، سواء كان مريض أو حامل للميكروب (carrier).",
           "يقاوم الجفاف 2–3 أسابيع، وبيتُقتل بالشمس والحرارة العالية.",
-          "Source & Transmission:",
+          "المصدر وطرق الانتقال:",
           "مصادر العدوى (S.O.I): infected host ← diseased أو carrier animal.",
-          "M.O.T إلى الحيوان: Ingestion = major route؛ Inhalation = less likely؛ Direct contact = minor route، وبيزيد مع مشاركة أوعية الأكل والشرب.",
+          "طرق الانتقال للحيوان: البلع (ingestion) هو الطريق الأساسي؛ الاستنشاق (inhalation) أقل احتمالًا؛ الاتصال المباشر (direct contact) طريق بسيط، وبيزيد مع مشاركة أوعية الأكل والشرب.",
           "مدى العوائل (Host range): يصيب solipeds — الحمير والبغال acute form، والخيول chronic form. وكمان Carnivores، humans، goats susceptible، & Swine and cattle resistant.",
           "الأكثر عرضة (At risk): أي حد بيتعامل مع الحيوانات أو في المجزر — Veterinarians، Grooms، Horsemen، Butchers، Lab workers.",
-          "History كما ورد في الملزمة: وصفه أرسطو في القرن 3 ق.م؛ 1664 التعرف على طبيعته المعدية؛ 1830 الاشتباه في طبيعته zoonotic؛ 1891 mallein test؛ 1900 برامج تحكم. الحرب العالمية الأولى: استخدامه كعامل بيولوجي ضد خيول وبغال روسيا، وأعداد كبيرة من الإصابات البشرية في روسيا. الحرب العالمية الثانية: اليابان أصابت خيول ومدنيين، وأمريكا وروسيا بحثوا استخدامه كسلاح بيولوجي. 1934 التخلص منه في الحيوانات في أمريكا؛ 1945 6 إصابات بشرية في المعمل (Camp Detrick)؛ 2000 إصابة بشرية. يعني العدوى ممكن تحصل من المعامل اللي بتتعامل مع الميكروب (USAMRIID).",
+          "التاريخ كما ورد في الملزمة: وصفه أرسطو في القرن 3 ق.م؛ سنة 1664 اتعرّف على طبيعته المعدية؛ 1830 الاشتباه في إنه بينتقل للإنسان (zoonotic)؛ 1891 اختبار المالين (mallein test)؛ 1900 برامج تحكم. وفي الحرب العالمية الأولى استُخدم كعامل بيولوجي ضد خيول وبغال روسيا، وأعداد كبيرة من الإصابات البشرية في روسيا. وفي الحرب العالمية الثانية اليابان أصابت خيول ومدنيين، وأمريكا وروسيا بحثوا استخدامه كسلاح بيولوجي. 1934 التخلص منه في الحيوانات في أمريكا؛ 1945 ست إصابات بشرية في المعمل (Camp Detrick)؛ 2000 إصابة بشرية. يعني العدوى ممكن تحصل من المعامل اللي بتتعامل مع الميكروب (USAMRIID).",
         ],
       },
       {
         headingAr: "طريقة الحدوث",
         body: [
           "الصورة الحادة (Acute form): العدوى أساسًا by ingestion ← الميكروب في alimentary tract ثم الدم bacteremia ← أو septicemia حسب كثافة الميكروب. septicemia بتعمل Fever، cough، dyspnea، thick nasal discharge، ulcers، lymph node and vessel involvement، والموت.",
-          "Chronic form في الخيول: بعد bacteremia، الميكروب بيتوضع (localization) في Lung أو Nasal mucosa أو Skin، & bacteremia في chronic بتستمر لشهور.",
+          "الصورة المزمنة في الخيول: بعد التسمم الدموي (bacteremia)، الميكروب بيتوضع (localization) في الرئة أو الغشاء المخاطي الأنفي أو الجلد، والتسمم الدموي في الصورة المزمنة بيستمر لشهور.",
           "تفصيل مهم: الإصابة الجلدية بتبدأ في القوائم الأربعة خاصة الخلفية، وتمتد أحيانًا لـ flank. و nodules في lung بتعمل rupture وتعمل ulcer تشبه T.B، وبتعمل epistaxis.",
         ],
       },
       {
         headingAr: "الأعراض",
         body: [
-          "Fever؛ weight loss، malaise، coughing؛ nasal discharge؛ frequent epistaxis؛ labored respiration (Pulmonary).",
-          "Nodules قطرها 1–2 cm في nasal mucosa ← ulceration ← blood-stained nasal discharge (Nasal).",
+          "حمى؛ فقدان وزن وتوعك وكحة؛ إفرازات أنفية؛ نزيف من الأنف متكرر (epistaxis)؛ صعوبة في التنفس في الصورة الرئوية.",
+          "عقد (nodules) قطرها من 1 لـ 2 سم في الغشاء المخاطي الأنفي ← تقرح ← إفرازات أنفية ملطخة بالدم، ودي الصورة الأنفية.",
           "تفريق سريع: Strangles ← copious purulent nasal discharge؛ Glanders ← bloody nasal discharge.",
         ],
       },
@@ -273,15 +273,15 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج",
         body: [
-          "Antibiotics effective، لكن treatment controversial، وممكن ينتج asymptomatic carriers.",
+          "المضادات الحيوية فعالة، لكن العلاج عليه خلاف، وممكن ينتج حاملين بدون أعراض (asymptomatic carriers).",
           "بما إن المرض zoonotic، الحيوان اللي ما بيستجيبش للعلاج بيبقى carrier & source of infection، ولازم التخلص منه.",
         ],
       },
       {
         headingAr: "التحكم والوقاية",
         body: [
-          "quarantine with disinfection ← early detection ← destroying، في الخيول.",
-          "Reportable to the state veterinarian.",
+          "الحجر مع التطهير ← الاكتشاف المبكر ← الإعدام، وده في الخيول.",
+          "المرض لازم يتبلغ عنه للطبيب البيطري الحكومي (reportable).",
           "لا يوجد vaccine، لا للإنسان ولا للحيوان.",
           "ملاحظة: لا يوجد sharp line بين forms، وأحيانًا يحصل تداخل بينها.",
         ],
@@ -321,10 +321,10 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): الفطر بيهاجم cutaneous tissues ويعمل local granuloma على طول lymphatic vessels، وبعدها ulceration وتنزيل pus. وبسبب كثرة abrasions في lower limbs، الإصابات أكثر شيوعًا في المناطق دي.",
           "عند مدخل العدوى (portal of entry): Indolent ulcer. و lymph vessels الخارجة من القرحة بتتخن وبتتكون عليها nodules ← nodules بتـ rupture وتنزل thick creamy pus.",
-          "local lymph node بتتضخم وممكن تفتح، مع thickening of the skin فوق المنطقة و swelling of the whole limb (رجل الفيل).",
+          "الغدة الليمفاوية الموضعية بتتضخم وممكن تفتح، مع تسمك في الجلد فوق المنطقة وتورم في الرجل كلها (رجل الفيل).",
           "أحيانًا lesions على nasal mucosa بسبب nibbling lesions، وممكن تكون في septum nasi وبتشبه lesions.",
           "عامةً lesions painless (لأن السبب فطري؛ لكن لو مع بكتيريا بيبقى فيه ألم شديد).",
-          "Course طويل: 3–12 شهر، فبيأثر على قيمة الحيوان في العمل وقيمته الجمالية، ولذلك المرض مؤذي جدًا.",
+          "مسار المرض طويل: من 3 لـ 12 شهر، فبيأثر على قيمة الحيوان في العمل وقيمته الجمالية، ولذلك المرض مؤذي جدًا.",
         ],
       },
       {
@@ -420,11 +420,11 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "Tetanus is an afebrile, infectious disease affecting animals and man. It is caused by exotoxins of C. tetani. It is characterized by exaggerated muscular response to trivial stimuli.",
-          "afebrile = غير مصحوبة بارتفاع في درجة الحرارة.",
+          "التيتانوس مرض معدٍ بيصيب الحيوان والإنسان، وبيتميز باستجابة عضلية مبالغ فيها لأي مؤثر بسيط. سببه السموم الخارجية (exotoxins) بتاعة C. tetani، ومش مصحوب بارتفاع في درجة الحرارة (afebrile).",
+          "ومعنى afebrile إنه غير مصحوب بارتفاع في درجة الحرارة.",
           "معدٍ بين الأنواع لكن مش بين الأفراد (infectious not contagious): مفيش انتقال من حيوان لحيوان.",
           "أي stimulus بسيط، حتى لمسة، الحيوان بيرد عليه برد فعل عضلي مبالغ فيه.",
-          "Tetanus بيدخل في مجموعة الأمراض اللي بتنتقل عن طريق الجلد:",
+          "التيتانوس بيدخل في مجموعة الأمراض اللي بتنتقل عن طريق الجلد:",
           "① Glander.",
           "② Epizootic lymphangitis.",
           "③ Tetanus.",
@@ -433,13 +433,13 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب",
         body: [
-          "Clostridium tetani: Gram +ve، anaerobic، rod shape with rounded ends، spore former at its drum-stick، وده بيديها شكل subterminal أو terminal end.",
-          "spore بتفضل في التربة سنوات، & Tr. iodine & H2O2 بيقتلوا spores في خلال ساعات قليلة.",
+          "بكتيريا Clostridium tetani: جرام موجب (gram +ve)، لاهوائية (anaerobic)، عصوية بأطراف مدورة، وبتكوّن حويصلة في طرفها زي عصاية الطبل، وده بيديها شكل حويصلة طرفية أو شبه طرفية (terminal أو subterminal).",
+          "الحويصلة بتفضل في التربة سنوات، وصبغة اليود (Tr. iodine) وفوق أكسيد الهيدروجين (H2O2) بيقتلوا الحويصلات في خلال ساعات قليلة.",
           "الميكروب بيفرز exotoxins نوعين:",
           "① Tetanolysin: hemolysis of RBCs in vitro، & pathogenesis بتاعها مش مهم.",
           "② Tetanospasmin: neurotoxin، وهو المسؤول عن كل الأعراض.",
           "ليه بنستخدم Tr. iodine & H2O2؟ لأن النوع ده anaerobic مش بينمو في وجود O2، & O2 بيمنع vegetation.",
-          "Host range & Risk factors — Horse & donkeys: shoeing، wound of saddle، halter، والسرة umbilicus. Cattle: abrasions of birth canal at time of parturition. Sheep: castration، docking، shearing، وجرح scrotum & healing بياخد وقت، & dehorning ليه spores بتتواجد طبيعيًا. ولهذا أي جرح لازم يكون مغطى أو معالج.",
+          "مدى العوائل وعوامل الخطر: الخيل والحمير — التسمير (shoeing)، جروح السرج، وجروح الرباط (halter)، والسرة (umbilicus). الأبقار: خدوش في قناة الولادة وقت الولادة. الأغنام: الخصي وتقطيع الديل والجز، وجرح كيس الصفن (scrotum) والتئامه بياخد وقت، وكمان dehorning، لأن الحويصلات موجودة طبيعيًا في التربة. ولهذا أي جرح لازم يكون مغطى أو معالج.",
         ],
       },
       {
@@ -448,8 +448,8 @@ const lessonsRaw: CourseLesson[] = [
           "الدورة (Cycle): Soil (spores) ← deep lacerated wound ← susceptible animal. الجرح لازم يكون غائر ومتهتك وفيه necrotic tissue ← anaerobic microenvironment ← فرصة لـ spores إنها vegetate and multiply.",
           "مكونات Anaerobic microenvironment (سؤال متكرر): Wound is deep & lacerated؛ Necrotic tissues + effused blood؛ Foreign body (مثال: مسمار shoeing أو halter)؛ Infected with pyogenic M.O.؛ وكل ده بيوصل لـ ischemia ← lower O2 tension.",
           "الميكانيزم وسبب الموت (Mechanism & cause of death): Tetanospasmin بيروح على synaptic junction of the motor neurons ويعطّل inhibitory pathway، فأي stimulus بعده بيحصل contraction بدون uncontrolled activity.",
-          "Cause of death = respiratory failure الناتج عن spasm في muscles of respiration (intercostal muscles) اللي بتفقد القدرة على الانقباض والانبساط.",
-          "Fatality عالية جدًا: equine 70–90%، وأكثر من 90% في sheep.",
+          "سبب الموت هو فشل تنفسي (respiratory failure) ناتج عن تشنج في عضلات التنفس (intercostal muscles) اللي بتفقد القدرة على الانقباض والانبساط.",
+          "نسبة النفوق عالية جدًا: من 70 لـ 90% في الخيل، وأكتر من 90% في الأغنام.",
         ],
       },
       {
@@ -472,13 +472,13 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص",
         body: [
-          "Clinical signs.",
+          "العلامات الإكلينيكية (clinical signs).",
           "① idiopathic tetanus: ساعات الحالة بتبقى tetanus ومفيش جرح ظاهر، وممكن الجرح يكون في internal organ، أو حصل healing للجرح خلال incubation period.",
           "② History.",
           "فترة الحضانة (incubation period): 20–40 يوم. و incubation الطويلة بتدل على prognosis أحسن، ولو مكان الجرح قريب من CNS ← incubation قصيرة ← bad prognosis.",
-          "Prognosis bad في: Lock jaws، Short incubation period، Rise of body temperature (fever).",
+          "الإنذار وحش (prognosis bad) في: قفل الفك (lock jaws)، فترة حضانة قصيرة، وارتفاع في درجة الحرارة (حمى).",
           "هل بنعمل Isolation & Identification؟ لا. لأن الميكروب non-invasive وموجود بس في anaerobic microenvironment بتاع الجرح، & multiplication بتحصل في portal of entry، واللي بيوصل هو tetanospasmin.",
-          "Zoonotic ✓ لكن مش بالمعنى العملي: لو الحصان مريض ووقفت جنبه مش هتاخد العدوى. و spores بتنتقل بالتلوث من التربة، مش بعدوى مباشرة، ولذلك مش contagious.",
+          "بينتقل للإنسان نظريًا، لكن مش بالمعنى العملي: لو الحصان مريض ووقفت جنبه مش هتاخد العدوى. والحويصلات بتنتقل بالتلوث من التربة، مش بعدوى مباشرة، ولذلك مش معدٍ.",
         ],
       },
       {
@@ -510,7 +510,7 @@ const lessonsRaw: CourseLesson[] = [
           "2. Immunization: Anti-tetanic serum (Passive immunity): 1500–3000 IU للحصان، و 150–300 IU لـ lamb. وأي حيوان بيتجرح بياخد الجرعة في المنطقة endemic.",
           "التوكسويد والمناعة النشطة (Toxoid / Active immunity): بنجيب toxin ونعمل toxoid بـ formaline، والأجسام بتتكون ضد toxin، لكن active immunity بياخد وقت أطول لبناء الحماية (15–20 يوم)، وبعدها يتعطى للحيوانات في المناطق.",
           "تحضير السيرم المضاد للتيتانوس (Preparation of anti-tetanic serum): حقن الحيوان بـ C. tetani toxoid ثم تجميع serum واستخدامه في الحيوانات المعرّضة.",
-          "Time 0 مع exposure: لازم الحقن بسرعة ما يمكن، وكل ما كان الحقن في أول 24 ساعة كانت الحماية أكمل. لو اتأخر يوم ← وقاية بسيطة + متابعة.",
+          "من لحظة التعرض (time 0): لازم الحقن بأسرع ما يمكن، وكل ما كان الحقن في أول 24 ساعة كانت الحماية أكمل. ولو اتأخر يوم ← وقاية بسيطة مع متابعة.",
         ],
       },
     ],
@@ -540,7 +540,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "Shigellosis — Sleepy foal disease. مرض acute، highly fatal، septicemic، بيصيب foals حديثة الولادة في أول 3 أيام من العمر، & foals اللي بتعيش كام يوم بتظهر عليها علامات localization في أعضاء مختلفة.",
+          "مرض النزلة العصوية (shigellosis) ومعروف كمان بمرض المهر النعسان (sleepy foal disease). مرض حاد وعالي النفوق وتسممي دموي (septicemic)، بيصيب المهر حديث الولادة في أول 3 أيام من العمر، والمهور اللي بتعيش كام يوم بتظهر عليها علامات توضع (localization) في أعضاء مختلفة.",
           "المسبب (Etiology): Shigella equirulis، والاسم القديم بتاعها Actinobacillus equuli.",
           "الأهمية (Importance): بتمثل حوالي 25% من neonatal infections، & fatality rate 100%.",
         ],
@@ -569,7 +569,7 @@ const lessonsRaw: CourseLesson[] = [
           "3. Rapid respiration.",
           "4. Cessation of suckling.",
           "5. Coma.",
-          "PM lesions:",
+          "آفات التشريح (PM lesions):",
           "- enteritis",
           "- visceral congestion",
           "- petechial hemorrhage",
@@ -580,22 +580,22 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص",
         body: [
-          "Clinical signs + susceptible age (3–5 أيام من العمر).",
+          "العلامات الإكلينيكية + العمر القابل للإصابة (من 3 لـ 5 أيام من العمر).",
           "المعملي (Lab): bacterial isolation.",
-          "Samples:",
+          "العينات (samples):",
           "- feces",
           "- blood",
           "- purulent material",
           "- turbid synovia",
           "- cervical swab من الأم",
           "- من renal cortex لو الحيوان مات",
-          "Culture on blood agar ← mucoid colonies with β-hemolysis.",
+          "الزرع على أجار الدم (blood agar) ← مستعمرات مخاطية (mucoid colonies) مع تحلل دم من نوع بيتا (β-hemolysis).",
         ],
       },
       {
         headingAr: "العلاج",
         body: [
-          "Fluid therapy + antimicrobial orally and systemically.",
+          "سوائل بالوريد (fluid therapy) + مضاد ميكروبي بالفم وبالجهاز (systemically).",
         ],
       },
     ],
