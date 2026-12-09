@@ -3733,6 +3733,114 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
+  {
+    slug: "fungal-diseases",
+    courseSlug: "pets-diseases",
+    order: 7,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الأمراض الفطرية في الكلاب والقطط (Fungal diseases in pets)",
+    titleEn: "Fungal diseases in pets",
+    sourcePages: "صفحات 63–66 + صفحة 1 من الجزء التاني",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- العدوى الفطرية في الكلاب والقطط ببتسبب فيها كائنات فطرية مختلفة موجودة في البيئة (fungal organisms present in the environment).",
+          "- العدوى دي ممكن تصيب:",
+          "- الجلد (skin).",
+          "- الجهاز التنفسي (respiratory system).",
+          "- الأعضاء الداخلية (internal organs).",
+          "- مش كل الفطريات ممرضة، وده اللي بيتحدد على أساسه نوع العدوى.",
+        ],
+      },
+      {
+        headingAr: "الفطريات حسب القدرة على الإمراض Pathogenicity",
+        body: [
+          "- فطريات انتهازية (opportunistic): بتهاجم الحيوانات اللي مناعتها ضعيفة (weakened immune system).",
+          "- فطريات ممرضة (pathogenic): بتيجي للحيوانات السليمة (affect healthy animals).",
+          "- فطريات غير ممرضة (non-pathogenic).",
+          "- من ناحية التصنيف البيولوجي (biologically) الفطريات نوعين: خمائر (yeast) وأعفان (mould).",
+        ],
+      },
+      {
+        headingAr: "أنواع الأمراض الفطرية Types of fungal disease",
+        body: [
+          "- الأمراض السطحية (superficial): بتصيب الشعر والأظافر والجلد (hair, nails, skin)، وهي الأشيع (most common).",
+          "- الأمراض الجهازية (systemic): بتصيب الأعضاء الداخلية زي الجهاز التنفسي (respiratory) والجهاز الهضمي (enteric).",
+          "- العدوى الفطرية السطحية بتصيب الجلد أساسًا، ومنها السعفة (dermatophytosis / ring worm).",
+        ],
+      },
+      {
+        headingAr: "السعفة Dermatophytosis (ring worm)",
+        body: [
+          "- المسبب (causative agent): فطر الميكروسبروم (Microsporum spp.) والتريكوفايتون (Trichophyton).",
+          "- الأعراض (symptoms):",
+          "- مساحة دائرية من فقدان الشعر (circular area of hair loss / alopecia).",
+          "- جلد قشري ومتقشر (crusty, scaly skin).",
+          "- حكة والتهاب (itching and inflammation).",
+          "- شعر مكسور (broken hair).",
+          "- ملحوظة من الملزمة: مش كل الحالات بتحس بحكة، فيه حالات بتيجي من غير حكة خالص (no itching).",
+        ],
+      },
+      {
+        headingAr: "انتقال العدوى Transmission",
+        body: [
+          "- تلامس مباشر مع الحيوان المصاب (direct contact with infected animals).",
+          "- أدوات وأشياء ملوثة (contaminated objects).",
+          "- تربة ملوثة (contaminated soil).",
+          "- أحيانًا العدوى بتبقى غير ظاهرة (inapparent infection)، والقطة ممكن تبقى حاملة للفطر وتنقله لحيوانات تانية، وعشان كده الفحص الدوري (check up periodically) مهم.",
+          "- الفحص الدوري بيهم كمان عشان يكتشف العدوى الفطرية والطفيليات الخارجية (ectoparasites)، لأنها مصدر عدوى للإنسان (source of infection for human being).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- مصباح وود (Wood's lamp).",
+          "- مزرعة الفطر (fungal culture).",
+          "- الفحص الميكروسكوبي (microscopic exam).",
+          "- مصباح وود (Wood's lamp): بيتعمل في أوضة ضلمة (dark room) بضوء فوق بنفسجي (UV light)، والميكروسبروم (Microsporum) بيدي إضاءة فلورسنت إيجابية (+ve fluorescent) على الشعر المصاب.",
+          "- كشط الجلد (skin scraping): بيتفحص مباشر بالميكروسكوب (direct microscopy) وبيبان فيه الهيفات (hyphae).",
+          "- المزرعة على بيئة مخصصة (culture on specific media).",
+        ],
+      },
+      {
+        headingAr: "التهاب الجلد بالمالاسيزيا Malassezia dermatitis (عدوى خمائر)",
+        body: [
+          "- المسبب (causative agent): المالاسيزيا (Malassezia spp.)، وهي خميرة (yeast).",
+          "- الأعراض (symptoms):",
+          "- جلد دهني وريحته كريهة وسميك (greasy, smelly, thickened skin).",
+          "- احمرار وتهيج (redness & irritation).",
+          "- عدوى مزمنة في الأذن (chronic ear infection / otitis externa).",
+          "- عوامل الخطر (risk factors): الحساسية (allergies) & كبت المناعة (immune suppression) & اختلال الهرمونات (hormonal imbalances).",
+          "- التشخيص (diagnosis): مزرعة (culture).",
+          "- العلاج (treatment):",
+          "- شامبو مضاد للفطريات (anti-fungal shampoos).",
+          "- مرهم موضعي (topical ointment).",
+          "- مضادات فطريات بالفم (oral anti-fungal medications).",
+          "- الأدوية المذكورة في الملزمة: Lamifen (ointment / tab) & Micohaz (ointment) & Daktarin (ointment / cream) & Fungisafe (cream) & Closol & Go-Blot & DifluCan (tab).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- الحفاظ على النظافة والعناية بالشعر (hygiene and proper grooming).",
+          "- تجنب التعرض للتربة الملوثة (contaminated soil) وفضلات الطيور أو الخفافيش (bird or bat droppings).",
+          "- فحص بيطري دوري للاكتشاف المبكر (regular vet check-ups for early detection).",
+          "- حجر الكلاب المصابة (quarantine infected dogs) لمنع انتشار العدوى الفطرية المعدية (contagious fungal infections).",
+        ],
+      },
+      {
+        headingAr: "خلاصة Conclusion",
+        body: [
+          "- العدوى الفطرية في الكلاب والقطط بتتراوح من حالات جلدية بسيطة (mild skin conditions) لحد أمراض جهازية مهددة للحياة (life-threatening systemic diseases).",
+          "- التشخيص والعلاج المبكر (early diagnosis & treatment) أساس نجاح التعامل مع الحالة.",
+          "- أصحاب الحيوانات لازم يبقوا واخدين بالهم من المخاطر البيئية (environmental risks) ويحافظوا على النظافة لتقليل خطر العدوى (minimize infection risks).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
