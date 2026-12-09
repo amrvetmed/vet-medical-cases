@@ -8,6 +8,7 @@ import { Separator } from '@/components/ui/separator';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { veterinaryCases } from '@/data/cases';
 import { Comments } from '@/components/Comments';
+import { ContentFigure } from '@/components/ContentFigure';
 
 export function CaseDetail() {
   const { id } = useParams<{ id: string }>();
@@ -186,6 +187,13 @@ export function CaseDetail() {
                   </ul>
                 </CardContent>
               </Card>
+
+              {/* صورة أو رسم للحالة */}
+              {caseItem.heroImage && (
+                <div className="reveal">
+                  <ContentFigure image={caseItem.heroImage} />
+                </div>
+              )}
 
               {/* Diagnosis */}
               <Card className="reveal border-0 shadow-lg">

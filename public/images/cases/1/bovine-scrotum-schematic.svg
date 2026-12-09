@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Bovine scrotum, testis and epididymis: simplified frontal schematic</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M600 108 C 462 108 372 252 372 404 C 372 588 476 706 600 706 C 724 706 828 588 828 404 C 828 252 738 108 600 108 Z"/>
+    <path d="M600 132 L 600 700" stroke-dasharray="14 18" stroke-width="4" opacity="0.45"/>
+    <path d="M520 118 C 512 176 512 214 516 246" stroke-width="6"/>
+    <path d="M680 118 C 688 176 688 214 684 246" stroke-width="6"/>
+    <path d="M470 96 C 500 78 700 78 730 96" stroke-width="6"/>
+  </g>
+  <g fill="#f0f9f4" stroke="#06474a" stroke-width="7">
+    <ellipse cx="500" cy="452" rx="96" ry="132" transform="rotate(-6 500 452)"/>
+    <ellipse cx="700" cy="452" rx="96" ry="132" transform="rotate(6 700 452)"/>
+  </g>
+  <g fill="none" stroke="#49c48c" stroke-width="12" stroke-linecap="round">
+    <path d="M438 350 C 398 400 392 486 420 556 C 436 596 470 620 500 628"/>
+    <path d="M762 350 C 802 400 808 486 780 556 C 764 596 730 620 700 628"/>
+  </g>
+  <g fill="#49c48c">
+    <circle cx="438" cy="350" r="11"/>
+    <circle cx="762" cy="350" r="11"/>
+    <circle cx="500" cy="628" r="11"/>
+    <circle cx="700" cy="628" r="11"/>
+  </g>
+</svg>

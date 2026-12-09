@@ -1,5 +1,5 @@
 import path from "path"
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 import { inspectAttr } from 'kimi-plugin-inspect-react'
@@ -151,6 +151,19 @@ function seoFiles(): Plugin {
       return { html: html.replace("</head>", `  ${tags}\n  </head>`), tags: [] }
     },
     generateBundle() {
+      // كل صورة مذكورة في heroImage لازم تكون موجودة في public فعلاً، وإلا
+      // البناء يفشل بدل ما الصفحة تنشر بصورة مكسورة.
+      const publicDir = path.resolve(__dirname, "public")
+      const missing: string[] = []
+      const checkImage = (label: string, image?: { src?: string }) => {
+        if (!image || !image.src) return
+        if (!existsSync(path.join(publicDir, image.src))) missing.push(`${label} -> public/${image.src}`)
+      }
+      for (const c of veterinaryCases) checkImage(`case ${c.id}`, c.heroImage)
+      for (const a of articles) checkImage(`article ${a.id}`, a.heroImage)
+      if (missing.length > 0) {
+        throw new Error(`\n\n❌ صور مذكورة في المحتوى ومش موجودة في مجلد public:\n  ${missing.join("\n  ")}\n`)
+      }
       this.emitFile({
         type: "asset",
         fileName: "robots.txt",

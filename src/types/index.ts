@@ -1,3 +1,29 @@
+// صورة الحالة أو المقال. القاعدة: الصورة لازم تكون لنفس نوع الحيوان ونفس
+// الجهاز أو الإصابة اللي الموضوع بيتكلم عنها، وترخيصها متأكد من صفحة مصدرها.
+export type ContentImage = {
+  // مسار جوه مجلد public، من غير سلاح في الأول ومن غير دومين:
+  // images/cases/1/bovine-scrotum-schematic.svg
+  src: string;
+  // photo = صورة منشورة، diagram = رسم توضيحي معمول للموقع
+  kind: 'photo' | 'diagram';
+  // المقاس الأصلي بالبكسل
+  width: number;
+  height: number;
+  // وصف الصورة لقارئ الشاشة
+  alt: string;
+  // سطر واحد بيظهر تحت الصورة
+  caption: string;
+  // لازم يطابق animalType بتاع الحالة
+  depictsSpecies: string;
+  // لازم يطابق system بتاع الحالة
+  depictsSystem: string;
+  // للصور المنشورة بس
+  credit?: string;
+  licence?: string;
+  licenceUrl?: string;
+  sourceUrl?: string;
+};
+
 export interface VeterinaryCase {
   id: string;
   title: string;
@@ -37,6 +63,8 @@ export interface VeterinaryCase {
   educationalNotes?: string;
   educationalNotesEn?: string;
   images: string[];
+  // الصورة اللي بتظهر جوه صفحة الحالة، اختيارية.
+  heroImage?: ContentImage;
   category: string;
   categoryEn: string;
   system: string;
@@ -71,6 +99,8 @@ export interface Article {
   author: string;
   date: string;
   image: string;
+  // الصورة اللي بتظهر جوه صفحة المقال، اختيارية.
+  heroImage?: ContentImage;
   tags: string[];
   readMinutes?: number;
   // Citation of the published article this page summarises.

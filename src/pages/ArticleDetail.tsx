@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { ArrowRight, BookOpen, Calendar, ExternalLink, FileText, User } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import { ContentFigure } from '@/components/ContentFigure';
 import { Card, CardContent } from '@/components/ui/card';
 import { articles } from '@/data/articles';
 
@@ -60,9 +61,14 @@ export function ArticleDetail() {
             <article className="lg:col-span-2">
               <div className="text-[17px] text-[#333] leading-8 text-left" dir="ltr">
                 {paragraphs.map((p, i) => (
-                  <p key={i} className="mb-5">
-                    {p}
-                  </p>
+                  <div key={i}>
+                    <p className="mb-5">{p}</p>
+                    {i === 0 && article.heroImage ? (
+                      <div className="mb-6">
+                        <ContentFigure image={article.heroImage} />
+                      </div>
+                    ) : null}
+                  </div>
                 ))}
               </div>
 

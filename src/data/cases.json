@@ -29,6 +29,16 @@
     "practicalTipsEn": "This report is a reminder that a bull with a hot, painful, enlarged scrotum that does not answer to routine antibiotics needs a diagnosis, not another course of the same drug. Sampling the affected tissue gave the answer here. Salmonella belongs on the list of causes of orchitis in cattle, particularly where the farm has a history of enteric disease.",
     "educationalNotesEn": "Useful for students learning how a clinical suspicion becomes a confirmed diagnosis: gross findings first, then culture and histopathology of the affected organ, then virulence gene detection to characterise the isolate. Note also that the genital tract can be colonised during systemic spread, which is why the spleen was examined as well.",
     "images": [],
+      "heroImage": {
+        "src": "images/cases/1/bovine-scrotum-schematic.svg",
+        "kind": "diagram",
+        "width": 1200,
+        "height": 800,
+        "alt": "رسم توضيحي لكيس الصفن في الثور يوضح الخصيتين والبربخ على الجانبين.",
+        "caption": "الخصية والبربخ في الثور، منظر أمامي مبسط. التهاب البربخ والخصية بيبدأ من البربخ وينتشر للخصية.",
+        "depictsSpecies": "cattle",
+        "depictsSystem": "Reproductive System"
+      },
     "category": "أمراض تناسلية",
     "categoryEn": "Reproductive disorders",
     "system": "Reproductive System",

@@ -23,6 +23,97 @@ const LEVELS = ['beginner', 'intermediate', 'advanced'];
 const GENDERS = ['male', 'female', 'unknown'];
 const ORIGINS = ['egypt', 'international'];
 
+// التراخيص اللي ينفع نستخدمها. أي ترخيص تاني (NC / ND) معناه ممنوع إعادة النشر
+// أو ممنوع الاقتباس، فالصورة بتتشال بدل ما نستخدمها.
+export const ALLOWED_LICENCES = ['CC BY 4.0', 'CC BY 3.0', 'CC BY 2.0', 'CC0 1.0', 'Public domain'] as const;
+export const ALLOWED_LICENCE_URLS = [
+  'https://creativecommons.org/licenses/by/4.0/',
+  'https://creativecommons.org/licenses/by/3.0/',
+  'https://creativecommons.org/licenses/by/2.0/',
+  'https://creativecommons.org/publicdomain/zero/1.0/',
+  'https://creativecommons.org/publicdomain/mark/1.0/',
+] as const;
+
+// فحص الصورة: النوع والجهاز لازم يطابقوا الحالة، والترخيص لازم يكون مسموح
+// ومتأكد من صفحة المصدر. الصورة اللي مش من الحالة نفسها أسوأ من مفيش صورة.
+export function checkContentImage(
+  label: string,
+  raw: unknown,
+  owner: { animalType?: unknown; system?: unknown },
+  problems: Problem[],
+): void {
+  if (typeof raw === 'undefined' || raw === null) return;
+  if (typeof raw !== 'object' || Array.isArray(raw)) {
+    problems.push(`${label}: "heroImage" لازم يكون كائن. | heroImage must be an object.`);
+    return;
+  }
+  const img = raw as Record<string, unknown>;
+  const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '');
+
+  const src = str(img.src);
+  if (!/^images\/[A-Za-z0-9._/-]+\.(webp|jpg|jpeg|png|svg)$/i.test(src) || src.includes('..')) {
+    problems.push(
+      `${label}: heroImage.src لازم يكون مسار جوه مجلد public زي "images/cases/1/foo.webp"، من غير https ومن غير سلاش في الأول.`,
+    );
+  }
+
+  const kind = str(img.kind);
+  if (kind !== 'photo' && kind !== 'diagram') {
+    problems.push(`${label}: heroImage.kind لازم يكون "photo" أو "diagram".`);
+  }
+
+  for (const key of ['width', 'height'] as const) {
+    const v = img[key];
+    if (typeof v !== 'number' || !Number.isInteger(v) || v < 100 || v > 6000) {
+      problems.push(
+        `${label}: heroImage.${key} لازم يكون رقم صحيح بين 100 و6000 (المقاس الأصلي للصورة بالبكسل).`,
+      );
+    }
+  }
+
+  if (str(img.alt).length < 8) {
+    problems.push(`${label}: heroImage.alt مطلوب، وصف حقيقي للصورة لقارئ الشاشة (8 حروف على الأقل).`);
+  }
+  if (str(img.caption).length < 8) {
+    problems.push(`${label}: heroImage.caption مطلوب (السطر اللي بيظهر تحت الصورة).`);
+  }
+
+  const species = str(img.depictsSpecies);
+  const system = str(img.depictsSystem);
+  const ownerSpecies = String(owner.animalType ?? '');
+  const ownerSystem = String(owner.system ?? '');
+  if (species !== ownerSpecies) {
+    problems.push(
+      `${label}: heroImage.depictsSpecies "${species}" لازم يطابق animalType "${ownerSpecies}". الصورة لازم تكون لنفس نوع الحيوان.`,
+    );
+  }
+  if (system !== ownerSystem) {
+    problems.push(
+      `${label}: heroImage.depictsSystem "${system}" لازم يطابق system "${ownerSystem}". الصورة لازم تكون لنفس الجهاز أو الإصابة.`,
+    );
+  }
+
+  const licence = str(img.licence);
+  if (kind === 'photo') {
+    if (!str(img.credit)) {
+      problems.push(`${label}: heroImage.credit مطلوب للصور المنشورة (صاحب الصورة أو المقال).`);
+    }
+    if (!(ALLOWED_LICENCES as readonly string[]).includes(licence)) {
+      problems.push(
+        `${label}: heroImage.licence "${licence}" مش مسموح. المسموح بس: ${ALLOWED_LICENCES.join(' / ')}.`,
+      );
+    }
+    if (!(ALLOWED_LICENCE_URLS as readonly string[]).includes(str(img.licenceUrl))) {
+      problems.push(`${label}: heroImage.licenceUrl لازم يكون لينك الترخيص الرسمي. المسموح: ${ALLOWED_LICENCE_URLS.join(' / ')}.`);
+    }
+    if (!/^https:\/\/\S+$/.test(str(img.sourceUrl))) {
+      problems.push(`${label}: heroImage.sourceUrl مطلوب للصور المنشورة ولازم يبدأ بـ https://.`);
+    }
+  } else if (licence && !(ALLOWED_LICENCES as readonly string[]).includes(licence)) {
+    problems.push(`${label}: heroImage.licence "${licence}" مش مسموح.`);
+  }
+}
+
 // الحقول اللي لازم تكون موجودة ومش فاضية في كل حالة.
 const REQUIRED_TEXT = [
   'id',
@@ -109,6 +200,12 @@ export function validateCases(raw: unknown): VeterinaryCase[] {
     if (typeof c.images !== 'undefined' && !Array.isArray(c.images)) {
       problems.push(`${label}: images لازم تكون قائمة (فاضية [] لو مفيش صور). | images must be a list.`);
     }
+    if (Array.isArray(c.images) && c.images.length > 0) {
+      problems.push(
+        `${label}: الحقل "images" اتلغى. حط الصورة في "heroImage" عشان يبقى ليها وصف وترخيص ومصدر. | "images" is retired, use "heroImage".`,
+      );
+    }
+    checkContentImage(label, c.heroImage, c, problems);
   });
 
   if (problems.length > 0) {
