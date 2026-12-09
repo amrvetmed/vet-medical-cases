@@ -56,7 +56,13 @@ export const commentsReady =
 
 export type CommentsBackend = {
   onUser: (cb: (user: CommentUser | null) => void) => () => void;
-  signIn: () => Promise<void>;
+  // الزائر بيكتب اسمه وبس: فايربيز بتعمله هوية مؤقتة في الخلفية، والهوية دي
+  // بتفضل محفوظة في المتصفح عشان يقدر يمسح تعليقه، وعشان الحظر يقع على الشخص
+  // مش على الاسم اللي ممكن أي حد يكتبه.
+  signInAnonymous: () => Promise<CommentUser>;
+  // دخول جوجل باقي للمشرف بس (لينك فيه ?admin)، عشان يبقى ليه هوية ثابتة
+  // ما تتغيرش لو دخل من متصفح تاني.
+  signInWithGoogle: () => Promise<CommentUser>;
   signOutNow: () => Promise<void>;
   list: (caseId: string) => Promise<CommentItem[]>;
   listAll: () => Promise<CommentItem[]>;
@@ -72,9 +78,14 @@ const MAX_COMMENTS = 300;
 async function createFirebaseBackend(): Promise<CommentsBackend> {
   const cfg = commentsConfig.firebase ?? {};
   const { initializeApp, getApps } = await import('firebase/app');
-  const { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut } = await import(
-    'firebase/auth'
-  );
+  const {
+    getAuth,
+    GoogleAuthProvider,
+    onAuthStateChanged,
+    signInAnonymously,
+    signInWithPopup,
+    signOut,
+  } = await import('firebase/auth');
   const {
     getFirestore,
     collection,
@@ -119,15 +130,24 @@ async function createFirebaseBackend(): Promise<CommentsBackend> {
           u
             ? {
                 uid: u.uid,
-                name: u.displayName || 'طبيب بيطري',
+                name: u.displayName || '',
                 photo: u.photoURL || '',
               }
             : null
         );
       });
     },
-    async signIn() {
-      await signInWithPopup(auth, new GoogleAuthProvider());
+    async signInAnonymous() {
+      const cred = await signInAnonymously(auth);
+      return { uid: cred.user.uid, name: '', photo: '' };
+    },
+    async signInWithGoogle() {
+      const cred = await signInWithPopup(auth, new GoogleAuthProvider());
+      return {
+        uid: cred.user.uid,
+        name: cred.user.displayName || '',
+        photo: cred.user.photoURL || '',
+      };
     },
     async signOutNow() {
       await signOut(auth);
@@ -224,9 +244,15 @@ function createMockBackend(): CommentsBackend {
         if (i >= 0) listeners.splice(i, 1);
       };
     },
-    async signIn() {
+    async signInAnonymous() {
+      user = { uid: 'mock-anon', name: '', photo: '' };
+      emit();
+      return user;
+    },
+    async signInWithGoogle() {
       user = { uid: 'mock-admin', name: 'د. عمرو سهيل', photo: '' };
       emit();
+      return user;
     },
     async signOutNow() {
       user = null;
@@ -306,6 +332,9 @@ export function arabicError(error: unknown): string {
   }
   if (code.includes('unauthorized-domain')) {
     return 'الدخول مش متاح من العنوان ده. المشكلة في إعدادات الموقع.';
+  }
+  if (code.includes('operation-not-allowed') || code.includes('admin-restricted-operation')) {
+    return 'خانة التعليق مش جاهزة دلوقتي. حدّث الصفحة وجرّب تاني، ولو المشكلة مستمرة كلّم إدارة الموقع.';
   }
   if (code.includes('permission-denied')) {
     return 'مش مسموح بالعملية دي. لو المشكلة مستمرة، كلّم إدارة الموقع.';
