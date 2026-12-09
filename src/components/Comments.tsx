@@ -132,6 +132,8 @@ export function Comments({ caseId }: { caseId: string }) {
   const [allComments, setAllComments] = useState<CommentItem[]>([]);
   const [banned, setBanned] = useState<Record<string, boolean>>({});
   const [signingIn, setSigningIn] = useState(false);
+  // لو التحميل قعد كتير من غير رد (مثلاً قاعدة البيانات لسه ما اتعملتش)، بنقول الحقيقة بدل سبينر ما بيخلصش.
+  const [stalled, setStalled] = useState(false);
 
   const isAdmin = Boolean(
     user && ((adminUid && user.uid === adminUid) || (mockMode && user.uid === 'mock-admin'))
@@ -204,6 +206,12 @@ export function Comments({ caseId }: { caseId: string }) {
       if (unsubscribe) unsubscribe();
     };
   }, [caseId]);
+
+  useEffect(() => {
+    if (!loading || stalled) return;
+    const timer = setTimeout(() => setStalled(true), 12000);
+    return () => clearTimeout(timer);
+  }, [loading, stalled]);
 
   const handleSignIn = async () => {
     setSigningIn(true);
@@ -533,9 +541,15 @@ export function Comments({ caseId }: { caseId: string }) {
             )}
 
             {loading ? (
-              <div className="flex items-center gap-2 text-sm text-[#717171]">
-                <Loader2 className="w-4 h-4 animate-spin" /> بنحمّل التعليقات...
-              </div>
+              stalled ? (
+                <p className="text-sm text-[#717171]">
+                  النقاش مش بيتحمّل دلوقتي. حدّث الصفحة بعد شوية.
+                </p>
+              ) : (
+                <div className="flex items-center gap-2 text-sm text-[#717171]">
+                  <Loader2 className="w-4 h-4 animate-spin" /> بنحمّل التعليقات...
+                </div>
+              )
             ) : comments.length === 0 ? (
               <p className="text-sm text-[#717171]">مفيش تعليقات على الحالة دي لسه. ابدأ النقاش.</p>
             ) : (
