@@ -889,14 +889,14 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "مصادر العدوى (S.O.I): Infected horses + Carrier stallions. carrier state في seminal vesicle & venereal transmission هي اللي بتعمل انتقال العدوى، وفيها بيحصل abortion.",
           "طرق العدوى (M.O.I): Respiratory route & Venereal route.",
-          "Morbidity rate: 70–90%. Fatality rate منخفض جدًا ما عدا في young foals. Abortion rate: 50%. I.P: 3–14 يوم.",
+          "نسبة الإصابة: من 70 لـ 90%. نسبة النفوق منخفضة جدًا ما عدا في المهور الصغيرة. نسبة الإجهاض: 50%. فترة الحضانة: من 3 لـ 14 يوم.",
           "حساب الخسارة: لو عندك 100 pregnant mares وحيوان مصاب ← 50% abortion = 50 جنين = خسائر اقتصادية كبيرة.",
         ],
       },
       {
         headingAr: "Shedding & Transmission",
         body: [
-          "Infected animal بي shed الفيروس في:",
+          "الحيوان المصاب بيفرز الفيروس في:",
           "- Nasal discharge",
           "- Vaginal secretion",
           "- Urine",
@@ -907,7 +907,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Pathogenesis",
         body: [
-          "Infection ← inhalation ← invasion of pulmonary macrophage ← Bronchial L.n. ← Viremia / viral septicemia ← specific lesions in small arteries.",
+          "العدوى ← الاستنشاق ← غزو الخلايا البلعمية الرئوية ← الغدة الليمفاوية الشعبية ← وجود الفيروس في الدم ← آفات محددة في الشرايين الصغيرة.",
           "و lesions بتختلف حسب العضو المصاب:",
         ],
       },
@@ -927,17 +927,17 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Clinical signs",
         body: [
-          "Fever، depression and anorexia.",
-          "Conjunctivitis with watery ocular discharge ← Infectious Cellulitis / Pink eye.",
-          "Rhinitis with watery nasal discharge.",
-          "Edema: peri-orbital، في الأرجل، في ventral abdominal wall، في lung (← resp. distress)، وفي intestine (← colic with diarrhea).",
-          "Abortion بنسبة 50%، وبيحصل بعد الأعراض التنفسية.",
+          "حمى، وانخفاض في الحالة، وفقدان شهية.",
+          "التهاب ملتحمة مع إفراز مائي من العين ← التهاب خلوي معدٍ المعروف بالعين الوردية (pink eye).",
+          "التهاب أنف مع إفرازات أنفية مائية.",
+          "تورم: حول العين، وفي الأرجل، وفي جدار البطن السفلي، وفي الرئة (ويعمل ضيق تنفس)، وفي الأمعاء (ويعمل مغص مع إسهال).",
+          "الإجهاض بيحصل بنسبة 50%، وبعد الأعراض التنفسية.",
         ],
       },
       {
         headingAr: "P.M",
         body: [
-          "Degeneration of small arteries in all organs؛ Congestion of visceral organs and L.n؛ S/C edema؛ و Thoracic and abdominal cavities قد تحتوي على سوائل (gross + histopathology).",
+          "تدهور في الشرايين الصغيرة في كل الأعضاء؛ احتقان في الأعضاء الداخلية والغدد الليمفاوية؛ تورم تحت الجلد؛ والتجويفان الصدري والبطنى قد يحتويان على سوائل. (عياني + أنسجة)",
         ],
       },
       {
@@ -945,14 +945,14 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "المعملي (Lab): Virus isolation على T.C، Serology، Histopathology + Clinical picture.",
           "أهم حاجة في histopathology: تشوف damage في small arteries، ولازم preservation للأعضاء المصابة بـ Formalin.",
-          "Samples — Alive: citrated blood، nasal swabs، ocular swabs. Dead: L.n & respiratory tract، & aborted material ← inoculation في T.C ثم التعريف بـ VNT.",
+          "العينات: في الحيوان الحي — دم على سترات، ومسحات أنفية، ومسحات من العين. وفي النافق — الغدد الليمفاوية والجهاز التنفسي، ومواد الإجهاض ← الحقن في مزارع الأنسجة ثم التعريف باختبار تعادل الفيروس (VNT).",
           "السيرولوجي (Serology): Paired serum samples ← seroconversion — زيادة 4-fold في titre دليل infection؛ والزيادة البسيطة بسبب vaccination.",
         ],
       },
       {
         headingAr: "Treatment",
         body: [
-          "No specific TT، لكن يُعطى antibiotic لمنع 2nd infection.",
+          "مفيش علاج نوعي، لكن بيتدي مضاد حيوي لمنع العدوى الثانوية.",
           "- Isolation of the infected animals",
           "- Laxative food",
           "- كمية ثابتة من مياه الشرب",
@@ -994,7 +994,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "It is an acute febrile contagious disease affecting equine، سببه virus. أهم ما يميزه:",
+          "مرض حاد بالحمى ومعدٍ بيصيب الخيل، سببه فيروس. وأهم ما يميزه:",
           "- Respiratory signs",
           "- Neonatal deaths",
           "- Abortion",
@@ -1005,7 +1005,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Etiology",
         body: [
-          "Equine herpes virus (EHV) — نوعان: EHV-1 & EHV-4.",
+          "فيروس الهربس في الخيل (EHV) — نوعان: EHV-1 و EHV-4.",
           "الفيروس بينمو على T.C & ECE & hamster (حيوان تجارب).",
         ],
       },
@@ -1014,14 +1014,14 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "في مزارع التربية (breeding farms): الأعراض التنفسية محصورة في young foals، & abortion في الأفراس.",
           "مصادر العدوى (S.O.I): diseased animals + carrier animals. M.O.I: Inhalation & Ingestion.",
-          "Abortion rate: 90%.",
+          "نسبة الإجهاض: 90%.",
           "الأهمية الاقتصادية (Economic importance): interference with training programs (وده أهم حاجة في الأمراض التنفسية)، & neonatal deaths، & abortion بنسبة 90%.",
         ],
       },
       {
         headingAr: "Pathogenesis",
         body: [
-          "Diseased / Carrier → shedding في: nasal discharge، uterine discharge، fetal membrane، aborted feti → inhalation/ingestion → I.P. 2–20 يوم → Rhinitis في mucous membrane of respiratory tract → Viremia → Resp. signs.",
+          "الحيوان المريض أو الحامل للميكروب بيفرز الفيروس في: الإفرازات الأنفية، وإفرازات الرحم، والأغشية الجنينية، والأجنة المجهضة ← استنشاق أو بلع ← فترة حضانة من 2 لـ 20 يوم ← التهاب أنف في الغشاء المخاطي للجهاز التنفسي ← وجود الفيروس في الدم ← أعراض تنفسية.",
         ],
         table: {
           head: ["المكان", "النتيجة"],
@@ -1035,19 +1035,19 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Clinical signs",
         body: [
-          "Respiratory form:",
+          "الصورة التنفسية:",
           "- Fever",
           "- Conjunctivitis",
           "- Coughing",
           "- Serous nasal discharge",
           "- Slight enlargement of L.n. of throat",
           "و course 3–5 أيام (المرض نفسه بيقعد 1–3 أسابيع).",
-          "Abortion:",
+          "الإجهاض:",
           "- Abortion بدون premonitory signs — وده اللي بيميزه عن EVA.",
           "- Outbreak of abortion بنسبة 90%، وبيحصل 1–4 شهور بعد الأعراض التنفسية.",
-          "Neonatal septicemia:",
+          "التسمم الدموي في المولود:",
           "- بعض foals المصابة in utero بتظهر عليها resp. signs & severe mental depression، والموت خلال 3 أيام.",
-          "Paralytic syndrome:",
+          "متلازمة الشلل:",
           "- Slight to severe ataxia",
           "- Paresis",
           "- Recumbence and death",
@@ -1057,15 +1057,15 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "P.M",
         body: [
-          "Congestion of respiratory tract and lungs.",
-          "Aborted fetus: severe pulmonary congestion، focal hepatic necrosis، & intranuclear acidophilic inclusion bodies (IB) في alveolar and bronchial epithelium — ودي أهم حاجة في histopathology.",
-          "Encephalomyelopathy.",
+          "احتقان في الجهاز التنفسي والرئتين.",
+          "الجنين المجهض: احتقان رئوي شديد، ونخر بؤري في الكبد، وأجسام احتواء نووية محبة للحمض (IB) في الخلايا المبطنة للحويصلات والشعب — ودي أهم حاجة في فحص الأنسجة.",
+          "اعتلال المخ والحبل الشوكي (encephalomyelopathy).",
         ],
       },
       {
         headingAr: "Diagnosis",
         body: [
-          "Clinical picture + P.M. lesions في aborted fetus + Lab:",
+          "الصورة الإكلينيكية + آفات التشريح في الجنين المجهض + التشخيص المعملي:",
           "- Virus isolation on T.C",
           "- Serology: عينتان paired serum samples (بينهم أسبوعان) → seroconversion وزيادة fold-4 في Ab titre = infected.",
           "- Histopathology: intranuclear acidophilic IB في alveolar and bronchial epithelium.",
@@ -1074,7 +1074,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Treatment",
         body: [
-          "No specific TT، لكن antibiotic لمنع 2nd infection.",
+          "مفيش علاج نوعي، لكن بيتدي مضاد حيوي لمنع العدوى الثانوية.",
           "- Isolation",
           "- Laxative food",
           "- مياه شرب ثابتة",
@@ -1092,7 +1092,7 @@ const lessonsRaw: CourseLesson[] = [
           "اللقاحات: live (attenuated) & inactivated — الاتنين متوفرين.",
           "التحصين بيدي short term protection — لأن Herpes ما بيعملش long standing immunity (بيفضل كامن/معطل في الجسم).",
           "بيتعطى عند 3–4 شهور من العمر، ويتكرر كل 3–4 شهور.",
-          "Inactivated vaccine is recommended in pregnant mares.",
+          "اللقاح المثبط (inactivated vaccine) هو الموصى بيه في الأفراس الحامل.",
         ],
       },
       {
@@ -1134,7 +1134,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "It is an infectious disease affecting equine، caused by virus، transmitted by mosquitoes.",
+          "مرض معدٍ بيصيب الخيل، سببه فيروس، وبينتقل بالبعوض.",
           "وبيتميز بـ:",
           "- Mild fever",
           "- Deranged consciousness",
@@ -1147,7 +1147,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "The organism",
         body: [
-          "EEV = Equine Encephalomyelitis Virus — Family: Togaviridae، Genus: Alpha virus، وله 3 serotypes:",
+          "فيروس التهاب المخ والحبل الشوكي في الخيل (EEV) — العائلة Togaviridae، الجنس Alpha virus، وله 3 أنواع سيرولوجية:",
           "- EEE (Eastern)",
           "- WEE (Western)",
           "- VEE (Venezuelan)",
@@ -1156,7 +1156,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Epidemiology",
         body: [
-          "Occurrence:",
+          "الانتشار:",
           "- EEE → شرق نهر Mississippi",
           "- WEE → غربه وكندا",
           "- VEE → شمال أمريكا الجنوبية (أمريكا الوسطى والجنوبية)",
@@ -1164,15 +1164,15 @@ const lessonsRaw: CourseLesson[] = [
           "الخيل مش مصدر العدوى: الفيروس ما بينتقلش من الخيل للخيل، والخيل بيتصاب by the way = Accidental (عرضي)؛ reservoir هو الطيور المائية والزواحف، والفيروس بيتضاعف في swamp mosquitoes.",
           "طرق العدوى (M.O.I): mainly by mosquitoes — الناقل البيولوجي.",
           "نسبة الإصابة (Morbidity): حوالي 20% وتختلف حسب الظروف المناخية وعدد mosquitoes.",
-          "Fatality: EEE & VEE = 40–80%؛ WEE = 20–30%.",
-          "Zoonotic importance ✓ (العدوى ممكن تتنقل للإنسان والقردة).",
+          "نسبة النفوق: في EEE و VEE من 40 لـ 80%؛ وفي WEE من 20 لـ 30%.",
+          "بينتقل للإنسان (zoonotic) — العدوى ممكن تتنقل للإنسان والقردة.",
           "دورة الانتقال (كما رُسمت في الملزمة): Swamp birds & cold blooded animals → mosquitoes → Man / Horses / Monkeys → other birds → swamp mosquitoes. والدورة بتفضل قائمة في wildlife، & mosquito لو دخلت البيئة المستأنسة بتنقل الفيروس للخيل والإنسان والقردة بالصدفة.",
         ],
       },
       {
         headingAr: "Pathogenesis",
         body: [
-          "Infection → extensive proliferation in the blood خلال incubation period (1–3 أسابيع) → Viremia →:",
+          "العدوى ← تكاثر واسع في الدم خلال فترة الحضانة (من 1 لـ 3 أسابيع) ← وجود الفيروس في الدم ←:",
           "- Fever، depression، anorexia",
           "- CNS → damage of neurons → nervous signs",
         ],
@@ -1180,26 +1180,26 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Clinical signs",
         body: [
-          "Fever، depression and anorexia (بسبب viremia).",
-          "Early nervous signs: hypersensitivity to touch and sound (مع تشنجات)، transient excitement، tremors in muscles of the shoulders، restlessness، walking blindly in a circle، severe mental depression.",
+          "حمى وانخفاض في الحالة وفقدان شهية (بسبب وجود الفيروس في الدم).",
+          "العلامات العصبية المبكرة: فرط حساسية للمس والصوت (مع تشنجات)، هياج مؤقت، رعشة في عضلات الكتف، عدم ارتياح، مشي أعمى في دايرة، وانخفاض شديد في الحالة النفسية.",
           "ثم Stage of Paralysis.",
         ],
       },
       {
         headingAr: "P.M",
         body: [
-          "No gross lesions.",
-          "Histopathology في brain: Perivascular cuffing (infiltration of lymphocytes حول أوعية meninges)، damage of neurons، liquefactive necrosis، cerebral hemorrhage — وكلها microscopic مش gross.",
+          "مفيش آفات عيانية (no gross lesions).",
+          "فحص الأنسجة في المخ: تجمع خلايا لمفاوية حول الأوعية (perivascular cuffing) في أغشية المخ، وتلف في الخلايا العصبية، ونخر مسيل (liquefactive necrosis)، ونزيف مخي — وكلها تغييرات ميكروسكوبية مش عيانية.",
         ],
       },
       {
         headingAr: "Diagnosis & Treatment",
         body: [
-          "Clinical picture + Lab:",
+          "الصورة الإكلينيكية + التشخيص المعملي:",
           "- Virus isolation (blood، CSF، brain tissues) into mice",
           "- Serology: HI، CFT، VNT",
           "- Histopathology",
-          "No specific treatment، لكن complete rest & nursing & supportive TT (ample bedding & turning of the recumbent animal).",
+          "مفيش علاج نوعي، لكن راحة كاملة وتمريض وعلاج داعم (فرشة كويسة وتقليب الحيوان المضطجع).",
         ],
       },
       {
@@ -1233,7 +1233,7 @@ const lessonsRaw: CourseLesson[] = [
           "اسم آخر: Swamp fever — سُمي كده لأنه بيعمل أنيميا، & swamp fever من الأماكن اللي فيها مياه ومستنقعات.",
           "التعريف (Def): It is an acute, subacute or chronic infectious disease affecting equine. Caused by virus، وبيتميز بـ long relapsing illness.",
           "فيه 3 forms: Acute / Sub-acute / Chronic.",
-          "Infectious not contagious (محتاج وسيلة / عامل مساعد) — مش انتقال مباشر، زي AIDS اللي هو immunodeficiency.",
+          "معدٍ بين الأنواع وليس بين الأفراد (infectious not contagious)، ومحتاج وسيلة أو عامل مساعد — مش انتقال مباشر، زي الإيدز اللي هو نقص مناعة.",
         ],
       },
       {
@@ -1266,14 +1266,14 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Clinical signs",
         body: [
-          "Intermittent fever؛ Depression؛ Severe anemia؛ Petechiation of mucosa.",
-          "acute form بيستمر 3–5 أيام وينتهي بالموت أو يتحول لـ subacute؛ و relapse بيحصل بعد 1–2 أسبوع أو 1–2 شهر.",
+          "حمى متقطعة؛ انخفاض في الحالة؛ أنيميا شديدة؛ نقط نزفية في الأغشية المخاطية (petechiation).",
+          "الصورة الحادة بتستمر من 3 لـ 5 أيام وتنتهي بالموت أو تتحول لصورة تحت حادة؛ والانتكاسة (relapse) بتحصل بعد أسبوع أو اتنين أو بعد شهر أو اتنين.",
         ],
       },
       {
         headingAr: "P.M",
         body: [
-          "Petechial hemorrhage في Kidney، Spleen، Liver.",
+          "نزيف نقطي في الكلى والطحال والكبد.",
           "والنزيف مرتبط بالأنيميا + thrombocytopenia: نقص clotting factors.",
         ],
       },
@@ -1281,7 +1281,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Diagnosis & Treatment & Prevention",
         body: [
           "التشخيص (Diagnosis): clinical picture صعبة / غير مميزة؛ Lab: hematology، virus isolation on TC، Serology: AGID & cELISA.",
-          "TT: no specific treatment، لكن antibiotics لمنع 2nd infection؛ blood transfusion & fluid therapy؛ supportive TT.",
+          "العلاج: مفيش علاج نوعي، لكن مضادات حيوية لمنع العدوى الثانوية؛ نقل دم وسوائل بالوريد؛ وعلاج داعم.",
           "الوقاية (Prevention): Insect control؛ disinfection of needles؛ لا يوجد vaccine بسبب antigenic drift.",
         ],
       },
@@ -1303,7 +1303,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "Moldy corn disease = Equine encephalomalacia → mycotoxicosis by Fusarium.",
+          "مرض الذرة المتعفنة (moldy corn disease) = تلين المخ في الخيل (equine encephalomalacia) → تسمم فطري (mycotoxicosis) بسبب فطر Fusarium.",
         ],
       },
       {
