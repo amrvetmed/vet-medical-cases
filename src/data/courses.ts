@@ -51,6 +51,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الحصان مهم كـ working animal وكمان له esthetic value (سباقات و.)racing & showing industry و Strangles من أخطر الأمراض اللي تأثر على الاتنين.",
           "سمي «حضبة الخيل» لأن الحيوان اللي بيعدي عليه المرض مرة واحدة بياخد solid immunity لطول عمره والمرض. self-limiting الـ 4 علامات الأساسية:",
+          "① Coughing.",
           "② Nasal discharge.",
           "③ Difficulty in swallowing.",
           "④ Swelling in the throat region.",
@@ -315,6 +316,7 @@ const lessonsRaw: CourseLesson[] = [
           "Sporothrix. (Sporotrichum) schenkii فطر:Etiology من scanty بتنزل كمية قليلة nodules؛ الـ lower limbs في الـ Clinical signs: multiple nodular lesions lymph nodes NOT involved و lymph vessels أسابيع؛ 4؛ الشفاء خلال serous discharge.",
           "Diagnosis.: clinical signs، direct microscopy، culture of pus، intra-dermal inoculation in rats بيستجيب للعلاج Treatment: local dressing with iodine + systemic iodides.",
           "Control.: dressing of abrasions، disinfection of bedding، isolation and treatment of clinical cases قاعدة عامة في الملزمة: أي حاجة بتحصل في الجلد وتعمل جرح → أي جرح جديد بيبقى. portal of entry وأي إصابة جلدية ممكن يكون فيها:",
+          "① exudate.",
           "② involvement of lymph vessel.",
           "③ involvement of lymph node وعلى.",
           "التلاتة دي بنفرق بين الأمراض..",
@@ -362,7 +364,9 @@ const lessonsRaw: CourseLesson[] = [
           "Infectious not contagious — مفيش انتقال من حيوان لحيوان.",
           "أي stimulus بسيط (حتى لمسة) الحيوان بيرد عليه برد فعل عضلي مبالغ فيه.",
           "Tetanus بيدخل في مجموعة الأمراض اللي بتنتقل عن طريق الجلد:",
+          "① Glander.",
           "② Epizootic lymphangitis.",
+          "③ Tetanus.",
           "Clostridium tetani — Gram +ve، anaerobic، rod shape with rounded ends، spore former at its drum-stick(وده بيديها شكل subterminal أو terminal)terminal end.",
           "الـ spore بتفضل في التربة سنوات؛ و Tr. iodine و H2O2 بيقتلوا الـ spores في خلال ساعات قليلة.",
           "الميكروب بيفرز exotoxins نوعين Tetanolysin — hemolysis of RBCs in vitro:",
@@ -409,6 +413,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "Clinical. signs:",
           "① ساعات بتبقى الحالة tetanus ومفيش جرح ظاهر:idiopathic tetanus → ممكن الجرح في internal organ، أو حصل healing للجرح خلال الـ. incubation period.",
+          "② History.",
           "Incubation period: 20–40 يوم؛ والـ incubation الطويلة بتدل على prognosis أحسن، ولو مكان الجرح قريب من الـ CNS → incubation قصيرة. bad prognosis →",
           "Lock jaws، Short incubation period، Rise of body temperature (fever)،: في Prognosis bad",
           "هل بنعمل Isolation & Identification؟ لا. لأن الميكروب non-invasive وموجود بس في الـ portal of هو tetanospasmin والـ، anaerobic microenvironment بتحصل في الـ multiplication والـ،الجرح entry اللي بيروح للـ. synaptic junction",
@@ -420,6 +425,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الأهداف الثلاثة Elimination:",
           "① للميكروب في الجرح Neutralization.",
+          "② للـ toxin.",
           "③ Muscle relaxant (لأن.",
           "IV or stomach tube feeding، rectal enema، back raking،: ومعه.)spasm بيعمل tetanospasmin catheterization، و dark place — نمنع الضجة والضوء.",
           "Elimination of the cause (M.O.) ① ما toxin عشان الـ، toxin اللي فيه الـ necrotic tissue (تنظيف الجرح وشيل الـ Trimming of the wound توصلش للـ.)nerve ending",
