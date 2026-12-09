@@ -29,7 +29,7 @@ const decodeExplanation = (b64: string) => {
   }
 };
 
-export default function CourseExam() {
+export function CourseExam() {
   const { animal = 'horses', course = 'horse-diseases' } = useParams();
   const base = `/courses/${animal}/${course}`;
   const questions = HORSES_EXAM;

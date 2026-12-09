@@ -18,6 +18,7 @@ import { Courses } from '@/pages/Courses';
 import { AnimalCourses } from '@/pages/AnimalCourses';
 import { CourseLessons } from '@/pages/CourseLessons';
 import { LessonDetail } from '@/pages/LessonDetail';
+import { CourseExam } from '@/pages/CourseExam';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { VisitCounter } from '@/components/VisitCounter';
 
