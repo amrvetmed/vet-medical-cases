@@ -154,11 +154,14 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج",
         body: [
-          "Nursing ① (لو حيوان بأعراض Strangles دخل العيادة): Isolation في stress-free stall + complete rest؛ Easily swallowed food (بسبب purulent secretions)؛ Washing the nostrils بـ sodium bicarbonate solution بتذوب الـ purulent discharge؛ Medicated steam بـ camphor oil.",
-          "Specific treatment ②: Penicillin كان الـ drug of choice لفترة طويلة، لكن بسبب الـ resistance ظهرت semisynthetic، والأفضل عمل antimicrobial sensitivity test. Sulphatrimethoprime الأفضل لأنه ممكن يحقن IV، والحقن في الوريد أفضل لأن المادة irritant على مكان الحقن.",
-          "ليه نستخدم antibiotics أصلاً؟ ① الميكروب بياخد الـ cycle بتاعه وبيعمل التهابات. ② لو الحيوان اتعرض لـ stress ممكن يحصل metastasis. ملاحظة من المراجعة: ممكن نستخدم Tylosin، Doxycycline، Oxytetracycline (مع ملاحظة إن ليها مشاكل).",
-          "Supportive ③: Glucose + Multivitamins.",
-          "Surgical ④: لو حصل abscessation ← تدخل جراحي/تصريف؛ والـ metastasis ممكن يحصل وقت الـ ripening.",
+          "1. Nursing (لو حيوان بأعراض Strangles دخل العيادة): Isolation في stress-free stall + complete rest؛ Easily swallowed food (بسبب purulent secretions)؛ Washing the nostrils بـ sodium bicarbonate solution بتذوب الـ purulent discharge؛ Medicated steam بـ camphor oil.",
+          "2. Specific treatment: Penicillin كان الـ drug of choice لفترة طويلة، لكن بسبب الـ resistance ظهرت semisynthetic، والأفضل عمل antimicrobial sensitivity test. Sulphatrimethoprime الأفضل لأنه ممكن يحقن IV، والحقن في الوريد أفضل لأن المادة irritant على مكان الحقن.",
+          "ليه نستخدم antibiotics أصلاً؟",
+          "- الميكروب بياخد الـ cycle بتاعه وبيعمل التهابات.",
+          "- لو الحيوان اتعرض لـ stress ممكن يحصل metastasis.",
+          "ملاحظة من المراجعة: ممكن نستخدم Tylosin، Doxycycline، Oxytetracycline (مع ملاحظة إن ليها مشاكل).",
+          "3. Supportive: Glucose + Multivitamins.",
+          "4. Surgical: لو حصل abscessation ← تدخل جراحي/تصريف؛ والـ metastasis ممكن يحصل وقت الـ ripening.",
         ],
       },
       {
@@ -343,7 +346,11 @@ const lessonsRaw: CourseLesson[] = [
           "Epizootic lymphangitis: الإعدام في المنطقة الخالية، والعزل والعلاج في المنطقة المتوطنة، وتطهير الـ bedding والـ utensils.",
           "Ulcerative lymphangitis: good hygiene in stables + disinfection of abrasions.",
           "Sporotrichosis: dressing of abrasions، disinfection of bedding، isolation and treatment of clinical cases.",
-          "قاعدة عامة في الملزمة: أي حاجة بتحصل في الجلد وتعمل جرح ← أي جرح جديد بيبقى portal of entry. وأي إصابة جلدية ممكن يكون فيها: ① exudate. ② involvement of lymph vessel. ③ involvement of lymph node. والتلاتة دي بنفرق بين الأمراض.",
+          "قاعدة عامة في الملزمة: أي حاجة بتحصل في الجلد وتعمل جرح ← أي جرح جديد بيبقى portal of entry. وأي إصابة جلدية ممكن يكون فيها:",
+          "- Exudate",
+          "- Involvement of lymph vessel",
+          "- Involvement of lymph node",
+          "والتلاتة دي بنفرق بين الأمراض.",
         ],
       },
       {
@@ -861,8 +868,12 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Shedding & Transmission",
         body: [
-          "الـ Infected animal بي shed الفيروس في: Nasal discharge، Vaginal secretion، Urine، Aborted material. والانتقال بـ Inhalation.",
-          "الـ Carrier stallion بي shed في الـ Semen، والانتقال بـ Venereal (mating)؛ والفحل بيفضل حامل الفيروس في الـ seminal vesicle لفترة طويلة بدون أعراض، وبينقل العدوى للأفراس.",
+          "الـ Infected animal بي shed الفيروس في:",
+          "- Nasal discharge",
+          "- Vaginal secretion",
+          "- Urine",
+          "- Aborted material",
+          "والانتقال عن طريق الـ Inhalation.",
         ],
       },
       {
@@ -914,7 +925,11 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Treatment",
         body: [
           "No specific TT، لكن يُعطى antibiotic لمنع الـ 2nd infection.",
-          "Isolation of the infected animals؛ laxative food؛ وكمية ثابتة من مياه الشرب؛ complete rest؛ supportive TT (Vit. A / Vit. C).",
+          "- Isolation of the infected animals",
+          "- Laxative food",
+          "- كمية ثابتة من مياه الشرب",
+          "- Complete rest",
+          "- Supportive TT (Vit. A / Vit. C)",
         ],
       },
       {
