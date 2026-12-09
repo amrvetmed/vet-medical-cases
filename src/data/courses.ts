@@ -27,13 +27,16 @@ const coursesRaw: Course[] = [
     titleEn: "Equine Diseases",
     descriptionAr: "كورس أمراض الخيل: الأمراض البكتيرية زي خناق الخيل والرعام والكزاز، والفيروسية زي الأنفلونزا و EVA & EVR، والطفيلية زي السترونجيلس والجرب.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
-  },  {
+    lessonsCount: 15,
+  },
+  {
     slug: "sheep-diseases",
     animalSlug: "sheep-goats",
     titleAr: "أمراض الأغنام والماعز",
     titleEn: "Sheep & Goat Diseases",
-    descriptionAr: "كورس أمراض الأغنام والماعز: الفيروسية زي Border disease & RVF & PPR & Blue tongue، والبكتيرية زي CLA والبروسيلا والتسمم المعوي، والطفيلية زي Coenurosis & Oestrus ovis.",
+    descriptionAr: "كورس أمراض الأغنام والماعز: الفيروسية زي Border disease & RVF & PPR & Blue tongue، والبكتيرية زي CLA والبروسيلا والتلاميديا، والطفيلية زي Coenurosis & Oestrus ovis.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    lessonsCount: 20,
   },
 ];
 
@@ -2236,6 +2239,195 @@ const lessonsRaw: CourseLesson[] = [
           "ملوش علاج وملوش vaccine، والحالات اللي بتصاب بـ Scrapie بتكون 100% ميتة.",
           "بيتخلف عن جنون البقر في حاجة واحدة: بيسموه مرض الحكة، الحيوان بيحك في نفسه ويحك ضد أي حاجة صلبة (rubbing and itching against hard object)، فالصوف بيقع، ودي من أهم علامات المرض.",
           "detection بيعتمد على حاجة واحدة بس: بعد ما الحيوان يموت، تاخد المخ وتشوف spongy form encephalopathy.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "listeriosis",
+    courseSlug: "sheep-diseases",
+    order: 8,
+    lectureAr: "المحاضرة 4",
+    titleAr: "الليستيريا (Listeriosis)",
+    titleEn: "Listeriosis / Circling disease",
+    sourcePages: "صفحات 12–14",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض بكتيري مرتبط بالسيلاج الفاسد، وله 3 صور: septicemic و abortive و nervous (الحيوان بيلف في دايرة).",
+          "Infectious disease بيصيب الأغنام وغيرها من الثدييات بما فيها الإنسان، وبيتميز بـ:",
+          "1. Encephalitis",
+          "2. Abortion",
+          "3. Septicemia",
+          "سببه Listeria monocytogenes.",
+          "ليه الاسم؟ كلمة monocytogenes لأنها لو حقنت في أي lab animal بتزوّد monocytes (monocytosis)، بس ده في lab animal فقط مش في الحيوان. و Circling disease لأن الحيوان المصاب بيقعد يلف في دايرة، والاسم ده بييجي في كل animal species وحتى الإنسان.",
+          "المهم تعرف 3 forms: septicemic و abortive و nervous (circling)، وأهمهم circling.",
+        ],
+      },
+      {
+        headingAr: "الوبائية Epidemiology",
+        body: [
+          "مش contagious بالمعنى المباشر: بتصيب كل animal spp وحتى الإنسان، وبتعيش في كل حاجة.",
+          "موجودة في soil و fecal matter، والحيوان بيبقى طبيعي بس حامل البكتيريا في برازه (carrier).",
+          "لو عندي أكل contaminated وحطيته في التلاجة، دي أحسن حاجة لعزل Listeria: الصح إننا نحط العينة في التلاجة شوية قبل العزل (cold enrichment)، لأن كل الأجواء بتساعد على النمو.",
+          "في مصر: الحالات من أول ديسمبر لـ مايو، يعني الشتا والربيع، ومش هتلاقيها في الحر.",
+          "مرتبطة دايًما بـ silage (البرسيم المكمور) bad quality: pH بتاعه أكبر من 5 = بيئة مناسبة لنمو mycotic infection. و good silage لازم pH أقل من 4.5 (highly acidic).",
+          "Mode of infection: Ingestion أساسًا. و Rodents (الفئران) natural reservoir.",
+          "Species susceptibility: mainly ruminants، وأحيانًا horse و pig و dog و cat و man.",
+          "Course: 10 أيام.",
+          "المرض sporadic، وده مش outbreak: مثال، قطيع 1000 غنمة مات منهم 450، هو حالات فردية.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "الصور التلاتة بتختلف بالمين والعمر:",
+        ],
+        table: {
+          head: ["الصورة", "مين بتجيله", "الأعراض"],
+          rows: [
+            ["Septicemic form", "الصغار و monogastric (dogs, cats, equine) والإنسان", "Gastroenteritis · Fever (في أول 5 أيام)"],
+            ["Abortive form", "الحيوانات الحامل", "Late stage abortion (آخر شهرين من الحمل في الغنم) · Retained placenta · Uterine discharge · وفيه fever بس مش لفترة طويلة"],
+            ["Nervous form (most common)", "الحيوانات الكبيرة / ruminants", "Circling in one direction · Unilateral facial paralysis · Dropping of one or both ears · Head deviation و head tilt · Drop of lower jaw · Lip paralysis · Blindness · Micro abscess in brain و opacity"],
+          ],
+        },
+      },
+      {
+        headingAr: "تفاصيل الصورة العصبية",
+        body: [
+          "في المراحل الأخيرة: الحيوان بيبقى recumbent ومش قادر يقوم لوحده، بس لسه قادر يحرك رجله، وفيه ataxia.",
+          "circling: micro abscess في حتة معينة من المخ، فالجهة اللي فيها abscess هو اللي بيلف حواليها، بيلف في نفس المحور زي البرجل.",
+          "الحرارة بتبقى مرتفعة في أول 5 أيام، وبعد كده ترجع طبيعي.",
+          "الشلل النصفي بيتشاف بالعين: عين متضررة من الإضاءة ومش عارف يفتحها والتانية طبيعية، ودن متدلية والتانية لأ، وراسه مايلة، ولما تعدلها ترجع تاني.",
+        ],
+      },
+      {
+        headingAr: "الصفة التشريحية Postmortem",
+        body: [
+          "Nervous form: micro abscess in brain، ودي مش بتتشوف بالعين المجردة. لو الحيوان جاله Listeriosis ومات وجيت تشرحه، هتلاقي كله طبيعي حتى المخ، فمحتاج histopathology.",
+          "Septicemic و abortive form: تدور على حاجتين، الكبد والطحال: necrotic foci في liver، وممكن تشوفها بالعين المجردة، وممكن في spleen.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والتفريق Diagnosis & differential",
+        body: [
+          "History of silage feeding · Clinical signs · PM lesion · Histopathological lesions · Bacterial isolation (gold standard).",
+          "فيه serological test اسمه Anton، مش مستخدم، بس ممكن يتسأل على اسمه في الشفوي.",
+          "Differential Diagnosis: Polioencephalomalacia (Vit B1 / Thiamine deficiency): الأغنام دماغها بتبقى لورا، وأول ما يلف دماغه لورا بيقوم مقلوب.",
+          "Oestrus Ovis: larval stage بيعيش في nasal sinus، وساعات يدخل cranial sinus ويعمل حركات زي circling.",
+          "Coenurus cerebralis.",
+          "وكل الأمراض اللي بتعمل abortion.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "Penicillin هو drug of choice بجرعة عالية: 44 ألف IU/kg أول أسبوع، وبعدين 22 ألف IU/kg الأسبوع التاني. وفيه حالات ممكن تدي أسبوع واحد بس وبتدي نتيجة كويسة.",
+          "Sulphonamides (Borgal): أبحاث قالت إنها كانت أحسن دوا، وبتعتبر أحسن من ناحية penetration لـ blood-brain barrier.",
+          "Oxytetracycline، الاختيار التالت.",
+          "anti-inflammatory ومهم جدًا.",
+          "معظم حالات Listeria، خصوصًا nervous، بتبقى hopeless، ونجاح العلاج بيعتمد على rapid intervention.",
+        ],
+      },
+      {
+        headingAr: "السيطرة Control",
+        body: [
+          "أهم حاجة good quality silage (pH أقل من 4.5)، وممنوع ندي للحيوان حاجة فيها mold أو عفن.",
+          "فيه تحصين ميت، لكن مش متاح في معظم الدول.",
+        ],
+      },
+    ],
+    examPoints: [
+      "Listeria = silage فاسد pH > 5 + circling + micro abscess (بس بـ histopathology) + Penicillin 44 ألف ثم 22 ألف + Anton test بالاسم",
+    ],
+  },
+  {
+    slug: "coenurosis",
+    courseSlug: "sheep-diseases",
+    order: 9,
+    lectureAr: "المحاضرة 4",
+    titleAr: "السينوريازس (Coenurosis)",
+    titleEn: "Coenurosis",
+    sourcePages: "صفحة 14",
+    sections: [
+      {
+        headingAr: "التعريف والمسبب Definition & etiology",
+        body: [
+          "كيس في المخ من مرحلة يرقية لدودة الكلب: circling و blindness من غير حرارة، والعلاج ممكن ميجيبش نتيجة.",
+          "Invasion of the brain and spinal cord by the intermediate stage of Taenia multiceps (Coenurus cerebralis).",
+          "Coenurus cerebralis = intermediate stage بتاع Taenia multiceps.",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathogenesis",
+        body: [
+          "الكلب المصاب بينزل eggs مع fecal matter، والغنمة بتاكل البرسيم الملوث ده.",
+          "البيضة تدخل intestine وتتحرر منها Oncosphere اللي فيها Hexacanth embryo، وتدخل blood circulation وتوصل لـ brain و spinal cord.",
+          "course هنا ممكن يبقى من 3 لـ 6 شهور، على عكس Listeria اللي كانت 10 أيام. ودي حاجة تساعدني أفرق بين المرضين، بالإضافة للحرارة: Listeria فيها حرارة، هنا لأ.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "مفيش حرارة، فيه circling و blindness.",
+          "الحيوان ممكن يقعد شهر كامل طبيعي، بيأكل وبيلف، وفي الآخر يا إما يتحسن (regression) يا إما يموت، وبنسبة كبيرة جدًا بيموت.",
+          "Sporadic.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والعلاج والسيطرة Diagnosis, treatment & control",
+        body: [
+          "Diagnosis: Radiology.",
+          "Treatment: Albendazole 25 mg/kg لمدة 6 أيام ورا بعض؛ وأحيانًا ممكن Fenbendazole أو Praziquantel (بتاع Cestode) ميجيبش أي نتيجة. وفي الإنسان ممكن يتعالج جراحيًا.",
+          "Control: 1. عالج الحيوان المصاب، لأنه ممكن يتدبح في المجازر ويرموه والكلب ياكله · 2. عالج الكلاب المصابة · 3. Hygienic disposal للحيوانات المصابة في المجازر · 4. منع تلوث العليقة ببراز الكلاب.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "oestrus-ovis",
+    courseSlug: "sheep-diseases",
+    order: 10,
+    lectureAr: "المحاضرة 4",
+    titleAr: "ذبابة الأنف (Oestrus Ovis)",
+    titleEn: "Oestrus Ovis",
+    sourcePages: "صفحات 14–15",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "ذبابة ترمي يرقاتها في المناخير: عطس وإفراز مخاطي من غير حرارة، والعلاج Ivermectin.",
+        ],
+      },
+      {
+        headingAr: "المسبب ودورة الحياة Etiology & life cycle",
+        body: [
+          "Oestrus Ovis حشرة (fly) بتعمل pathogenic effect في الحيوان أو حتى في الإنسان.",
+          "adult بيطير حوالين الحيوان أو الإنسان ويقعد يزن، فالحيوان مبيأكلش كويس خالص.",
+          "Oestrus Ovis مش بتندس eggs مباشرة: larva بتنزل وهي L1، ولما توصل لـ nasal sinus تتحول لـ L2، وبيبقى ليها مخالب وبتيبقى segmented، وتقعد تقطع في mucus membrane.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "Rhinitis · Sneezing · Coughing · Mucopurulent discharge (وممكن يدخل bacterial infection).",
+          "مفيش أي ارتفاع في درجة الحرارة.",
+          "larva تقعد حوالي 5 أو 6 شهور في المنطقة دي، والحيوان يعطس فينزل larva في الأرض وتبقى مرئية؛ تقعد أسبوع في التربة وبعد كده يحصلها pupation وتتحول لـ adult، و adult يعيش أسبوع أو اتنين وبعدين يموت.",
+          "في بعض الحالات L2 تدخل cranial sinus وتعمل damage في brain.",
+          "على عكس Listeria، مفيش circling هنا خالص.",
+        ],
+      },
+      {
+        headingAr: "التشخيص والعلاج والسيطرة Diagnosis, treatment & control",
+        body: [
+          "PM هنا مهم جدًا ويساعد في التشخيص.",
+          "Treatment: Ivermectin 200 microgram/kg.",
+          "Control: insect control و repellant.",
         ],
       },
     ],

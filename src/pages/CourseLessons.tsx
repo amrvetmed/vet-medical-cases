@@ -35,7 +35,7 @@ export function CourseLessons() {
           <Badge className="bg-white/10 text-white mb-4">{course.titleEn}</Badge>
           <h1 className="text-3xl md:text-4xl font-bold mb-3">{course.titleAr}</h1>
           <p className="text-white/80 leading-relaxed max-w-2xl">{course.descriptionAr}</p>
-          <p className="text-white/60 text-sm mt-3">{lessons.length} درس بالترتيب</p>
+          <p className="text-white/60 text-sm mt-3">{lessons.length} من {course.lessonsCount ?? lessons.length} درس بالترتيب</p>
         </div>
       </section>
 

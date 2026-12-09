@@ -37,7 +37,7 @@ export function LessonDetail() {
             <Link to={base} className="hover:text-white">{course.titleAr}</Link>
           </nav>
           <div className="flex items-center gap-2 mb-3 flex-wrap">
-            <Badge className="bg-[#49c48c] text-white">الدرس {position} من {total}</Badge>
+            <Badge className="bg-[#49c48c] text-white">الدرس {position} من {course.lessonsCount ?? total}</Badge>
             <Badge className="bg-white/10 text-white">{lesson.lectureAr}</Badge>
           </div>
           <h1 className="text-2xl md:text-4xl font-bold leading-tight">{lesson.titleAr}</h1>
