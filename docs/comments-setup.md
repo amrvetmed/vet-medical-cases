@@ -71,3 +71,40 @@
 - الردود مستوى واحد: أي حد داخل يقدر يرد على تعليق، والرد بيظهر تحت التعليق الأصلي.
 - تعليق عليه ردود مايتحذفش قبل الردود: لازم تمسح الردود الأول، عشان مفيش ردود تفضل معلقة لوحدها.
 - القيم اللي بتتبعت (apiKey وappId وغيرهم) مش أسرار، ومصممة إنها تتحط في كود الموقع. الحماية الحقيقية في ملف `firestore.rules`.
+
+---
+
+## لو محرر القواعد مش بيفتح على الموبايل
+
+محرر القواعد في Firebase Console مش بيفتح على بعض متصفحات الموبايل (بيفضل يحمّل ومش بيخلص). البديل إنك تنشر الملف من **Google Cloud Shell** (`shell.cloud.google.com`) بحسابك، من غير أي مفتاح خاص.
+
+الأسهل: من Cloud Shell شغّل سطر واحد، وهو بيعمل كل حاجة:
+
+```bash
+curl -sL https://raw.githubusercontent.com/amrvetmed/vet-medical-cases/main/scripts/deploy-rules.sh | bash
+```
+
+ولو حبيت تعملها بإيدك، دي الخطوتين اللي شغالين فعلاً.
+
+الأولى: اعمل نسخة قواعد جديدة (`body.json` فيه `{"source": {"files": [{"name": "firestore.rules", "content": "..."}]}}` والمحتوى هو نص `firestore.rules`):
+
+```bash
+TOKEN="$(gcloud auth print-access-token)"
+curl -s -X POST "https://firebaserules.googleapis.com/v1/projects/vetmed-comments/rulesets" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "x-goog-user-project: vetmed-comments" \
+  -H "Content-Type: application/json" \
+  -d @body.json
+```
+
+الثانية: اربط القواعد دي بإصدار Firestore (`rulesetName` هو الاسم اللي رجع من الخطوة الأولى):
+
+```bash
+curl -s -X POST "https://firebaserules.googleapis.com/v1/projects/vetmed-comments/releases" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "x-goog-user-project: vetmed-comments" \
+  -H "Content-Type: application/json" \
+  -d '{"name":"projects/vetmed-comments/releases/cloud.firestore","rulesetName":"projects/vetmed-comments/rulesets/..."}'
+```
+
+**مهم:** هيدر `x-goog-user-project: vetmed-comments` لازم في كل نداء لما تكون بتستخدم توكن حسابك (مش حساب خدمة). من غيره السيرفر بيرد `400 INVALID_ARGUMENT` من غير أي تفاصيل، وده بيضيّع وقت كبير في تخمين السبب.

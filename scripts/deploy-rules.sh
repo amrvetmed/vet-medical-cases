@@ -53,7 +53,9 @@ def call(method, url, body=None, auth=True):
         headers["Content-Type"] = "application/json"
     if auth:
         headers["Authorization"] = "Bearer " + TOKEN
-        # Some Google APIs want a quota project on user credentials.
+        # Required on every call made with the owner's gcloud user token.
+        # Without it the API answers 400 INVALID_ARGUMENT with no details.
+        # A service account does not need it.
         headers["X-Goog-User-Project"] = PROJECT
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
     try:
