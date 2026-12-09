@@ -1520,7 +1520,6 @@ const lessonsRaw: CourseLesson[] = [
           "Morphology: T. equiperdum — not distinct / similar to T. evansi: undulating membrane & free flagellum.",
           "T. equiperdum مش بتفضل في الدم، إنما في tissue fluid.",
           "N.B: الأمراض المنقولة جنسيًا في الخيل هي EVA & Dourine.",
-          "N.B: الأمراض venereal في الخيل: EVA & Dourine.",
         ],
       },
       {
