@@ -61,7 +61,7 @@ export function LessonDetail() {
               {section.body.length > 0 && <LessonParagraphs body={section.body} />}
               {section.table && (
                 <div className="mt-4 -mx-4 px-4 overflow-x-auto">
-                  <table className="w-full min-w-[520px] border-collapse text-sm">
+                  <table className="w-full border-collapse text-xs sm:text-sm">
                     <thead>
                       <tr className="bg-[#f0f9f4]">
                         {section.table.head.map((h, j) => (

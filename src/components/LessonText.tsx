@@ -22,7 +22,7 @@ const count = (text: string, re: RegExp) => (text.match(re) || []).length;
 const isMixed = (text: string) => count(text, ARABIC) > count(text, LATIN);
 
 /** Runs of Latin words, so a term like "pulmonary edema" stays one unit. */
-const TERM = /[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+[A-Za-z][A-Za-z0-9.+\-/'’]*)*/g;
+const TERM = /\(?[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+[A-Za-z][A-Za-z0-9.+\-/'’]*)*\)?/g;
 
 /** Set the Latin terms apart from the Arabic sentence without recolouring the page. */
 export function withTerms(text: string): ReactNode {
