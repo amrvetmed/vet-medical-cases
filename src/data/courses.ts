@@ -51,7 +51,7 @@ const coursesRaw: Course[] = [
     titleEn: "Canine & Feline Diseases",
     descriptionAr: "كورس أمراض الكلاب والقطط: الفيروسية زي Parvovirus & Distemper & Rabies، والبكتيرية زي Leptospirosis & Kennel cough، والفطرية، وأمراض القطط زي Panleukopenia & FIP & FeLV، والطفيليات الخارجية والداخلية والأمراض المنقولة بالقراد.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
-    lessonsCount: 27,
+    lessonsCount: 28,
   },
 ];
 
@@ -4469,6 +4469,216 @@ const lessonsRaw: CourseLesson[] = [
           "- استحمام الكلب لو محتاج (bathe your dog if needed) بشامبو براغيث أو صابون لطيف (mild dish soap)، وتجنب الاستحمام الزيادة (avoid over-bathing) لأنه بينشف جلد الكلب.",
           "- تحكم بيئي (environmental control): تفريغ بالمكنسة (vacuuming) وغسيل فرش الحيوانات (washing pet bedding)، والتفريغ المتكرر بيشيل البيض واليرقات والعذارى من السجاد.",
           "- علاج كل الحيوانات في البيت (treating all pets in the household)، لأن الحيوانات التانية ممكن تكون مصدر عدوى مستمر.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "toxoplasmosis",
+    courseSlug: "pets-diseases",
+    order: 17,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "داء المقوسات في القطط (Toxoplasmosis)",
+    titleEn: "Toxoplasmosis",
+    sourcePages: "الجزء التاني، صفحات 9–14",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض طفيلي (protozoal disease) سببه طفيل التوكسوبلازما (Toxoplasma gondii).",
+          "- العائل النهائي (definitive host) هو القطط والقططيات (cats and other felids)، وفيهم بيتم التكاثر الجنسي (sexual reproduction).",
+          "- العائل الوسيط (intermediate host) هو الإنسان والقوارض والطيور وأي حيوان من ذوات الدم الحار (humans, rodents, birds and other warm-blooded animals).",
+          "- الطفيل مش متخصص في عائل واحد (no host specificity)، لكن التكاثر الجنسي بيتم جوه القطط بس.",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة في القطط Life cycle in cats",
+        body: [
+          "- القطة بتتعدي لما تاكل حيوان مصاب فيه أكياس نسيجية (tissue cysts) فيها الـ bradyzoites، زي القوارض أو الطيور.",
+          "- جوه ظهارة الأمعاء (intestinal epithelium) بيعمل تكاثر جنسي مكوّن الـ oocysts، عن طريق الأمشاج الأنثوية والذكرية (macrogametes & microgametes).",
+          "- الـ oocysts بتخرج مع براز القطة (shed in the cat's feces) وبتلوث البيئة (contaminating the environment).",
+          "- كل oocyst بيبقى معدي في البيئة خلال 1–5 أيام، وساعتها اسمه sporulated oocyst.",
+        ],
+      },
+      {
+        headingAr: "طور الـ oocyst في البيئة Oocyst stage",
+        body: [
+          "- الـ oocysts بتعيش في التربة والماء والأكل شهور (survive in soil, water and food for months).",
+          "- العائل الوسيط، ومنهم الإنسان، بيتعدي بأكل أكل أو شرب ماء ملوث (ingesting contaminated food or water)، أو بالتلامس مع أسطح ملوثة (contact with contaminated surfaces).",
+        ],
+      },
+      {
+        headingAr: "الدورة اللاجنسية في العائل الوسيط Asexual cycle",
+        body: [
+          "- بعد البلع، الـ oocysts بتفرز الـ sporozoites اللي بتهاجم خلايا الأمعاء (invade intestinal cells) وتتحول لـ tachyzoites، وهي الأشكال سريعة الانقسام (rapidly dividing forms).",
+          "- الـ tachyzoites بتنتشر في الجسم بالدم والليمف (via blood and lymph) وبتصيب أنسجة مختلفة زي العضلات والمخ والعينين (muscle, brain, eyes).",
+          "- جهاز المناعة بيدفع الـ tachyzoites إنها تتحول لـ bradyzoites بطيئة الانقسام (slow-growing)، ودي بتعمل أكياس نسيجية (tissue cysts)، ودي المرحلة المزمنة (chronic stage of infection).",
+          "- الدورة بتبدأ من جديد (cycle restart) لما القطة تاكل عائل وسيط فيه tissue cysts، فالطفيل يرجع للطور الجنسي في أمعاء القطة.",
+        ],
+      },
+      {
+        headingAr: "ملاحظة عن القطط الحوامل Note on pregnancy",
+        body: [
+          "- في القطط الحوامل، عمل معايرة للأجسام المضادة (titration of antibodies) مهم عشان نتجنب الإجهاض (to avoid abortion).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Signs",
+        body: [
+          "- كتير من الحالات بدون أعراض (asymptomatic).",
+          "- حرارة (fever)، والتهاب أمعاء (enteritis)، والتهاب مخ (encephalitis)، والتهاب عضلات (myositis).",
+          "- اضطرابات تناسلية وخَلقية (reproductive and congenital disorders).",
+          "- التهاب ملتحمة (conjunctivitis)، والتهاب رئة (pneumonia)، وصفراء (jaundice).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- الكشف عن الـ tachyzoites في سوائل الجسم (detection in body fluids).",
+          "- فحص البراز (fecal exam) للكشف عن الـ oocysts غير المتجرثمة (unsporulated oocysts).",
+          "- السيرولوجي (serology).",
+          "- تفاعل البلمرة المتسلسل (PCR).",
+          "- العدوى في حيوان معملي (lab animal inoculation).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- كليندامايسين (clindamycin).",
+          "- سلفوناميدات (sulphonamides).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- مفيش تحصين متاح للقطط (no available vaccine for cats).",
+          "- منع الصيد (prevent hunting).",
+          "- التخلص الصحي من براز القطط (hygienic disposal of cat feces) مع التطهير (disinfect).",
+          "- تجنب الأكل النيء أو غير المطبوخ كويس (avoid raw or undercooked food) لأنه ممكن يكون فيه bradyzoites.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "ticks",
+    courseSlug: "pets-diseases",
+    order: 18,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "القراد (Ticks)",
+    titleEn: "Ticks",
+    sourcePages: "الجزء التاني، صفحات 20–21",
+    sections: [
+      {
+        headingAr: "الأهمية Importance",
+        body: [
+          "- الأنيميا (anemia) لأن القراد بيمتص دم الحيوان.",
+          "- الإثارة والتهيج (irritation) في مكان اللدغ.",
+          "- تثبيط المناعة (immune depression).",
+          "- نقل مسببات الأمراض (transmission of pathogens): داء البابيزيا (babesiosis) & داء الإيرليخيا (ehrlichiosis) & داء الأنابلازما (anaplasmosis) & داء الهيباتوزون (hepatozoonosis).",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- الأنثى البالغة (adult female) بتحط بيض (lay egg).",
+          "- البيض بيفقس (hatch) وتطلع يرقات بستة أرجل (six-leg larvae).",
+          "- اليرقة بتنسلخ (molt) لطور الـ nymph.",
+          "- الـ nymph بتتغذى على الدم، وبعد الوجبة الدموية بتنسلخ (molt after blood meal) لطور البالغ (adult).",
+          "- الدورة كلها بتاخد حوالي شهر (about 1 month).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- قراد ظاهر ملتصق بالجلد (visible ticks attached to skin).",
+          "- تورم واحمرار موضعي (localized swelling and redness).",
+          "- أعراض عامة (systemic signs): حرارة & خمول & أنيميا (fever, lethargy, anemia).",
+          "- أعراض عصبية في الحالات الشديدة (neurological symptoms in severe cases).",
+          "- فيه حالة اسمها شلل القراد (tick paralysis) بتحصل بسبب سموم في لعاب الأنثى (toxins in the female's saliva) وبتعمل شلل.",
+        ],
+      },
+      {
+        headingAr: "الأمراض المنقولة Diseases transmitted",
+        body: [
+          "- داء لايم (Lyme disease) وسببه Borrelia burgdorferi.",
+          "- داء الإيرليخيا (ehrlichiosis) وسببه Ehrlichia canis.",
+          "- داء الأنابلازما (anaplasmosis) وسببه Anaplasma spp.",
+          "- داء البابيزيا (babesiosis) وسببه Babesia spp.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- تحاليل دم للأمراض المنقولة بالقراد (blood tests for tick-borne diseases).",
+        ],
+      },
+      {
+        headingAr: "التحكم Control",
+        body: [
+          "- إزالة القراد بالملقاط (tick removal using tweezers / forceps).",
+          "- الوقاية (preventives) بالبيرميثرين (permethrin).",
+          "- تحكم بيئي في القراد (environmental tick control) بمبيدات الأكاروس (acaricides)، سواء على الحيوان أو في البيت، وده مهم عشان نقلل أعداد القراد.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "sarcoptic-mange",
+    courseSlug: "pets-diseases",
+    order: 19,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الجرب الساركوبتي (Sarcoptic Mange)",
+    titleEn: "Sarcoptic Mange",
+    sourcePages: "الجزء التاني، صفحات 22–23",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض جلدي سببه حَلَم (mite) اسمه Sarcoptes scabiei.",
+          "- حالة شديدة العدوى (highly contagious).",
+          "- وبتنتقل للإنسان، يعني مرض مشترك (zoonotic condition).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- حكة شديدة (intense itching) وفقدان شعر (hair loss).",
+          "- جلد متسمك ومتقشر (thickened, crusted skin) في الأذنين والمرافق والبطن (ears, elbows, abdomen).",
+          "- عدوى بكتيرية ثانوية (secondary bacterial infections).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- كشط الجلد (skin scrapings)، وغالبًا صعب نلاقي الحَلَم (often difficult to find the mite).",
+          "- الاستجابة للعلاج بتتستخدم كأداة تشخيصية (response to treatment as a diagnostic tool).",
+        ],
+      },
+      {
+        headingAr: "التفريق عن الفطريات Differentiation from fungi",
+        body: [
+          "- لازم نفرق بين الجرب والفطريات (dermatophytes) اللي بتعمل القوباء الحلقية (ringworm).",
+          "- القوباء الحلقية مش بتعمل تفاعل حكة (no itchy reaction).",
+          "- الجرب بيعمل حكة شديدة (itchy reaction / severe itch).",
+          "- والجرب معدي للإنسان (zoonotic) بخلاف الفطريات، وده فرق مهم.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- غمرات الأميتراز (amitraz dips).",
+          "- الإيفرمكتين موضعيًا (ivermectin topically).",
+          "- السيلامكتين (selamectin).",
+          "- علاج كل الكلاب المخالطة (treating all in-contact dogs).",
         ],
       },
     ],
