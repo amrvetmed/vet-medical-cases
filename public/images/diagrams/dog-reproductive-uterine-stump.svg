@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Bitch: uterine horns and ovaries with a distended cervical stump</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 404 C 520 336 430 322 378 358" fill="none" stroke="#06474a" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 600 404 C 520 336 430 322 378 358" fill="none" stroke="#f0f9f4" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 404 C 680 336 770 322 822 358" fill="none" stroke="#06474a" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 600 404 C 680 336 770 322 822 358" fill="none" stroke="#f0f9f4" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 404 L 600 566" fill="none" stroke="#06474a" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 600 404 L 600 566" fill="none" stroke="#f0f9f4" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 566 L 600 612" fill="none" stroke="#06474a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 600 566 L 600 612" fill="none" stroke="#f0f9f4" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="600" cy="688" rx="112" ry="76"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="560" cy="682" r="10"/>
+    <circle cx="612" cy="700" r="9"/>
+    <circle cx="646" cy="668" r="8"/>
+    <circle cx="572" cy="716" r="7"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="366" cy="352" rx="30" ry="26" transform="rotate(-14 366 352)"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="834" cy="352" rx="30" ry="26" transform="rotate(14 834 352)"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 378 324 L 392 340"/>
+    <path d="M 822 324 L 808 340"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10">
+    <path d="M 556 612 L 644 612"/>
+  </g>
+</svg>

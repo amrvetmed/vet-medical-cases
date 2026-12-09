@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Buffalo: rumen, reticulum, omasum and abomasum with a perforating abomasal ulcer</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 268 C 186 300 150 470 190 596 C 226 706 330 748 402 720 C 470 694 486 610 470 520 C 456 440 430 300 300 268 Z"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="330" cy="690" r="78"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+    <path d="M 300 640 L 358 736"/>
+    <path d="M 330 616 L 330 764"/>
+    <path d="M 274 700 L 388 682"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="536" cy="664" r="74"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+    <path d="M 486 640 L 580 690"/>
+    <path d="M 496 682 L 574 648"/>
+    <path d="M 520 610 L 548 720"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 520 596 C 620 566 700 560 760 596 C 830 636 846 686 812 726" fill="none" stroke="#06474a" stroke-width="74" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 520 596 C 620 566 700 560 760 596 C 830 636 846 686 812 726" fill="none" stroke="#f0f9f4" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 470 520 L 520 596"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 14" opacity="0.9">
+    <ellipse cx="848" cy="566" rx="96" ry="58" transform="rotate(-18 848 566)"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="796" cy="556" r="9"/>
+    <circle cx="838" cy="540" r="7"/>
+    <circle cx="872" cy="570" r="8"/>
+  </g>
+<g fill="#b4232a" stroke="#b4232a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="818" cy="690" r="12"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 786 676 L 800 704"/>
+    <path d="M 848 668 L 838 700"/>
+  </g>
+</svg>

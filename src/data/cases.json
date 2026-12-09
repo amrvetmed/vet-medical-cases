@@ -29,16 +29,16 @@
     "practicalTipsEn": "This report is a reminder that a bull with a hot, painful, enlarged scrotum that does not answer to routine antibiotics needs a diagnosis, not another course of the same drug. Sampling the affected tissue gave the answer here. Salmonella belongs on the list of causes of orchitis in cattle, particularly where the farm has a history of enteric disease.",
     "educationalNotesEn": "Useful for students learning how a clinical suspicion becomes a confirmed diagnosis: gross findings first, then culture and histopathology of the affected organ, then virulence gene detection to characterise the isolate. Note also that the genital tract can be colonised during systemic spread, which is why the spleen was examined as well.",
     "images": [],
-      "heroImage": {
-        "src": "images/cases/1/bovine-scrotum-schematic.svg",
-        "kind": "diagram",
-        "width": 1200,
-        "height": 800,
-        "alt": "رسم توضيحي لكيس الصفن في الثور يوضح الخصيتين والبربخ على الجانبين.",
-        "caption": "الخصية والبربخ في الثور، منظر أمامي مبسط. التهاب البربخ والخصية بيبدأ من البربخ وينتشر للخصية.",
-        "depictsSpecies": "cattle",
-        "depictsSystem": "Reproductive System"
-      },
+    "heroImage": {
+      "src": "images/cases/1/bovine-scrotum-schematic.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لكيس الصفن في الثور يوضح الخصيتين والبربخ على الجانبين.",
+      "caption": "الخصية والبربخ في الثور، منظر أمامي مبسط. التهاب البربخ والخصية بيبدأ من البربخ وينتشر للخصية.",
+      "depictsSpecies": "cattle",
+      "depictsSystem": "Reproductive System"
+    },
     "category": "أمراض تناسلية",
     "categoryEn": "Reproductive disorders",
     "system": "Reproductive System",
@@ -95,7 +95,17 @@
     "sourceJournal": "Open Veterinary Journal",
     "sourceYear": "2016",
     "sourceDoi": "10.4314/ovj.v6i3.3",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5079425/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5079425/",
+    "heroImage": {
+      "src": "images/diagrams/cat-urinary-hernia.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في جدار البطن يوضح المثانة والأمعاء بارزة من فتحة في الجدار.",
+      "caption": "مقطع مبسط في الجزء الخلفي من البطن: تمزق في جدار البطن خرجت منه المثانة وحلقات الأمعاء تحت الجلد.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Urinary System"
+    }
   },
   {
     "id": "3",
@@ -139,7 +149,17 @@
     "sourceJournal": "BMC Veterinary Research",
     "sourceYear": "2026",
     "sourceDoi": "10.1186/s12917-026-05389-9",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064387/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064387/",
+    "heroImage": {
+      "src": "images/diagrams/cat-integumentary-skin-defect.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في جلد القطة يوضح فقدان كامل السماكة وتغطيته بغشاء.",
+      "caption": "مقطع مبسط في الجلد: فقدان كامل سماكة الجلد، وغطاء غشائي مشدود بين حواف العيب.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Integumentary System"
+    }
   },
   {
     "id": "4",
@@ -182,7 +202,17 @@
     "sourceJournal": "Brazilian Journal of Veterinary Medicine",
     "sourceYear": "2026",
     "sourceDoi": "10.29374/2527-2179.bjvm007425",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12970566/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12970566/",
+    "heroImage": {
+      "src": "images/diagrams/dog-urinary-kidney.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في كلية الكلب يوضح الحوض الكلوي والحالب والمثانة مع دودة داخل الحوض.",
+      "caption": "مقطع مبسط في الكلية: دودة أسطوانية داخل الحوض الكلوي ونازلة في الحالب إلى المثانة.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Urinary System"
+    }
   },
   {
     "id": "5",
@@ -225,7 +255,17 @@
     "sourceJournal": "Asian Pacific Journal of Tropical Biomedicine",
     "sourceYear": "2013",
     "sourceDoi": "10.1016/S2221-1691(13)60072-6",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3634933/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3634933/",
+    "heroImage": {
+      "src": "images/diagrams/horse-digestive-colon-volvulus.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي للقولون الصاعد في الحصان مع التفاف عند نقطة تثبيت المساريقا.",
+      "caption": "القولون الصاعد في الحصان، منظر مبسط، والتفاف كامل عند نقطة تثبيت المساريقا.",
+      "depictsSpecies": "horse",
+      "depictsSystem": "Digestive System"
+    }
   },
   {
     "id": "6",
@@ -268,7 +308,17 @@
     "sourceJournal": "Veterinary Medicine and Science",
     "sourceYear": "2022",
     "sourceDoi": "10.1002/vms3.1041",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9857122/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9857122/",
+    "heroImage": {
+      "src": "images/diagrams/dog-reproductive-uterine-stump.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لقرني الرحم والمبيضين في الكلبة مع بقايا عنق الرحم منتفخة بالسوائل.",
+      "caption": "الرحم والمبيضين في الكلبة بعد الاستئصال: بقايا عنق الرحم منتفخة بالسوائل.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Reproductive System"
+    }
   },
   {
     "id": "7",

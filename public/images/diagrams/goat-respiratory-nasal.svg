@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Goat head in section: nasal cavity, turbinates and a facial fungal lesion</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 200 C 380 150 470 160 520 210 C 570 258 590 320 590 380 C 590 470 540 540 460 560 C 400 574 330 556 300 520 Z"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 520 210 C 590 196 620 240 606 292 C 592 340 540 348 512 322"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 430 176 C 424 120 448 96 480 96"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 340 528 L 300 620 C 290 646 320 656 340 636 L 392 560"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 12" opacity="0.6">
+    <path d="M 320 300 C 400 292 470 320 500 372 C 470 420 400 436 330 420"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 350 316 C 400 316 430 340 440 372 C 424 400 388 404 356 396"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 380 330 C 410 334 420 352 414 372"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 470 300 C 480 280 500 274 512 288 C 520 300 512 320 496 322"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 486 330 C 500 318 520 322 526 338"/>
+    <path d="M 500 356 C 516 350 532 358 534 372"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 470 250 C 520 246 560 268 578 300"/>
+  </g>
+</svg>

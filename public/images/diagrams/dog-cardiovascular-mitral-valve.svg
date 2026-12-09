@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog heart in section: closed mitral valve with a regurgitant jet into the left atrium</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 140 C 410 140 310 256 310 400 C 310 556 424 682 600 682 C 776 682 890 556 890 400 C 890 256 790 140 600 140 Z"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 168 L 600 678"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 332 420 C 430 404 520 404 596 420"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 604 420 C 700 404 790 404 868 420"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 650 420 L 745 500 L 840 420"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 12">
+    <path d="M 745 556 L 745 300"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 745 300 L 725 330"/>
+    <path d="M 745 300 L 765 330"/>
+  </g>
+</svg>

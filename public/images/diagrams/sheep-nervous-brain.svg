@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Sheep brain in lateral view with a hydatid cyst in the cerebral hemisphere</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 250 400 C 250 260 380 190 540 190 C 700 190 820 260 850 380 C 872 470 830 560 720 596 C 610 630 460 618 360 570 C 288 534 250 476 250 400 Z"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+    <path d="M 300 350 C 360 300 430 300 470 350"/>
+    <path d="M 380 470 C 440 430 520 440 560 486"/>
+    <path d="M 540 260 C 600 220 680 240 700 300"/>
+    <path d="M 640 420 C 700 386 770 400 790 450"/>
+  </g>
+<g fill="#ffffff" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="430" cy="420" r="96"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 12" opacity="0.7">
+    <circle cx="430" cy="420" r="96"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="404" cy="400" r="11"/>
+    <circle cx="452" cy="404" r="10"/>
+    <circle cx="418" cy="448" r="9"/>
+    <circle cx="456" cy="442" r="8"/>
+    <circle cx="392" cy="434" r="7"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 850 380 C 890 390 900 430 880 460"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 360 570 C 330 610 300 640 280 664"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 250 400 C 220 396 206 410 208 430"/>
+  </g>
+</svg>

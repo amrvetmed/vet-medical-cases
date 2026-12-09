@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cat caudal abdomen: bladder and bowel herniated through a ventral wall defect</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 18" opacity="0.35">
+    <path d="M 200 470 C 320 200 880 200 1000 470"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 200 478 L 520 478"/>
+    <path d="M 760 478 L 1000 478"/>
+    <path d="M 200 534 L 520 534"/>
+    <path d="M 760 534 L 1000 534"/>
+    <path d="M 200 600 C 380 616 470 742 600 742 C 730 742 820 616 1000 600"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 556 520 C 500 600 520 736 632 736 C 744 736 764 596 712 520"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 12" opacity="0.6">
+    <path d="M 566 520 L 566 470"/>
+    <path d="M 702 520 L 702 470"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="618" cy="640" rx="66" ry="52"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 618 588 C 606 560 606 530 612 500"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="700" cy="596" r="26"/>
+    <circle cx="700" cy="596" r="9"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="706" cy="660" r="24"/>
+    <circle cx="706" cy="660" r="8"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="652" cy="606" r="18"/>
+    <circle cx="652" cy="606" r="6"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="618" cy="500" r="9"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 520 486 L 512 526"/>
+    <path d="M 760 486 L 768 526"/>
+  </g>
+</svg>

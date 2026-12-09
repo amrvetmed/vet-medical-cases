@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dromedary camel abdomen: fat necrosis masses compressing the bowel</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 18" opacity="0.3">
+    <ellipse cx="600" cy="430" rx="424" ry="264"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 430 400 C 330 470 340 566 452 590 C 552 612 626 566 616 486 C 606 412 520 372 444 402" fill="none" stroke="#06474a" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 430 400 C 330 470 340 566 452 590 C 552 612 626 566 616 486 C 606 412 520 372 444 402" fill="none" stroke="#f0f9f4" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 660 360 C 780 386 830 470 792 546 C 758 612 668 620 630 570" fill="none" stroke="#06474a" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 660 360 C 780 386 830 470 792 546 C 758 612 668 620 630 570" fill="none" stroke="#f0f9f4" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="352" cy="314" rx="78" ry="62" transform="rotate(-18 352 314)"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="556" cy="690" rx="84" ry="54" transform="rotate(10 556 690)"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="830" cy="640" rx="72" ry="56" transform="rotate(-12 830 640)"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="330" cy="306" r="8"/>
+    <circle cx="370" cy="322" r="7"/>
+    <circle cx="352" cy="286" r="6"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="540" cy="700" r="7"/>
+    <circle cx="576" cy="682" r="6"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="816" cy="648" r="7"/>
+    <circle cx="846" cy="626" r="6"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 470 590 C 486 552 520 536 552 540"/>
+  </g>
+</svg>

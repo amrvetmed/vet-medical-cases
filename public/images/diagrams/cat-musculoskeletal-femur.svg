@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cat femur: normal capital femoral epiphysis on the left, slipped epiphysis on the right</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 700 L 336 430" fill="none" stroke="#06474a" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 700 L 336 430" fill="none" stroke="#f0f9f4" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 336 430 C 350 350 400 306 458 296" fill="none" stroke="#06474a" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 336 430 C 350 350 400 306 458 296" fill="none" stroke="#f0f9f4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="496" cy="282" r="62"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10">
+    <path d="M 430 318 C 448 306 468 300 486 300"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 356 L 396 356"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 800 700 L 836 430" fill="none" stroke="#06474a" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 800 700 L 836 430" fill="none" stroke="#f0f9f4" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 836 430 C 850 350 900 306 958 296" fill="none" stroke="#06474a" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 836 430 C 850 350 900 306 958 296" fill="none" stroke="#f0f9f4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12" opacity="0.4">
+    <circle cx="1000" cy="288" r="62"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="926" cy="372" r="62"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10">
+    <path d="M 918 314 C 936 304 958 312 970 332"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 800 356 L 896 356"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 986 348 C 978 372 962 388 944 396"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 944 396 L 962 398"/>
+    <path d="M 944 396 L 950 380"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog: pancreas with an islet of Langerhans and its duct</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 700 300 C 760 240 850 240 900 300 C 950 360 950 470 900 530" fill="none" stroke="#06474a" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 700 300 C 760 240 850 240 900 300 C 950 360 950 470 900 530" fill="none" stroke="#f0f9f4" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 262 400 C 330 340 400 350 430 410 C 462 470 440 540 380 556 C 320 570 280 520 280 460 Z"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 556 C 360 600 430 600 470 566"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 430 400 C 520 372 590 392 660 430 C 730 468 800 470 860 440"/>
+  </g>
+<g fill="none" stroke="#f0f9f4" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 430 400 C 520 372 590 392 660 430 C 730 468 800 470 860 440"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="560" cy="430" r="44"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="546" cy="420" r="8"/>
+    <circle cx="572" cy="418" r="8"/>
+    <circle cx="560" cy="444" r="8"/>
+    <circle cx="578" cy="440" r="7"/>
+    <circle cx="544" cy="442" r="7"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 560 386 L 560 300"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 548 318 L 560 300 L 572 318"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 700 470 L 640 470"/>
+  </g>
+</svg>

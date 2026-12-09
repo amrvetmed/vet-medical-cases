@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cat: thyroid lobes over the trachea with thyroid follicles</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 110 L 600 700" fill="none" stroke="#06474a" stroke-width="110" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 600 110 L 600 700" fill="none" stroke="#f0f9f4" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 520 226 C 456 234 430 302 442 384 C 452 456 500 492 546 486"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 680 226 C 744 234 770 302 758 384 C 748 456 700 492 654 486"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 546 470 C 572 470 628 470 654 470"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="486" cy="300" r="15"/>
+    <circle cx="508" cy="340" r="12"/>
+    <circle cx="478" cy="372" r="11"/>
+    <circle cx="500" cy="412" r="13"/>
+    <circle cx="512" cy="286" r="10"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="714" cy="300" r="15"/>
+    <circle cx="692" cy="340" r="12"/>
+    <circle cx="722" cy="372" r="11"/>
+    <circle cx="700" cy="412" r="13"/>
+    <circle cx="688" cy="286" r="10"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="560" cy="340" r="9"/>
+    <circle cx="640" cy="344" r="9"/>
+    <circle cx="560" cy="400" r="8"/>
+    <circle cx="640" cy="404" r="8"/>
+  </g>
+</svg>
