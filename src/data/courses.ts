@@ -2148,6 +2148,100 @@ const lessonsRaw: CourseLesson[] = [
       "التحصين intra-dermal في fatty tail · وفرق العلاج بين mild و severe مهم جدًا لما تتسأل عن عالجات POX",
     ],
   },
+  {
+    slug: "orf",
+    courseSlug: "sheep-diseases",
+    order: 6,
+    lectureAr: "المحاضرة 3",
+    titleAr: "الأورف (ORF / Scabby mouth)",
+    titleEn: "ORF / Contagious Pustular Dermatitis",
+    sourcePages: "صفحات 10–11",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض جلدي فيروسي شديد العدوى و zoonotic، lesion مقصور على الشفايف، والصغير بيموت من الجوع مش من المرض نفسه.",
+          "Highly contagious, zoonotic, viral skin disease، بيصيب الأغنام والماعز والجمال، وبيتميز بـ skin lesions.",
+          "لو شفته مرة مش هتنساه: الغنمة بتيجي وحواف الفم (عند mouth junction) فيها scab شديد واصل لمرحلة كأن فيه papilloma، والحيوان بيموت من starvation.",
+        ],
+      },
+      {
+        headingAr: "السبب Etiology",
+        body: [
+          "Family: Poxviridae، Genus: Parapoxvirus.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "lesion عند mouth junction (حواف الفم)، وده اللي بيميزه.",
+          "ألم شديد، والحيوان مش قادر يرضع ← كل الوفيات بتكون في حيوانات صغيرة، ويموت من الجوع.",
+          "95% من الحالات في الأعمار الصغيرة (mainly).",
+          "المرض في حد ذاته تافه ومش ليه قيمة، لكن لو جه للحملان الصغيرة هيموتها.",
+        ],
+      },
+      {
+        headingAr: "التفريق Differential diagnosis",
+        body: [
+          "POX: lesion في ORF restricted على منطقة الشفايف بس، لكن POX بيبقى في الجسم كله.",
+          "PPR: ORF مبيعملش diarrhea، ودي أسهل حاجة تفرق بيهما.",
+          "Papilloma.",
+          "حالة نادرة: ممكن lesion يدخل جوه ويعمل حاجات شبه POX في الرئة و GIT، ودي حالات قليلة، عشان كده صعب أكلينيكيًا تفرق بين ORF و POX.",
+          "ORF مبيعملش مشاكل تحت الديل ولا في perineum (على عكس POX).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "لازم تجيب softening cream أو oil أو glycerin أو أي حاجة تطري المنطقة دي، وبتحطها كذا مرة لحد ما المنطقة تطرى.",
+          "بعدين تشيل lesion على قد ما تقدر، وخلي بالك عشان مشيلش حتة من الشفايف معاه.",
+          "بعد ما تشيل lesion: antibiotic spray (local)، وكل ده عشان ميعملش secondary bacterial infection.",
+        ],
+      },
+      {
+        headingAr: "السيطرة Control",
+        body: [
+          "Vaccines موجودة للأغنام بس: live vaccine بتتاخد بـ Scabivax و skin scarification.",
+          "تحصين الأغنام مينفعش يستخدم للجمال.",
+          "Disinfection مهمة.",
+          "عنده zoonotic importance، على عكس sheep and goat pox اللي ملهاش zoonotic importance.",
+        ],
+      },
+    ],
+    examPoints: [
+      "ORF = zoonotic + lesion restricted على الشفايف + مبيعملش diarrhea (فرق عن PPR) + Scabivax للأغنام بس + الوفاة بسبب starvation",
+    ],
+  },
+  {
+    slug: "scrapie",
+    courseSlug: "sheep-diseases",
+    order: 7,
+    lectureAr: "المحاضرة 3",
+    titleAr: "السكرابي (Scrapie)",
+    titleEn: "Scrapie / TSE",
+    sourcePages: "صفحات 11–12",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مرض الحكة: بريونات بتخلي الحيوان يحك في نفسه لحد ما صوفه يقع، ومفيش علاج ولا تحصين.",
+        ],
+      },
+      {
+        headingAr: "المعلومات الأساسية",
+        body: [
+          "جنون البقر بس بتاع الأغنام والماعز.",
+          "سببه prions، وبيعمل nervous manifestation.",
+          "بينتقل بـ trans-placenta أو عن طريق ingestion of infected animal.",
+          "ملوش علاج وملوش vaccine، والحالات اللي بتصاب بـ Scrapie بتكون 100% ميتة.",
+          "بيتخلف عن جنون البقر في حاجة واحدة: بيسموه مرض الحكة، الحيوان بيحك في نفسه ويحك ضد أي حاجة صلبة (rubbing and itching against hard object)، فالصوف بيقع، ودي من أهم علامات المرض.",
+          "detection بيعتمد على حاجة واحدة بس: بعد ما الحيوان يموت، تاخد المخ وتشوف spongy form encephalopathy.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
