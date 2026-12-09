@@ -2447,7 +2447,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "خراريج في lymph nodes السطحية، صديدها أخضر وشبه الجبنة، ومرض مزمن صعب يخرج من القطيع.",
-          "Chronic infectious disease بيصيب الأغنام والماعز والجمال، وبيتميز بـ Abscess formation أساسًا في واحد أو أكتر من superficial lymph nodes (Superficial form)، ونادرًا في visceral lymph nodes (Internal form) والأعضاء.",
+          "مرض بكتيري مزمن (chronic infectious disease) بيصيب الأغنام والماعز والجمال، وبيتميز بتكوين خراريج (Abscess formation) أساسًا في واحد أو أكتر من superficial lymph nodes (Superficial form)، ونادرًا في visceral lymph nodes (Internal form) والأعضاء.",
           "سببه Corynebacterium pseudotuberculosis biotype 1 (Ovine biotype).",
           "والزم تفرقه عن اسمه كمان: السل الكاذب Pseudotuberculosis & Ulcerative lymphangitis اللي سببه نفس البكتيريا بـ biotype 2 & biotype 2 ده بيعمل كمان edematous skin disease في الجاموس.",
           "الأونر بييجي يشتكي إن جسم الغنمة مليان خراريج، وتحديدًا في lymph nodes السطحية. وأشهر الخراريج الداخلية في Bronchial lymph node أو Hepatic lymph node.",
@@ -2468,7 +2468,7 @@ const lessonsRaw: CourseLesson[] = [
           "2. Ingestion and inhalation",
           "ليه ينتقل بـ ingestion أو inhalation؟ لأن lymph nodes السطحية مش بس هي المتأثرة، بتأثر على الداخلية كمان، فممكن تلاقي خراريج في الرئة.",
           "في بعض الحالات ممكن تدخل في internal tissue نفسه: مش بس hepatic lymph node، وكمان liver نفسه فيه كور، ولما تفتحها تلاقي صديد لونه أخضر، ونفس الكلام في lung.",
-          "Incubation period: طويل، لحد 90 يوم.",
+          "فترة الحضانة (incubation period) طويلة، لحد 90 يوم.",
         ],
       },
       {
@@ -2506,8 +2506,8 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص Diagnosis",
         body: [
-          "Case history · Clinical signs · Necropsy findings · Serology.",
-          "confirmation بيعتمد على perforation بتاع Corynebacterium.",
+          "تاريخ الحالة (Case history) · العلامات الإكلينيكية (Clinical signs) · الصفة التشريحية (Necropsy findings) · السيرولوجي (Serology).",
+          "التأكيد بيعتمد على اختبار perforation بتاع Corynebacterium.",
           "Strauss reaction: لو عندي sample اللي أنا جيبها وحقنتها في male guinea pig بـ intraperitoneal → يحصل strawberry orchitis (خصية شكلها زي الفراولة بسبب الالتهاب، بتبقى حمرا مع نقط تخليها شبه الفراولة).",
           "ولو اتسألت في الشفوي: إيه الميكروبات اللي بتعمل Strauss reaction؟ → Corynebacterium · Brucella · Glanders.",
         ],
@@ -2580,15 +2580,15 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف والمسبب Definition & etiology",
         body: [
-          "enzootic abortion of ewes: إجهاض في آخر أسبوعين من الحمل، والحيوان نفسه طبيعي تمامًا، ومفيش retained placenta.",
+          "المرض معروف كمان باسم enzootic abortion of ewes، وبيتميز بإجهاض في آخر أسبوعين من الحمل، والحيوان نفسه طبيعي تمامًا، ومفيش retained placenta.",
           "Chlamydia بتسمى enzootic abortion of ewes.",
-          "المسبب: Chlamydia abortus، وده contagious، وبيعمل abortion & still birth.",
+          "المسبب بكتيريا Chlamydia abortus، وهي معدية (contagious)، وبتعمل abortion & still birth.",
         ],
       },
       {
         headingAr: "الباثوجينيسيس Pathogenesis",
         body: [
-          "infective stage اللي بينتقل من حيوان لحيوان هو elementary body (EB). EB تدخل جسم الحيوان وتقعد تتكاثر وتتشعب وتعمل reticulate body (شبكية)، وده mode of infection.",
+          "المرحلة المعدية (infective stage) اللي بتنتقل من حيوان لحيوان هي elementary body (EB). والـ EB بتدخل جسم الحيوان وتقعد تتكاثر وتتشعب وتعمل reticulate body (شبكية)، وده هو طريقة حدوث العدوى (mode of infection).",
         ],
       },
       {
@@ -2617,7 +2617,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
-          "Isolation (gold standard) · Serology (ELISA) أحسن حاجة بس محتاج حد متخصص · Complete fixation test.",
+          "العزل (Isolation) وهو الـ gold standard · السيرولوجي (Serology, ELISA) أحسن حاجة بس محتاج حد متخصص · اختبار التثبيت (Complete fixation test).",
           "Differential diagnosis: Brucella · Rift valley fever · Border disease · Listeriosis · Leptospirosis.",
         ],
       },
