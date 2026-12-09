@@ -2793,8 +2793,8 @@ const lessonsRaw: CourseLesson[] = [
           "مرض الماعز: التهاب رئوي وجنبي ليفيني، رئة واحدة بس، وموت في أيام قليلة.",
           "مرض شديد العدوى وسريع (highly contagious peracute to acute) سببه Mycoplasma capricolum (var. capri pneumonia).",
           "بيصيب الماعز أساسًا، والأغنام بشكل محدود.",
-          "الترم اللي فات خدنا CBPP (Contagious Bovine Pleuropneumonia)، ودلوقتي CCPP (Caprine).",
-          "لو عندنا مزرعة فيها مجموعة غنم ومجموعة ماعز، المرض ده بيموت كل الماعز اللي موجود وميأثرش في الأغنام نهائيًا. وده بيفكرنا بـ Blue tongue اللي كان بيموت الغنم والماعز أل، التنين عكس بعض.",
+          "الترم اللي فات خدنا CBPP (Contagious Bovine Pleuropneumonia)، ودلوقتي بناخد CCPP (Caprine).",
+          "لو عندنا مزرعة فيها مجموعة غنم ومجموعة ماعز، المرض ده بيموت كل الماعز اللي في المزرعة، وميأثرش في الأغنام نهائيًا. وده بيفكرنا بـ Blue tongue اللي كان بيموت الغنم والماعز أل، التنين عكس بعض.",
           "وعلى عكس CBPP اللي كان مزمن (chronic)، CCPP بيدخل المزرعة وخلال أسبوع يموت كل الماعز في القطيع. فهو per-acute to acute.",
         ],
       },
@@ -2854,6 +2854,221 @@ const lessonsRaw: CourseLesson[] = [
     ],
     examPoints: [
       "CCPP = one lung (99%) & fibrinous pleuropneumonia & serosanguineous fluid with fibrin & Tylosin · بيموت الماعز والأغنام subclinical (عكس BT) · parietal & visceral pleura ملزوقين بـ adhesion",
+    ],
+  },
+  {
+    slug: "hemorrhagic-septicemia",
+    courseSlug: "sheep-diseases",
+    order: 17,
+    lectureAr: "المحاضرة 7",
+    titleAr: "الحمى النزفية (HS)",
+    titleEn: "Hemorrhagic septicemia (HS) / Pasteurellosis",
+    sourcePages: "صفحات 22–23",
+    sections: [
+      {
+        headingAr: "المكان في التقسيم Classification",
+        body: [
+          "Pasteurellosis في الأغنام والماعز أساسها Mannheimia haemolytica، وساعات بتيجي يا التهاب رئوي يا تسمم دموي.",
+          "خدنا Pasteurellosis الترم الأول وقولنا إن فيها نوعين: يا pneumonic Pasteurellosis (تدخل تعمل pneumonia) يا Hemorrhagic septicemia (تدخل تعمل septicemia).",
+          "المرض ده في الأغنام والماعز بيختلف عن الأبقار: حمى النقل (shipping fever) في الأغنام والماعز أساسها Mannheimia haemolytica، والأبقار أساسها Pasteurella multocida & Pasteurella haemolytica اللي بنقول عليها Mannheimia وتحديدًا type A & type D.",
+          "مثال: حد عنده غنم جابهم من السودان أو الصومال، وبعد أسبوع حصلت علامات تنفسية (respiratory manifestation) وابتدوا يقعوا واحد ورا واحد، ده احتمال يبقى shipping fever.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "حد ممكن يقولك إنها pneumonic Pasteurellosis، يعني فيها التهاب رئوي بس.",
+          "وحد تاني يقولك إنها ممكن تعمل septicemia في الأغنام والماعز.",
+          "وأعراضها ممكن تعمل موت مفاجئ (sudden death) في الأغنام.",
+          "لكن الأساس اللي عامل كل ده هو Mannheimia haemolytica.",
+        ],
+      },
+      {
+        headingAr: "العلاج والوقاية Treatment & prevention",
+        body: [
+          "أي حيوان جاي المزرعة (receiving) الزم يبقى في استقبال بدوا زي Draxxin & Tulathromycin اللي تبع Macrolides.",
+          "المادة دي اتعملت أساسًا للاستقبال مش للعلاج، لكنها شغالة كويس كعلاج برضه. بتدي وقاية لحد 70 يوم، فالمفروض أول ما الحيوانات توصل تديها.",
+          "العلاج: 1. Antibiotic 2. Anti-inflammatory 3. Oxytetracycline 4. Nuflor / Florfenicol 5. Sulfa Drugs 6. Immune stimulant.",
+          "في أي respiratory disease تدي معاه Sulfa Drugs، وعندك برضه Nuflor (Florfenicol) & mucoject & gentamycine لو كان خيول.",
+          "وفيه تحصين.",
+          "ملاحظة من العملي: خدنا إن Penicillin هو drug of choice في Listeriosis، لكن عمليًا الأفضل مع Listeria هي Sulfa Drugs.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "enterotoxaemia",
+    courseSlug: "sheep-diseases",
+    order: 18,
+    lectureAr: "المحاضرة 8",
+    titleAr: "التسمم المعوي (Enterotoxaemia)",
+    titleEn: "Enterotoxaemia (Clostridium perfringens)",
+    sourcePages: "صفحات 23–25",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "مجموعة أمراض سببها سموم البكتيريا (toxins): lamb dysentery & Struck & Pulpy kidney، والتشخيص على toxin مش على الميكروب.",
+          "المصطلح معناه الأمراض اللي سببها toxins بتاعة Clostridium perfringens.",
+          "والكلمة نفسها: Entero (من intestine) + tox (من toxin) + emia (جاية من blood)، يعني toxin في الدم جاي من الأمعاء.",
+          "spores موجودة في التربة والحيوان بياخدها بـ ingestion، والمرض مش معدٍ (not contagious).",
+          "من Clostridia: Clostridium perfringens · Clostridium tetani · Clostridium novyi.",
+        ],
+      },
+      {
+        headingAr: "الأنواع Types",
+        body: [
+          "ليها 5 أنواع من A لـ E، وكل واحد بيطلع نوع مختلف من toxin، وكل واحد بيعمل مرض معين، ومهم أوي في الشفوي إنك تقول السبب هو toxin وأنهي نوع في 5.",
+          "type A & type E مش شائعين (not common) ومش بيعملوا مشاكل كبيرة في الطب البيطري.",
+          "اللي بيعمل مشاكل كبيرة: type B & type C & type D.",
+        ],
+        table: {
+          head: ["Type", "المرض", "مين بيجيله"],
+          rows: [
+            ["Type B", "lamb dysentery", "الحملان والجديان (kids) أقل من 3 أسابيع"],
+            ["Type C", "Struck", "الأغنام البالغة اللي حالتها كويسة (well-nourished)"],
+            ["Type D", "Pulpy kidney", "الحملان سريعة النمو والأغنام اللي بتتغذى كويس"],
+          ],
+        },
+      },
+      {
+        headingAr: "مين بيجيله Species",
+        body: [
+          "الأمراض دي بتيجي للأغنام (sheep & lamb) وللماعز (goat & kids)، وبرضه بتيجي في الخيول والجمال والأبقار والجاموس، كل دول بيجيلهم Enterotoxaemia عادي، لكن مش بيصنفوها زي ما هنعمل دلوقتي مع sheep & goat.",
+        ],
+      },
+      {
+        headingAr: "1. Lamb dysentery (Type B)",
+        body: [
+          "من أشهر الأمراض اللي لو حد بيشتغل في الغنم هتلاقيه بيقول إن الولادات دايمًا في الشتا وعاملين synchronization: 50 نعجة حامل مثلًا وكلهم ولدوا في 5 أو 6 أيام، تلاقي منهم 3 أو 4 ماتوا، فالراجل يقول إن 50 أو 70% من اللي اتولدوا ماتوا. وطالما أعمارهم صغيرة (يوم أو يومين لحد 3 أسابيع) دي أساسيات lamb dysentery.",
+          "99% من الوفيات في أول 3 أسابيع من العمر، والحملان والجديان أقل من 3 أسابيع هي الأكثر إصابة.",
+        ],
+        table: {
+          head: ["الصورة", "الأعراض"],
+          rows: [
+            ["Peracute", "الغنمة تكون لسه مولودة امبارح وتيجي الصبح تلاقيها ميتة من غير أي أعراض (sudden death)"],
+            ["Acute", "إسهال لونه brownish أو blackish شوية · Recumbent · Abdominal pain · Off suckling، وبعدها تموت"],
+            ["Subacute", "نفس الأعراض بس تطول لحد 3 أيام"],
+          ],
+        },
+      },
+      {
+        headingAr: "ملاحظات على Lamb dysentery",
+        body: [
+          "الحيوان المصاب بـ lamb dysentery هيموت سواء عالجته أو أل، عشان كده دايًما بيقولوا إن أي حاجة Clostridial الزم تحصّن، عشان dams متاخدش المرض و offsprings تاخده.",
+          "آفات ما بعد الموت: التهاب معوي تقرحي نزفي (ulcerative hemorrhagic enteritis) مع محتويات معوية دموية ورغوية (bloody frothy intestinal contents) · كلى متضخمة باهتة (enlarged pale kidneys) · كبد باهت متفتت (pale friable liver).",
+        ],
+      },
+      {
+        headingAr: "2. Struck (Type C)",
+        body: [
+          "تسمم معوي حاد في الأغنام البالغة (وأحيانًا الماعز) بسبب التكاثر السريع لـ C. perfringens type C في الأمعاء، وبيسبب موت مفاجئ.",
+          "toxin: C. perfringens type C بطلع Alpha & Beta toxins.",
+          "الأكثر إصابة: الأغنام البالغة اللي حالتها كويسة.",
+          "العلامات: موت مفاجئ (أشهر حاجة) · ألم بطني (abdominal pain) · تشنجات (convulsions)، وعادة مفيش أي أعراض قبل الموت.",
+          "آفات ما بعد الموت: تقرح ونخر في الأمعاء (intestinal ulceration and necrosis) · التهاب بريتوني حاد (acute peritonitis) · سائل مصلي في التجويف البريتوني · التهاب شديد في الأمعاء مع احتقان وغرغرينا · العضلات الهيكلية تبان سودة لو التشريح اتأخر.",
+        ],
+      },
+      {
+        headingAr: "3. Pulpy kidney (Type D)",
+        body: [
+          "المعروف بـ over eating disease: تسمم دموي حاد في الأغنام بسبب التكاثر السريع لـ C. perfringens type D في الأمعاء الدقيقة، مع إنتاج وامتصاص epsilon toxin.",
+          "الأكثر إصابة: الحملان سريعة النمو والأغنام اللي بتتغذى كويس، وممكن يحصل في أي عمر. وأشهر في: الحملان من 4 لـ 10 أسابيع، والأغنام اللي بتتسمّن (fattening sheep) من 6 شهور لسنة.",
+          "العوامل المهيئة (predisposing factors): أكل عالي الكربوهيدرات والمركزات · تغيير مفاجئ في العلف · حملان سريعة النمو حالتها كويسة.",
+          "العلامات: Peracute = موت مفاجئ من غير أي علامات إنذارية. Acute = لو الحيوان اتشاف قبل الموت: علامات عصبية في صورة رعشة (tremors) وتشنجات (convulsions) & grunting & salivation، وبعدها موت؛ وممكن يظهر إسهال (scour)، والحيوان الميت بيبقى في حالة كويسة جدًا.",
+          "آفات ما بعد الموت: كلية متضخمة وطرية وبتتحلل بسرعة · القشرة بتبقى طرية وزي العصيدة (pulpy kidney appearance) · سائل زيادة حول القلب لونه زي القش (straw-colored pericardial fluid) مع fibrin ونزيف.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "آفات التشريح (necropsy findings).",
+          "كشف toxin النوعي في رشيح الأمعاء (intestinal filtrate) باختبار التعادل بين toxin & antitoxin (toxin-antitoxin neutralization test) في الفئران أو guinea pigs.",
+          "الكشف على toxin هو المهم، مش الكشف على الميكروب نفسه، لأن الميكروب موجود طبيعي في intestine. و toxin اللي بيعمل المرض هو toxin.",
+          "اختبار الجلوكوز في البول (glucosuria test) بيرجّح pulpy kidney disease.",
+        ],
+      },
+      {
+        headingAr: "العلاج والسيطرة Treatment & control",
+        body: [
+          "العلاج قيمته محدودة بسبب طبيعة المرض الحادة: Hyperimmune serum & Penicillin.",
+          "السيطرة والوقاية: تحصين · إدارة قطيع كويسة (good stock management) · إدخال تدريجي للعليقة عالية التغذية · تقليل العلف الغني بالكربوهيدرات وقت انتشار enterotoxemia.",
+        ],
+      },
+    ],
+    examPoints: [
+      "B = lamb dysentery (أقل من 3 أسابيع) · C = Struck (adult well-nourished) · D = pulpy kidney (حملان 4-10 أسابيع) · التشخيص على toxin مش الميكروب · glucosuria بترجح pulpy kidney",
+    ],
+  },
+  {
+    slug: "clostridium-novyi",
+    courseSlug: "sheep-diseases",
+    order: 19,
+    lectureAr: "المحاضرة 8",
+    titleAr: "الكلوستريديوم نوفاي (Clostridium novyi)",
+    titleEn: "Clostridium novyi / Big head & Black disease",
+    sourcePages: "صفحات 25–26",
+    sections: [
+      {
+        headingAr: "التقسيم Classification",
+        body: [
+          "الاسم المشهور: راس منفوخة (big head). و Type B = black disease. و Type D = Bacillary hemoglobinuria المرتبطة بـ Fasciola.",
+          "Clostridium novyi ليها 3 أنواع: type A & type B & type D.",
+          "Type A بيعمل Big head disease · Type B بيعمل Black disease أو infectious necrotic hepatitis · Type D بيعمل Bacillary hemoglobinuria (وده خدناه في الترم الأول).",
+        ],
+      },
+      {
+        headingAr: "Big head disease (Type A)",
+        body: [
+          "لو جاتلك غنمة و head بتاعتها كبيرة زي الصورة، حد يقولك ده Big head disease، وحد تاني يقولك أل ده Blue tongue، وحد تالت يقولك ده allergy لأكل برسيم فيه allergen، أو عضة تعبان (snake bite). كل الحاجات دي بتعمل تورم في head.",
+          "السبب: C. novyi type A toxin.",
+          "toxin اللي بيعمل المرض هو toxin، وعشان كده vaccine بتاعها bacterin وليس toxoid.",
+          "الأعراض: موت مفاجئ (sudden death) بسبب التسمم (toxemia)، وزيادة في حجم الراس (swollen head).",
+          "ولو دوّرت في جسم الحيوان هتلاقي جرح في منطقة الراس، وده شائع في الذكور بالتحديد لأنهم بينطحوا بعض (head butting) فبيعملوا جرح، والميكروب بيدخل الجرح من التربة، فالمرض أكثر في الذكور منه في الإناث بسبب السلوك، لكنه بييجي للإناث برضه.",
+          "العلاج: الأهم hyper immune serum لو متاح (وهو غالبًا مش متاح في البلاد العربية) & Penicillin هو drug of choice في antibiotics.",
+          "السيطرة: صعب تمنع head butting لأنه سلوك، فالأساس هو التحصين.",
+        ],
+      },
+      {
+        headingAr: "Black disease / Infectious necrotic hepatitis (Type B)",
+        body: [
+          "اسمه Black disease لأن skin بتاع الأغنام يبقى لونه غامق شوية. وده نتيجة إن subcutaneous blood vessels بتبقى محتقنة ومتضخمة جدًا (highly congested & engorged)، فالدم ده هو اللي بيدي اللون الأسود، يعني ملوش علاقة بلون الجلد نفسه.",
+          "وممكن نسمي المرض infectious necrotic hepatitis، وده يخلينا نستنتج إنه هيأثر على liver. وخلي بالك من الاسم: RVF كنا بنسميه infectious enzootic hepatitis، فيه تشابه في التسمية.",
+          "السبب: C. novyi type B toxin.",
+          "الأعراض: موت مفاجئ، وكالعادة ألم بطني (abdominal pain)، ولو الحالة طالت شوية هتلاقي ألم، وأي ضغط على abdomen هيعمل مشكلة.",
+          "العلاقة بـ Fasciola: الحيوان ياكل encysted metacercaria → الفلوكة تفتح duodenum وتدخل liver، وهي أصلًا جاية من intestine المليان spores بتاعة Clostridia من التربة الملوثة. الفلوكة تشيل spores على ضهرها وتدخل بيهم liver وتكسر liver وتخلي environment anaerobic. فطالما فيه anaerobic condition، البكتيريا الموجودة تطلع toxin & Clostridia بتشتغل.",
+          "العلاج: hyper immune serum + Penicillin.",
+          "السيطرة: التحصين (vaccine) & control of Fascioliasis.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+  {
+    slug: "braxy",
+    courseSlug: "sheep-diseases",
+    order: 20,
+    lectureAr: "المحاضرة 8",
+    titleAr: "البراكسي (Braxy)",
+    titleEn: "Braxy / Clostridium septicum",
+    sourcePages: "صفحة 26",
+    sections: [
+      {
+        headingAr: "المعلومات الأساسية Basics",
+        body: [
+          "التهاب في abomasum مع أكل عشب ساقعة عليه (frost) بسبب C. septicum، وبنفس lesion بتاع Enterotoxaemia.",
+          "المرض ده مش موجود عندنا هنا، لكنه موجود في أوروبا: في الشتا pastures بتبقى فيها تلج (snow).",
+          "الحيوان الصغير اللي عمره 6 شهور أو سنة، يعني لسه مفطوم ومعدته لسه مش قوية، لما ينزل المراعي لأول مرة وياكل grasses اللي عليها frost والتلج نازل على stomach، بتحصل التهاب معدة (gastritis) للحيوان.",
+          "السبب: C. septicum toxin. gastritis بيعمل تحسين لظروف النمو بتاع البكتيريا (enhancing)، فتطلع toxin وتعمل التهاب abomasum & lesion الموجود فيه.",
+          "ونفس lesion ده هو بالظبط اللي موجود في Enterotoxaemia: التهاب معوي نزفي (hemorrhagic enteritis)، هتلاقيه في lamb dysentery & Struck & Pulpy kidney.",
+          "ملاحظة: gastritis من أشهر الأمراض اللي بتيجي للقطط والكالب برضه، وسببها إن الأكل يبقى ساقع جدًا وطالع من التلاجة والحيوان ياكله.",
+        ],
+      },
+    ],
+    examPoints: [
     ],
   },
 ];
