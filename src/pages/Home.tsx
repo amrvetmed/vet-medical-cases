@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 
 // استورد بياناتك هنا
 import { veterinaryCases, articles } from '@/data/cases';
+import { animals, courses, lessons } from '@/data/courses';
 
 export function Home() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -355,6 +356,61 @@ export function Home() {
               </p>
             </div>
           )}
+        </div>
+      </section>
+
+
+      {/* Courses Section */}
+      <section className="section-padding bg-[#f9f9fa]">
+        <div className="container-custom mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
+            <div className="reveal">
+              <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">الكورسات</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
+                كورسات مرتبة بالدروس
+              </h2>
+              <p className="text-[#717171] mt-3 max-w-2xl leading-relaxed">
+                ملخصات محاضرات مرتبة درس ورا درس، من التعريف وطريقة الحدوث لحد التشخيص والعلاج والوقاية،
+                مع نقاط الامتحان في آخر كل درس.
+              </p>
+            </div>
+            <Link
+              to="/courses"
+              className="reveal inline-flex items-center gap-2 text-[#49c48c] hover:text-[#3db37d] font-medium mt-4 md:mt-0"
+            >
+              عرض جميع الكورسات
+              <ChevronLeft className="w-5 h-5" />
+            </Link>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {animals.map((animal) => {
+              const animalCourses = courses.filter((c) => c.animalSlug === animal.slug);
+              const lessonCount = lessons.filter((l) =>
+                animalCourses.some((c) => c.slug === l.courseSlug)
+              ).length;
+              return (
+                <Card key={animal.slug} className="card-hover border-0 shadow-lg bg-white">
+                  <CardContent className="p-6">
+                    <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">
+                      {animalCourses.length} كورس · {lessonCount} درس
+                    </Badge>
+                    <h3 className="text-lg font-semibold text-[#06474a] mb-2">{animal.nameAr}</h3>
+                    <p className="text-sm text-[#717171] mb-4 leading-relaxed line-clamp-2">
+                      {animal.descriptionAr}
+                    </p>
+                    <Link
+                      to={`/courses/${animal.slug}`}
+                      className="inline-flex items-center gap-1 text-[#49c48c] hover:text-[#3db37d] text-sm font-medium"
+                    >
+                      ابدأ من الكورسات
+                      <ChevronLeft className="w-4 h-4" />
+                    </Link>
+                  </CardContent>
+                </Card>
+              );
+            })}
+          </div>
         </div>
       </section>
 

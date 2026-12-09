@@ -2,6 +2,8 @@ import { Link, useParams } from 'react-router-dom';
 import { ChevronRight, ChevronLeft, BookOpen, AlertCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { getAnimal, getCourse, getLesson, lessonNeighbours } from '@/data/courses-index';
+import { headingLabel } from '@/data/course-headings';
+import { LessonCell, LessonHeading, LessonParagraphs, withTerms } from '@/components/LessonText';
 
 export function LessonDetail() {
   const { animal: animalSlug, course: courseSlug, lesson: lessonSlug } = useParams();
@@ -48,21 +50,15 @@ export function LessonDetail() {
         <div className="container-custom mx-auto max-w-3xl">
           {lesson.sections.map((section, i) => (
             <section key={i} className="mb-8">
-              <h2 className="text-lg md:text-xl font-bold text-[#06474a] mb-3 pb-2 border-b-2 border-[#f0f9f4]">
-                {section.headingAr}
-                {section.headingEn && (
-                  <span className="text-sm font-normal text-[#717171] mr-2">({section.headingEn})</span>
-                )}
-              </h2>
-              {section.body.length > 0 && (
-                <div className="space-y-3">
-                  {section.body.map((p, j) => (
-                    <p key={j} className="text-[15px] md:text-base leading-8 text-[#2f2f2f]">
-                      {p}
-                    </p>
-                  ))}
-                </div>
-              )}
+              <LessonHeading
+                heading={
+                  headingLabel(section.headingAr) ?? {
+                    ar: section.headingAr,
+                    en: section.headingEn ?? null,
+                  }
+                }
+              />
+              {section.body.length > 0 && <LessonParagraphs body={section.body} />}
               {section.table && (
                 <div className="mt-4 -mx-4 px-4 overflow-x-auto">
                   <table className="w-full min-w-[520px] border-collapse text-sm">
@@ -79,8 +75,8 @@ export function LessonDetail() {
                       {section.table.rows.map((row, j) => (
                         <tr key={j} className={j % 2 ? 'bg-[#fafafa]' : 'bg-white'}>
                           {row.map((cell, k) => (
-                            <td key={k} className="border border-[#eeeeee] px-3 py-2 align-top text-[#2f2f2f] leading-7">
-                              {cell}
+                            <td key={k} className="border border-[#eeeeee] px-3 py-2.5 align-top text-[#2f2f2f] leading-[1.85]">
+                              <LessonCell text={cell} />
                             </td>
                           ))}
                         </tr>
@@ -94,15 +90,16 @@ export function LessonDetail() {
 
           {lesson.examPoints && lesson.examPoints.length > 0 && (
             <section className="mb-8 rounded-xl border border-[#49c48c] bg-[#f0f9f4] p-5">
-              <h2 className="flex items-center gap-2 text-lg font-bold text-[#06474a] mb-3">
+              <h2 className="lesson-heading !mt-0 !border-b-0 flex items-center gap-2">
                 <AlertCircle className="w-5 h-5 text-[#49c48c]" />
-                نقاط الامتحان
+                <span className="lesson-heading-ar">نقاط الامتحان</span>
+                <span className="lesson-heading-en">Exam points</span>
               </h2>
-              <ul className="space-y-2 list-disc pr-5">
+              <ol className="lesson-list">
                 {lesson.examPoints.map((p, i) => (
-                  <li key={i} className="text-[15px] leading-8 text-[#2f2f2f]">{p}</li>
+                  <li key={i}>{withTerms(p.replace(/^\d{1,2}[.)]\s*/, ''))}</li>
                 ))}
-              </ul>
+              </ol>
             </section>
           )}
 

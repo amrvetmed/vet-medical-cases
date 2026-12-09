@@ -185,3 +185,92 @@
 .container-custom {
   @apply max-w-7xl mx-auto;
 }
+
+/* ---------- Lesson reading rhythm ---------- */
+/* Arabic clinical text needs air: a tall line box, a clear gap between
+   paragraphs and list items, and more space above a section heading than below
+   it, so the eye can see where a section starts. */
+
+.lesson-body {
+  color: #2f2f2f;
+}
+
+.lesson-paragraph {
+  font-size: 15px;
+  line-height: 1.95;
+  margin-bottom: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .lesson-paragraph {
+    font-size: 16px;
+  }
+}
+
+.lesson-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.lesson-list {
+  list-style: decimal;
+  padding-inline-start: 1.6rem;
+  margin: 0.9rem 0 1.1rem;
+}
+
+.lesson-list > li {
+  line-height: 1.95;
+  margin-bottom: 0.6rem;
+  padding-inline-start: 0.35rem;
+}
+
+.lesson-list > li:last-child {
+  margin-bottom: 0;
+}
+
+.lesson-list > li::marker {
+  color: var(--vet-primary, #06474a);
+  font-weight: 600;
+}
+
+/* Section heading: Arabic dominant, English term smaller and lighter beside it */
+.lesson-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 2.4rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f0f9f4;
+  color: #06474a;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .lesson-heading {
+    font-size: 1.25rem;
+  }
+}
+
+.lesson-heading-ar {
+  font-weight: 700;
+}
+
+.lesson-heading-en {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #8a8a8a;
+  direction: ltr;
+}
+
+/* Latin terms inside an Arabic sentence read as their own unit */
+.lesson-term {
+  unicode-bidi: isolate;
+  color: #0b5b60;
+  background: #f4faf6;
+  border-radius: 3px;
+  padding: 0 0.2em;
+  white-space: nowrap;
+}

@@ -1,0 +1,136 @@
+import { Fragment, type ReactNode } from 'react';
+
+/**
+ * Presentation helpers for lesson bodies.
+ *
+ * The lecture files are dense clinical Arabic with Latin terms dropped inside the
+ * sentences, and numbered series written with circled glyphs (①②③) or "1." at the
+ * start of a line. This module turns that raw text into readable blocks: real
+ * ordered lists with browser-laid-out numbers, and Latin terms set apart from the
+ * Arabic around them. It changes layout only, never the words.
+ */
+
+const CIRCLED = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮';
+const circledNumber = (glyph: string) => CIRCLED.indexOf(glyph) + 1;
+
+const ARABIC = /[\u0600-\u06FF]/g;
+const LATIN = /[A-Za-z]/g;
+
+const count = (text: string, re: RegExp) => (text.match(re) || []).length;
+
+/** A paragraph is "mixed" when Arabic dominates and Latin terms sit inside it. */
+const isMixed = (text: string) => count(text, ARABIC) > count(text, LATIN);
+
+/** Runs of Latin words, so a term like "pulmonary edema" stays one unit. */
+const TERM = /[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+[A-Za-z][A-Za-z0-9.+\-/'’]*)*/g;
+
+/** Set the Latin terms apart from the Arabic sentence without recolouring the page. */
+export function withTerms(text: string): ReactNode {
+  if (!isMixed(text)) return text;
+  const parts: ReactNode[] = [];
+  let last = 0;
+  let key = 0;
+  for (const match of text.matchAll(TERM)) {
+    const run = match[0];
+    const start = match.index ?? 0;
+    const words = run.trim().split(/\s+/).length;
+    if (words > 8 || run.length > 45) continue;
+    if (start > last) parts.push(<Fragment key={`t${key++}`}>{text.slice(last, start)}</Fragment>);
+    parts.push(
+      <span key={`l${key++}`} className="lesson-term">
+        {run}
+      </span>,
+    );
+    last = start + run.length;
+  }
+  if (last === 0) return text;
+  if (last < text.length) parts.push(<Fragment key={`t${key++}`}>{text.slice(last)}</Fragment>);
+  return parts;
+}
+
+type Item = { kind: 'p'; text: string } | { kind: 'li'; number: number; text: string };
+
+const circledItem = (text: string) => {
+  const m = text.match(/^\s*([①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])\s*(.+)$/);
+  if (!m) return null;
+  return { number: circledNumber(m[1]), text: m[2] };
+};
+
+const numberedItem = (text: string) => {
+  const m = text.match(/^\s*(\d{1,2})[.)]\s+(.+)$/);
+  if (!m) return null;
+  return { number: Number(m[1]), text: m[2] };
+};
+
+/** Split a body into paragraphs and ordered-list runs, keeping his order. */
+function toBlocks(body: string[]): Item[] {
+  const out: Item[] = [];
+  for (const raw of body) {
+    const line = raw.trim();
+    if (!line) continue;
+    const item = circledItem(line) || numberedItem(line);
+    if (item) out.push({ kind: 'li', number: item.number, text: item.text });
+    else out.push({ kind: 'p', text: line });
+  }
+  return out;
+}
+
+export function LessonParagraphs({ body }: { body: string[] }) {
+  const blocks = toBlocks(body);
+  const rendered: ReactNode[] = [];
+  let i = 0;
+  let key = 0;
+
+  while (i < blocks.length) {
+    const block = blocks[i];
+    if (block.kind === 'p') {
+      rendered.push(
+        <p key={`p${key++}`} className="lesson-paragraph">
+          {withTerms(block.text)}
+        </p>,
+      );
+      i += 1;
+      continue;
+    }
+    const run: Extract<Item, { kind: 'li' }>[] = [];
+    while (i < blocks.length && blocks[i].kind === 'li') {
+      run.push(blocks[i] as Extract<Item, { kind: 'li' }>);
+      i += 1;
+    }
+    rendered.push(
+      <ol key={`ol${key++}`} start={run[0].number} className="lesson-list">
+        {run.map((li, j) => (
+          <li key={j}>{withTerms(li.text)}</li>
+        ))}
+      </ol>,
+    );
+  }
+
+  return <div className="lesson-body">{rendered}</div>;
+}
+
+/** Table cells: circled series become separate lines so each point reads on its own. */
+export function LessonCell({ text }: { text: string }) {
+  const pieces = text.split(/\s*(?=[①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])/).filter((p) => p.trim());
+  if (pieces.length > 1) {
+    return (
+      <span className="block space-y-[0.45rem]">
+        {pieces.map((piece, i) => (
+          <span key={i} className="block">
+            {withTerms(piece.trim())}
+          </span>
+        ))}
+      </span>
+    );
+  }
+  return <>{withTerms(text)}</>;
+}
+
+export function LessonHeading({ heading }: { heading: { ar: string; en: string | null } }) {
+  return (
+    <h2 className="lesson-heading">
+      <span className="lesson-heading-ar">{heading.ar}</span>
+      {heading.en && <span className="lesson-heading-en">{heading.en}</span>}
+    </h2>
+  );
+}
