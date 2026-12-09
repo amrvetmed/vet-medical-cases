@@ -344,6 +344,34 @@ const lessonsRaw: CourseLesson[] = [
           "قاعدة عامة في الملزمة: أي حاجة بتحصل في الجلد وتعمل جرح ← أي جرح جديد بيبقى portal of entry. وأي إصابة جلدية ممكن يكون فيها: ① exudate. ② involvement of lymph vessel. ③ involvement of lymph node. والتلاتة دي بنفرق بين الأمراض.",
         ],
       },
+      {
+        headingAr: "جدول 1: Sporotrichosis vs Epizootic lymphangitis",
+        body: [
+        ],
+        table: {
+          head: ["وجه المقارنة", "Sporotrichosis", "Epizootic lymphangitis"],
+          rows: [
+            ["الميكروب", "Sporotrichum schenkii", "Cryptococcus farciminosum"],
+            ["الجدار (تحت الميكروسكوب)", "Single wall", "Double wall"],
+            ["الشكل", "Cigar shape", "Yeast like"],
+            ["Skin abrasion", "✓", "✓"],
+          ],
+        },
+      },
+      {
+        headingAr: "جدول 2: Healing time",
+        body: [
+        ],
+        table: {
+          head: ["المرض", "مدة الشفاء"],
+          rows: [
+            ["Glanders", "1–2 يوم acute ← chronic ← شهور"],
+            ["Pseudoglanders (Epizootic lymphangitis)", "3–12 شهر"],
+            ["Ulcerative lymphangitis", "أسبوعان"],
+            ["Sporotrichosis", "4 أسابيع"],
+          ],
+        },
+      },
     ],
     examPoints: [
       "الفطر: single vs double wall، cigar vs yeast — والتفريق بالـ discharge و healing time و lymph vessel/node (جداول المحاضرة).",
