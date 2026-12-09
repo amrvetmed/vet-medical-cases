@@ -22,7 +22,7 @@ const count = (text: string, re: RegExp) => (text.match(re) || []).length;
 const isMixed = (text: string) => count(text, ARABIC) > count(text, LATIN);
 
 /** Runs of Latin words, so a term like "pulmonary edema" stays one unit. */
-const TERM = /\(?[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+[A-Za-z][A-Za-z0-9.+\-/'’]*)*\)?/g;
+const TERM = /\(?[A-Za-z][A-Za-z0-9.+\-/'’]*(?:[ \t]+(?:&[ \t]+)?[A-Za-z][A-Za-z0-9.+\-/'’]*)*\)?/g;
 
 /**
  * Numeric ranges ("3–12", "1-2") inside an RTL sentence. The dash is a neutral
@@ -57,7 +57,7 @@ export function withTerms(text: string): ReactNode {
     if (words > 8 || run.length > 45) continue;
     if (start > last) parts.push(<Fragment key={`t${key++}`}>{text.slice(last, start)}</Fragment>);
     parts.push(
-      <bdi key={`l${key++}`} className="lesson-term">
+      <bdi key={`l${key++}`} dir="ltr" className="lesson-term">
         {run}
       </bdi>,
     );

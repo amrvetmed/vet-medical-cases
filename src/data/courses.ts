@@ -3604,6 +3604,130 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
+  {
+    slug: "rabies",
+    courseSlug: "pets-diseases",
+    order: 6,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "السعار (Rabies)",
+    titleEn: "Rabies",
+    sourcePages: "صفحات 42–53",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض قاتل جدًا لكن ممكن الوقاية منه (highly fatal yet preventable disease).",
+          "- مرض فيروسي قاتل (fatal viral disease) بيصيب الجهاز العصبي المركزي (CNS) للثدييات (mammals) ومنها الكلاب والإنسان.",
+          "- بيسببه فيروس السعار (Rabies lyssavirus)، وبينتقل أساسًا من خلال عضة الحيوان المصاب (bite of an infected animal).",
+          "- مرض حيواني المنشأ (zoonotic disease) بينتقل من الحيوان للإنسان، وعشان كده الوقاية منه مهمة جدًا للطب البيطري والصحة العامة (veterinary & public health).",
+          "- الدورة البرية (wild life cycle): الذئاب & الثعالب & الخفافيش (wolves & foxes & bats / vampire).",
+        ],
+      },
+      {
+        headingAr: "المسبب وطرق العدوى Etiology & transmission",
+        body: [
+          "- الفيروس من عائلة الرابدوفيريدي (Rhabdoviridae).",
+          "- أشيع طريقة للعدوى هي العضة (bites)، وممكن كمان من الخربشة (scratches) أو من ملامسة الأغشية المخاطية (mucous membrane).",
+          "- الفيروس بيتفرز في اللعاب (shedding in saliva).",
+          "- الحيوان اللي مبيعضش بيكون عائل نهائي لا ينقل العدوى (dead-end host).",
+          "- مدة الحضانة (incubation period, IP) في الكلاب من 2 لـ 8 أسابيع، وممكن تختلف من أيام لشهور (حتى 6 شهور).",
+          "- العدوى بتتأثر بكمية الفيروس (infectious dose) ومكان العضة (site of biting).",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathophysiology",
+        body: [
+          "- الفيروس بيدخل من العضة وبيمشي على الأعصاب لحد الجهاز العصبي المركزي (bite → nerves → CNS).",
+          "- بيتكاثر في المخ (replication in brain) وبعدها بيروح للغدد اللعابية (salivary glands).",
+          "- سرعة انتقاله على العصب حوالي بوصة في اليوم (1 inch/day).",
+          "- العصب الخامس (trigeminal nerve) له علاقة بالعدوانية (aggression).",
+          "- إفراز الفيروس بيكون متقطع (intermittent shedding).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- المرحلة الأولى: مرحلة البداية (prodromal stage) وبتستمر 2–3 أيام:",
+          "- تغير في السلوك (behaviour change) & حمى (fever) & لحس مكان العضة (licking the bite site).",
+          "- المرحلة التانية: المرحلة الهائجة (excitatory / furious stage) وبتستمر 1–7 أيام:",
+          "- نشاط زايد (hyperactivity) & عض (biting) & نباح وعواء (barking / howling) & تشوش واضطراب في الاتجاه (disorientation) & تشنجات (seizures).",
+          "- ودي اللي بتتسمى مرض الكلب المسعور (mad dog disease).",
+          "- المرحلة التالتة: المرحلة الشللية (paralytic / dumb stage) وبتستمر 2–4 أيام:",
+          "- ضعف (weakness) وشلل بيبدأ من مكان العضة (paralysis from the bite site) & سقوط الفك (dropped jaw) & عدم القدرة على البلع (inability to swallow).",
+          "- لعاب زايد (excessive salivation).",
+          "- فشل تنفسي (respiratory failure) وبعده الموت.",
+          "- الحيوان المصاب ممكن يسافر لحد 30 كم.",
+        ],
+      },
+      {
+        headingAr: "إزاي الفيروس بيهرب من المناعة How rabies evades immunity",
+        body: [
+          "- انتشاره جوه الأعصاب (intraneuronal spread) بيخليه بعيد عن الجهاز المناعي.",
+          "- بروتين P بتاعه بيثبط الإنترفيرون ألفا وبيتا (IFN-α/β suppression by P protein).",
+          "- الأجسام المضادة بتتكون ببطء (slow antibody response).",
+        ],
+      },
+      {
+        headingAr: "ليه السعار قاتل جدًا Why so deadly",
+        body: [
+          "- هروب الفيروس من المناعة (immune evasion).",
+          "- انتشاره السريع في الخلايا العصبية (fast neuronal spread).",
+          "- خلل قاتل في وظائف المخ (lethal brain dysfunction).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- مفيش اختبار يتعمل والحيوان عايش (no ante-mortem test).",
+          "- بعد الموت: اختبار الأجسام المضادة المتألقة على نسيج المخ (fluorescent antibody test, FAT) وهو المعيار الذهبي (gold standard).",
+          "- تفاعل البلمرة المتسلسل (PCR).",
+          "- الفحص النسيجي (histopathology): بيظهر أجسام نيجري (Negri bodies).",
+          "- السعار مرض لازم يتبلغ عنه (notifiable disease) زي السل (T.B.) والبروسيلا (Brucella).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- مفيش علاج لما الأعراض تظهر (no cure once symptoms appear).",
+          "- المرض قاتل 100% لكن ممكن الوقاية منه (100% fatal but preventable).",
+          "- بيوصى بالموت الرحيم (euthanasia).",
+          "- العلاج بعد التعرض للإنسان بس (post-exposure prophylaxis, PEP for humans only).",
+        ],
+      },
+      {
+        headingAr: "الوقاية Prevention",
+        body: [
+          "- التحصين (vaccination) إجباري في أغلب الدول.",
+          "- الجرعة الأولى من عمر 12–16 أسبوع.",
+          "- جرعة منشطة بعد سنة (booster at 1 year) وبعدها كل 1–3 سنين حسب القانون المحلي (local law).",
+        ],
+      },
+      {
+        headingAr: "التعامل بعد التعرض في الكلاب Post-exposure management in dogs",
+        body: [
+          "- لو كلب محصن اتعض من حيوان مشتبه في إصابته بالسعار (vaccinated dog bitten by a suspected rabid animal):",
+          "- بنديله جرعة منشطة فورًا (immediate booster vaccination).",
+          "- بنراقبه 45 يوم لأي علامات سعار (monitored for 45 d).",
+          "- لو كلب غير محصن اتعض (unvaccinated dog bitten):",
+          "- بيوصى بحجر صارم 6 شهور (strict 6 m quarantine) أو الموت الرحيم (euthanasia).",
+          "- الكلاب بتاخد وقاية قبل التعرض (pre-exposure)، والإنسان بياخد وقاية بعد التعرض (post-exposure).",
+        ],
+      },
+      {
+        headingAr: "الوقاية بعد التعرض للإنسان Post-exposure prophylaxis (PEP)",
+        body: [
+          "- لقاح السعار (rabies vaccine): بينشط الجهاز المناعي علشان يكون أجسام مضادة واقية (protective Ab).",
+          "- الجلوبيولين المناعي للسعار (rabies immune globulin, RIG): بيدي مناعة سلبية فورية (immediate passive immunity) لحد ما اللقاح يبدأ يشتغل.",
+          "- الجلوبيولين بيتعطى في حالات تعرض معينة بس (only given for certain exposures).",
+          "- اللقاح + الجلوبيولين المناعي (vaccine + immunoglobulins) في حالات تعرض معينة.",
+          "- الجلوبيولين (Ig) بيدي حماية سريعة (rapid protection).",
+          "- اللقاح (vaccine) بيدي حماية طويلة المدى (long acting protection).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
