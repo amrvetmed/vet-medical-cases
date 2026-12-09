@@ -31,6 +31,8 @@ const LABELS: Record<string, HeadingLabel> = {
   'الأشكال الثلاثة': { ar: 'الأشكال الثلاثة', en: 'Forms' },
   'الأشكال الثلاثة (Forms 3)': { ar: 'الأشكال الثلاثة', en: 'Forms' },
   'الإصابة التجريبية': { ar: 'الإصابة التجريبية', en: 'Experimental infection' },
+  'جدول 1: Sporotrichosis vs Epizootic lymphangitis': { ar: 'جدول 1: مقارنة المرضين', en: 'Sporotrichosis vs Epizootic lymphangitis' },
+  'جدول 2: Healing time': { ar: 'جدول 2', en: 'Healing time' },
 
   // Headings the lecture files write in English
   'The organism': { ar: 'الميكروب', en: 'The organism' },
