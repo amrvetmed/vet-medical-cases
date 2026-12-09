@@ -3263,6 +3263,126 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
+  {
+    slug: "infectious-canine-hepatitis",
+    courseSlug: "pets-diseases",
+    order: 3,
+    lectureAr: "المحاضرة 14 (جزء 1)",
+    titleAr: "التهاب الكبد المعدي في الكلاب (Infectious canine hepatitis, ICH)",
+    titleEn: "Infectious canine hepatitis (ICH)",
+    sourcePages: "صفحات 21–28",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض فيروسي معدي (contagious viral disease) في الكلاب، والمسبب فيروس الأدينو الكلبي نوع 1 (Canine adenovirus type 1, CAV-1).",
+          "- بيصيب أساسًا الكبد (liver) & الطحال (spleen) & الكلى (kidneys) & الرئتين (lungs) & العين (eyes).",
+          "- التحصين (vaccination) خلّى المرض نادر (rare) في بلاد كتير، لكن الكلاب غير المحصنة (unvaccinated dogs) لسه معرضة للخطر.",
+          "- مهم للتفريق: Adenovirus-1 بيعمل ICH، لكن Adenovirus-2 بيعمل خناق الكلاب (kennel cough).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- الفيروس Canine adenovirus type 1 (CAV-1).",
+          "- فيروس غير مغلف (non-enveloped) وده اللي بيخليه مقاوم (resistant) للظروف البيئية والمطهرات (disinfectants).",
+          "- المادة الوراثية DNA مزدوج الشريط (double stranded DNA).",
+          "- التصنيف: عائلة (family) Adenoviridae & جنس (genus) Mastadenovirus.",
+        ],
+      },
+      {
+        headingAr: "صفات فيروس CAV-1 Characteristics",
+        body: [
+          "- مقاوم للظروف البيئية (resistant to environmental conditions): بيعيش أسابيع لشهور (weeks to months) في بيئة باردة ورطبة (cool & moist environment).",
+          "- مستقر بره جسم العائل (stable outside the host) ومقاوم لكثير من المطهرات، واللي بيوقف مفعوله: هيبوكلوريت الصوديوم (Na hypochlorite / bleach) & الفورمالين (formalin).",
+          "- الاتجاه النسيجي (tropism): بيستهدف أساسًا الكبد & الكلى & الطحال & الرئتين & العين.",
+          "- التضاعف (replication): بيحصل جوه نواة الخلية المصابة (nuclei of infected cells) وده بيعمل تحلل الخلية (cell lysis) وتلف واسع في الأنسجة (widespread tissue damage).",
+        ],
+      },
+      {
+        headingAr: "الانتقال Transmission",
+        body: [
+          "- تلامس مباشر مع سوائل الجسم المصابة (direct contact with infected fluids): اللعاب (saliva) & البول (urine) & البراز (feces) & الدم (blood) & الإفراز الأنفي (nasal discharge).",
+          "- الكلاب اللي بتشفي ممكن تفرز الفيروس في البول لشهور (shed the virus in urine for months)، وده اللي بيخلي الاستمرارية في البيئة سهلة.",
+          "- أكل وشرب وفرشة وبيئة ملوثة (contaminated food, water, bedding or environment).",
+          "- العدوى بتحصل عن طريق الفم أو الأنف (oral or nasal route) بالتعامل مع بول أو براز أو لعاب ملوث.",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathogenesis",
+        body: [
+          "- الدخول والتضاعف الأولي (entry & initial replication): الفيروس بيدخل عن طريق الفم أو الأنف، وغالبًا من بول أو براز أو لعاب ملوث.",
+          "- بيصيب أول حاجة اللوز (tonsils) ورقعة باير (Peyer's patches) في الأمعاء، وهنا بيحصل التضاعف (multiplication).",
+          "- فيروس الدم (viremia): في خلال 4–6 أيام الفيروس بينتشر بالدم ويوصل للكبد & الكلى & الرئتين & الطحال.",
+          "- بيصيب الخلايا الطلائية المبطنة للأوعية الدموية (endothelial cells lining blood vessels) وخلايا الكبد (hepatocytes).",
+          "- تلف الكبد (liver damage): موت خلايا الكبد (hepatocyte necrosis / cell death) بيعمل التهاب كبد (hepatitis) وفشل كبدي (liver failure).",
+          "- نزيف واسع (widespread hemorrhages) بيحصل بسبب تلف البطانة الوعائية (damage to the vascular endothelium)، ومعاه نقص في الصفائح الدموية (thrombocytes) اللي بيزود النزيف.",
+          "- خلل الكبد بيعمل يرقان (jaundice): اصفرار الجلد والعينين (yellowing of the skin & eyes).",
+          "- مضاعفات الكلى والعين (kidney & eye complications): الفيروس بيتراكم في الكلى وبيعمل التهاب كلية (nephritis) وإفراز فيروسي مطوّل في البول (prolonged viral shedding in urine).",
+          "- بعض الكلاب بيجيلها وذمة قرنية (corneal edema / blue eye) بسبب ترسب المركب المناعي (immune complex deposition) في العين.",
+          "- الحالات الشديدة والموت (severe cases & death): في الجراء (puppies) أو الكلاب ضعيفة المناعة، التخثر المنتشر داخل الأوعية (disseminated intravascular coagulation, DIC) وفشل الأعضاء ممكن يوصلوا للموت المفاجئ (sudden death).",
+        ],
+      },
+      {
+        headingAr: "الوبائيات Epidemiology",
+        body: [
+          "- العوائل (hosts): الكلاب (dogs) & الثعالب (foxes) & الذئاب (wolves).",
+          "- فترة الحضانة (IP): 4–9 أيام.",
+          "- الانتشار الجغرافي (geographic distribution): عالمي (world wide).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الأعراض بتتراوح من بسيطة لشديدة (mild to severe) وممكن تكون قاتلة في الصغار (can be fatal in young).",
+          "- الحالات البسيطة (mild cases): حمى (fever) & خمول (lethargy) & فقدان شهية (loss of appetite) & التهاب عين بسيط (mild eye inflammation) وده بيبان كعين معتمة أو زرقاء (cloudy or blue eye).",
+          "- الحالات الشديدة (severe cases): حمى عالية 40 °C & ترجيع وإسهال (vomiting & diarrhea) وأحيانًا مع دم زي البارفو & ألم في البطن (abdominal pain).",
+          "- يرقان (jaundice / icteric) وده اصفرار الجلد والعينين.",
+          "- تشنجات (seizures) لو المخ اتأثر.",
+          "- موت مفاجئ في الحالات القصوى (sudden death in extreme cases).",
+        ],
+        table: {
+          head: ["المرض", "العلامة المميزة"],
+          rows: [
+            ["البارفو (Parvo)", "ترجيع وإسهال دموي (vomiting & hemorrhagic diarrhea)"],
+            ["التهاب الكبد المعدي (ICH)", "تلون أزرق في العين (bluish discoloration of the eye)"],
+            ["حُمى الكلاب (Canine distemper)", "أعراض تنفسية وهضمية (resp. / digestive) & فرط تقرن في باطن القدم (hyperkeratosis in foot pad)"],
+          ],
+        },
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- بيعتمد على العلامات الإكلينيكية (clinical signs) وأشهرها العين الزرقاء (blue eye).",
+          "- تحاليل الدم (blood tests): إنزيمات الكبد (liver enzymes) بتطلع عالية & كرات الدم البيضاء (white blood cells) بتتغير.",
+          "- تفاعل البلمرة المتسلسل (PCR test) أو الإليزا (ELISA) للكشف عن CAV-1.",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- مفيش علاج نوعي (no specific cure) للمرض، والعلاج داعم (supportive care):",
+          "- محاليل وريدية (IV fluids) لمنع الجفاف (prevent dehydration).",
+          "- نقل دم (blood transfusion) في الحالات الشديدة اللي فيها نزيف داخلي (internal bleeding).",
+          "- أدوية (medications) للتحكم في الحمى والترجيع والألم (fever, vomiting & pain).",
+          "- مضادات حيوية (antibiotics) لمنع العدوى البكتيرية الثانوية (2nd bacterial infections).",
+        ],
+      },
+      {
+        headingAr: "المآل والوقاية Prognosis & prevention",
+        body: [
+          "- الحالات البسيطة بتشفي في خلال أسبوع (recovery within 1 w).",
+          "- الحالات الشديدة بتسيب تلف في الكبد والكلى (liver & kidney damage).",
+          "- نسبة الوفاة عالية في الجراء (high fatality in puppies) وخصوصًا الكلاب غير المحصنة.",
+          "- التحصين (vaccination): لقاح CAV-2 بيدي حماية متقاطعة (cross protection) ضد CAV-1 وفعاليته عالية جدًا.",
+          "- النظافة الجيدة (good hygiene): تطهير وتنظيف منتظم (regular sanitation & disinfection).",
+          "- تجنب التعرض (avoid exposure): نبعد الجراء والكلاب غير المحصنة عن الأماكن المصابة (infected areas).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
