@@ -503,39 +503,50 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "disease) ② African Horse Sickness",
-          "Shigellosis — Sleepy foal disease ① 3 بيحصل خلال ال. Def. It is an acute, highly fatal septicemic disease affecting newly born foals أيام الأولى من العمر، وال foals اللي بتعيش كام يوم بتظهر عليها علامات localization في أعضاء مختلفة.",
-          "Shigella. equirulis = Actinobacillus equuli الاسم القديم:Etiology neonatal infections من ال%25 ويمثل حوالي، Importance: Fatality rate 100%.",
-          "المرض أساس ا:enteric الميكروب في ال. intestine → severe hemorrhagic enteritis + dysentery طرق العدوى(M.O. I) بالفم Ingestion.1.",
-          "Umbilicus.2 (السرة) — لأن المولود حديث الولادة ممكن يتعدى من السرة.",
-          "Transplacental.3 — من الأم: مفيش دليل على عزل الميكروب من ال cervical swab، لكن الأم ممكن تكون حاملة والميكروب موجود على ال placenta وال birth canal، وال foal بياخد العدوى من كده.",
+          "Shigellosis — Sleepy foal disease. مرض acute، highly fatal، septicemic، بيصيب الـ foals حديثة الولادة في أول 3 أيام من العمر، والـ foals اللي بتعيش كام يوم بتظهر عليها علامات localization في أعضاء مختلفة.",
+          "الـ Etiology: Shigella equirulis، والاسم القديم بتاعها Actinobacillus equuli.",
+          "الـ Importance: بتمثل حوالي 25% من الـ neonatal infections، والـ fatality rate 100%.",
+        ],
+      },
+      {
+        headingAr: "طرق العدوى",
+        body: [
+          "المرض أساسًا enteric: الميكروب في الـ intestine ← severe hemorrhagic enteritis + dysentery.",
+          "1. Ingestion: العدوى بالفم.",
+          "2. Umbilicus (السرة): المولود حديث الولادة ممكن يتعدى من السرة.",
+          "3. Transplacental: من الأم. مفيش دليل على عزل الميكروب من الـ cervical swab، لكن الأم ممكن تكون حاملة والميكروب موجود على الـ placenta والـ birth canal، والـ foal بياخد العدوى من كده.",
         ],
       },
       {
         headingAr: "طريقة الحدوث",
         body: [
-          "الحيوان ممكن يموت خلال ال 3 أيام الأولى نتيجة العدوى بال. shigella وإلا، الميكروب بيفضل confined على ال renal أو joint في مكان زي ال localization → بعدها septicemia → في الدم toxins وبيوزع ال intestine cortex، ويفضل موجود والحيوان يموت.",
-          "Clinical signs",
-          "Sudden. onset fever.1",
-          "Diarrhea. + dysentery.2",
-          "Rapid. respiration.3",
-          "Cessation. of suckling.4 5 Coma توملاو لالخ 24 ةعاس نمو coma.",
-          "أيام 7–2 والموت خلال renal cortex → lameness وال joints في ال septicemia → localization لو حصل.6.",
-          "Enteritis؛ Visceral congestion؛ Petechial hemorrhage؛ Arthritis with small abscesses in renal cortex؛ turbid synovia.",
+          "الحيوان ممكن يموت خلال الـ 3 أيام الأولى نتيجة العدوى بالـ Shigella، وإلا الميكروب بيفضل confined على مكان زي الـ renal cortex أو الـ joints ← septicemia ← toxins في الدم ← والحيوان يموت.",
+          "ولو حصل localization: septicemia في الـ joints ← lameness، وفي الـ renal cortex ← والموت خلال 2–7 أيام.",
+        ],
+      },
+      {
+        headingAr: "Clinical signs",
+        body: [
+          "1. Sudden onset fever.",
+          "2. Diarrhea + dysentery.",
+          "3. Rapid respiration.",
+          "4. Cessation of suckling.",
+          "5. Coma.",
+          "الـ PM lesions: Enteritis، visceral congestion، petechial hemorrhage، arthritis with small abscesses in renal cortex، turbid synovia.",
         ],
       },
       {
         headingAr: "التشخيص",
         body: [
-          "(أيام من العمر 5–3)أول Clinical signs + susceptible age.",
-          "renal أو من ال turbid synovia(Lab: bacterial isolation. Samples: feces، blood، purulent material cervical swab from the dam و،) لو الحيوان مات cortex.",
-          "Culture. on blood agar → mucoid colonies with β-hemolysis",
+          "Clinical signs + susceptible age (3–5 أيام من العمر).",
+          "Lab: bacterial isolation. الـ Samples: feces، blood، purulent material، turbid synovia، cervical swab from the dam، أو من الـ renal cortex لو الحيوان مات.",
+          "Culture on blood agar ← mucoid colonies with β-hemolysis.",
         ],
       },
       {
         headingAr: "العلاج",
         body: [
-          "Fluid. therapy + antimicrobial orally and systemically",
+          "Fluid therapy + antimicrobial orally and systemically.",
         ],
       },
     ],
