@@ -1511,7 +1511,7 @@ const lessonsRaw: CourseLesson[] = [
           "- Genital edema",
           "- Dermal plaques",
           "- Terminal paralysis",
-          "Morphology: T. equiperdum مش متميز / مشابه لـ T. evansi — undulating membrane & free flagellum. و T. equiperdum مش بيفضل في الدم إنما في tissue fluid.",
+          "Morphology: T. equiperdum مش متميز / مشابه لـ T. evansi — undulating membrane & free flagellum. وده مش بيفضل في الدم إنما في tissue fluid.",
           "N.B: الأمراض venereal في الخيل: EVA & Dourine.",
         ],
       },
