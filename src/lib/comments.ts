@@ -314,6 +314,26 @@ export function getBackend(): Promise<CommentsBackend> {
   return backendPromise;
 }
 
+export const NAME_KEY = 'vetmed:comment-name';
+
+// الاسم اللي الزائر بيكتبه بنفسه، بنفتكره في المتصفح عشان مش يكتبه كل مرة.
+export function readSavedName(): string {
+  if (typeof window === 'undefined') return '';
+  try {
+    return window.localStorage.getItem(NAME_KEY) ?? '';
+  } catch {
+    return '';
+  }
+}
+
+export function saveName(value: string): void {
+  try {
+    window.localStorage.setItem(NAME_KEY, value);
+  } catch {
+    // التخزين مقفول في المتصفح: الاسم بيفضل في الصفحة بس.
+  }
+}
+
 export function arabicTime(ts: number): string {
   if (!ts) return '';
   const diff = Math.max(0, Date.now() - ts);

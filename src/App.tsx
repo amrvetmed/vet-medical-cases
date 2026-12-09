@@ -13,6 +13,7 @@ import { CompanyDetail } from '@/pages/CompanyDetail';
 import { Support } from '@/pages/Support';
 import { Contact } from '@/pages/Contact';
 import { Jobs } from '@/pages/Jobs';
+import { Discussion } from '@/pages/Discussion';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { VisitCounter } from '@/components/VisitCounter';
 
@@ -37,6 +38,7 @@ function App() {
             <Route path="/companies/:id" element={<CompanyDetail />} />
             <Route path="/support" element={<Support />} />
             <Route path="/jobs" element={<Jobs />} />
+            <Route path="/discussion" element={<Discussion />} />
           </Routes>
         </main>
         <Footer />

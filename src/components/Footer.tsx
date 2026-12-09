@@ -7,6 +7,7 @@ const quickLinks = [
   { path: '/cases', label: 'الحالات البيطرية' },
   { path: '/categories', label: 'التصنيفات' },
   { path: '/articles', label: 'المقالات' },
+  { path: '/discussion', label: 'النقاش العام' },
   { path: '/companies', label: 'الشركات' },
   { path: '/jobs', label: 'الوظائف' },
 ];

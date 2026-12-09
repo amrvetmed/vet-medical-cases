@@ -41,6 +41,12 @@ const ROUTES: { path: string; title: string; description: string }[] = [
     description: "مقالات تعليمية في الطب البيطري للطلاب والخريجين، بتتضاف تدريجياً.",
   },
   {
+    path: "discussion",
+    title: "النقاش العام | VetMed",
+    description:
+      "مساحة نقاش بين الأطباء البيطريين والطلاب: افتح موضوع، اسأل عن حالة، أو شارك خبرتك. مفيش حساب مطلوب.",
+  },
+  {
     path: "companies",
     title: "شركات الأعلاف والأدوية | VetMed",
     description:

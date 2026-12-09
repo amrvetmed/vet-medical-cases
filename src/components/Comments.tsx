@@ -14,6 +14,7 @@ import {
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { veterinaryCases } from '@/data/cases';
+import { Avatar, NameInput } from '@/components/comments-ui';
 import {
   adminUid,
   arabicError,
@@ -21,6 +22,8 @@ import {
   commentsReady,
   getBackend,
   mockMode,
+  readSavedName,
+  saveName,
   type CommentItem,
   type CommentUser,
 } from '@/lib/comments';
@@ -28,42 +31,10 @@ import {
 const MIN_LENGTH = 2;
 const MAX_LENGTH = 1200;
 const MIN_NAME_LENGTH = 2;
-const NAME_KEY = 'vetmed:comment-name';
-
 // لينك فيه ?admin بيدي المشرف طريق دخول بحساب جوجل، عشان يبقى ليه UID ثابت
 // يتحط في site.config.json وفي مستند admins. الزوار العاديين مايشوفوهوش.
 const adminLoginAvailable =
   typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('admin');
-
-function readSavedName(): string {
-  if (typeof window === 'undefined') return '';
-  try {
-    return window.localStorage.getItem(NAME_KEY) ?? '';
-  } catch {
-    return '';
-  }
-}
-
-function Avatar({ name, photo, small }: { name: string; photo: string; small?: boolean }) {
-  const size = small ? 'w-7 h-7 text-xs' : 'w-9 h-9 text-sm';
-  if (photo) {
-    return (
-      <img
-        src={photo}
-        alt=""
-        className={`${size} rounded-full object-cover shrink-0`}
-        referrerPolicy="no-referrer"
-      />
-    );
-  }
-  return (
-    <div
-      className={`${size} rounded-full bg-[#06474a] text-white font-bold flex items-center justify-center shrink-0`}
-    >
-      {(name || '؟').trim().charAt(0)}
-    </div>
-  );
-}
 
 function CommentRow({
   item,
@@ -277,11 +248,7 @@ export function Comments({ caseId }: { caseId: string }) {
 
   const handleNameChange = (e: ChangeEvent<HTMLInputElement>) => {
     setName(e.target.value);
-    try {
-      window.localStorage.setItem(NAME_KEY, e.target.value);
-    } catch {
-      // التخزين مقفول في المتصفح: الاسم بيفضل في الصفحة بس.
-    }
+    saveName(e.target.value);
   };
 
   const handleSignOut = async () => {
@@ -431,13 +398,7 @@ export function Comments({ caseId }: { caseId: string }) {
   if (!commentsReady) return null;
 
   const nameField = (className = '') => (
-    <input
-      value={name}
-      onChange={handleNameChange}
-      maxLength={80}
-      placeholder="اسمك (هيظهر جنب تعليقك)"
-      className={`${className} rounded-lg border border-[#dcdcdc] px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#49c48c]`}
-    />
+    <NameInput value={name} onChange={handleNameChange} className={className} />
   );
 
   const replyBox = (parent: CommentItem) => (
