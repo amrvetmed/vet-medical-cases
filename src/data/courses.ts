@@ -4686,6 +4686,169 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
 
+  {
+    slug: "demodectic-mange",
+    courseSlug: "pets-diseases",
+    order: 20,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الجرب الديموديكي (Demodectic Mange)",
+    titleEn: "Demodectic Mange",
+    sourcePages: "الجزء التاني، صفحة 23",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض جلدي سببه حَلَم (mite) اسمه Demodex canis.",
+          "- بيحصل بسبب تثبيط المناعة (immune suppression)، والحَلَم بيتكاثر في بصيلات الشعر (hair follicles) وده بيسبب تساقط الشعر.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الصورة الموضعية (localized): تساقط شعر في بقع (patchy hair loss) حول الوجه والأرجل (around the face & legs).",
+          "- الصورة المعممة (generalized): تساقط شعر شديد (severe hair loss)، وعدوى ثانوية (secondary infections)، ورائحة كريهة (odor).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- كشط عميق للجلد (deep skin scraping).",
+          "- التعرف على حَلَم الـ Demodex تحت الميكروسكوب (microscopic identification of Demodex mite).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- إيفرمكتين موضعي (topical ivermectin).",
+          "- مضادات حيوية للعدوى الثانوية (antibiotics for secondary infections).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "ear-mite",
+    courseSlug: "pets-diseases",
+    order: 21,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "حَلَم الأذن (Ear Mite)",
+    titleEn: "Ear Mite",
+    sourcePages: "الجزء التاني، صفحة 24",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- حَلَم (mite) اسمه Otodectes cynotis بيعيش في قناة الأذن (ear canal).",
+          "- بيتشاف بالمنظار (otoscope) وهو بيتحرك جوه الأذن.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- هز الرأس (head shaking) وحك الأذن (ear scratching).",
+          "- إفرازات غامقة زي بقايا القهوة في الأذن (dark, coffee-ground debris in ears).",
+          "- الحَلَم ممكن يعمل التهاب الأذن الخارجية (otitis externa)، ومشاكل توصل للأذن الوسطى (middle ear) والجيوب (sinus) ونقص السمع (deafness).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- فحص الأذن بالمنظار (otoscopic examination).",
+          "- تحليل مسحة من الأذن تحت الميكروسكوب (microscopic ear swab analysis).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- مضادات الأكاروس موضعيًا (topical acaricides) أو قطرات BARS.",
+          "- تنظيف الأذن قبل العلاج (cleaning ears before treatment).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "lice",
+    courseSlug: "pets-diseases",
+    order: 22,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "القمل في الكلاب (Lice)",
+    titleEn: "Lice",
+    sourcePages: "الجزء التاني، صفحات 25–28",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- القمل طفيليات عديمة الأجنحة (wingless) وجسمها مفلطح (flat-bodied)، وبتعيش على جلد الكلب وفروه.",
+          "- عكس البراغيث، القمل مابينطش (do not jump) وبيعيش على عائل واحد طول حياته (stay on one host their entire life).",
+          "- دورة الحياة بتتكون من 3 أطوار وبتاخد حوالي 3–4 أسابيع (about 3-4 weeks to complete).",
+          "- الحَلَم بينط من حيوان للتاني، أما القمل فبيفضل على عائل واحد.",
+        ],
+      },
+      {
+        headingAr: "أنواع القمل Types of dog lice",
+        body: [
+          "- القمل العاض (chewing louse) واسمه Trichodectes canis، وبيتغذى على قشور الجلد (skin flakes) والحطام (debris) والشعر.",
+          "- القمل الماص (sucking louse) واسمه Linognathus setosus، وبيتغذى على الدم (blood) وبيعمل أنيميا في الحالات الشديدة (anemia in severe cases).",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- طور البيضة (egg stage) من 5 لـ 10 أيام: القمل بيحط بيض صغير أبيض (nits) على ساق الشعرة قريب من الجلد، والبيض ملزوق في الشعر (glued to the hair) ومابيقعش بسهولة، وبيفقس بعد 5–10 أيام لطور الـ nymphs.",
+          "- طور الـ nymph من 2 لـ 3 أسابيع: شكله نسخة أصغر من القمل البالغ بس مابيتكاثرش (cannot reproduce)، وبيتنسلخ 3 مرات (molt three times) قبل ما يبقى بالغ.",
+          "- طور البالغ (adult stage) لحد 30 يوم: طوله 1–2 مم، مفلطح، ولونه بني فاتح أو مصفر (light brown or yellowish)، وبيعيش حوالي 30 يوم بيحط بيض ويعيد الدورة.",
+        ],
+      },
+      {
+        headingAr: "طريقة الانتشار How lice spread",
+        body: [
+          "- التلامس المباشر مع كلب مصاب (direct contact with an infected dog)، لأن القمل مابينطش ولا بيطير.",
+          "- مشاركة الفرش والفرشاة والأطواق (sharing bedding, brushes or collars) مع كلب مصاب.",
+          "- القمل مابيعيشش كتير بعيد عن العائل (lice do not survive long off the host)، وده فرق عن البراغيث.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- حكة وخربشة (scratching) وفقدان شعر (hair loss).",
+          "- وجود القمل أو البيض على ساق الشعرة (presence of lice or nits on hair shafts).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- التعرف بالعين أو تحت الميكروسكوب (visual identification under a microscope).",
+        ],
+      },
+      {
+        headingAr: "العلاج والتحكم Treatment & control",
+        body: [
+          "- مبيدات حشرية موضعية (topical insecticides).",
+          "- تحكم بيئي (environmental control) بالغسيل والفرش والتمشيط (washing, bedding, grooming).",
+          "- علاج معتمد من الطبيب البيطري (vet-approved lice treatment)، وتكرار العلاج ضروري عشان نقضي على الأطوار كلها (frequent application for complete elimination).",
+          "- علاجات البراغيث والقراد الموضعية، وبعضها بيقتل القمل كمان، زي فرونت لاين (Frontline / fipronil) & أدفانتج (Advantage / imidacloprid) & ريفوليوشن (Revolution / selamectin).",
+          "- شامبو أو غمرات القمل بالبيريثرين أو البيرميثرين (pyrethrin or permethrin)، وممنوع استخدام البيرميثرين في القطط (do not use permethrin on cats).",
+          "- أدوية بالفم (oral medications) زي الإيفرمكتين والسيلامكتين، بعد استشارة الطبيب البيطري (consult your vet before using).",
+        ],
+      },
+      {
+        headingAr: "الاعتبارات المشتركة Zoonotic considerations",
+        body: [
+          "- بعض الطفيليات الخارجية ممكن تعض الإنسان أحيانًا (some ectoparasites can occasionally bite humans)، والقراد بينقل مسببات أمراض مشتركة (ticks can transmit zoonotic pathogens).",
+          "- الخطر المباشر على صحة الإنسان قليل عمومًا لو فيه إجراءات تحكم مناسبة (risk is generally low when proper control measures are in place)، لكنه بيفضل اعتبار مهم للصحة العامة (important public health consideration).",
+          "- توعية أصحاب الحيوانات بأهمية النظافة الشخصية (personal hygiene) وتشجيع الرعاية البيطرية (veterinary care) بيساعد في تقليل الخطر المشترك (minimize the zoonotic risk).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
