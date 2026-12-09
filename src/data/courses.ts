@@ -74,14 +74,14 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الميكروب هو Streptococcus equi subspecies equi، ولازم الاسم كامل. نفس species فيه subspecies تانية زي S. zooepidemicus اللي بتعمل endometritis & mastitis في الفرس.",
           "الشكل: Gram +ve، cocci مرتبة في long chains (حوالي 6 cocci)، capsulated، والكبسولة virulence factor مهم.",
-          "On blood agar: small colonies، β-hemolytic، looks like dew drops.",
+          "على أجار الدم (blood agar): small colonies، β-hemolytic، looks like dew drops.",
           "Belongs to group C of Lancefield classification، وده اللي بيخلي اختيار serology بيتم على مجموعة Strept.",
           "Source of infection:",
           "1. Diseased animal = major source، لأنه بيـ shed كميات كبيرة من nasal discharge.",
           "2. Carrier animal = most serious source؛ الحيوان اللي اتشفي بيفضل يفرز الميكروب بصفة دورية لفترات متغيرة توصل لـ several months (hidden source).",
           "3. Contaminated environment: الميكروب بيقاوم environmental influences حوالي شهر، وأعلى نسبة عدوى بتبقى في الأماكن الرطبة (damp).",
-          "Mode of transmission: mainly ingestion (أكل وشرب ملوث)؛ occasionally inhalation (aerosol)، والنسبة قليلة جدًا لأن droplet & pus تقيلة، فمحتاجة قُرب شديد ووقت طويل face to face في الإسطبل الرطب.",
-          "Incubation period: 1–2 أسبوع (2 wks).",
+          "طريقة الانتقال (Mode of transmission): mainly ingestion (أكل وشرب ملوث)؛ occasionally inhalation (aerosol)، والنسبة قليلة جدًا لأن droplet & pus تقيلة، فمحتاجة قُرب شديد ووقت طويل face to face في الإسطبل الرطب.",
+          "فترة الحضانة (incubation period): 1–2 أسبوع (2 wks).",
         ],
       },
       {
@@ -90,7 +90,7 @@ const lessonsRaw: CourseLesson[] = [
           "الميكروب بمساعدة capsule بيتثبت وبيستعمر (colonize) mucous membrane of nasopharynx ← severe inflammatory reaction ← acute rhinitis + severe pharyngitis، وبعد كده بيتصرف (drained) لـ regional lymph nodes: submandibular / retropharyngeal / parotid.",
           "Acute rhinitis ← nasal discharge: يبدأ serous ← mucoid ← purulent.",
           "Severe pharyngitis ← elevation of body temperature، difficulty in swallowing ← regurgitation & extension of head & neck (عشان يخفف الألم، وممكن يرفع رأسه لفوق فيرجع الأكل من nostrils).",
-          "Lymph nodes: swelling، redness، pain on touch، ثم abscessation (pyogenic in nature) ← ripening ← rupture & discharge of creamy yellowish pus.",
+          "الغدد الليمفاوية (lymph nodes): swelling، redness، pain on touch، ثم abscessation (pyogenic in nature) ← ripening ← rupture & discharge of creamy yellowish pus.",
         ],
       },
       {
@@ -139,11 +139,11 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الصورة الوبائية",
         body: [
-          "Species: Horses، Donkeys، Mules.",
-          "Age: كل الأعمار ممكن تتأثر، خاصة 6 شهور – 5 سنين.",
-          "Morbidity: 10%، وترتفع إلى 30–40% في صغار العمر foals وفي الظروف غير الملائمة adverse conditions.",
-          "Mortality: 1.5–3%. Course: 2–3 أسابيع. I.P.: 1–2 أسبوع.",
-          "P.M: visceral abscessation ← (Bastard form) لو الحيوان مات.",
+          "الأنواع (Species): Horses، Donkeys، Mules.",
+          "العمر (Age): كل الأعمار ممكن تتأثر، خاصة 6 شهور – 5 سنين.",
+          "نسبة الإصابة (Morbidity): 10%، وترتفع إلى 30–40% في صغار العمر foals وفي الظروف غير الملائمة adverse conditions.",
+          "نسبة النفوق (Mortality): 1.5–3%. Course: 2–3 أسابيع. I.P.: 1–2 أسبوع.",
+          "الصفة التشريحية (P.M): visceral abscessation ← (Bastard form) لو الحيوان مات.",
         ],
       },
       {
@@ -193,7 +193,7 @@ const lessonsRaw: CourseLesson[] = [
           "4. Cleaning & disinfection of the stall (thorough disinfection) للحيوان اللي ظهرت عليه الأعراض.",
           "5. Prophylactic treatment: long acting preparation of antibiotics للحيوانات المعرّضة.",
           "6. Vaccination.",
-          "Outbreak management: تقسيم الحيوانات إلى 3 مجموعات.",
+          "إدارة التفشي (Outbreak management): تقسيم الحيوانات إلى 3 مجموعات.",
         ],
       },
     ],
@@ -234,17 +234,17 @@ const lessonsRaw: CourseLesson[] = [
           "Gram negative bacillus، موجود أساسًا في infected host (diseased أو carrier).",
           "يقاوم الجفاف 2–3 أسابيع، وبيتُقتل بالشمس والحرارة العالية.",
           "Source & Transmission:",
-          "S.O.I: infected host ← diseased أو carrier animal.",
+          "مصادر العدوى (S.O.I): infected host ← diseased أو carrier animal.",
           "M.O.T إلى الحيوان: Ingestion = major route؛ Inhalation = less likely؛ Direct contact = minor route، وبيزيد مع مشاركة أوعية الأكل والشرب.",
-          "Host range: يصيب solipeds — الحمير والبغال acute form، والخيول chronic form. وكمان Carnivores، humans، goats susceptible، & Swine and cattle resistant.",
-          "At risk: أي حد بيتعامل مع الحيوانات أو في المجزر — Veterinarians، Grooms، Horsemen، Butchers، Lab workers.",
+          "مدى العوائل (Host range): يصيب solipeds — الحمير والبغال acute form، والخيول chronic form. وكمان Carnivores، humans، goats susceptible، & Swine and cattle resistant.",
+          "الأكثر عرضة (At risk): أي حد بيتعامل مع الحيوانات أو في المجزر — Veterinarians، Grooms، Horsemen، Butchers، Lab workers.",
           "History كما ورد في الملزمة: وصفه أرسطو في القرن 3 ق.م؛ 1664 التعرف على طبيعته المعدية؛ 1830 الاشتباه في طبيعته zoonotic؛ 1891 mallein test؛ 1900 برامج تحكم. الحرب العالمية الأولى: استخدامه كعامل بيولوجي ضد خيول وبغال روسيا، وأعداد كبيرة من الإصابات البشرية في روسيا. الحرب العالمية الثانية: اليابان أصابت خيول ومدنيين، وأمريكا وروسيا بحثوا استخدامه كسلاح بيولوجي. 1934 التخلص منه في الحيوانات في أمريكا؛ 1945 6 إصابات بشرية في المعمل (Camp Detrick)؛ 2000 إصابة بشرية. يعني العدوى ممكن تحصل من المعامل اللي بتتعامل مع الميكروب (USAMRIID).",
         ],
       },
       {
         headingAr: "طريقة الحدوث",
         body: [
-          "Acute form: العدوى أساسًا by ingestion ← الميكروب في alimentary tract ثم الدم bacteremia ← أو septicemia حسب كثافة الميكروب. septicemia بتعمل Fever، cough، dyspnea، thick nasal discharge، ulcers، lymph node and vessel involvement، والموت.",
+          "الصورة الحادة (Acute form): العدوى أساسًا by ingestion ← الميكروب في alimentary tract ثم الدم bacteremia ← أو septicemia حسب كثافة الميكروب. septicemia بتعمل Fever، cough، dyspnea، thick nasal discharge، ulcers، lymph node and vessel involvement، والموت.",
           "Chronic form في الخيول: بعد bacteremia، الميكروب بيتوضع (localization) في Lung أو Nasal mucosa أو Skin، & bacteremia في chronic بتستمر لشهور.",
           "تفصيل مهم: الإصابة الجلدية بتبدأ في القوائم الأربعة خاصة الخلفية، وتمتد أحيانًا لـ flank. و nodules في lung بتعمل rupture وتعمل ulcer تشبه T.B، وبتعمل epistaxis.",
         ],
@@ -260,14 +260,14 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الصفة التشريحية",
         body: [
-          "Gross lesions / Necropsy: Ulcers & nodules في upper respiratory tract؛ pneumonia؛ firm rounded miliary nodules؛ stellate scar؛ swollen lymph nodes and vessels.",
+          "الآفات العيانية (Gross lesions / Necropsy): Ulcers & nodules في upper respiratory tract؛ pneumonia؛ firm rounded miliary nodules؛ stellate scar؛ swollen lymph nodes and vessels.",
         ],
       },
       {
         headingAr: "التشخيص",
         body: [
-          "Mallein test intradermal: حقن mallein intra-dermally في intra-palpebral (بين medial canthus & lateral canthus)، ونسيبه يوم أو يومين؛ لو الحيوان اتعرض قبل كده للمرض هيحصل reaction في العين. الاسم: Intra-dermo-palpebral mallein test، ولازم نتأكد إن الحقن اتعمل صح.",
-          "Serology: complement fixation & ELISA، وأكتر الاختبارات موثوقية في الخيول.",
+          "اختبار المالين داخل الجلد (Mallein test intradermal): حقن mallein intra-dermally في intra-palpebral (بين medial canthus & lateral canthus)، ونسيبه يوم أو يومين؛ لو الحيوان اتعرض قبل كده للمرض هيحصل reaction في العين. الاسم: Intra-dermo-palpebral mallein test، ولازم نتأكد إن الحقن اتعمل صح.",
+          "السيرولوجي (Serology): complement fixation & ELISA، وأكتر الاختبارات موثوقية في الخيول.",
         ],
       },
       {
@@ -309,9 +309,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب",
         body: [
-          "Epizootic lymphangitis: الفطر Cryptococcus farciminosum / Histoplasma capsulatum var. farciminosum، yeast-like، double wall.",
-          "S.O.I: diseased animals & contaminated inanimate objects (grooming utensils، bedding، blankets).",
-          "M.O.I: skin abrasions (لازم abrasion حتى لو microscopic)، & flies ممكن يكون لها دور: تنقل الميكروب من حيوان مصاب وتقف على حيوان تاني و bite تدخّله من skin abrasion.",
+          "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): الفطر Cryptococcus farciminosum / Histoplasma capsulatum var. farciminosum، yeast-like، double wall.",
+          "مصادر العدوى (S.O.I): diseased animals & contaminated inanimate objects (grooming utensils، bedding، blankets).",
+          "طرق العدوى (M.O.I): skin abrasions (لازم abrasion حتى لو microscopic)، & flies ممكن يكون لها دور: تنقل الميكروب من حيوان مصاب وتقف على حيوان تاني و bite تدخّله من skin abrasion.",
           "② Ulcerative Lymphangitis: الميكروب Corynebacterium ovis (C. ovis).",
           "③ Sporotrichosis: الفطر Sporothrix (Sporotrichum) schenkii.",
         ],
@@ -319,7 +319,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "طريقة الحدوث",
         body: [
-          "Epizootic lymphangitis: الفطر بيهاجم cutaneous tissues ويعمل local granuloma على طول lymphatic vessels، وبعدها ulceration وتنزيل pus. وبسبب كثرة abrasions في lower limbs، الإصابات أكثر شيوعًا في المناطق دي.",
+          "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): الفطر بيهاجم cutaneous tissues ويعمل local granuloma على طول lymphatic vessels، وبعدها ulceration وتنزيل pus. وبسبب كثرة abrasions في lower limbs، الإصابات أكثر شيوعًا في المناطق دي.",
           "عند مدخل العدوى (portal of entry): Indolent ulcer. و lymph vessels الخارجة من القرحة بتتخن وبتتكون عليها nodules ← nodules بتـ rupture وتنزل thick creamy pus.",
           "local lymph node بتتضخم وممكن تفتح، مع thickening of the skin فوق المنطقة و swelling of the whole limb (رجل الفيل).",
           "أحيانًا lesions على nasal mucosa بسبب nibbling lesions، وممكن تكون في septum nasi وبتشبه lesions.",
@@ -330,25 +330,25 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الأعراض",
         body: [
-          "Epizootic lymphangitis: قرحة عند مدخل العدوى، lymph vessels متخنة وعليها nodules بتنزل thick creamy pus، lymph node متضخم، وتسمك جلد الرجل وتورمها.",
-          "Ulcerative lymphangitis: initial wound infection ← swelling، pain & lameness؛ lymph nodes ممكن تفتح وتنزل creamy green pus، لكن lymph vessels NOT involved؛ الشفاء خلال أسبوعين.",
-          "Sporotrichosis: multiple nodular lesions في lower limbs، بتنزل كمية قليلة scanty serous discharge؛ lymph nodes NOT involved؛ الشفاء خلال 4 أسابيع.",
+          "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): قرحة عند مدخل العدوى، lymph vessels متخنة وعليها nodules بتنزل thick creamy pus، lymph node متضخم، وتسمك جلد الرجل وتورمها.",
+          "الالتهاب الوعائي الليمفي التقرحي (Ulcerative lymphangitis): initial wound infection ← swelling، pain & lameness؛ lymph nodes ممكن تفتح وتنزل creamy green pus، لكن lymph vessels NOT involved؛ الشفاء خلال أسبوعين.",
+          "السبوروتراكوز (Sporotrichosis): multiple nodular lesions في lower limbs، بتنزل كمية قليلة scanty serous discharge؛ lymph nodes NOT involved؛ الشفاء خلال 4 أسابيع.",
         ],
       },
       {
         headingAr: "التشخيص",
         body: [
-          "Epizootic lymphangitis: clinical signs، direct microscopy، culture on special media، FAT (fluorescent antibody test).",
-          "Ulcerative lymphangitis: clinical signs، direct microscopy، isolation of the M.O.",
-          "Sporotrichosis: clinical signs، direct microscopy، culture of pus، intra-dermal inoculation in rats.",
+          "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): clinical signs، direct microscopy، culture on special media، FAT (fluorescent antibody test).",
+          "الالتهاب الوعائي الليمفي التقرحي (Ulcerative lymphangitis): clinical signs، direct microscopy، isolation of the M.O.",
+          "السبوروتراكوز (Sporotrichosis): clinical signs، direct microscopy، culture of pus، intra-dermal inoculation in rats.",
         ],
       },
       {
         headingAr: "العلاج",
         body: [
-          "Epizootic lymphangitis: في المنطقة الخالية (free area) ← الإعدام. وفي المنطقة المتوطنة (enzootic area): الحالات الشديدة ← الإعدام، والحالات الأقل شدة ← عزل وعلاج. وكل bedding & utensils الملوثة ← تطهير قوي (vigorous disinfection). Treatment: surgical excision ثم touch بـ silver nitrate أو tincture iodine، & parenteral iodides، وثبت أنها effective.",
-          "Ulcerative lymphangitis: local dressing + parenteral antibiotic.",
-          "Sporotrichosis: local dressing with iodine + systemic iodides.",
+          "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): في المنطقة الخالية (free area) ← الإعدام. وفي المنطقة المتوطنة (enzootic area): الحالات الشديدة ← الإعدام، والحالات الأقل شدة ← عزل وعلاج. وكل bedding & utensils الملوثة ← تطهير قوي (vigorous disinfection). Treatment: surgical excision ثم touch بـ silver nitrate أو tincture iodine، & parenteral iodides، وثبت أنها effective.",
+          "الالتهاب الوعائي الليمفي التقرحي (Ulcerative lymphangitis): local dressing + parenteral antibiotic.",
+          "السبوروتراكوز (Sporotrichosis): local dressing with iodine + systemic iodides.",
         ],
         table: {
           head: ["المرض", "Lymph node", "Lymph vessel", "Discharge"],
@@ -363,9 +363,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التحكم والوقاية",
         body: [
-          "Epizootic lymphangitis: الإعدام في المنطقة الخالية، والعزل والعلاج في المنطقة المتوطنة، وتطهير bedding & utensils.",
-          "Ulcerative lymphangitis: good hygiene in stables + disinfection of abrasions.",
-          "Sporotrichosis: dressing of abrasions، disinfection of bedding، isolation and treatment of clinical cases.",
+          "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): الإعدام في المنطقة الخالية، والعزل والعلاج في المنطقة المتوطنة، وتطهير bedding & utensils.",
+          "الالتهاب الوعائي الليمفي التقرحي (Ulcerative lymphangitis): good hygiene in stables + disinfection of abrasions.",
+          "السبوروتراكوز (Sporotrichosis): dressing of abrasions، disinfection of bedding، isolation and treatment of clinical cases.",
           "قاعدة عامة في الملزمة: أي حاجة بتحصل في الجلد وتعمل جرح ← أي جرح جديد بيبقى portal of entry. وأي إصابة جلدية ممكن يكون فيها:",
           "- Exudate",
           "- Involvement of lymph vessel",
@@ -404,8 +404,8 @@ const lessonsRaw: CourseLesson[] = [
     ],
     examPoints: [
       "الفطر: single vs double wall، cigar vs yeast — والتفريق بـ discharge & healing time & lymph vessel/node (جداول المحاضرة)",
-      "Epizootic lymphangitis: الإعدام في المنطقة الخالية، والعزل والعلاج للحالات الخفيفة في المنطقة المتوطنة",
-      "Ulcerative lymphangitis: lymph node not involved والشفاء أسبوعان — وده الفرق عن pseudoglanders",
+      "الالتهاب الوعائي الليمفي الوبائي (Epizootic lymphangitis): الإعدام في المنطقة الخالية، والعزل والعلاج للحالات الخفيفة في المنطقة المتوطنة",
+      "الالتهاب الوعائي الليمفي التقرحي (Ulcerative lymphangitis): lymph node not involved والشفاء أسبوعان — وده الفرق عن pseudoglanders",
     ],
   },
   {
@@ -422,7 +422,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "Tetanus is an afebrile, infectious disease affecting animals and man. It is caused by exotoxins of C. tetani. It is characterized by exaggerated muscular response to trivial stimuli.",
           "afebrile = غير مصحوبة بارتفاع في درجة الحرارة.",
-          "Infectious not contagious: مفيش انتقال من حيوان لحيوان.",
+          "معدٍ بين الأنواع لكن مش بين الأفراد (infectious not contagious): مفيش انتقال من حيوان لحيوان.",
           "أي stimulus بسيط، حتى لمسة، الحيوان بيرد عليه برد فعل عضلي مبالغ فيه.",
           "Tetanus بيدخل في مجموعة الأمراض اللي بتنتقل عن طريق الجلد:",
           "① Glander.",
@@ -445,9 +445,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "طريقة الحدوث",
         body: [
-          "Cycle: Soil (spores) ← deep lacerated wound ← susceptible animal. الجرح لازم يكون غائر ومتهتك وفيه necrotic tissue ← anaerobic microenvironment ← فرصة لـ spores إنها vegetate and multiply.",
+          "الدورة (Cycle): Soil (spores) ← deep lacerated wound ← susceptible animal. الجرح لازم يكون غائر ومتهتك وفيه necrotic tissue ← anaerobic microenvironment ← فرصة لـ spores إنها vegetate and multiply.",
           "مكونات Anaerobic microenvironment (سؤال متكرر): Wound is deep & lacerated؛ Necrotic tissues + effused blood؛ Foreign body (مثال: مسمار shoeing أو halter)؛ Infected with pyogenic M.O.؛ وكل ده بيوصل لـ ischemia ← lower O2 tension.",
-          "Mechanism & cause of death: Tetanospasmin بيروح على synaptic junction of the motor neurons ويعطّل inhibitory pathway، فأي stimulus بعده بيحصل contraction بدون uncontrolled activity.",
+          "الميكانيزم وسبب الموت (Mechanism & cause of death): Tetanospasmin بيروح على synaptic junction of the motor neurons ويعطّل inhibitory pathway، فأي stimulus بعده بيحصل contraction بدون uncontrolled activity.",
           "Cause of death = respiratory failure الناتج عن spasm في muscles of respiration (intercostal muscles) اللي بتفقد القدرة على الانقباض والانبساط.",
           "Fatality عالية جدًا: equine 70–90%، وأكثر من 90% في sheep.",
         ],
@@ -466,7 +466,7 @@ const lessonsRaw: CourseLesson[] = [
           "9. Bloat (tympany) in ruminants.",
           "10. لو الحيوان وقع، يستحيل يقوم تاني.",
           "علامات مميزة على راس الحصان: Erected ears + Protrusion of 3rd eyelid.",
-          "Course: Ruminant 3–5 أيام؛ Equine أسبوعان.",
+          "مسار المرض (Course): Ruminant 3–5 أيام؛ Equine أسبوعان.",
         ],
       },
       {
@@ -475,7 +475,7 @@ const lessonsRaw: CourseLesson[] = [
           "Clinical signs.",
           "① idiopathic tetanus: ساعات الحالة بتبقى tetanus ومفيش جرح ظاهر، وممكن الجرح يكون في internal organ، أو حصل healing للجرح خلال incubation period.",
           "② History.",
-          "Incubation period: 20–40 يوم. و incubation الطويلة بتدل على prognosis أحسن، ولو مكان الجرح قريب من CNS ← incubation قصيرة ← bad prognosis.",
+          "فترة الحضانة (incubation period): 20–40 يوم. و incubation الطويلة بتدل على prognosis أحسن، ولو مكان الجرح قريب من CNS ← incubation قصيرة ← bad prognosis.",
           "Prognosis bad في: Lock jaws، Short incubation period، Rise of body temperature (fever).",
           "هل بنعمل Isolation & Identification؟ لا. لأن الميكروب non-invasive وموجود بس في anaerobic microenvironment بتاع الجرح، & multiplication بتحصل في portal of entry، واللي بيوصل هو tetanospasmin.",
           "Zoonotic ✓ لكن مش بالمعنى العملي: لو الحصان مريض ووقفت جنبه مش هتاخد العدوى. و spores بتنتقل بالتلوث من التربة، مش بعدوى مباشرة، ولذلك مش contagious.",
@@ -508,8 +508,8 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "1. Dressing of the wound: الجرح لازم يفضل مغطى، ومهما حصل يفضل احتمال وجود spores.",
           "2. Immunization: Anti-tetanic serum (Passive immunity): 1500–3000 IU للحصان، و 150–300 IU لـ lamb. وأي حيوان بيتجرح بياخد الجرعة في المنطقة endemic.",
-          "Toxoid (Active immunity): بنجيب toxin ونعمل toxoid بـ formaline، والأجسام بتتكون ضد toxin، لكن active immunity بياخد وقت أطول لبناء الحماية (15–20 يوم)، وبعدها يتعطى للحيوانات في المناطق.",
-          "Preparation of anti-tetanic serum: حقن الحيوان بـ C. tetani toxoid ثم تجميع serum واستخدامه في الحيوانات المعرّضة.",
+          "التوكسويد والمناعة النشطة (Toxoid / Active immunity): بنجيب toxin ونعمل toxoid بـ formaline، والأجسام بتتكون ضد toxin، لكن active immunity بياخد وقت أطول لبناء الحماية (15–20 يوم)، وبعدها يتعطى للحيوانات في المناطق.",
+          "تحضير السيرم المضاد للتيتانوس (Preparation of anti-tetanic serum): حقن الحيوان بـ C. tetani toxoid ثم تجميع serum واستخدامه في الحيوانات المعرّضة.",
           "Time 0 مع exposure: لازم الحقن بسرعة ما يمكن، وكل ما كان الحقن في أول 24 ساعة كانت الحماية أكمل. لو اتأخر يوم ← وقاية بسيطة + متابعة.",
         ],
       },
@@ -541,8 +541,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف",
         body: [
           "Shigellosis — Sleepy foal disease. مرض acute، highly fatal، septicemic، بيصيب foals حديثة الولادة في أول 3 أيام من العمر، & foals اللي بتعيش كام يوم بتظهر عليها علامات localization في أعضاء مختلفة.",
-          "Etiology: Shigella equirulis، والاسم القديم بتاعها Actinobacillus equuli.",
-          "Importance: بتمثل حوالي 25% من neonatal infections، & fatality rate 100%.",
+          "المسبب (Etiology): Shigella equirulis، والاسم القديم بتاعها Actinobacillus equuli.",
+          "الأهمية (Importance): بتمثل حوالي 25% من neonatal infections، & fatality rate 100%.",
         ],
       },
       {
@@ -581,7 +581,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التشخيص",
         body: [
           "Clinical signs + susceptible age (3–5 أيام من العمر).",
-          "Lab: bacterial isolation.",
+          "المعملي (Lab): bacterial isolation.",
           "Samples:",
           "- feces",
           "- blood",
@@ -616,8 +616,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف",
         body: [
           "أسماء أخرى: طاعون الخيول — Blue tongue of horse.",
-          "Def: مرض infectious، highly fatal، بيصيب horses & mules & donkeys. سببه عدد من strains من viscerotropic virus، وبيتنقل بالحشرات (insects).",
-          "Homeland: Africa، ومنها الاسم AHS.",
+          "التعريف (Def): مرض infectious، highly fatal، بيصيب horses & mules & donkeys. سببه عدد من strains من viscerotropic virus، وبيتنقل بالحشرات (insects).",
+          "الموطن (Homeland): Africa، ومنها الاسم AHS.",
           "مش contagious: مش بيتنقل من حصان لحصان، لأن العدوى بتتنقل بـ Culicoides.",
           "فيه برنامج تحصين ضد AHS في الدول الموبوءة، لكن vaccine مش مسموح بيه في مصر/شمال أفريقيا لأنه live attenuated vaccine، وبيعتبار خطر إنه ينتقل للحيوانات ويسبب المرض (خصوصًا قرب حدود السودان).",
         ],
@@ -629,7 +629,7 @@ const lessonsRaw: CourseLesson[] = [
           "بينمو على T.C (tissue culture)، & ECE (embryonated chicken egg)، & brain of mice. Ether resistant & acid labile.",
           "9 serotypes ← no antigenic cross protection ← لازم polyvalent vaccine.",
           "Arbovirus = arthropod borne virus (Culicoides). على T.C بيدي CPE، وممكن يُحقن intra-cranially في baby mice، وعلى ECE بيعمل death of embryo، وده يُستخدم في identification لـ strains.",
-          "Serotyping: عندنا reference strains، وبنعمل serotyping ← matching (neutralization) ← antisera.",
+          "التصنيف السيرولوجي (Serotyping): عندنا reference strains، وبنعمل serotyping ← matching (neutralization) ← antisera.",
         ],
       },
       {
@@ -642,8 +642,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Host range & Cycle of infection",
         body: [
           "Horses: acute form (شديدة). Donkeys & mules: mild أو subacute form.",
-          "Reservoir hosts: Zebra، Elephants، Dogs — الزردة بتعمل reservoir للفيروس (والكلاب بتظهر عندها العدوى لكن مش بتلعب دور مهم في النقل).",
-          "Cycle: Reservoir host (Zebra/Elephant/Dogs) → Culicoides → Horses، Donkeys، Mules.",
+          "العوائل الخازنة (Reservoir hosts): Zebra، Elephants، Dogs — الزردة بتعمل reservoir للفيروس (والكلاب بتظهر عندها العدوى لكن مش بتلعب دور مهم في النقل).",
+          "الدورة (Cycle): Reservoir host (Zebra/Elephant/Dogs) → Culicoides → Horses، Donkeys، Mules.",
           "Culicoides (الهاموش) بياخد blood meal معاه الفيروس، ثم بيقرص حيوان تاني فبتتنقل العدوى.",
         ],
       },
@@ -768,7 +768,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف",
         body: [
           "الاسم الشائع: Epidemic Cough، والعرض المميز هو الكحة، وبتستمر بعد الشفاء حوالي 3 أسابيع (الحيوان بيتحسن في 2 أيام–أسبوع لكن الكحة تفضل).",
-          "Def: مرض acute highly contagious، بيصيب horses & mules & donkeys. سببه virus، وبيتميز بـ mild fever & severe persistent cough.",
+          "التعريف (Def): مرض acute highly contagious، بيصيب horses & mules & donkeys. سببه virus، وبيتميز بـ mild fever & severe persistent cough.",
           "بينتشر بسرعة عالية جدًا بين الخيول والحمير، وباقي الأنواع قليلة.",
           "اتسجل في مصر سنة 1987، وأعداد كبيرة من الإصابات في المزارع، & outbreak بيعمل خسائر اقتصادية كبيرة. والمرض بيوقف الحياة الرياضية، وممكن يتنقل لخيول/ماشية تانية.",
         ],
@@ -786,13 +786,13 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الصورة الوبائية",
         body: [
-          "Occurrence: world wide distribution؛ major outbreaks في أوروبا 1961، وإنجلترا وأمريكا 1963.",
+          "الانتشار (Occurrence): world wide distribution؛ major outbreaks في أوروبا 1961، وإنجلترا وأمريكا 1963.",
           "انتشار المرض مرتبط بـ movement of horses بين الدول في racing & showing.",
           "مفيش Carrier في EI — الانتشار سببه حركة الحيوانات.",
           "Source & M.O.I: من الحيوان المصاب بـ aerosol infection. الفيروس في aerosol بيعيش 24–36 ساعة، والحيوان المصاب يفضل infective 3–8 أيام (خصوصًا في dampy stable).",
-          "Age: كل الأعمار ممكن تتأثر، لكن معظم الحالات أقل من سنتين، والصورة أخطر في الأعمار أقل من 6 شهور.",
+          "العمر (Age): كل الأعمار ممكن تتأثر، لكن معظم الحالات أقل من سنتين، والصورة أخطر في الأعمار أقل من 6 شهور.",
           "Seasonality: معظم الحالات في الصيف — بسبب زيادة حركة الخيل والعروض و racing.",
-          "Economic importance: المرض نفسه مش خطير، لكنه بيتعارض مع training programs & racing industry. FR قليلة جدًا ومحصورة في الأعمار الصغيرة، & serotype equi 2 بيعمل viral pneumonia.",
+          "الأهمية الاقتصادية (Economic importance): المرض نفسه مش خطير، لكنه بيتعارض مع training programs & racing industry. FR قليلة جدًا ومحصورة في الأعمار الصغيرة، & serotype equi 2 بيعمل viral pneumonia.",
           "المعادلة: no training ← no racing and no showing = economic losses.",
         ],
       },
@@ -873,22 +873,22 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف",
         body: [
           "أسماء أخرى: Infectious Cellulitis / Pink eye.",
-          "Def: مرض infectious بيصيب equine، سببه virus، وبيتميز بـ resp. signs & abortion — و abortion نتيجة specific lesions في small arteries.",
+          "التعريف (Def): مرض infectious بيصيب equine، سببه virus، وبيتميز بـ resp. signs & abortion — و abortion نتيجة specific lesions في small arteries.",
           "الفيروس بيعمل lesions في small arteries ← edema، وأعراض تنفسية، وفي pregnant mare بيحصل abortion.",
         ],
       },
       {
         headingAr: "The organism",
         body: [
-          "Etiology: Arterivirus — Family: Togaviridae. الفيروس لا ينمو على ECE ولا في حيوانات التجارب، لكن يمكن attenuation على T.C.",
+          "المسبب (Etiology): Arterivirus — Family: Togaviridae. الفيروس لا ينمو على ECE ولا في حيوانات التجارب، لكن يمكن attenuation على T.C.",
           "يقاوم Freezing ولا يقاوم heat، وفيه antigenic type واحد.",
         ],
       },
       {
         headingAr: "الصورة الوبائية",
         body: [
-          "S.O.I: Infected horses + Carrier stallions. carrier state في seminal vesicle & venereal transmission هي اللي بتعمل انتقال العدوى، وفيها بيحصل abortion.",
-          "M.O.I: Respiratory route & Venereal route.",
+          "مصادر العدوى (S.O.I): Infected horses + Carrier stallions. carrier state في seminal vesicle & venereal transmission هي اللي بتعمل انتقال العدوى، وفيها بيحصل abortion.",
+          "طرق العدوى (M.O.I): Respiratory route & Venereal route.",
           "Morbidity rate: 70–90%. Fatality rate منخفض جدًا ما عدا في young foals. Abortion rate: 50%. I.P: 3–14 يوم.",
           "حساب الخسارة: لو عندك 100 pregnant mares وحيوان مصاب ← 50% abortion = 50 جنين = خسائر اقتصادية كبيرة.",
         ],
@@ -943,10 +943,10 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Diagnosis",
         body: [
-          "Lab: Virus isolation على T.C، Serology، Histopathology + Clinical picture.",
+          "المعملي (Lab): Virus isolation على T.C، Serology، Histopathology + Clinical picture.",
           "أهم حاجة في histopathology: تشوف damage في small arteries، ولازم preservation للأعضاء المصابة بـ Formalin.",
           "Samples — Alive: citrated blood، nasal swabs، ocular swabs. Dead: L.n & respiratory tract، & aborted material ← inoculation في T.C ثم التعريف بـ VNT.",
-          "Serology: Paired serum samples ← seroconversion — زيادة 4-fold في titre دليل infection؛ والزيادة البسيطة بسبب vaccination.",
+          "السيرولوجي (Serology): Paired serum samples ← seroconversion — زيادة 4-fold في titre دليل infection؛ والزيادة البسيطة بسبب vaccination.",
         ],
       },
       {
@@ -1013,9 +1013,9 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Epidemiology",
         body: [
           "في مزارع التربية (breeding farms): الأعراض التنفسية محصورة في young foals، & abortion في الأفراس.",
-          "S.O.I: diseased animals + carrier animals. M.O.I: Inhalation & Ingestion.",
+          "مصادر العدوى (S.O.I): diseased animals + carrier animals. M.O.I: Inhalation & Ingestion.",
           "Abortion rate: 90%.",
-          "Economic importance: interference with training programs (وده أهم حاجة في الأمراض التنفسية)، & neonatal deaths، & abortion بنسبة 90%.",
+          "الأهمية الاقتصادية (Economic importance): interference with training programs (وده أهم حاجة في الأمراض التنفسية)، & neonatal deaths، & abortion بنسبة 90%.",
         ],
       },
       {
@@ -1112,7 +1112,7 @@ const lessonsRaw: CourseLesson[] = [
       },
     ],
     examPoints: [
-      "Def: acute febrile contagious + 4 مميزات (resp. signs، neonatal deaths، abortion، neurological signs)",
+      "التعريف (Def): acute febrile contagious + 4 مميزات (resp. signs، neonatal deaths، abortion، neurological signs)",
       "EHV-1 & EHV-4؛ ينمو على T.C & ECE & hamster",
       "Pathogenesis: viremia → lung / nervous tissue / feto-maternal junction (3 نتائج)",
       "الصور الإكلينيكية الأربعة: respiratory، abortion، neonatal septicemia، paralytic syndrome",
@@ -1160,10 +1160,10 @@ const lessonsRaw: CourseLesson[] = [
           "- EEE → شرق نهر Mississippi",
           "- WEE → غربه وكندا",
           "- VEE → شمال أمريكا الجنوبية (أمريكا الوسطى والجنوبية)",
-          "S.O.I: Swamp birds وبعض cold blooded animals (Crocodile، snakes، amphibians).",
+          "مصادر العدوى (S.O.I): Swamp birds وبعض cold blooded animals (Crocodile، snakes، amphibians).",
           "الخيل مش مصدر العدوى: الفيروس ما بينتقلش من الخيل للخيل، والخيل بيتصاب by the way = Accidental (عرضي)؛ reservoir هو الطيور المائية والزواحف، والفيروس بيتضاعف في swamp mosquitoes.",
-          "M.O.I: mainly by mosquitoes — الناقل البيولوجي.",
-          "Morbidity: حوالي 20% وتختلف حسب الظروف المناخية وعدد mosquitoes.",
+          "طرق العدوى (M.O.I): mainly by mosquitoes — الناقل البيولوجي.",
+          "نسبة الإصابة (Morbidity): حوالي 20% وتختلف حسب الظروف المناخية وعدد mosquitoes.",
           "Fatality: EEE & VEE = 40–80%؛ WEE = 20–30%.",
           "Zoonotic importance ✓ (العدوى ممكن تتنقل للإنسان والقردة).",
           "دورة الانتقال (كما رُسمت في الملزمة): Swamp birds & cold blooded animals → mosquitoes → Man / Horses / Monkeys → other birds → swamp mosquitoes. والدورة بتفضل قائمة في wildlife، & mosquito لو دخلت البيئة المستأنسة بتنقل الفيروس للخيل والإنسان والقردة بالصدفة.",
@@ -1231,7 +1231,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف",
         body: [
           "اسم آخر: Swamp fever — سُمي كده لأنه بيعمل أنيميا، & swamp fever من الأماكن اللي فيها مياه ومستنقعات.",
-          "Def: It is an acute, subacute or chronic infectious disease affecting equine. Caused by virus، وبيتميز بـ long relapsing illness.",
+          "التعريف (Def): It is an acute, subacute or chronic infectious disease affecting equine. Caused by virus، وبيتميز بـ long relapsing illness.",
           "فيه 3 forms: Acute / Sub-acute / Chronic.",
           "Infectious not contagious (محتاج وسيلة / عامل مساعد) — مش انتقال مباشر، زي AIDS اللي هو immunodeficiency.",
         ],
@@ -1239,7 +1239,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "The organism",
         body: [
-          "Family: Retroviridae، Genus: Lentivirus، SPP: EIA — قريب من HIV.",
+          "العائلة (Family): Retroviridae، Genus: Lentivirus، SPP: EIA — قريب من HIV.",
           "بينمو على TC.",
           "الفيروس بيستمر لفترة طويلة (18 سنة)، & capable of antigenic drift زي AIDS.",
         ],
@@ -1247,9 +1247,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Epidemiology",
         body: [
-          "S.O.I: diseased animals & carrier animals.",
+          "مصادر العدوى (S.O.I): diseased animals & carrier animals.",
           "وأهم مصدر للعدوى هو الحيوان الحامل (carrier).",
-          "M.O.I: Flies and mosquitoes، IU (intra-uterine)، milk to foals، instruments.",
+          "طرق العدوى (M.O.I): Flies and mosquitoes، IU (intra-uterine)، milk to foals، instruments.",
           "كل السلالات والأعمار susceptible، لكن underfed & parasitized أكثر عرضة.",
         ],
       },
@@ -1280,9 +1280,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Diagnosis & Treatment & Prevention",
         body: [
-          "Diagnosis: clinical picture صعبة / غير مميزة؛ Lab: hematology، virus isolation on TC، Serology: AGID & cELISA.",
+          "التشخيص (Diagnosis): clinical picture صعبة / غير مميزة؛ Lab: hematology، virus isolation on TC، Serology: AGID & cELISA.",
           "TT: no specific treatment، لكن antibiotics لمنع 2nd infection؛ blood transfusion & fluid therapy؛ supportive TT.",
-          "Prevention: Insect control؛ disinfection of needles؛ لا يوجد vaccine بسبب antigenic drift.",
+          "الوقاية (Prevention): Insect control؛ disinfection of needles؛ لا يوجد vaccine بسبب antigenic drift.",
         ],
       },
     ],
@@ -1435,7 +1435,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Habronemiasis (Summer Sore) — التعريف",
         body: [
           "It's an infectious disease affecting equine. Caused by Habronema spp., characterized by granulomatous lesions in skin & mild gastritis.",
-          "Etiology: H. musca, H. microstoma, H. megastoma.",
+          "المسبب (Etiology): H. musca, H. microstoma, H. megastoma.",
         ],
       },
       {
@@ -1470,16 +1470,16 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Habronemiasis — Diagnosis & Treatment & Prevention",
         body: [
-          "Diagnosis: clinical picture, seasonal incidence, skin biopsy.",
-          "Treatment: Ivermectin 0.2 mg/kg (Equivil); Trichlorphon 40 mg/kg; surgical interference; local antibiotic + corticosteroid to reduce the granulomatous lesion.",
-          "Prevention: control of flies, treatment of wounds, disposal of manure.",
+          "التشخيص (Diagnosis): clinical picture, seasonal incidence, skin biopsy.",
+          "العلاج (Treatment): Ivermectin 0.2 mg/kg (Equivil); Trichlorphon 40 mg/kg; surgical interference; local antibiotic + corticosteroid to reduce the granulomatous lesion.",
+          "الوقاية (Prevention): control of flies, treatment of wounds, disposal of manure.",
         ],
       },
       {
         headingAr: "Horse Bots — Gastrophilus larvae infestation — التعريف",
         body: [
           "It's a parasitic disease of equine caused by Gastrophilus larvae, characterized by poor condition & frequent attacks of colic.",
-          "Etiology: G. nasalis, G. haemorrhoidalis, G. intestinalis.",
+          "المسبب (Etiology): G. nasalis, G. haemorrhoidalis, G. intestinalis.",
         ],
       },
       {
@@ -1511,9 +1511,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Horse Bots — Treatment & Control",
         body: [
-          "Treatment: Ivermectin 0.2 mg/kg oral (Equivil).",
+          "العلاج (Treatment): Ivermectin 0.2 mg/kg oral (Equivil).",
           "NB: injectable Ivomec → غير مناسب للخيول (Macrolides).",
-          "Control: control of flies by repellent; control of larvae by treatment; faecal control; periodical medication.",
+          "السيطرة (Control): control of flies by repellent; control of larvae by treatment; faecal control; periodical medication.",
         ],
       },
       {
@@ -1531,7 +1531,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Dourine — Occurrence & Transmission",
         body: [
-          "Occurrence: اتشال من أوروبا وأمريكا الشمالية، لكن لسه موجود في بعض مناطق أفريقيا وآسيا وأمريكا الجنوبية.",
+          "الانتشار (Occurrence): اتشال من أوروبا وأمريكا الشمالية، لكن لسه موجود في بعض مناطق أفريقيا وآسيا وأمريكا الجنوبية.",
           "Transmission: by coitus.",
         ],
       },
@@ -1549,11 +1549,11 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Dourine — Diagnosis & Treatment & Control",
         body: [
-          "Diagnosis: clinical picture, CFT؛ detection of the protozoan is difficult.",
+          "التشخيص (Diagnosis): clinical picture, CFT؛ detection of the protozoan is difficult.",
           "ممكن يظهر في blood film لكن صعب.",
-          "Treatment: Quinapyramine sulphate & Diminazene aceturate.",
+          "العلاج (Treatment): Quinapyramine sulphate & Diminazene aceturate.",
           "مع الحرص من خطر anaphylaxis.",
-          "Control: detection of infected animal; castration of stallion & elimination of mares; control of breeding.",
+          "السيطرة (Control): detection of infected animal; castration of stallion & elimination of mares; control of breeding.",
         ],
       },
     ],
@@ -1671,9 +1671,9 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "نوع من nematode بتعيش في large intestine؛ Adult female حوالي 8 سم (طويلة) & male قصير.",
           "female بتحط eggs وبتـ hatch larva. الأم لا تسلك في التغذية، وبتخرج eggs في fecal matter، وعشان كده مش بتعمل علامات وجودها في الأمعاء ولا في البراز — بتطلع تدفع eggs من anal opening؛ ومعاها cement material بيربط eggs فوق وبيخليها تلزق في المنطقة اللي حوالين anal opening → Oxyuris.",
-          "Treatment: Piperazine (can get rid of it).",
+          "العلاج (Treatment): Piperazine (can get rid of it).",
           "الأعراض: anal opening irritation → itch reaction، وبيمثل dermatitis في المنطقة اللي حواليها، وأثر الحكة بيعمل حاجات.",
-          "Diagnosis: ارفع الذيل وامسح شريط لزق واضح على منطقة perineum → تلاقي البيض موجود؛ وأحيانًا شريط اللزق بيدخل على anal opening وتشوف Oxyuris.",
+          "التشخيص (Diagnosis): ارفع الذيل وامسح شريط لزق واضح على منطقة perineum → تلاقي البيض موجود؛ وأحيانًا شريط اللزق بيدخل على anal opening وتشوف Oxyuris.",
         ],
       },
     ],
@@ -1884,7 +1884,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب Etiology",
         body: [
-          "Family: paramyxoviridae، Genus: morbillivirus.",
+          "العائلة (Family): paramyxoviridae، Genus: morbillivirus.",
           "نفس genus فيه: PPR · Phocine Distemper (داء الفقمة) · Measles · Canine Distemper.",
           "وأهمية الكلام ده: لو استخدمت تحصين Measles (بتاع الإنسان) وحصنت بيه الغنم، هل يدي مناعة؟ أيوه ممكن، لأنهم كلهم نفس genus.",
         ],
@@ -1895,7 +1895,7 @@ const lessonsRaw: CourseLesson[] = [
           "Transmitted by direct contact بس، مفيش أي علاقة بالحشرات.",
           "High fatality rate: 90-100% في الماعز، و80% في الأغنام، ومنتشر جدًا في الخليج.",
           "الفيروس highly fragile: بينتقل في مسافة لا تزيد عن 12 متر، عشان كده في control بناخد الحيوانات السليمة ونبعدها عن المريضة بمسافة لا تقل عن 12 متر (على عكس FMD اللي بيعدي 300 كيلو).",
-          "Incubation period: 4-10 أيام، ومش أكتر من 10 أيام.",
+          "فترة الحضانة (incubation period): 4-10 أيام، ومش أكتر من 10 أيام.",
           "الأنواع اللي بتصاب: clinical disease في الماعز والأغنام وبعض المجترات الصغيرة البرية الأسيرة.",
           "الأبقار والجاموس والجمال والخنازير بيعملوا inapparent infection من غير shedding للفيروس، يعني dead-end host.",
           "الماعز الأول وبعدين الأغنام، وكل ما حجم الحيوان يصغر severity تزيد، والحيوانات الصغيرة (5 شهور أو أقل) أكثر عرضة.",
@@ -1939,7 +1939,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "Clinical signs · CBC · Epidemiology · high morbidity & high mortality · Case history.",
           "لو عايز تعمل تأكيد: virus isolation أو antibody detection، ويفضل Agar Gel Immunodiffusion (AGID).",
-          "Differential Diagnosis: FMD (بيعمل oral lesions) · HS (بيعمل pneumonia) · RVF (ساعات بيعمل stomatitis & diarrhea) · POX · ORF.",
+          "التفريق (Differential diagnosis): FMD (بيعمل oral lesions) · HS (بيعمل pneumonia) · RVF (ساعات بيعمل stomatitis & diarrhea) · POX · ORF.",
         ],
       },
       {
@@ -1985,7 +1985,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب Etiology",
         body: [
-          "Family: Reoviridae، Genus: Orbivirus.",
+          "العائلة (Family): Reoviridae، Genus: Orbivirus.",
           "الفيروس RNA ومقسم لـ 10 segments، ولما يحصل multiplication لأكتر من نوع في نفس الوقت بيحصل reassortment بين segments فيطلع serotype جديد.",
           "عدد serotypes وصل 28، وكل سنة بيطلع نوع جديد بسبب reassortment. عشان كده مش بنلاقي vaccine شامل: الهند بتحصن ضد 5 serotypes، وفي مصر مفيش vaccine.",
           "للمقارنة: FMD كان 7 serotypes، لكن BT بيكوّن 28 serotype.",
@@ -2036,7 +2036,7 @@ const lessonsRaw: CourseLesson[] = [
           "1. Case history & PM lesion",
           "2. Clinical signs",
           "3. epidemiology",
-          "Differential Diagnosis: FMD · PPR · Contagious pustular dermatitis · ORF · Foot rot.",
+          "التفريق (Differential diagnosis): FMD · PPR · Contagious pustular dermatitis · ORF · Foot rot.",
           "وكذلك SE deficiency: المواليد الصغيرة بتقف كأنها واقفة على جمر، ومش قادرة تقف على رجلها (laminitis)، وده اللي ممكن حد يشخصه غلط، وعشان كده مينفعش تشخص من صورة؛ لازم تروح بنفسك وتفحص الحيوان.",
         ],
       },
@@ -2075,7 +2075,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب Etiology",
         body: [
-          "Family: Poxviridae، Genus: Capripoxvirus (قريب من LSD = Lumpy skin disease).",
+          "العائلة (Family): Poxviridae، Genus: Capripoxvirus (قريب من LSD = Lumpy skin disease).",
           "DNA virus، وبيعمل intracytoplasmic inclusion bodies (acidophilic).",
           "Resistant: قادر يعيش في البيئة لمدة قد تصل لسنة، فبالتالي هو large virus ومقاوم.",
           "ومن عائلة Poxviridae: Orthopoxvirus (Cow pox / Buffalo pox / Bovine papular dermatitis) & Parapoxvirus (ORF / Pseudocowpox) & Capripoxvirus (Sheep & Goat pox / LSD).",
@@ -2119,7 +2119,7 @@ const lessonsRaw: CourseLesson[] = [
           "3. Vesicle",
           "4. Pustule (فيها fluid)",
           "5. Scab ثم Scar، وبيدخلها neutrophils (pus)",
-          "Incubation period: 3-15 يوم.",
+          "فترة الحضانة (incubation period): 3-15 يوم.",
         ],
       },
       {
@@ -2141,7 +2141,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الفيروس resistant وبيقعد فترة طويلة في التربة، فـ disinfection مهمة جدًا: sodium hypochlorite (NaOCl) & bleach.",
           "Vaccine: live attenuated، نفس اللي بنستخدمه في Lumpy (sheep and goat pox vaccine)، بيتاخد intra-dermal في fatty tail، ومدته سنة.",
-          "Differential diagnosis: أهم حاجة نفرقه عن ORF (التنين بيعملوا skin lesions).",
+          "التفريق (Differential diagnosis): أهم حاجة نفرقه عن ORF (التنين بيعملوا skin lesions).",
         ],
       },
     ],
@@ -2171,7 +2171,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب Etiology",
         body: [
-          "Family: Poxviridae، Genus: Parapoxvirus.",
+          "العائلة (Family): Poxviridae، Genus: Parapoxvirus.",
         ],
       },
       {
@@ -2277,7 +2277,7 @@ const lessonsRaw: CourseLesson[] = [
           "مرتبطة دايًما بـ silage (البرسيم المكمور) bad quality: pH بتاعه أكبر من 5 = بيئة مناسبة لنمو mycotic infection. و good silage لازم pH أقل من 4.5 (highly acidic).",
           "Mode of infection: Ingestion أساسًا. و Rodents (الفئران) natural reservoir.",
           "Species susceptibility: mainly ruminants، وأحيانًا horse & pig & dog & cat & man.",
-          "Course: 10 أيام.",
+          "مسار المرض (Course): 10 أيام.",
           "المرض sporadic، وده مش outbreak: مثال، قطيع 1000 غنمة مات منهم 450، هو حالات فردية.",
         ],
       },
@@ -2316,7 +2316,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "History of silage feeding · Clinical signs · PM lesion · Histopathological lesions · Bacterial isolation (gold standard).",
           "فيه serological test اسمه Anton، مش مستخدم، بس ممكن يتسأل على اسمه في الشفوي.",
-          "Differential Diagnosis: Polioencephalomalacia (Vit B1 / Thiamine deficiency): الأغنام دماغها بتبقى لورا، وأول ما يلف دماغه لورا بيقوم مقلوب.",
+          "التفريق (Differential diagnosis): Polioencephalomalacia (Vit B1 / Thiamine deficiency): الأغنام دماغها بتبقى لورا، وأول ما يلف دماغه لورا بيقوم مقلوب.",
           "Oestrus Ovis: larval stage بيعيش في nasal sinus، وساعات يدخل cranial sinus ويعمل حركات زي circling.",
           "Coenurus cerebralis.",
           "وكل الأمراض اللي بتعمل abortion.",
@@ -2380,9 +2380,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص والعلاج والسيطرة Diagnosis, treatment & control",
         body: [
-          "Diagnosis: Radiology.",
-          "Treatment: Albendazole 25 mg/kg لمدة 6 أيام ورا بعض؛ وأحيانًا ممكن Fenbendazole أو Praziquantel (بتاع Cestode) ميجيبش أي نتيجة. وفي الإنسان ممكن يتعالج جراحيًا.",
-          "Control: 1. عالج الحيوان المصاب، لأنه ممكن يتدبح في المجازر ويرموه والكلب ياكله · 2. عالج الكلاب المصابة · 3. Hygienic disposal للحيوانات المصابة في المجازر · 4. منع تلوث العليقة ببراز الكلاب.",
+          "التشخيص (Diagnosis): Radiology.",
+          "العلاج (Treatment): Albendazole 25 mg/kg لمدة 6 أيام ورا بعض؛ وأحيانًا ممكن Fenbendazole أو Praziquantel (بتاع Cestode) ميجيبش أي نتيجة. وفي الإنسان ممكن يتعالج جراحيًا.",
+          "السيطرة (Control): 1. عالج الحيوان المصاب، لأنه ممكن يتدبح في المجازر ويرموه والكلب ياكله · 2. عالج الكلاب المصابة · 3. Hygienic disposal للحيوانات المصابة في المجازر · 4. منع تلوث العليقة ببراز الكلاب.",
         ],
       },
     ],
@@ -2426,8 +2426,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التشخيص والعلاج والسيطرة Diagnosis, treatment & control",
         body: [
           "PM هنا مهم جدًا ويساعد في التشخيص.",
-          "Treatment: Ivermectin 200 microgram/kg.",
-          "Control: insect control & repellant.",
+          "العلاج (Treatment): Ivermectin 200 microgram/kg.",
+          "السيطرة (Control): insect control & repellant.",
         ],
       },
     ],
@@ -2618,7 +2618,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
           "العزل (Isolation) وهو المعيار الذهبي (gold standard) · السيرولوجي (Serology, ELISA) أحسن حاجة بس محتاج حد متخصص · اختبار التثبيت (Complete fixation test).",
-          "Differential diagnosis: Brucella · Rift valley fever · Border disease · Listeriosis · Leptospirosis.",
+          "التفريق (Differential diagnosis): Brucella · Rift valley fever · Border disease · Listeriosis · Leptospirosis.",
         ],
       },
       {
