@@ -331,3 +331,13 @@
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+
+/* A table cell whose leading range sits on its own line, so the number and the
+   Arabic explanation under it cannot swap places. */
+.cell-stack { display: flex; flex-direction: column; gap: 0.2rem; }
+.cell-num { font-variant-numeric: tabular-nums; color: #1f6f4f; font-weight: 600; }
+.cell-rest { display: block; }
+
+/* Exam points: each item keeps its own direction, so a Latin-led point cannot
+   drag the previous item's full stop to the front of the line. */
+.lesson-exam li, .lesson-exam p, .lesson-exam span { unicode-bidi: plaintext; }

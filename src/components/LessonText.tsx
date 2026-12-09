@@ -168,7 +168,27 @@ export function LessonParagraphs({ body }: { body: string[] }) {
 const plainNumber = (text: string) =>
   text.replace(/([①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])/g, (glyph) => `${circledNumber(glyph)}.`);
 
+/**
+ * A cell that opens with a numeric range and then explains it in Arabic
+ * ("1–2 يوم acute ← chronic ← شهور"). On one line the range and the Arabic fight
+ * for direction and the parts land out of order, so the number gets its own line.
+ */
+const RANGE_LEAD = /^([\d\u0660-\u0669][\d\u0660-\u0669\s.,%/]*[–—-][\d\u0660-\u0669\s.,%/–—-]*)\s*(?=[\u0600-\u06FF])/;
+
 export function LessonCell({ text }: { text: string }) {
+  const rangeLead = text.match(RANGE_LEAD);
+  if (rangeLead) {
+    const num = rangeLead[1].trim();
+    const rest = text.slice(rangeLead[0].length).trim();
+    if (rest) {
+      return (
+        <span className="cell-stack">
+          <bdi dir="ltr" className="cell-num">{num}</bdi>
+          <span className="cell-rest">{withTerms(plainNumber(rest))}</span>
+        </span>
+      );
+    }
+  }
   const pieces = text.split(/\s*(?=[①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])/).filter((p) => p.trim());
   if (pieces.length > 1) {
     return (
