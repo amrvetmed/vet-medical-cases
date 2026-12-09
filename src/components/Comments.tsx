@@ -310,7 +310,6 @@ export function Comments({ caseId }: { caseId: string }) {
     if (typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('mock-admin')) {
       void openAdmin();
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user]);
 
   // في وضع التطوير بس: افتح صندوق الرد على أول تعليق عشان تتراجع شكله.

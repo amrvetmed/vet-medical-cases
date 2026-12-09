@@ -5,16 +5,16 @@
   "supportEndpointNote": "خدمة استقبال رسايل الدعم (Web3Forms). المفتاح ده alias عام آمن ومش بيبان فيه إيميل حد. غيّر المفتاح هنا لو عملت فورم جديد، ومش محتاج تلمس أي كود.",
   "web3formsAccessKey": "acbe949e-f1e5-4297-b625-4e7b54211110",
   "comments": {
-    "enabled": false,
+    "enabled": true,
     "firebase": {
-      "apiKey": "",
-      "authDomain": "",
-      "projectId": "",
-      "storageBucket": "",
-      "messagingSenderId": "",
-      "appId": ""
+      "apiKey": "AIzaSyCUQqlc-YFOUWOERO3NkwcXNPB0mJyCDg8",
+      "authDomain": "vetmed-comments.firebaseapp.com",
+      "projectId": "vetmed-comments",
+      "storageBucket": "vetmed-comments.firebasestorage.app",
+      "messagingSenderId": "260558021490",
+      "appId": "1:260558021490:web:4703e2359ac92a699fb3eb"
     },
     "adminUid": "",
-    "note": "تعليقات الطلبة والأطباء تحت كل حالة. بتشتغل بـ Firebase (جوجل) ومحتاجة الحساب بتاعك. سيب enabled على false لحد ما الإعدادات تتحط، وقتها التعليقات مش هتظهر خالص. القيم دي مش أسرار، عادي تتحط في الكود."
+    "note": "تعليقات الطلبة والأطباء تحت كل حالة. بتشتغل بـ Firebase (جوجل) ومحتاجة الحساب بتاعك. القيم دي مش أسرار، عادي تتحط في الكود. الحماية الحقيقية في firestore.rules. adminUid هو UID حساب جوجل بتاعك، وهو المكان الوحيد اللي بيتحط فيه: سايبه فاضي عن قصد لحد ما تدخل أول مرة وتاخد الـ UID. وهو فاضي، التعليقات شغالة عادي وزر الإدارة مش بيظهر لحد. لازم كمان يتعمل مستند في admins بنفس الـ UID في Firestore، لأن قواعد الأمان هي اللي بتقرر مين مشرف، مش الكود."
   }
 }
