@@ -1700,7 +1700,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف Definition",
         body: [
-          "Border disease هو congenital viral disease في الأغنام، بيتميز بـ abortion & stillbirth وولادة حملان صغيرة وضعيفة (small weak lambs)، ونسبة متغيرة منهم بيظهر عليها tremor & abnormal body conformation & hairy fleece، ودي اللي بنسميها «hairy shaker» أو «fuzzy lambs».",
+          "مرض الحدود (Border disease) مرض فيروسي خلقي في الأغنام، بيتميز بإجهاض وولادة أجنة ميتة (abortion & stillbirth) وولادة حملان صغيرة وضعيفة، ونسبة متغيرة منهم بيظهر عليها رعشة (tremor) وتشوه في شكل الجسم (abnormal body conformation) وصوف شعري (hairy fleece)، ودي اللي بنسميها «hairy shaker» أو «fuzzy lambs».",
           "ليه الاسم؟ اكتشفوا المرض على حدود بريطانيا فسموه Border disease، والحمل بيتولد بـ hairy fleece (شعر مش صوف)، وعنده tremors in head مستمرة كأن راسه هزاز، فبقى Hairy Shaker.",
           "المرض زمان كان معروف إنه بيعمل congenital anomalies & abortion في calf، لكن في الأغنام congenital anomalies قليلة، ومعاه BD واحد منها، ومعاه Akabane.",
         ],
@@ -1708,7 +1708,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب Etiology",
         body: [
-          "pestivirus من عائلة togaviridae — Border disease virus (BDV).",
+          "المسبب فيروس Border disease (BDV)، وهو من نوع pestivirus في عائلة togaviridae.",
           "قريب جدًا من فيروس hog cholera وفيروس bovine viral diarrhea (BVD).",
         ],
       },
@@ -1729,29 +1729,29 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "أهم نقطة: الحمل المصاب PI",
         body: [
-          "PI = persistently infected = immune-tolerant lamb = persistent viremic lamb: الحمل بيتولد عادي من غير abortion، بس شايل الفيروس طول عمره.",
+          "الحمل المصاب بشكل مستمر (PI = persistently infected = immune-tolerant lamb = persistent viremic lamb): بيتولد عادي من غير إجهاض، بس شايل الفيروس طول عمره.",
           "أول بيحصل امتى؟ لو العدوى حصلت في أول 60 يوم والجنين لسه معندوش مناعة، الفيروس بيدخل والجهاز المناعي بيعتبره جزء من الجسم، فمش بيعمل Ab ضده، عشان كده بنقول عليه immune-tolerant.",
           "يعني إيه persistent viremic؟ يعني الفيروس موجود في الدم على طول، فالحيوان ده مصدر عدوى لباقي القطيع.",
-          "Super infection: لو الحيوان immune tolerant اتعرض لعدوى تانية، بيبقى زي mucosal disease، وبيظهر عليه oral lesions & fever & diarrhea.",
+          "العدوى الفوقية (super infection): لو الحيوان كان immune tolerant واتعرض لعدوى تانية، بيبقى زي mucosal disease، وبيظهر عليه تقرحات في الفم وحمى وإسهال.",
         ],
       },
       {
         headingAr: "التشخيص Diagnosis",
         body: [
-          "diagnosis بيعتمد على clinical signs، ولو فيه PM.",
+          "التشخيص بيعتمد على العلامات الإكلينيكية (clinical signs)، ولو فيه صفة تشريحية (PM).",
           "و confirmation: virus isolation أو detection of Ab.",
         ],
       },
       {
         headingAr: "العلاج Treatment",
         body: [
-          "Symptomatic treatment بس.",
+          "العلاج أعراضي بس (symptomatic treatment).",
         ],
       },
       {
         headingAr: "التحكم والوقاية Control and prevention",
         body: [
-          "No vaccine.",
+          "مفيش تحصين (no vaccine).",
           "تحصين BVD بتاع البقر مش مستخدم في الغنم: الاتنين من نفس العائلة (pestivirus) بس أنواع مختلفة، ولازم نفرق عشان محدش يتلخبط.",
         ],
       },
@@ -1774,7 +1774,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "مرض فيروسي حاد بينتقل بالحشرات: hepatitis وموت عالي في الصغار، وإجهاض في الحوامل، ومرض شبيه بالإنفلونزا في الإنسان.",
-          "Acute febrile arthropod-borne viral disease، بيصيب الأغنام والماعز والأبقار والإنسان وأنواع حيوانية تانية.",
+          "مرض فيروسي حاد بالحمى وينتقل بالمفصليات (acute febrile arthropod-borne viral disease)، بيصيب الأغنام والماعز والأبقار والإنسان وأنواع حيوانية تانية.",
           "بيتميز بـ hepatitis & high mortality في الصغار، ومعاه abortion في الحيوانات الحامل، وفي الإنسان influenza-like disease.",
           "مش موجود أصلًا في مصر. اسمه من منطقة Rift Valley في كينيا اللي اكتشفوه فيها. ودخل مصر سنة 1977 وكان بيعمل مشاكل كبيرة في «البني آدم» مش الحيوانات: حوالي 600 شخص حصلهم عمى لأن المرض بيعمل retinal hemorrhage.",
           "سنة 1993 استخدموا التحصين الحي في مصر فحصل abortion في الحيوانات الحوامل.",
@@ -1784,15 +1784,15 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السبب Etiology",
         body: [
-          "RVF virus: phlebovirus من عائلة Bunyaviridae، single stranded RNA virus.",
-          "Stable outside the host: بيفضل محتفظ بقدرته على العدوى في الظروف البيئية القاسية.",
+          "المسبب فيروس RVF، وهو phlebovirus من عائلة Bunyaviridae، وفيروس RNA أحادي الشريط (single stranded).",
+          "بيفضل ثابت برا جسم العائل (stable outside the host): محتفظ بقدرته على العدوى في الظروف البيئية القاسية.",
           "بيتعطل بـ strong solutions of sodium or calcium hypochlorite.",
         ],
       },
       {
         headingAr: "الحيوانات اللي بتصاب",
         body: [
-          "clinical disease اتشافت بس في: sheep, goats, cattle, buffalo, camel, man.",
+          "المرض الإكلينيكي اتشاف بس في: الأغنام والماعز والأبقار والجاموس والجمال والإنسان (sheep, goats, cattle, buffalo, camel, man).",
           "فيه age-related innate resistance واضحة: نسبة الوفاة في الحملان أقل من أسبوع تعدي 90%، لكن في الحملان أكبر من أسبوع تنزل لـ 20%.",
           "غير abortion، العدوى في الحيوانات البالغة subacute.",
         ],
@@ -1800,14 +1800,14 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الانتقال Transmission",
         body: [
-          "epidemics بتبدأ بعضة بعوض مصاب، غالبًا من جنس Aedes.",
-          "RVF insect-borne = infectious وليس contagious بالنسبة للحيوانات. لكن في الإنسان بيتنقل بـ direct contact.",
+          "الأوبئة (epidemics) بتبدأ بعضة بعوض مصاب، غالبًا من جنس Aedes.",
+          "RVF بينتقل بالحشرات (insect-borne)، فهو معدٍ بين الأنواع (infectious) وليس بين الأفراد (contagious) بالنسبة للحيوانات. لكن في الإنسان بيتنقل بالاتصال المباشر (direct contact).",
         ],
       },
       {
         headingAr: "طريقة الحدوث Pathogenesis",
         body: [
-          "Trans-ovarian transmission في بعوضة Aedes: البعوضة تاخد دم فيه الفيروس، وتحط الفيروس في egg بتاعها؛ ولو الجو مناسب يحصل hatching فالبيض ينزل infected، ولو الجو مش مناسب eggs تفضل موجودة سنة أو سنتين من غير ما تفقس.",
+          "الانتقال عبر المبيض (trans-ovarian transmission) في بعوضة Aedes: البعوضة تاخد دم فيه الفيروس، وتحط الفيروس في egg بتاعها؛ ولو الجو مناسب يحصل فقس (hatching) فالبيض ينزل مصاب، ولو الجو مش مناسب تفضل eggs موجودة سنة أو سنتين من غير ما تفقس.",
           "عشان كده المرض دايًما مرتبط بـ severe climatic conditions: أمطار شديدة، انهيار سدود، فيضان، وكل مياه راكدة (حصل قبل كده في السنغال). وده اللي يخلي water management مهم في control.",
           "الفيروس بيدخل بالقرصة: liver → spleen → replication → viremia → يرجع تاني على الكبد.",
           "في الحيوان الصغير: كمية الفيروس كبيرة → massive hepatic necrosis → death.",
@@ -1817,7 +1817,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الأعراض Clinical signs",
         body: [
-          "Abortion ممكن يحصل في أي مرحلة من مراحل الحمل.",
+          "الإجهاض ممكن يحصل في أي مرحلة من مراحل الحمل.",
           "الجنين المجهض autolyzed (متحلل) ومنفوخ leathery، على عكس Brucella.",
         ],
         table: {
@@ -1833,26 +1833,26 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "الصفة التشريحية Necropsy",
         body: [
           "لو شكيت في حيوان عنده RVF متعملش تشريح، لأن المرض بينتقل للإنسان بـ direct contact وبـ inhalation. والدفن هنا مهم جدًا عشان مناخدش العدوى.",
-          "Microscopic: foci محددة (well defined primary foci) من severe coagulative necrosis مع acidophilic intracytoplasmic inclusion bodies في خلايا الكبد.",
-          "Basic lesions: extensive hepatic necrosis؛ والكبد bright yellow وعليه sub-capsular hemorrhage؛ ونزيف في معظم الأعضاء والأنسجة.",
+          "الميكروسكوبي: بؤر محددة (well defined primary foci) من نخر تجلطي شديد (severe coagulative necrosis) مع أجسام احتواء سيتوبلازمية محبة للحمض (acidophilic intracytoplasmic inclusion bodies) في خلايا الكبد.",
+          "الآفات الأساسية: نخر كبدي واسع (extensive hepatic necrosis)؛ والكبد أصفر فاتح وعليه نزيف تحت المحفظة (sub-capsular hemorrhage)؛ ونزيف في معظم الأعضاء والأنسجة.",
           "بالعين: الكبد enlarged & friable (لو مسكته يتقطع)، وفيه necrotic area لونها أبيض.",
         ],
       },
       {
         headingAr: "التشخيص Diagnosis",
         body: [
-          "Case history & PM.",
-          "confirmation: virus isolation أو Ag detection / Ab detection. Ag detection شغال حتى لو الحيوان ميت.",
+          "تاريخ الحالة والصفة التشريحية (case history & PM).",
+          "التأكيد: عزل الفيروس (virus isolation) أو كشف Ag / Ab. وكشف Ag شغال حتى لو الحيوان ميت.",
         ],
       },
       {
         headingAr: "الوقاية والسيطرة Control and prevention",
         body: [
           "مرض خطير، فهو notifiable disease (زي Glanders) & notification مهم.",
-          "Insect control، وممنوع نطلع الحيوانات برا بالليل بعد المغرب لأن دي فترة نشاط الحشرات.",
-          "Repellents زي الليمون (طارد للحشرات).",
-          "Water management: الأمطار الشديدة، البرك، المستنقعات، وأي مياه راكدة.",
-          "Vaccination: الأفضل التحصين الميت وليس الحي. عيوب الحي: ممكن يعمل infection، ولو حقنته لحيوان حامل يعمل abortion، وميزته إنه بيقعد 3 سنين من غير ما نحصّن. أما الميت فأخطر عيوبه إنه مش بيقعد فترة طويلة، والفترة بين التحصين والتاني قليلة.",
+          "مكافحة الحشرات (insect control)، وممنوع نطلع الحيوانات برا بالليل بعد المغرب لأن دي فترة نشاط الحشرات.",
+          "الطوارد (repellents) زي الليمون.",
+          "إدارة المياه (water management): الأمطار الشديدة، البرك، المستنقعات، وأي مياه راكدة.",
+          "التحصين: الأفضل الميت وليس الحي. عيوب الحي: ممكن يعمل عدوى، ولو حقنته لحيوان حامل يعمل إجهاض، وميزته إنه بيقعد 3 سنين من غير ما نحصّن. أما الميت فأخطر عيوبه إنه مش بيقعد فترة طويلة، والفترة بين التحصين والتاني قليلة.",
         ],
       },
     ],
@@ -1892,8 +1892,8 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الوبائية Epidemiology",
         body: [
-          "Transmitted by direct contact بس، مفيش أي علاقة بالحشرات.",
-          "High fatality rate: 90-100% في الماعز، و80% في الأغنام، ومنتشر جدًا في الخليج.",
+          "بينتقل بالاتصال المباشر بس، مفيش أي علاقة بالحشرات.",
+          "نسبة النفوق عالية: من 90 لـ 100% في الماعز، و80% في الأغنام، ومنتشر جدًا في الخليج.",
           "الفيروس highly fragile: بينتقل في مسافة لا تزيد عن 12 متر، عشان كده في control بناخد الحيوانات السليمة ونبعدها عن المريضة بمسافة لا تقل عن 12 متر (على عكس FMD اللي بيعدي 300 كيلو).",
           "فترة الحضانة (incubation period): 4-10 أيام، ومش أكتر من 10 أيام.",
           "الأنواع اللي بتصاب: clinical disease في الماعز والأغنام وبعض المجترات الصغيرة البرية الأسيرة.",
@@ -1917,8 +1917,8 @@ const lessonsRaw: CourseLesson[] = [
           "يوم 2: Erosion في الفم (oral lesion / stomatitis)، لسه مفيش diarrhea.",
           "يوم 4: الحرارة تنزل ويبدأ diarrhea (وممكن يبقى bloody).",
           "في الفترة الأولى: lacrimation & salivation & nasal discharge (وممكن يبقى mucopurulent).",
-          "Dehydration بسبب diarrhea، ودي اللي بتقتل الحيوان.",
-          "Pneumonia (respiratory manifestation)، والحيوان بيعطس.",
+          "الجفاف بسبب الإسهال، ودي اللي بتقتل الحيوان.",
+          "التهاب رئوي كصورة تنفسية، والحيوان بيعطس.",
           "وممكن يحصل abortion، والاسم القديم للمرض Stomatitis–Pneumo–Enteritis Syndrome.",
           "نسبة الوفاة تصل 100% في الماعز.",
           "أهم توقيت لعزل الفيروس: في الأول ممكن نعزله من buffy coat أو من nasal discharge أو ocular discharge. المهم نعزل في اليوم 4 أو 5، قبل ما mucopurulent البكتيريا تدخل والبيئة تبقى غير مناسبة لنمو الفيروس.",
@@ -1930,14 +1930,14 @@ const lessonsRaw: CourseLesson[] = [
           "من بعيد: منطقة anus حواليها fecal matter (كان فيه diarrhea) & emaciation.",
           "تفتح الفم: oral lesions.",
           "الأمعاء: zebra striping & abomasum: area of congestion.",
-          "Congestion في كل GIT والجهاز التنفسي، ومعاه pneumonia في الرئة (لأنه بيعمل septicemia).",
-          "zebra striping مش pathognomonic، موجودة كمان في BD، ونادرًا في بعض الأمراض التانية.",
+          "احتقان في كل الجهاز الهضمي والجهاز التنفسي، ومعاه التهاب رئوي في الرئة (لأنه بيعمل تسمم دموي septicemia).",
+          "الخطوط الحمرا والبيضا في الأمعاء (zebra striping) مش علامة قاطعة (pathognomonic)، موجودة كمان في BD، ونادرًا في بعض الأمراض التانية.",
         ],
       },
       {
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
-          "Clinical signs · CBC · Epidemiology · high morbidity & high mortality · Case history.",
+          "العلامات الإكلينيكية · صورة الدم (CBC) · الوبائية · نسبة إصابة ونفوق عالية · تاريخ الحالة.",
           "لو عايز تعمل تأكيد: virus isolation أو antibody detection، ويفضل Agar Gel Immunodiffusion (AGID).",
           "التفريق (Differential diagnosis): FMD (بيعمل oral lesions) · HS (بيعمل pneumonia) · RVF (ساعات بيعمل stomatitis & diarrhea) · POX · ORF.",
         ],
@@ -1945,7 +1945,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج Treatment",
         body: [
-          "No specific treatment، symptomatic بس: 1. Antibiotic spray لـ oral lesion · 2. Anti-inflammatory · 3. Fluid therapy، لأن الحيوان بيموت من dehydration.",
+          "مفيش علاج نوعي، والعلاج أعراضي بس: 1. سبراي مضاد حيوي للتقرحات في الفم 2. مضاد التهاب 3. سوائل بالوريد (fluid therapy)، لأن الحيوان بيموت من الجفاف.",
         ],
       },
       {
@@ -1975,7 +1975,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "مرض فيروسي بينتقل بالحشرات: تقرحات في الفم، ومعاها coronitis وعرج، وإجهاض وتشوهات جنينية، وأشهر علامة فيه نزيف عند قاعدة الشريان الرئوي.",
-          "Infectious non-contagious insect borne viral disease، بيصيب أساسًا الأغنام وأحيانًا الأبقار والماعز، وبيتميز بـ:",
+          "مرض فيروسي بينتقل بالحشرات، معدٍ بين الأنواع وليس بين الأفراد (infectious non-contagious insect borne)، بيصيب أساسًا الأغنام وأحيانًا الأبقار والماعز، وبيتميز بـ:",
           "1. Erosion and ulcers in the mouth",
           "2. Coronitis and lameness",
           "3. Abortion and congenital abnormalities",
@@ -1994,10 +1994,10 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الوبائية والنقل Epidemiology & transmission",
         body: [
-          "Infectious وليس contagious، مفيش direct contact، وبينتشر في فصول الحشرات.",
+          "معدٍ بين الأنواع وليس بين الأفراد (infectious وليس contagious)، مفيش اتصال مباشر، وبينتشر في فصول الحشرات.",
           "النقل مش بالبعوض Aedes، لكن بـ Culicoides (الهاموش)، وهو نفس اللي كان ناقل Akabane.",
-          "Biological transmission: Culicoides تعض الحيوان وتاخد infection، لكن مش قادرة تنقل الفيروس للحيوان اللي جنبها إلا بعد ما تقعد جواها فترة propagation من 10 لـ 12 يوم. والبعوض بينقل mechanically في 10-14 يوم.",
-          "Trans-placental transmission: أيوه، عشان كده بيعمل abortion & congenital anomalies. وممكن كمان ينتقل venereal.",
+          "الانتقال البيولوجي (biological transmission): Culicoides تعض الحيوان وتاخد العدوى، لكن مش قادرة تنقل الفيروس للحيوان اللي جنبها إلا بعد ما تقعد جواها فترة تكاثر (propagation) من 10 لـ 12 يوم. والبعوض بينقل ميكانيكيًا (mechanically) في 10-14 يوم.",
+          "الانتقال عبر المشيمة (trans-placental): أيوه، عشان كده بيعمل إجهاض وتشوهات خلقية، وممكن كمان ينتقل بالتناسل (venereal).",
         ],
       },
       {
@@ -2005,7 +2005,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الأغنام هي اللي بتظهر عليها أعراض شديدة (severe signs).",
           "الماعز والأبقار والجاموس والجمال: sub-clinical disease. والماعز بتاخد المرض من الأبقار لأن مناعتها قليلة، ولو ظهر عليها بيكون بشكل ضعيف وممكن متموتش.",
-          "Mortality عالية قد تصل 50%، أما morbidity فبتعتمد على وجود الحشرات: فيه حشرات = نسبة إصابة عالية، مفيش حشرات = قليلة. والاتنين عاليين في الأغنام.",
+          "نسبة النفوق عالية قد تصل 50%، أما نسبة الإصابة فبتعتمد على وجود الحشرات: فيه حشرات = نسبة إصابة عالية، مفيش حشرات = قليلة. والاتنين عاليين في الأغنام.",
         ],
       },
       {
@@ -2018,15 +2018,15 @@ const lessonsRaw: CourseLesson[] = [
           "5. Foot lameness بسبب Coronitis (severe hyperemic coronary pad)",
           "وممكن blue tongue / cyanosis / ulcer / congestion في face، بس في حالات كتير (حوالي 90%) ممكن متتلاقيهاش.",
           "وممكن Oral area of necrosis & salivation.",
-          "edema بتاع head ممكن في head كله، وممكن في منطقة lips.",
-          "coronitis بتتشاف كتير مع الأغنام البيضا (مارينو): منطقة الحافر كلها محمرة وفيها severe lameness.",
+          "تورم الراس (edema) ممكن في الراس كله، وممكن في منطقة الشفايف.",
+          "التهاب التاج (coronitis) بيتشاف كتير مع الأغنام البيضا (مارينو): منطقة الحافر كلها محمرة وفيها عرج شديد.",
         ],
       },
       {
         headingAr: "الصفة التشريحية Postmortem",
         body: [
           "أشهر وأهم حاجة: hemorrhage at the base of the pulmonary artery. تفتح فتحة في بداية الشريان الرئوي عند دخوله مع القلب، تلاقي 4 أو 5 نقط حمرا كأن حد ضرب المكان ده، ودي pathognomonic lesion.",
-          "Congestion في كل الأعضاء.",
+          "احتقان في كل الأعضاء.",
           "المرض بيأثر على vascular endothelium & endothelial cells بتاعة الأوعية هي target organs.",
         ],
       },
@@ -2043,9 +2043,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "العلاج والسيطرة Treatment & control",
         body: [
-          "No specific treatment، symptomatic بس.",
-          "Vaccination على حسب serotype (28 serotype = مش بنلاقي تغطية كاملة).",
-          "insect control: insecticide · housing · repellant، لأنه بينتقل بالحشرات.",
+          "مفيش علاج نوعي، والعلاج أعراضي بس.",
+          "التحصين بيتعمل على حسب serotype (28 serotype = مش بنلاقي تغطية كاملة).",
+          "مكافحة الحشرات: مبيدات · إيواء (housing) · طارد (repellant)، لأنه بينتقل بالحشرات.",
         ],
       },
     ],
@@ -2068,7 +2068,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "مرض جلدي حاد شديد العدوى: lesions بتمر بـ 5 مراحل، وفي الصغار بيدخل الأعضاء الداخلية ونسبة الوفاة عالية.",
-          "Acute highly contagious skin disease، بيتميز بـ typical POX lesions على الشفايف والوش أو أي جزء من الجلد.",
+          "مرض جلدي حاد وشديد العدوى (acute highly contagious skin disease)، بيتميز بآفات جدري نموذجية (typical POX lesions) على الشفايف والوش أو أي جزء من الجلد.",
           "وساعات ممكن يقتل (sometimes it can cause death)، لأن lesion مش بس على الجلد: في الصورة الشديدة بيدخل internal organs ويعمل pneumonia في الرئة و enteritis في GIT.",
         ],
       },
@@ -2076,15 +2076,15 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "السبب Etiology",
         body: [
           "العائلة (Family): Poxviridae، Genus: Capripoxvirus (قريب من LSD = Lumpy skin disease).",
-          "DNA virus، وبيعمل intracytoplasmic inclusion bodies (acidophilic).",
-          "Resistant: قادر يعيش في البيئة لمدة قد تصل لسنة، فبالتالي هو large virus ومقاوم.",
+          "المسبب فيروس DNA، وبيعمل أجسام احتواء سيتوبلازمية محبة للحمض (intracytoplasmic inclusion bodies).",
+          "مقاوم: قادر يعيش في البيئة لمدة قد تصل لسنة، فبالتالي هو فيروس كبير (large virus) ومقاوم.",
           "ومن عائلة Poxviridae: Orthopoxvirus (Cow pox / Buffalo pox / Bovine papular dermatitis) & Parapoxvirus (ORF / Pseudocowpox) & Capripoxvirus (Sheep & Goat pox / LSD).",
         ],
       },
       {
         headingAr: "الوبائية وطرق العدوى Epidemiology & transmission",
         body: [
-          "Direct and indirect contact عن طريق:",
+          "بينتقل بالاتصال المباشر وغير المباشر عن طريق:",
           "1. skin abrasions",
           "2. Insect",
           "3. Inhalation",
@@ -2125,22 +2125,22 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص Diagnosis",
         body: [
-          "Clinical signs · PM lesion · Virus isolation · Ab detection · Epidemiology.",
-          "Histopathological lesions: large intracytoplasmic acidophilic inclusion bodies، وكمان electron microscope.",
+          "العلامات الإكلينيكية · آفة التشريح · عزل الفيروس · كشف الأجسام المضادة (Ab detection) · الوبائية.",
+          "آفات الأنسجة: أجسام احتواء سيتوبلازمية كبيرة محبة للحمض، وكمان الميكروسكوب الإلكتروني.",
         ],
       },
       {
         headingAr: "العلاج Treatment",
         body: [
-          "Mild form: topical treatment، topical antiseptic + topical antibiotic spray، وغسل lesion بأي مياه فاترة أو دافية، وبعدين أي mild antiseptic وبعده antibiotic spray.",
-          "Severe form: systemic treatment، anti-inflammatory + antibiotic + رافعات مناعة. ولو فيه coughing فاتأكد إن fatality هتبقى عالية جدًا.",
+          "الصورة البسيطة: علاج موضعي، مطهر موضعي + سبراي مضاد حيوي موضعي، وغسل الآفة بأي مياه فاترة أو دافية، وبعدين مطهر بسيط وبعده سبراي مضاد حيوي.",
+          "الصورة الشديدة: علاج جهازي، مضاد التهاب + مضاد حيوي + رافعات مناعة. ولو فيه كحة فاتأكد إن نسبة النفوق هتبقى عالية جدًا.",
         ],
       },
       {
         headingAr: "السيطرة والتحصين Control & vaccination",
         body: [
           "الفيروس resistant وبيقعد فترة طويلة في التربة، فـ disinfection مهمة جدًا: sodium hypochlorite (NaOCl) & bleach.",
-          "Vaccine: live attenuated، نفس اللي بنستخدمه في Lumpy (sheep and goat pox vaccine)، بيتاخد intra-dermal في fatty tail، ومدته سنة.",
+          "التحصين: لقاح حي مستضعف، نفس اللي بنستخدمه في Lumpy (sheep and goat pox vaccine)، بيتاخد داخل الجلد (intra-dermal) في fatty tail، ومدته سنة.",
           "التفريق (Differential diagnosis): أهم حاجة نفرقه عن ORF (التنين بيعملوا skin lesions).",
         ],
       },
@@ -2164,7 +2164,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "مرض جلدي فيروسي شديد العدوى و zoonotic، lesion مقصور على الشفايف، والصغير بيموت من الجوع مش من المرض نفسه.",
-          "Highly contagious, zoonotic, viral skin disease، بيصيب الأغنام والماعز والجمال، وبيتميز بـ skin lesions.",
+          "مرض جلدي فيروسي شديد العدوى وبيتنقل للإنسان (highly contagious, zoonotic, viral skin disease)، بيصيب الأغنام والماعز والجمال، وبيتميز بآفات جلدية.",
           "لو شفته مرة مش هتنساه: الغنمة بتيجي وحواف الفم (عند mouth junction) فيها scab شديد واصل لمرحلة كأن فيه papilloma، والحيوان بيموت من starvation.",
         ],
       },
@@ -2177,7 +2177,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الأعراض Clinical signs",
         body: [
-          "lesion عند mouth junction (حواف الفم)، وده اللي بيميزه.",
+          "الآفة بتبقى عند حواف الفم، وده اللي بيميزه.",
           "ألم شديد، والحيوان مش قادر يرضع ← كل الوفيات بتكون في حيوانات صغيرة، ويموت من الجوع.",
           "95% من الحالات في الأعمار الصغيرة (mainly).",
           "المرض في حد ذاته تافه ومش ليه قيمة، لكن لو جه للحملان الصغيرة هيموتها.",
@@ -2186,11 +2186,11 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التفريق Differential diagnosis",
         body: [
-          "POX: lesion في ORF restricted على منطقة الشفايف بس، لكن POX بيبقى في الجسم كله.",
-          "PPR: ORF مبيعملش diarrhea، ودي أسهل حاجة تفرق بيهما.",
-          "Papilloma.",
+          "الفرق عن POX: آفة ORF مقصورة على منطقة الشفايف بس، لكن POX بيبقى في الجسم كله.",
+          "الفرق عن PPR: ORF مبيعملش إسهال، ودي أسهل حاجة تفرق بيهم.",
+          "ومن التشخيص التفريقي: البابيلوما (papilloma).",
           "حالة نادرة: ممكن lesion يدخل جوه ويعمل حاجات شبه POX في الرئة و GIT، ودي حالات قليلة، عشان كده صعب أكلينيكيًا تفرق بين ORF & POX.",
-          "ORF مبيعملش مشاكل تحت الديل ولا في perineum (على عكس POX).",
+          "ORF مبيعملش مشاكل تحت الديل ولا في منطقة الشرج، على عكس POX.",
         ],
       },
       {
@@ -2204,9 +2204,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السيطرة Control",
         body: [
-          "Vaccines موجودة للأغنام بس: live vaccine بتتاخد بـ Scabivax & skin scarification.",
+          "التحصين موجود للأغنام بس: لقاح حي بيتاخد بـ Scabivax وكحت الجلد (skin scarification).",
           "تحصين الأغنام مينفعش يستخدم للجمال.",
-          "Disinfection مهمة.",
+          "التطهير مهم.",
           "عنده zoonotic importance، على عكس sheep and goat pox اللي ملهاش zoonotic importance.",
         ],
       },
@@ -2238,7 +2238,7 @@ const lessonsRaw: CourseLesson[] = [
           "بينتقل بـ trans-placenta أو عن طريق ingestion of infected animal.",
           "ملوش علاج وملوش vaccine، والحالات اللي بتصاب بـ Scrapie بتكون 100% ميتة.",
           "بيتخلف عن جنون البقر في حاجة واحدة: بيسموه مرض الحكة، الحيوان بيحك في نفسه ويحك ضد أي حاجة صلبة (rubbing and itching against hard object)، فالصوف بيقع، ودي من أهم علامات المرض.",
-          "detection بيعتمد على حاجة واحدة بس: بعد ما الحيوان يموت، تاخد المخ وتشوف spongy form encephalopathy.",
+          "الكشف بيعتمد على حاجة واحدة بس: بعد ما الحيوان يموت، تاخد المخ وتشوف اعتلال الدماغ الإسفنجي (spongy form encephalopathy).",
         ],
       },
     ],
@@ -2258,7 +2258,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "مرض بكتيري مرتبط بالسيلاج الفاسد، وله 3 صور: septicemic & abortive & nervous (الحيوان بيلف في دايرة).",
-          "Infectious disease بيصيب الأغنام وغيرها من الثدييات بما فيها الإنسان، وبيتميز بـ:",
+          "مرض معدٍ بيصيب الأغنام وغيرها من الثدييات بما فيها الإنسان، وبيتميز بـ:",
           "1. Encephalitis",
           "2. Abortion",
           "3. Septicemia",
@@ -2275,8 +2275,8 @@ const lessonsRaw: CourseLesson[] = [
           "لو عندي أكل contaminated وحطيته في التلاجة، دي أحسن حاجة لعزل Listeria: الصح إننا نحط العينة في التلاجة شوية قبل العزل (cold enrichment)، لأن كل الأجواء بتساعد على النمو.",
           "في مصر: الحالات من أول ديسمبر لـ مايو، يعني الشتا والربيع، ومش هتلاقيها في الحر.",
           "مرتبطة دايًما بـ silage (البرسيم المكمور) bad quality: pH بتاعه أكبر من 5 = بيئة مناسبة لنمو mycotic infection. و good silage لازم pH أقل من 4.5 (highly acidic).",
-          "Mode of infection: Ingestion أساسًا. و Rodents (الفئران) natural reservoir.",
-          "Species susceptibility: mainly ruminants، وأحيانًا horse & pig & dog & cat & man.",
+          "طريقة العدوى: البلع أساسًا. والقوارض (rodents) هي الخازن الطبيعي.",
+          "الأنواع القابلة للإصابة: المجترات أساسًا، وأحيانًا الخيل والخنازير والكلاب والقطط والإنسان.",
           "مسار المرض (Course): 10 أيام.",
           "المرض sporadic، وده مش outbreak: مثال، قطيع 1000 غنمة مات منهم 450، هو حالات فردية.",
         ],
@@ -2299,7 +2299,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "تفاصيل الصورة العصبية",
         body: [
           "في المراحل الأخيرة: الحيوان بيبقى recumbent ومش قادر يقوم لوحده، بس لسه قادر يحرك رجله، وفيه ataxia.",
-          "circling: micro abscess في حتة معينة من المخ، فالجهة اللي فيها abscess هو اللي بيلف حواليها، بيلف في نفس المحور زي البرجل.",
+          "اللف (circling): خراج ميكروسكوبي في حتة معينة من المخ، فالجهة اللي فيها الخراج هو اللي بيلف حواليها، بيلف في نفس المحور زي البرجل.",
           "الحرارة بتبقى مرتفعة في أول 5 أيام، وبعد كده ترجع طبيعي.",
           "الشلل النصفي بيتشاف بالعين: عين متضررة من الإضاءة ومش عارف يفتحها والتانية طبيعية، ودن متدلية والتانية لأ، وراسه مايلة، ولما تعدلها ترجع تاني.",
         ],
@@ -2307,28 +2307,28 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الصفة التشريحية Postmortem",
         body: [
-          "Nervous form: micro abscess in brain، ودي مش بتتشوف بالعين المجردة. لو الحيوان جاله Listeriosis ومات وجيت تشرحه، هتلاقي كله طبيعي حتى المخ، فمحتاج histopathology.",
-          "Septicemic & abortive form: تدور على حاجتين، الكبد والطحال: necrotic foci في liver، وممكن تشوفها بالعين المجردة، وممكن في spleen.",
+          "الصورة العصبية: خراج ميكروسكوبي في المخ، وده مش بيتشاف بالعين المجردة. لو الحيوان جاله Listeriosis ومات وجيت تشرحه، هتلاقي كله طبيعي حتى المخ، فمحتاج فحص أنسجة.",
+          "الصورة التسممية الدموية والإجهاضية: تدور على حاجتين، الكبد والطحال: بؤر نخرية في الكبد، وممكن تشوفها بالعين المجردة، وممكن في الطحال كمان.",
         ],
       },
       {
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
-          "History of silage feeding · Clinical signs · PM lesion · Histopathological lesions · Bacterial isolation (gold standard).",
+          "تاريخ تغذية السيلاج · العلامات الإكلينيكية · آفة التشريح · آفات الأنسجة · عزل البكتيريا (وهو المعيار الذهبي).",
           "فيه serological test اسمه Anton، مش مستخدم، بس ممكن يتسأل على اسمه في الشفوي.",
           "التفريق (Differential diagnosis): Polioencephalomalacia (Vit B1 / Thiamine deficiency): الأغنام دماغها بتبقى لورا، وأول ما يلف دماغه لورا بيقوم مقلوب.",
-          "Oestrus Ovis: larval stage بيعيش في nasal sinus، وساعات يدخل cranial sinus ويعمل حركات زي circling.",
-          "Coenurus cerebralis.",
+          "الفرق عن Oestrus Ovis: الطور اليرقي بيعيش في nasal sinus، وساعات يدخل cranial sinus ويعمل حركات زي اللف.",
+          "ومن التفريق كمان: Coenurus cerebralis.",
           "وكل الأمراض اللي بتعمل abortion.",
         ],
       },
       {
         headingAr: "العلاج Treatment",
         body: [
-          "Penicillin هو drug of choice بجرعة عالية: 44 ألف IU/kg أول أسبوع، وبعدين 22 ألف IU/kg الأسبوع التاني. وفيه حالات ممكن تدي أسبوع واحد بس وبتدي نتيجة كويسة.",
-          "Sulphonamides (Borgal): أبحاث قالت إنها كانت أحسن دوا، وبتعتبر أحسن من ناحية penetration لـ blood-brain barrier.",
-          "Oxytetracycline، الاختيار التالت.",
-          "anti-inflammatory ومهم جدًا.",
+          "Penicillin هو الاختيار الأول بجرعة عالية: 44 ألف IU/kg أول أسبوع، وبعدين 22 ألف IU/kg الأسبوع التاني. وفيه حالات ممكن تدي أسبوع واحد بس وبتدي نتيجة كويسة.",
+          "السلفوناميدات (Borgal): أبحاث قالت إنها كانت أحسن دوا، وبتعتبر أحسن من ناحية النفاذية للـ blood-brain barrier.",
+          "والـ Oxytetracycline هو الاختيار التالت.",
+          "ومضاد الالتهاب مهم جدًا.",
           "معظم حالات Listeria، خصوصًا nervous، بتبقى hopeless، ونجاح العلاج بيعتمد على rapid intervention.",
         ],
       },
@@ -2357,8 +2357,8 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف والمسبب Definition & etiology",
         body: [
           "كيس في المخ من مرحلة يرقية لدودة الكلب: circling & blindness من غير حرارة، والعلاج ممكن ميجيبش نتيجة.",
-          "Invasion of the brain and spinal cord by the intermediate stage of Taenia multiceps (Coenurus cerebralis).",
-          "Coenurus cerebralis = intermediate stage بتاع Taenia multiceps.",
+          "غزو المخ والحبل الشوكي بالطور الوسطي بتاع Taenia multiceps (Coenurus cerebralis).",
+          "Coenurus cerebralis هو الطور الوسطي بتاع Taenia multiceps.",
         ],
       },
       {
@@ -2366,7 +2366,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الكلب المصاب بينزل eggs مع fecal matter، والغنمة بتاكل البرسيم الملوث ده.",
           "البيضة تدخل intestine وتتحرر منها Oncosphere اللي فيها Hexacanth embryo، وتدخل blood circulation وتوصل لـ brain & spinal cord.",
-          "course هنا ممكن يبقى من 3 لـ 6 شهور، على عكس Listeria اللي كانت 10 أيام. ودي حاجة تساعدني أفرق بين المرضين، بالإضافة للحرارة: Listeria فيها حرارة، هنا لأ.",
+          "مسار المرض هنا ممكن يبقى من 3 لـ 6 شهور، على عكس Listeria اللي كانت 10 أيام. ودي حاجة تساعدني أفرق بين المرضين، بالإضافة للحرارة: Listeria فيها حرارة، هنا لأ.",
         ],
       },
       {
@@ -2374,7 +2374,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "مفيش حرارة، فيه circling & blindness.",
           "الحيوان ممكن يقعد شهر كامل طبيعي، بيأكل وبيلف، وفي الآخر يا إما يتحسن (regression) يا إما يموت، وبنسبة كبيرة جدًا بيموت.",
-          "Sporadic.",
+          "بيحصل متفرقًا (sporadic).",
         ],
       },
       {
@@ -2407,17 +2407,17 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "المسبب ودورة الحياة Etiology & life cycle",
         body: [
-          "Oestrus Ovis حشرة (fly) بتعمل pathogenic effect في الحيوان أو حتى في الإنسان.",
-          "adult بيطير حوالين الحيوان أو الإنسان ويقعد يزن، فالحيوان مبيأكلش كويس خالص.",
-          "Oestrus Ovis مش بتندس eggs مباشرة: larva بتنزل وهي L1، ولما توصل لـ nasal sinus تتحول لـ L2، وبيبقى ليها مخالب وبتيبقى segmented، وتقعد تقطع في mucus membrane.",
+          "Oestrus Ovis حشرة (ذبابة) بتعمل تأثير مرضي في الحيوان أو حتى في الإنسان.",
+          "الحشرة البالغة بتطير حوالين الحيوان أو الإنسان وتقعد تزن، فالحيوان مبيأكلش كويس خالص.",
+          "Oestrus Ovis مش بتحط بيض مباشرة: اليرقة بتنزل وهي L1، ولما توصل للـ nasal sinus تتحول لـ L2، وبيبقى ليها مخالب وبتيبقى مقسمة، وتقعد تقطع في الغشاء المخاطي.",
         ],
       },
       {
         headingAr: "الأعراض Clinical signs",
         body: [
-          "Rhinitis · Sneezing · Coughing · Mucopurulent discharge (وممكن يدخل bacterial infection).",
+          "التهاب أنف (rhinitis) · عطس · كحة · إفرازات مخاطية صديدية (mucopurulent discharge)، وممكن تدخل عدوى بكتيرية.",
           "مفيش أي ارتفاع في درجة الحرارة.",
-          "larva تقعد حوالي 5 أو 6 شهور في المنطقة دي، والحيوان يعطس فينزل larva في الأرض وتبقى مرئية؛ تقعد أسبوع في التربة وبعد كده يحصلها pupation وتتحول لـ adult & adult يعيش أسبوع أو اتنين وبعدين يموت.",
+          "اليرقة تقعد حوالي 5 أو 6 شهور في المنطقة دي، والحيوان يعطس فتنزل اليرقة في الأرض وتبقى مرئية؛ تقعد أسبوع في التربة وبعد كده يحصلها تعذر (pupation) وتتحول لحشرة بالغة، والحشرة البالغة تعيش أسبوع أو اتنين وبعدين تموت.",
           "في بعض الحالات L2 تدخل cranial sinus وتعمل damage في brain.",
           "على عكس Listeria، مفيش circling هنا خالص.",
         ],
@@ -2425,7 +2425,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التشخيص والعلاج والسيطرة Diagnosis, treatment & control",
         body: [
-          "PM هنا مهم جدًا ويساعد في التشخيص.",
+          "الصفة التشريحية هنا مهمة جدًا وتساعد في التشخيص.",
           "العلاج (Treatment): Ivermectin 200 microgram/kg.",
           "السيطرة (Control): insect control & repellant.",
         ],
