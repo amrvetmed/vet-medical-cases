@@ -75,6 +75,22 @@ function toBlocks(body: string[]): Item[] {
   return out;
 }
 
+/** A numbered series with the number laid out as text, not as a font glyph. */
+export function LessonList({ items }: { items: { number: number; text: string }[] }) {
+  return (
+    <ol className="lesson-list">
+      {items.map((item, i) => (
+        <li key={i}>
+          <span className="lesson-list-num" dir="ltr">
+            {item.number}.
+          </span>
+          {withTerms(item.text)}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 export function LessonParagraphs({ body }: { body: string[] }) {
   const blocks = toBlocks(body);
   const rendered: ReactNode[] = [];
@@ -98,11 +114,7 @@ export function LessonParagraphs({ body }: { body: string[] }) {
       i += 1;
     }
     rendered.push(
-      <ol key={`ol${key++}`} start={run[0].number} className="lesson-list">
-        {run.map((li, j) => (
-          <li key={j}>{withTerms(li.text)}</li>
-        ))}
-      </ol>,
+      <LessonList key={`ol${key++}`} items={run.map((li) => ({ number: li.number, text: li.text }))} />,
     );
   }
 

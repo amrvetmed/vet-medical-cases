@@ -3,7 +3,7 @@ import { ChevronRight, ChevronLeft, BookOpen, AlertCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { getAnimal, getCourse, getLesson, lessonNeighbours } from '@/data/courses-index';
 import { headingLabel } from '@/data/course-headings';
-import { LessonCell, LessonHeading, LessonParagraphs, withTerms } from '@/components/LessonText';
+import { LessonCell, LessonHeading, LessonList, LessonParagraphs } from '@/components/LessonText';
 
 export function LessonDetail() {
   const { animal: animalSlug, course: courseSlug, lesson: lessonSlug } = useParams();
@@ -95,11 +95,12 @@ export function LessonDetail() {
                 <span className="lesson-heading-ar">نقاط الامتحان</span>
                 <span className="lesson-heading-en">Exam points</span>
               </h2>
-              <ol className="lesson-list">
-                {lesson.examPoints.map((p, i) => (
-                  <li key={i}>{withTerms(p.replace(/^\d{1,2}[.)]\s*/, ''))}</li>
-                ))}
-              </ol>
+              <LessonList
+                items={lesson.examPoints.map((p, i) => ({
+                  number: i + 1,
+                  text: p.replace(/^\d{1,2}[.)]\s*/, ''),
+                }))}
+              />
             </section>
           )}
 
