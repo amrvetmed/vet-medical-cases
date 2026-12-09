@@ -133,7 +133,7 @@ export function LessonDetail() {
                 <span className="flex items-center gap-1 text-xs text-[#717171] mb-1 sm:justify-end">
                   امتحان الكورس · Course exam <ChevronLeft className="w-4 h-4" />
                 </span>
-                <span className="text-sm font-semibold text-[#06474a] block sm:text-left">٢٠ سؤال على الدروس الخمستاشر</span>
+                <span className="text-sm font-semibold text-[#06474a] block sm:text-left">{course.lessonsCount ?? total} سؤال على دروس الكورس</span>
               </Link>
             )}
           </nav>

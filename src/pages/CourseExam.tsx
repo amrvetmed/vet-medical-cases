@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { EXAM_SALT, HORSES_EXAM } from '../data/exam';
+import { SHEEP_EXAM, SHEEP_EXAM_SALT } from '../data/sheep-exam';
+import { getAnimal, getCourse } from '@/data/courses-index';
 
 /**
  * One exam for the whole course.
@@ -32,7 +34,11 @@ const decodeExplanation = (b64: string) => {
 export function CourseExam() {
   const { animal = 'horses', course = 'horse-diseases' } = useParams();
   const base = `/courses/${animal}/${course}`;
-  const questions = HORSES_EXAM;
+  const isSheep = course === 'sheep-diseases';
+  const questions = isSheep ? SHEEP_EXAM : HORSES_EXAM;
+  const salt = isSheep ? SHEEP_EXAM_SALT : EXAM_SALT;
+  const animalRec = getAnimal(animal);
+  const courseRec = getCourse(course);
 
   const [answers, setAnswers] = useState<Record<string, { picked: number; correct: number }>>({});
   const [busy, setBusy] = useState<string | null>(null);
@@ -54,7 +60,7 @@ export function CourseExam() {
     if (!question) return;
     setBusy(id);
     const hashes = await Promise.all(
-      question.options.map((_, i) => sha256Hex(`${EXAM_SALT}${id}${i}`)),
+      question.options.map((_, i) => sha256Hex(`${salt}${id}${i}`)),
     );
     const correct = hashes.findIndex((h) => h === question.answerHash);
     setAnswers((prev) => ({ ...prev, [id]: { picked: index, correct } }));
@@ -66,17 +72,17 @@ export function CourseExam() {
       <nav className="mb-6 text-sm text-[#6b7280]">
         <Link to="/courses" className="hover:underline">الكورسات</Link>
         <span className="mx-2">/</span>
-        <Link to={`/courses/${animal}`} className="hover:underline">الخيول</Link>
+        <Link to={`/courses/${animal}`} className="hover:underline">{animalRec?.nameAr ?? animal}</Link>
         <span className="mx-2">/</span>
-        <Link to={base} className="hover:underline">أمراض الخيل</Link>
+        <Link to={base} className="hover:underline">{courseRec?.titleAr ?? course}</Link>
       </nav>
 
       <h1 className="mb-2 text-2xl font-bold text-[#111827]">
-        امتحان كورس أمراض الخيل
-        <span className="ms-2 text-sm font-normal text-[#6b7280]">Horses course exam</span>
+        امتحان كورس {courseRec?.titleAr ?? ''}
+        <span className="ms-2 text-sm font-normal text-[#6b7280]">Course exam</span>
       </h1>
       <p className="mb-8 text-sm text-[#4b5563]" dir="rtl">
-        عشرين سؤال اختيار من متعدد، إنجليزي زي ما طلبت. كل سؤال بيتجاوب مرة واحدة، وبعدها
+        {questions.length} سؤال اختيار من متعدد، إنجليزي. كل سؤال بيتجاوب مرة واحدة، وبعدها
         بيظهر الاختيار الصح وشرح قصير بيرجّعك للدرس. النتيجة في الآخر ومعاها الدروس اللي
         محتاجة مراجعة.
       </p>
@@ -183,7 +189,7 @@ export function CourseExam() {
 
       <p className="mt-8 text-center text-sm">
         <Link to={base} className="text-[#1f6f4f] hover:underline">
-          رجوع لكورس أمراض الخيل
+          رجوع لكورس {courseRec?.titleAr ?? ''}
         </Link>
       </p>
     </div>
