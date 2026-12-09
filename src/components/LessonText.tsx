@@ -124,9 +124,7 @@ export function LessonParagraphs({ body }: { body: string[] }) {
       rendered.push(
         <ul key={`ul${key++}`} className="lesson-bullets">
           {bullets.map((text, j) => (
-            <li key={j} dir="auto">
-              {withTerms(text)}
-            </li>
+            <li key={j}>{withTerms(text)}</li>
           ))}
         </ul>,
       );

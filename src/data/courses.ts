@@ -534,7 +534,7 @@ const lessonsRaw: CourseLesson[] = [
           "3. Rapid respiration.",
           "4. Cessation of suckling.",
           "5. Coma.",
-          "الـ PM lesions:",
+          "PM lesions:",
           "enteritis",
           "visceral congestion",
           "petechial hemorrhage",
