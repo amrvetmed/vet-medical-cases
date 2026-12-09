@@ -1,0 +1,191 @@
+import { useMemo, useState } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { EXAM_SALT, HORSES_EXAM } from '../data/exam';
+
+/**
+ * One exam for the whole course.
+ *
+ * The correct option is not in the data as an index: each question carries a
+ * SHA-256 hash of salt + id + correct index, and the page hashes the option the
+ * reader picked. Nothing in the shipped bundle says which option is right until
+ * the reader answers. Explanations are base64 for the same reason.
+ */
+
+const sha256Hex = async (text: string) => {
+  const bytes = new TextEncoder().encode(text);
+  const digest = await crypto.subtle.digest('SHA-256', bytes);
+  return Array.from(new Uint8Array(digest))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
+};
+
+const decodeExplanation = (b64: string) => {
+  try {
+    const binary = atob(b64);
+    const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+    return new TextDecoder().decode(bytes);
+  } catch {
+    return '';
+  }
+};
+
+export default function CourseExam() {
+  const { animal = 'horses', course = 'horse-diseases' } = useParams();
+  const base = `/courses/${animal}/${course}`;
+  const questions = HORSES_EXAM;
+
+  const [answers, setAnswers] = useState<Record<string, { picked: number; correct: number }>>({});
+  const [busy, setBusy] = useState<string | null>(null);
+  const [showScore, setShowScore] = useState(false);
+
+  const answered = Object.keys(answers).length;
+  const score = useMemo(
+    () => Object.values(answers).filter((a) => a.picked === a.correct).length,
+    [answers],
+  );
+  const missed = questions.filter((q) => {
+    const a = answers[q.id];
+    return a && a.picked !== a.correct;
+  });
+
+  const pick = async (id: string, index: number) => {
+    if (answers[id] || busy) return;
+    const question = questions.find((q) => q.id === id);
+    if (!question) return;
+    setBusy(id);
+    const hashes = await Promise.all(
+      question.options.map((_, i) => sha256Hex(`${EXAM_SALT}${id}${i}`)),
+    );
+    const correct = hashes.findIndex((h) => h === question.answerHash);
+    setAnswers((prev) => ({ ...prev, [id]: { picked: index, correct } }));
+    setBusy(null);
+  };
+
+  return (
+    <div className="mx-auto max-w-3xl px-4 py-10">
+      <nav className="mb-6 text-sm text-[#6b7280]">
+        <Link to="/courses" className="hover:underline">الكورسات</Link>
+        <span className="mx-2">/</span>
+        <Link to={`/courses/${animal}`} className="hover:underline">الخيول</Link>
+        <span className="mx-2">/</span>
+        <Link to={base} className="hover:underline">أمراض الخيل</Link>
+      </nav>
+
+      <h1 className="mb-2 text-2xl font-bold text-[#111827]">
+        امتحان كورس أمراض الخيل
+        <span className="ms-2 text-sm font-normal text-[#6b7280]">Horses course exam</span>
+      </h1>
+      <p className="mb-8 text-sm text-[#4b5563]" dir="rtl">
+        عشرين سؤال اختيار من متعدد، إنجليزي زي ما طلبت. كل سؤال بيتجاوب مرة واحدة، وبعدها
+        بيظهر الاختيار الصح وشرح قصير بيرجّعك للدرس. النتيجة في الآخر ومعاها الدروس اللي
+        محتاجة مراجعة.
+      </p>
+
+      <ol className="space-y-8" dir="ltr">
+        {questions.map((q, qi) => {
+          const state = answers[q.id];
+          return (
+            <li key={q.id} className="rounded-xl border border-[#e5e7eb] bg-white p-5" dir="ltr">
+              <p className="mb-4 text-base font-semibold text-[#111827]" dir="ltr">
+                {qi + 1}. {q.prompt}
+              </p>
+              <ul className="space-y-2">
+                {q.options.map((option, oi) => {
+                  const isPicked = state?.picked === oi;
+                  const isCorrect = state && state.correct === oi;
+                  const locked = Boolean(state);
+                  return (
+                    <li key={oi}>
+                      <button
+                        type="button"
+                        onClick={() => pick(q.id, oi)}
+                        disabled={locked}
+                        dir="ltr"
+                        className={[
+                          'w-full rounded-lg border px-4 py-2.5 text-left text-sm transition',
+                          locked && isCorrect
+                            ? 'border-[#49c48c] bg-[#f0f9f4] font-semibold text-[#14532d]'
+                            : isPicked
+                              ? 'border-[#dc2626] bg-[#fef2f2] text-[#7f1d1d]'
+                              : locked
+                                ? 'border-[#e5e7eb] bg-white text-[#9ca3af]'
+                                : 'border-[#e5e7eb] bg-white text-[#1f2937] hover:border-[#49c48c] hover:bg-[#f7fdfa]',
+                        ].join(' ')}
+                      >
+                        <span className="me-2 font-mono text-xs text-[#6b7280]">
+                          {String.fromCharCode(65 + oi)}
+                        </span>
+                        {option}
+                        {locked && isCorrect && <span className="ms-2 text-xs">correct</span>}
+                        {isPicked && !isCorrect && <span className="ms-2 text-xs">your answer</span>}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+              {state && (
+                <div className="mt-4 rounded-lg bg-[#f9fafb] p-3 text-sm text-[#374151]" dir="ltr">
+                  <p>{decodeExplanation(q.explanationB64)}</p>
+                  <Link
+                    to={`${base}/${q.lesson}`}
+                    className="mt-2 inline-block text-xs font-semibold text-[#1f6f4f] hover:underline"
+                    dir="ltr"
+                  >
+                    Read the lesson: {q.lessonTitleAr}
+                  </Link>
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+
+      <div className="mt-10 rounded-xl border border-[#49c48c] bg-[#f0f9f4] p-5">
+        {!showScore ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-sm text-[#14532d]">
+              Answered {answered} of {questions.length}.
+            </p>
+            <button
+              type="button"
+              onClick={() => setShowScore(true)}
+              disabled={answered === 0}
+              className="rounded-lg bg-[#1f6f4f] px-5 py-2.5 text-sm font-semibold text-white disabled:opacity-40"
+            >
+              Show my score
+            </button>
+          </div>
+        ) : (
+          <div dir="ltr">
+            <p className="text-lg font-bold text-[#14532d]">
+              Score: {score} / {questions.length}
+            </p>
+            {missed.length === 0 ? (
+              <p className="mt-2 text-sm text-[#14532d]">Nothing missed.</p>
+            ) : (
+              <>
+                <p className="mt-3 text-sm font-semibold text-[#7f1d1d]">Reread these lessons:</p>
+                <ul className="mt-2 space-y-1 text-sm text-[#374151]">
+                  {missed.map((q) => (
+                    <li key={q.id}>
+                      Question {questions.findIndex((x) => x.id === q.id) + 1} —{' '}
+                      <Link to={`${base}/${q.lesson}`} className="text-[#1f6f4f] hover:underline">
+                        {q.lessonTitleAr}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </div>
+        )}
+      </div>
+
+      <p className="mt-8 text-center text-sm">
+        <Link to={base} className="text-[#1f6f4f] hover:underline">
+          رجوع لكورس أمراض الخيل
+        </Link>
+      </p>
+    </div>
+  );
+}

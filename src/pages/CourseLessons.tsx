@@ -68,6 +68,18 @@ export function CourseLessons() {
               </li>
             ))}
           </ol>
+          <Link to={`/courses/${animal.slug}/${course.slug}/exam`} className="group block mt-6">
+            <Card className="border border-[#49c48c] bg-[#f0f9f4] hover:shadow-md transition-all duration-300">
+              <CardContent className="p-4 flex items-center gap-4">
+                <span className="w-9 h-9 shrink-0 rounded-full bg-[#49c48c] text-white flex items-center justify-center text-sm font-bold">★</span>
+                <div className="min-w-0 flex-1">
+                  <p className="font-semibold text-[#06474a] leading-snug">امتحان الكورس · Course exam</p>
+                  <p className="text-xs text-[#717171] mt-0.5">٢٠ سؤال اختيار من متعدد على الدروس الخمستاشر</p>
+                </div>
+                <ChevronLeft className="w-5 h-5 shrink-0 text-[#49c48c]" />
+              </CardContent>
+            </Card>
+          </Link>
           <div className="mt-8 flex items-center justify-between text-sm">
             <Link to={`/courses/${animal.slug}`} className="inline-flex items-center gap-1 text-[#06474a] hover:text-[#49c48c]">
               <ChevronRight className="w-4 h-4" />

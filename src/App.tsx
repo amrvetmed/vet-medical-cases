@@ -38,6 +38,7 @@ function App() {
             <Route path="/courses/:animal" element={<AnimalCourses />} />
             <Route path="/courses/:animal/:course" element={<CourseLessons />} />
             <Route path="/courses/:animal/:course/:lesson" element={<LessonDetail />} />
+            <Route path="/courses/:animal/:course/exam" element={<CourseExam />} />
             <Route path="/categories" element={<Categories />} />
             <Route path="/articles" element={<Articles />} />
             <Route path="/articles/:id" element={<ArticleDetail />} />

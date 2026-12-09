@@ -128,7 +128,14 @@ export function LessonDetail() {
                 </span>
                 <span className="text-sm font-semibold text-[#06474a] block sm:text-left">{next.titleAr}</span>
               </Link>
-            ) : <span className="hidden sm:block" />}
+            ) : (
+              <Link to={`${base}/exam`} className="group rounded-xl border border-[#49c48c] bg-[#f0f9f4] p-4 hover:shadow-md transition-colors sm:text-left">
+                <span className="flex items-center gap-1 text-xs text-[#717171] mb-1 sm:justify-end">
+                  امتحان الكورس · Course exam <ChevronLeft className="w-4 h-4" />
+                </span>
+                <span className="text-sm font-semibold text-[#06474a] block sm:text-left">٢٠ سؤال على الدروس الخمستاشر</span>
+              </Link>
+            )}
           </nav>
 
           <div className="mt-6 text-center">
