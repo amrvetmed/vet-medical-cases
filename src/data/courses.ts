@@ -1338,14 +1338,14 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف",
         body: [
-          "It's the most important parasitic disease of equine. It is caused by adult and larval stages of large and small Strongyles.",
-          "Strongyles عائلة كبيرة فيها small & large، وخد بالك إن larva & adult الاتنين بيعملوا المرض.",
+          "أهم مرض طفيلي في الخيل، سببه الطور البالغ والطور اليرقي من الديدان القوية الكبيرة والصغيرة.",
+          "الديدان القوية عائلة كبيرة فيها صغير وكبير، وخد بالك إن اليرقة والطور البالغ الاتنين بيعملوا المرض.",
         ],
       },
       {
         headingAr: "Etiology",
         body: [
-          "Strongylus vulgaris (الأهم — larva)، S. edentatus، S. equinus، Triodontophorus spp.، Trichonema spp.",
+          "الأنواع: Strongylus vulgaris (الأهم، واليرقة هي الخطيرة)، و S. edentatus، و S. equinus، و Triodontophorus spp.، و Trichonema spp.",
         ],
       },
       {
@@ -1356,7 +1356,7 @@ const lessonsRaw: CourseLesson[] = [
           "3. Migration في Cranial mesenteric artery وفروعه، & iliac artery؛ و L3 بتخترق الجدار",
           "4. larva بتقعد في الشريان حوالي شهرين (2m) وتتكون بؤرة/جيب، ثم تتغذى وتتحول",
           "5. L4 → serous mm. of intestine → nodules → lumen of large intestine",
-          "Migration of S. equinus: portal circulation → liver → large intestine → hepatorenal ligament (وبعدها بترجع لـ L.I). و P.M: larvae موجودة في ligament.",
+          "هجرة S. equinus: الدورة البابية ← الكبد ← الأمعاء الغليظة ← الرباط الكبدي الكلوي (وبعدها بترجع للأمعاء الغليظة). وفي التشريح: اليرقات موجودة في الرباط.",
         ],
       },
       {
@@ -1384,13 +1384,13 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Clinical signs",
         body: [
-          "Diarrhea with offensive odor (ريحة كريهة جدًا)؛ Anemia؛ Verminous aneurysm بـ rectal exam؛ Colic؛ Reduced appetite؛ Rough coat؛ Poor condition / emaciated؛ Lameness؛ Atrophy of thighs.",
+          "إسهال بريحة كريهة جدًا؛ أنيميا؛ تمدد شرياني دودي (verminous aneurysm) بيتحس بالفحص الشرجي؛ مغص؛ قلة شهية؛ شعر خشن؛ حالة جسمانية سيئة أو هزال؛ عرج؛ ضمور في عضلات الفخذ.",
         ],
       },
       {
         headingAr: "Diagnosis",
         body: [
-          "Clinical picture؛ Parasitological exam → eggs؛ Rectal exam → verminous aneurysm.",
+          "الصورة الإكلينيكية؛ الفحص الطفيلي ← بيض؛ الفحص الشرجي ← التمدد الشرياني الدودي.",
           "ملاحظة: eggs بتتشابه بين الأنواع، & adult في large intestine.",
         ],
       },
@@ -1405,13 +1405,13 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Prevention",
         body: [
-          "As in parasitic gastroenteritis.",
+          "زي ما في التهاب المعدة والأمعاء الطفيلي.",
         ],
       },
       {
         headingAr: "Case (من الملزمة)",
         body: [
-          "foal عمره 18 شهر دخل العيادة بحالة عامة سيئة و fits of colic، والفحص بيّن lameness بيزيد شدته مع المجهود. التشخيص المتوقع؟ Strongylosis.",
+          "حالة: مهر عمره 18 شهر دخل العيادة بحالة عامة سيئة ونوبات مغص، والفحص بيّن عرج بيزيد شدته مع المجهود. التشخيص المتوقع؟ داء الديدان القوية.",
         ],
       },
     ],
@@ -1434,15 +1434,15 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Habronemiasis (Summer Sore) — التعريف",
         body: [
-          "It's an infectious disease affecting equine. Caused by Habronema spp., characterized by granulomatous lesions in skin & mild gastritis.",
+          "مرض معدٍ بيصيب الخيل، سببه Habronema spp.، وبيتميز بآفات حبيبية في الجلد والتهاب معدة بسيط.",
           "المسبب (Etiology): H. musca, H. microstoma, H. megastoma.",
         ],
       },
       {
         headingAr: "Habronemiasis — Life cycle",
         body: [
-          "Life cycle of the fly: egg → larvae → pupa → fly.",
-          "Life cycle of Habronema: Adult in stomach → eggs hatch in intestine → L1 → feces (flies بتتغذى عليها) → larva of fly (L1) → adult fly carrying L3 in mouth parts → deposition على eye / wound / mouth.",
+          "دورة حياة الذبابة: بيضة ← يرقة ← عذراء ← ذبابة.",
+          "دورة حياة Habronema: الطور البالغ في المعدة ← البيض بيفقس في الأمعاء ← L1 ← في البراز (والذباب بيتغذى عليه) ← يرقة الذبابة ← الذبابة البالغة وهي شايلة L3 في أجزاء فمها ← ترسيبها على العين أو الجرح أو الفم.",
         ],
       },
       {
@@ -1451,7 +1451,7 @@ const lessonsRaw: CourseLesson[] = [
           "لو adult fly حطت L3 حول الفم / الشفتين → Gastric habronemiasis (الدورة الطبيعية للطفيلي بتكمل): nematode → stomach → catarrhal gastritis → inappetance، colic، poor condition.",
           "لكن لو deposition حصل على wound exudate أو ocular discharge → Cutaneous أو Ophthalmic Habronemiasis؛ و L3 بتفضل تعمل irritation في الجلد / العين، والدورة ما بتكملش في stomach.",
           "في العين: medial canthus → severe inflammatory granuloma — no tendency to heal؛ ولو اتشالت بترجع تاني بسبب استمرار deposition L3 → وده اللي بيخليها Summer Sore.",
-          "Wound في limb → exudate بيجذب fly → deposition لـ L3.",
+          "جرح في الرجل ← الإفرازات بتجذب الذبابة ← ترسيب اليرقة L3.",
         ],
       },
       {
@@ -1478,24 +1478,24 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Horse Bots — Gastrophilus larvae infestation — التعريف",
         body: [
-          "It's a parasitic disease of equine caused by Gastrophilus larvae, characterized by poor condition & frequent attacks of colic.",
+          "مرض طفيلي في الخيل سببه يرقات Gastrophilus، وبيتميز بحالة جسمانية سيئة ونوبات مغص متكررة.",
           "المسبب (Etiology): G. nasalis, G. haemorrhoidalis, G. intestinalis.",
         ],
       },
       {
         headingAr: "Horse Bots — Cycle of infection",
         body: [
-          "fly الكبيرة بتقعد حوالي 5 أسابيع كـ fly وبتطير، وبتضع eggs على forearm بتاع الحيوان.",
-          "licking → enhancement of hatching → egg → hatch → larvae → m.m. stomatitis (و stomach wall spinated segmented).",
-          "larvae بتقعد حوالي 10 شهور في stomach → irritation، severe gastritis، perforation of stomach، severe peritonitis.",
-          "larva بتنزل مع feces، لونها أحمر / بني، segmented، حوالي 2 cm، وأوقات بتنزل من البوز / مع vomiting.",
+          "الذبابة الكبيرة بتقعد حوالي 5 أسابيع كذبابة طايرة، وبتضع البيض على forearm بتاع الحيوان.",
+          "اللحس بيحفز الفقس ← البيضة تفقس ← يرقات ← التهاب فم في الغشاء المخاطي، واليرقة في جدار المعدة بتظهر عليها أشواك ومقسمة.",
+          "اليرقات بتقعد حوالي 10 شهور في المعدة ← تهيج، والتهاب معدة شديد، وثقب في المعدة، والتهاب بريتوني شديد.",
+          "اليرقة بتنزل مع البراز، لونها أحمر أو بني، مقسمة، حوالي 2 سم، وأوقات بتنزل من الأنف أو مع القيء.",
         ],
       },
       {
         headingAr: "Horse Bots — Pathogenesis & Clinical findings",
         body: [
-          "Pathogenesis: Stomatitis • Gastritis • Perforation • Interference with digestion (وجود larvae كتير بيقلل digestion ميكانيكيًا).",
-          "Cl. findings: Poor condition, Poor appetite, Mild colic, Decrease in the ability of work.",
+          "الباثوجينيسيس: التهاب فم · التهاب معدة · ثقب · تعطيل الهضم (وجود يرقات كتير بيقلل الهضم الميكانيكي).",
+          "العلامات الإكلينيكية: حالة جسمانية سيئة، قلة شهية، مغص بسيط، وانخفاض القدرة على العمل.",
           "وممكن يحصل death بسبب perforation في stomach.",
         ],
       },
@@ -1512,27 +1512,27 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Horse Bots — Treatment & Control",
         body: [
           "العلاج (Treatment): Ivermectin 0.2 mg/kg oral (Equivil).",
-          "NB: injectable Ivomec → غير مناسب للخيول (Macrolides).",
+          "ملاحظة: الإيفوميك بالحقن غير مناسب للخيول لأنه من Macrolides.",
           "السيطرة (Control): control of flies by repellent; control of larvae by treatment; faecal control; periodical medication.",
         ],
       },
       {
         headingAr: "Dourine — التعريف",
         body: [
-          "It's a venereal disease of equine. Caused by Trypanosoma equiperdum. Characterized by:",
+          "مرض تناسلي في الخيل، سببه Trypanosoma equiperdum، وبيتميز بـ:",
           "- Genital edema",
           "- Dermal plaques",
           "- Terminal paralysis",
-          "Morphology: T. equiperdum — not distinct / similar to T. evansi: undulating membrane & free flagellum.",
-          "T. equiperdum مش بتفضل في الدم، إنما في tissue fluid.",
-          "N.B: الأمراض المنقولة جنسيًا في الخيل هي EVA & Dourine.",
+          "الشكل: T. equiperdum مش مميز، وشبه T. evansi: غشاء متموج (undulating membrane) وسوط حر.",
+          "الطفيل مش بيفضل في الدم، إنما في سوائل الأنسجة.",
+          "ملاحظة: الأمراض المنقولة جنسيًا في الخيل هي EVA و Dourine.",
         ],
       },
       {
         headingAr: "Dourine — Occurrence & Transmission",
         body: [
           "الانتشار (Occurrence): اتشال من أوروبا وأمريكا الشمالية، لكن لسه موجود في بعض مناطق أفريقيا وآسيا وأمريكا الجنوبية.",
-          "Transmission: by coitus.",
+          "الانتقال: بالجماع (coitus).",
         ],
       },
       {
@@ -1575,29 +1575,29 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Mange — التعريف",
         body: [
-          "It's a highly contagious disease affecting equine. It is caused by different genera of mites. It is characterized by skin lesions in the form of irregular area of erythema، alopecia، crusts and itchy reaction.",
+          "مرض شديد العدوى بيصيب الخيل، سببه أجناس مختلفة من الحلم (mites)، وبيتميز بآفات جلدية في صورة مناطق غير منتظمة من الاحمرار وتساقط الشعر (alopecia) وقشور وحكة.",
         ],
       },
       {
         headingAr: "Mange — Etiology (Mites)",
         body: [
-          "Sarcoptic — Psoroptic — Chorioptic — Demodex — Otodex.",
-          "Demodex: hair follicle (بصيلات الشعر). Otodex: ear (الأذن).",
+          "الأنواع: Sarcoptic و Psoroptic و Chorioptic و Demodex و Otodex.",
+          "Demodex بيعيش في بصيلات الشعر، والـ Otodex في الأذن.",
         ],
       },
       {
         headingAr: "Mange — Cycle of infection",
         body: [
-          "Adult M or F → Adult (Female) → descend eggs → hatch → Larvae → molt → nymph → molt → Adult.",
+          "الطور البالغ ذكر أو أنثى ← الأنثى البالغة بتنزل البيض ← الفقس ← يرقات ← انسلاخ ← حورية (nymph) ← انسلاخ ← طور بالغ.",
         ],
       },
       {
         headingAr: "Mange — طريقة عمل mites",
         body: [
-          "mite بتخترق جسم الحيوان وتمارس نشاطها عن طريق deep burrowing = تخترق جدار epidermis وتعمل tunnels.",
+          "الحلم بيخترق جسم الحيوان وبيعمل نشاطه بالحفر العميق، يعني بيخترق جدار epidermis ويعمل أنفاق (tunnels).",
           "مثال: Sarcoptic → severe irritation.",
           "وفي حالة superficial: بتشتغل على سطح الشعر / superficial layer → irritation؛ مثال: Psoroptic & Chorioptic.",
-          "Psoroptic in sheep: خطير جدًا لدرجة إنه notifiable disease — لأنه مباشر + بيصيب الحيوانات وبيوت بسرعة في الشمس.",
+          "نوع Psoroptic في الأغنام خطير جدًا لدرجة إنه مرض لازم يتبلغ عنه (notifiable disease)، لأنه بينتقل مباشرة وبيصيب الحيوانات وبيوت بسرعة في الشمس.",
         ],
       },
       {
@@ -1612,17 +1612,17 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Mange — Hosts & Species",
         body: [
-          "Sarcoptic بتصيب: dogs، equine، camels، human، cattle.",
-          "G: Sarcoptic scabiei — وله different variants حسب host: Camel → var. camellia؛ equine → var. equi؛ Cattle → var. bovis؛ dogs → var. canis.",
+          "النوع Sarcoptic بيصيب: الكلاب والخيل والجمال والإنسان والأبقار.",
+          "الجنس Sarcoptes scabiei وله سلالات مختلفة حسب العائل: الجمال var. camellia؛ الخيل var. equi؛ الأبقار var. bovis؛ الكلاب var. canis.",
           "كل variant بيعمل specific effect to exert its effect / lesion on its host.",
-          "Cross infection من mange بين الإنسان والحيوان موجود، لكن في الإنسان بتبقى transient dermatitis — مش بتكمل، فمش خطيرة على الإنسان (ولو أصاب الإنسان بيصيب مجموعة بسيطة من الشعر وممكن يعمل التهاب وإحمرار حوالين المنطقة).",
+          "العدوى المتبادلة من الجرب بين الإنسان والحيوان موجودة، لكن في الإنسان بتبقى التهاب جلدي مؤقت مش بيكمل، فمش خطيرة على الإنسان (ولو أصاب الإنسان بيصيب مجموعة بسيطة من الشعر وممكن يعمل التهاب وإحمرار حوالين المنطقة).",
         ],
       },
       {
         headingAr: "Mange — الأعراض والآفات الظاهرة",
         body: [
-          "Irritation، tunnels، destruction of cells، release of histamine، itching، behavioral disorders.",
-          "Gross lesion: erythema؛ انقباض الجلد مع الحكة الشديدة يخلي الجلد يتجعد؛ والحيوان بيحتك في أي حاجة فيعمل جروح؛ وأحيانًا يبقى wrinkled والجلد miserable.",
+          "تهيج، وأنفاق، وتدمير للخلايا، وإفراز هستامين، وحكة، واضطرابات سلوكية.",
+          "الآفة العيانية: احمرار؛ وانقباض الجلد مع الحكة الشديدة بيخلي الجلد يتجعد؛ والحيوان بيحتك في أي حاجة فيعمل جروح؛ وأحيانًا يبقى مجعد والجلد حالته سيئة.",
         ],
       },
       {
@@ -1641,10 +1641,10 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Mange — Life cycle & Mode of transmission",
         body: [
-          "Life cycle of mites take 3–4 أسابيع.",
+          "دورة حياة الحلم بتاخد من 3 لـ 4 أسابيع.",
           "الاختلاط بالحيوان والراعي اللي بيلمس الحيوان → inanimate object → الحيوان يفرك جسمه في الجدار فيترك mites في المكان (different stages).",
           "هل كل stages infective؟ لأ — فيه stage معينة فقط سائدة: Larva / nymph / Adult.",
-          "stages تعيش on wall أو saddle أو brush أو ropes of animal لمدة تصل إلى أسبوعين.",
+          "الأطوار بتعيش على الحيطان أو السرج أو الفرشة أو حبال الحيوان لمدة تصل لأسبوعين.",
         ],
       },
       {
@@ -1659,9 +1659,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "Mange — Treatment",
         body: [
-          "Topical: كل acaricides — مثال Diazinon، Pyrethrin: acaricide بيوصل جوه crust (بتتشقق) ويموت mite؛ وكمان بيعمل emollient effect on skin & rapid repair of the skin.",
+          "العلاج الموضعي: كل مضادات الحلم — زي Diazinon و Pyrethrin: المبيد بيوصل جوه القشرة (بعد ما تتشقق) ويموت الحلم؛ وكمان بيعمل تأثير ملطف للجلد (emollient) وسرعة في إصلاح الجلد.",
           "العلاج بيعمل مفعوله خلال 21 يوم للمنطقة المصابة لو استُخدم أكتر من دورة حياة كاملة.",
-          "Systemic: Ivermectin — مرتين، مرة كل 14 يوم.",
+          "العلاج الجهازي: Ivermectin مرتين، مرة كل 14 يوم.",
           "البيئة: اضرب عين على البيئة المحيطة بالحيوان — acaricide spray أو soaking the instruments & disinfect.",
           "في dog mange: العلامة المميزة وجود Otodex، وبتتكشف بـ otoscope (منظار الأذن) — تشوف mite بتتحرك جوه تجويف الأذن؛ وبنقط ear drops للتخلص من mites.",
         ],
@@ -1670,7 +1670,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "Oxyuris",
         body: [
           "نوع من nematode بتعيش في large intestine؛ Adult female حوالي 8 سم (طويلة) & male قصير.",
-          "female بتحط eggs وبتـ hatch larva. الأم لا تسلك في التغذية، وبتخرج eggs في fecal matter، وعشان كده مش بتعمل علامات وجودها في الأمعاء ولا في البراز — بتطلع تدفع eggs من anal opening؛ ومعاها cement material بيربط eggs فوق وبيخليها تلزق في المنطقة اللي حوالين anal opening → Oxyuris.",
+          "الأنثى بتحط بيض وبيفقس يرقات. والأنثى مش بتتغذى، وبتطلع البيض مع الفضلات، وعشان كده مش بتعمل علامات وجودها في الأمعاء ولا في البراز — بتطلع تدفع البيض من فتحة الشرج؛ ومعاها مادة أسمنتية بتربط البيض وبتخليه يلزق في المنطقة اللي حوالين فتحة الشرج → ودي دودة الأوكسيورس.",
           "العلاج (Treatment): Piperazine (can get rid of it).",
           "الأعراض: anal opening irritation → itch reaction، وبيمثل dermatitis في المنطقة اللي حواليها، وأثر الحكة بيعمل حاجات.",
           "التشخيص (Diagnosis): ارفع الذيل وامسح شريط لزق واضح على منطقة perineum → تلاقي البيض موجود؛ وأحيانًا شريط اللزق بيدخل على anal opening وتشوف Oxyuris.",
