@@ -32,7 +32,7 @@ const coursesRaw: Course[] = [
     animalSlug: "sheep-goats",
     titleAr: "أمراض الأغنام والماعز",
     titleEn: "Sheep & Goat Diseases",
-    descriptionAr: "كورس أمراض الأغنام والماعز: الفيروسية زي Border disease و RVF و PPR و Blue tongue، والبكتيرية زي CLA والبروسيلا والتسمم المعوي، والطفيلية زي Coenurosis و Oestrus ovis.",
+    descriptionAr: "كورس أمراض الأغنام والماعز: الفيروسية زي Border disease & RVF & PPR & Blue tongue، والبكتيرية زي CLA والبروسيلا والتسمم المعوي، والطفيلية زي Coenurosis & Oestrus ovis.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
   },
 ];
@@ -1537,8 +1537,8 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "- Mucoid vaginal and urethral discharge (في الأنثى والذكر)",
           "- Recurrent fever",
-          "في الأنثى: edema في genitalia و vulva و udder، وممكن يمتد لـ abdominal wall.",
-          "في الذكر: edema في scrotum و prepuce، وممكن يمتد لـ abdominal wall.",
+          "في الأنثى: edema في genitalia & vulva & udder، وممكن يمتد لـ abdominal wall.",
+          "في الذكر: edema في scrotum & prepuce، وممكن يمتد لـ abdominal wall.",
           "- Ulceration of the genital mucosa & ulcerative plaques في منطقة flank",
           "- Invasion to CNS → nervous signs: incoordination, ataxia, paralysis (terminal paralysis)",
         ],
@@ -1697,9 +1697,9 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف Definition",
         body: [
-          "Border disease هو congenital viral disease في الأغنام، بيتميز بـ abortion و stillbirth وولادة حملان صغيرة وضعيفة (small weak lambs)، ونسبة متغيرة منهم بيظهر عليها tremor و abnormal body conformation و hairy fleece، ودي اللي بنسميها «hairy shaker» أو «fuzzy lambs».",
+          "Border disease هو congenital viral disease في الأغنام، بيتميز بـ abortion & stillbirth وولادة حملان صغيرة وضعيفة (small weak lambs)، ونسبة متغيرة منهم بيظهر عليها tremor & abnormal body conformation & hairy fleece، ودي اللي بنسميها «hairy shaker» أو «fuzzy lambs».",
           "ليه الاسم؟ اكتشفوا المرض على حدود بريطانيا فسموه Border disease، والحمل بيتولد بـ hairy fleece (شعر مش صوف)، وعنده tremors in head مستمرة كأن راسه هزاز، فبقى Hairy Shaker.",
-          "المرض زمان كان معروف إنه بيعمل congenital anomalies و abortion في calf، لكن في الأغنام congenital anomalies قليلة، ومعاه BD واحد منها، ومعاه Akabane.",
+          "المرض زمان كان معروف إنه بيعمل congenital anomalies & abortion في calf، لكن في الأغنام congenital anomalies قليلة، ومعاه BD واحد منها، ومعاه Akabane.",
         ],
       },
       {
@@ -1729,7 +1729,7 @@ const lessonsRaw: CourseLesson[] = [
           "PI = persistently infected = immune-tolerant lamb = persistent viremic lamb: الحمل بيتولد عادي من غير abortion، بس شايل الفيروس طول عمره.",
           "أول بيحصل امتى؟ لو العدوى حصلت في أول 60 يوم والجنين لسه معندوش مناعة، الفيروس بيدخل والجهاز المناعي بيعتبره جزء من الجسم، فمش بيعمل Ab ضده، عشان كده بنقول عليه immune-tolerant.",
           "يعني إيه persistent viremic؟ يعني الفيروس موجود في الدم على طول، فالحيوان ده مصدر عدوى لباقي القطيع.",
-          "Super infection: لو الحيوان immune tolerant اتعرض لعدوى تانية، بيبقى زي mucosal disease، وبيظهر عليه oral lesions و fever و diarrhea.",
+          "Super infection: لو الحيوان immune tolerant اتعرض لعدوى تانية، بيبقى زي mucosal disease، وبيظهر عليه oral lesions & fever & diarrhea.",
         ],
       },
       {
@@ -1772,7 +1772,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "مرض فيروسي حاد بينتقل بالحشرات: hepatitis وموت عالي في الصغار، وإجهاض في الحوامل، ومرض شبيه بالإنفلونزا في الإنسان.",
           "Acute febrile arthropod-borne viral disease، بيصيب الأغنام والماعز والأبقار والإنسان وأنواع حيوانية تانية.",
-          "بيتميز بـ hepatitis و high mortality في الصغار، و abortion في الحيوانات الحامل، وفي الإنسان influenza-like disease.",
+          "بيتميز بـ hepatitis & high mortality في الصغار، ومعاه abortion في الحيوانات الحامل، وفي الإنسان influenza-like disease.",
           "مش موجود أصلًا في مصر. اسمه من منطقة Rift Valley في كينيا اللي اكتشفوه فيها. ودخل مصر سنة 1977 وكان بيعمل مشاكل كبيرة في «البني آدم» مش الحيوانات: حوالي 600 شخص حصلهم عمى لأن المرض بيعمل retinal hemorrhage.",
           "سنة 1993 استخدموا التحصين الحي في مصر فحصل abortion في الحيوانات الحوامل.",
           "وسنة 2000 المرض طلع من أفريقيا لليمن وجنوب السعودية.",
@@ -1821,7 +1821,7 @@ const lessonsRaw: CourseLesson[] = [
           head: ["الصورة", "الأعراض"],
           rows: [
             ["Per acute — Newborn أقل من أسبوع", "Fever · Stops suckling · Abdominal pain · Incoordination ثم Death"],
-            ["Acute — Calves / lambs أكبر من أسبوع (عمر 3–4 شهور)", "Fever · Abdominal pain · Diarrhea (ممكن bloody) · وممكن stomatitis و erosion و ulcer في الفم (مش دايًما، يعني مش عرض ثابت)"],
+            ["Acute — Calves / lambs أكبر من أسبوع (عمر 3–4 شهور)", "Fever · Abdominal pain · Diarrhea (ممكن bloody) · وممكن stomatitis & erosion & ulcer في الفم (مش دايًما، يعني مش عرض ثابت)"],
             ["Sub acute — Adult", "Abortion · Jaundice · Drop of milk yield · Mild anorexia"],
           ],
         },
@@ -1832,24 +1832,24 @@ const lessonsRaw: CourseLesson[] = [
           "لو شكيت في حيوان عنده RVF متعملش تشريح، لأن المرض بينتقل للإنسان بـ direct contact وبـ inhalation. والدفن هنا مهم جدًا عشان مناخدش العدوى.",
           "Microscopic: foci محددة (well defined primary foci) من severe coagulative necrosis مع acidophilic intracytoplasmic inclusion bodies في خلايا الكبد.",
           "Basic lesions: extensive hepatic necrosis؛ والكبد bright yellow وعليه sub-capsular hemorrhage؛ ونزيف في معظم الأعضاء والأنسجة.",
-          "بالعين: الكبد enlarged و friable (لو مسكته يتقطع)، وفيه necrotic area لونها أبيض.",
+          "بالعين: الكبد enlarged & friable (لو مسكته يتقطع)، وفيه necrotic area لونها أبيض.",
         ],
       },
       {
         headingAr: "التشخيص Diagnosis",
         body: [
-          "Case history و PM.",
+          "Case history & PM.",
           "confirmation: virus isolation أو Ag detection / Ab detection. Ag detection شغال حتى لو الحيوان ميت.",
         ],
       },
       {
         headingAr: "الوقاية والسيطرة Control and prevention",
         body: [
-          "مرض خطير، فهو notifiable disease (زي Glanders)، و notification مهم.",
+          "مرض خطير، فهو notifiable disease (زي Glanders) & notification مهم.",
           "Insect control، وممنوع نطلع الحيوانات برا بالليل بعد المغرب لأن دي فترة نشاط الحشرات.",
           "Repellents زي الليمون (طارد للحشرات).",
           "Water management: الأمطار الشديدة، البرك، المستنقعات، وأي مياه راكدة.",
-          "Vaccination: الأفضل التحصين الميت وليس الحي. عيوب الحي: ممكن يعمل infection، ولو حقنته لحيوان حامل يعمل abortion، وميزته إنه بيقعد 3 سنين من غير ما نحصّن. أما الميت فأخطر عيوبه إنه مش بيقعد فترة طويلة، و interval بين التحصين والتاني قليل.",
+          "Vaccination: الأفضل التحصين الميت وليس الحي. عيوب الحي: ممكن يعمل infection، ولو حقنته لحيوان حامل يعمل abortion، وميزته إنه بيقعد 3 سنين من غير ما نحصّن. أما الميت فأخطر عيوبه إنه مش بيقعد فترة طويلة، والفترة بين التحصين والتاني قليلة.",
         ],
       },
     ],
@@ -1874,7 +1874,7 @@ const lessonsRaw: CourseLesson[] = [
           "1. Fever",
           "2. Diarrhea",
           "3. Stomatitis",
-          "أسماء تانية: Goat plague، وطاعون المجترات الصغيرة. أول ما تسمع PPR اعرف إن فيه stomatitis، يعني هفتح بق الحيوان هالقي erosion و ulcer، والأونر بيقول «الغنم البق بقى مطبوخ».",
+          "أسماء تانية: Goat plague، وطاعون المجترات الصغيرة. أول ما تسمع PPR اعرف إن فيه stomatitis، يعني هفتح بق الحيوان هالقي erosion & ulcer، والأونر بيقول «الغنم البق بقى مطبوخ».",
           "الماعز أولًا ثم الأغنام. مش موجود في فرنسا، لكن اتعرف في المستعمرات الفرنسية بالمغرب، وهو من أهم أمراض الماعز.",
         ],
       },
@@ -1913,7 +1913,7 @@ const lessonsRaw: CourseLesson[] = [
           "يوم 1: Fever (حرارة عالية) والحيوان مش بياكل.",
           "يوم 2: Erosion في الفم (oral lesion / stomatitis)، لسه مفيش diarrhea.",
           "يوم 4: الحرارة تنزل ويبدأ diarrhea (وممكن يبقى bloody).",
-          "في الفترة الأولى: lacrimation و salivation و nasal discharge (وممكن يبقى mucopurulent).",
+          "في الفترة الأولى: lacrimation & salivation & nasal discharge (وممكن يبقى mucopurulent).",
           "Dehydration بسبب diarrhea، ودي اللي بتقتل الحيوان.",
           "Pneumonia (respiratory manifestation)، والحيوان بيعطس.",
           "وممكن يحصل abortion، والاسم القديم للمرض Stomatitis–Pneumo–Enteritis Syndrome.",
@@ -1924,19 +1924,19 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الصفة التشريحية Postmortem",
         body: [
-          "من بعيد: منطقة anus حواليها fecal matter (كان فيه diarrhea) و emaciation.",
+          "من بعيد: منطقة anus حواليها fecal matter (كان فيه diarrhea) & emaciation.",
           "تفتح الفم: oral lesions.",
-          "الأمعاء: zebra striping، و abomasum: area of congestion.",
-          "Congestion في كل GIT والجهاز التنفسي، و pneumonia في الرئة (لأنه بيعمل septicemia).",
+          "الأمعاء: zebra striping & abomasum: area of congestion.",
+          "Congestion في كل GIT والجهاز التنفسي، ومعاه pneumonia في الرئة (لأنه بيعمل septicemia).",
           "zebra striping مش pathognomonic، موجودة كمان في BD، ونادرًا في بعض الأمراض التانية.",
         ],
       },
       {
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
-          "Clinical signs · CBC · Epidemiology · high morbidity و high mortality · Case history.",
+          "Clinical signs · CBC · Epidemiology · high morbidity & high mortality · Case history.",
           "لو عايز تعمل تأكيد: virus isolation أو antibody detection، ويفضل Agar Gel Immunodiffusion (AGID).",
-          "Differential Diagnosis: FMD (بيعمل oral lesions) · HS (بيعمل pneumonia) · RVF (ساعات بيعمل stomatitis و diarrhea) · POX · ORF.",
+          "Differential Diagnosis: FMD (بيعمل oral lesions) · HS (بيعمل pneumonia) · RVF (ساعات بيعمل stomatitis & diarrhea) · POX · ORF.",
         ],
       },
       {
@@ -1955,7 +1955,7 @@ const lessonsRaw: CourseLesson[] = [
       },
     ],
     examPoints: [
-      "PPR = stomatitis + diarrhea + fever، و panleukopenia، وعزل من buffy coat",
+      "PPR = stomatitis + diarrhea + fever & panleukopenia، وعزل من buffy coat",
       "cattle / buffalo / camel / pig = dead-end host (inapparent infection من غير shedding)",
     ],
   },
@@ -1971,7 +1971,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "التعريف Definition",
         body: [
-          "مرض فيروسي بينتقل بالحشرات: تقرحات في الفم، و coronitis وعرج، وإجهاض وتشوهات جنينية، وأشهر علامة فيه نزيف عند قاعدة الشريان الرئوي.",
+          "مرض فيروسي بينتقل بالحشرات: تقرحات في الفم، ومعاها coronitis وعرج، وإجهاض وتشوهات جنينية، وأشهر علامة فيه نزيف عند قاعدة الشريان الرئوي.",
           "Infectious non-contagious insect borne viral disease، بيصيب أساسًا الأغنام وأحيانًا الأبقار والماعز، وبيتميز بـ:",
           "1. Erosion and ulcers in the mouth",
           "2. Coronitis and lameness",
@@ -1994,7 +1994,7 @@ const lessonsRaw: CourseLesson[] = [
           "Infectious وليس contagious، مفيش direct contact، وبينتشر في فصول الحشرات.",
           "النقل مش بالبعوض Aedes، لكن بـ Culicoides (الهاموش)، وهو نفس اللي كان ناقل Akabane.",
           "Biological transmission: Culicoides تعض الحيوان وتاخد infection، لكن مش قادرة تنقل الفيروس للحيوان اللي جنبها إلا بعد ما تقعد جواها فترة propagation من 10 لـ 12 يوم. والبعوض بينقل mechanically في 10-14 يوم.",
-          "Trans-placental transmission: أيوه، عشان كده بيعمل abortion و congenital anomalies. وممكن كمان ينتقل venereal.",
+          "Trans-placental transmission: أيوه، عشان كده بيعمل abortion & congenital anomalies. وممكن كمان ينتقل venereal.",
         ],
       },
       {
@@ -2002,7 +2002,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "الأغنام هي اللي بتظهر عليها أعراض شديدة (severe signs).",
           "الماعز والأبقار والجاموس والجمال: sub-clinical disease. والماعز بتاخد المرض من الأبقار لأن مناعتها قليلة، ولو ظهر عليها بيكون بشكل ضعيف وممكن متموتش.",
-          "Mortality عالية قد تصل 50%، و morbidity بتعتمد على وجود الحشرات: فيه حشرات = نسبة إصابة عالية، مفيش حشرات = قليلة. والاتنين عاليين في الأغنام.",
+          "Mortality عالية قد تصل 50%، أما morbidity فبتعتمد على وجود الحشرات: فيه حشرات = نسبة إصابة عالية، مفيش حشرات = قليلة. والاتنين عاليين في الأغنام.",
         ],
       },
       {
@@ -2014,7 +2014,7 @@ const lessonsRaw: CourseLesson[] = [
           "4. Fetus congenital anomalies",
           "5. Foot lameness بسبب Coronitis (severe hyperemic coronary pad)",
           "وممكن blue tongue / cyanosis / ulcer / congestion في face، بس في حالات كتير (حوالي 90%) ممكن متتلاقيهاش.",
-          "وممكن Oral area of necrosis و salivation.",
+          "وممكن Oral area of necrosis & salivation.",
           "edema بتاع head ممكن في head كله، وممكن في منطقة lips.",
           "coronitis بتتشاف كتير مع الأغنام البيضا (مارينو): منطقة الحافر كلها محمرة وفيها severe lameness.",
         ],
@@ -2024,13 +2024,13 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "أشهر وأهم حاجة: hemorrhage at the base of the pulmonary artery. تفتح فتحة في بداية الشريان الرئوي عند دخوله مع القلب، تلاقي 4 أو 5 نقط حمرا كأن حد ضرب المكان ده، ودي pathognomonic lesion.",
           "Congestion في كل الأعضاء.",
-          "المرض بيأثر على vascular endothelium، و endothelial cells بتاعة الأوعية هي target organs.",
+          "المرض بيأثر على vascular endothelium & endothelial cells بتاعة الأوعية هي target organs.",
         ],
       },
       {
         headingAr: "التشخيص والتفريق Diagnosis & differential",
         body: [
-          "1. Case history و PM lesion",
+          "1. Case history & PM lesion",
           "2. Clinical signs",
           "3. epidemiology",
           "Differential Diagnosis: FMD · PPR · Contagious pustular dermatitis · ORF · Foot rot.",
@@ -2075,7 +2075,7 @@ const lessonsRaw: CourseLesson[] = [
           "Family: Poxviridae، Genus: Capripoxvirus (قريب من LSD = Lumpy skin disease).",
           "DNA virus، وبيعمل intracytoplasmic inclusion bodies (acidophilic).",
           "Resistant: قادر يعيش في البيئة لمدة قد تصل لسنة، فبالتالي هو large virus ومقاوم.",
-          "ومن عائلة Poxviridae: Orthopoxvirus (Cow pox / Buffalo pox / Bovine papular dermatitis) و Parapoxvirus (ORF / Pseudocowpox) و Capripoxvirus (Sheep & Goat pox / LSD).",
+          "ومن عائلة Poxviridae: Orthopoxvirus (Cow pox / Buffalo pox / Bovine papular dermatitis) & Parapoxvirus (ORF / Pseudocowpox) & Capripoxvirus (Sheep & Goat pox / LSD).",
         ],
       },
       {
@@ -2098,12 +2098,12 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "الأعراض Clinical signs",
         body: [
-          "الصورة بتختلف بالعمر: mild form في adult، و severe form في الصغير.",
+          "الصورة بتختلف بالعمر: mild form في adult & severe form في الصغير.",
         ],
         table: {
           head: ["الصورة", "العمر", "التفاصيل"],
           rows: [
-            ["Mild form", "Adult", "Lesions في fatty tail و perineum و face، وممكن حوالين العين، وممكن جوه الفم، وممكن على الضرع. حرارة الحيوان طبيعية وبيأكل طبيعي"],
+            ["Mild form", "Adult", "Lesions في fatty tail & perineum & face، وممكن حوالين العين، وممكن جوه الفم، وممكن على الضرع. حرارة الحيوان طبيعية وبيأكل طبيعي"],
             ["Severe form", "Young", "Skin lesions + respiratory signs (pneumonia) + GIT (مش منتشر) ← systemic. نسبة الوفاة عالية قد تصل 90%"],
           ],
         },
@@ -2136,7 +2136,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السيطرة والتحصين Control & vaccination",
         body: [
-          "الفيروس resistant وبيقعد فترة طويلة في التربة، فـ disinfection مهمة جدًا: sodium hypochlorite (NaOCl) و bleach.",
+          "الفيروس resistant وبيقعد فترة طويلة في التربة، فـ disinfection مهمة جدًا: sodium hypochlorite (NaOCl) & bleach.",
           "Vaccine: live attenuated، نفس اللي بنستخدمه في Lumpy (sheep and goat pox vaccine)، بيتاخد intra-dermal في fatty tail، ومدته سنة.",
           "Differential diagnosis: أهم حاجة نفرقه عن ORF (التنين بيعملوا skin lesions).",
         ],
@@ -2145,7 +2145,7 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
       "POX = 5 مراحل لـ lesion: macule → papule → vesicle → pustule → scab/scar",
       "الصغير severe form = fatality تصل 90%، والكبير mild",
-      "التحصين intra-dermal في fatty tail · وفرق العلاج بين mild و severe مهم جدًا لما تتسأل عن عالجات POX",
+      "التحصين intra-dermal في fatty tail · وفرق العلاج بين mild & severe مهم جدًا لما تتسأل عن عالجات POX",
     ],
   },
   {
@@ -2186,7 +2186,7 @@ const lessonsRaw: CourseLesson[] = [
           "POX: lesion في ORF restricted على منطقة الشفايف بس، لكن POX بيبقى في الجسم كله.",
           "PPR: ORF مبيعملش diarrhea، ودي أسهل حاجة تفرق بيهما.",
           "Papilloma.",
-          "حالة نادرة: ممكن lesion يدخل جوه ويعمل حاجات شبه POX في الرئة و GIT، ودي حالات قليلة، عشان كده صعب أكلينيكيًا تفرق بين ORF و POX.",
+          "حالة نادرة: ممكن lesion يدخل جوه ويعمل حاجات شبه POX في الرئة و GIT، ودي حالات قليلة، عشان كده صعب أكلينيكيًا تفرق بين ORF & POX.",
           "ORF مبيعملش مشاكل تحت الديل ولا في perineum (على عكس POX).",
         ],
       },
@@ -2201,7 +2201,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "السيطرة Control",
         body: [
-          "Vaccines موجودة للأغنام بس: live vaccine بتتاخد بـ Scabivax و skin scarification.",
+          "Vaccines موجودة للأغنام بس: live vaccine بتتاخد بـ Scabivax & skin scarification.",
           "تحصين الأغنام مينفعش يستخدم للجمال.",
           "Disinfection مهمة.",
           "عنده zoonotic importance، على عكس sheep and goat pox اللي ملهاش zoonotic importance.",
