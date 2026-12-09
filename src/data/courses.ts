@@ -3214,7 +3214,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "الأعراض Clinical signs",
         body: [
           "- المرحلة الأولية (initial phase) من 3 لـ 7 أيام بعد العدوى، وأعراضها بسيطة أو غير نوعية:",
-          "- حمى متذبذبة (biphasic fever): أول حمى 39.5–41 °C (103–106 °F) بتحصل حوالي 3–6 أيام بعد العدوى، وبعدها موجة حمى تانية بعد ما الفيروس ينتشر في الجسم.",
+          "- حمى متذبذبة (biphasic fever): أول حمى بتوصل 39.5–41 درجة مئوية (103–106 فهرنهايت) بتحصل حوالي 3–6 أيام بعد العدوى، وبعدها موجة حمى تانية بعد ما الفيروس ينتشر في الجسم.",
           "- خمول واكتئاب (lethargy & depression) & فقدان شهية (anorexia).",
           "- إفراز عيني بسيط (mild ocular discharge) مائي أو سيروزي (serous or watery).",
           "- علامات تنفسية بسيطة (mild respiratory signs) زي احتقان الأنف (nasal congestion) والعطس (sneezing).",
@@ -3336,7 +3336,7 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "- الأعراض بتتراوح من بسيطة لشديدة (mild to severe) وممكن تكون قاتلة في الصغار (can be fatal in young).",
           "- الحالات البسيطة (mild cases): حمى (fever) & خمول (lethargy) & فقدان شهية (loss of appetite) & التهاب عين بسيط (mild eye inflammation) وده بيبان كعين معتمة أو زرقاء (cloudy or blue eye).",
-          "- الحالات الشديدة (severe cases): حمى عالية 40 °C & ترجيع وإسهال (vomiting & diarrhea) وأحيانًا مع دم زي البارفو & ألم في البطن (abdominal pain).",
+          "- الحالات الشديدة (severe cases): حمى عالية 40 درجة مئوية & ترجيع وإسهال (vomiting & diarrhea) وأحيانًا مع دم زي البارفو & ألم في البطن (abdominal pain).",
           "- يرقان (jaundice / icteric) وده اصفرار الجلد والعينين.",
           "- تشنجات (seizures) لو المخ اتأثر.",
           "- موت مفاجئ في الحالات القصوى (sudden death in extreme cases).",
@@ -3365,7 +3365,7 @@ const lessonsRaw: CourseLesson[] = [
           "- محاليل وريدية (IV fluids) لمنع الجفاف (prevent dehydration).",
           "- نقل دم (blood transfusion) في الحالات الشديدة اللي فيها نزيف داخلي (internal bleeding).",
           "- أدوية (medications) للتحكم في الحمى والترجيع والألم (fever, vomiting & pain).",
-          "- مضادات حيوية (antibiotics) لمنع العدوى البكتيرية الثانوية (2nd bacterial infections).",
+          "- مضادات حيوية (antibiotics) لمنع العدوى البكتيرية الثانوية (secondary bacterial infections).",
         ],
       },
       {
