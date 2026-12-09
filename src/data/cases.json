@@ -307,7 +307,17 @@
     "sourceJournal": "The Veterinary Quarterly",
     "sourceYear": "2020",
     "sourceDoi": "10.1080/01652176.2020.1718796",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034438/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034438/",
+    "heroImage": {
+      "src": "images/diagrams/buffalo-digestive-abomasum.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمعدة الجاموس: الكرش والشبكية والورقية والأنفحة، مع قرحة نافذة في الأنفحة.",
+      "caption": "معدة الجاموس منظر مبسط: قرحة نافذة في جدار الأنفحة وتجويف موضعي متجمع حولها.",
+      "depictsSpecies": "buffalo",
+      "depictsSystem": "Digestive System"
+    }
   },
   {
     "id": "8",
@@ -348,7 +358,17 @@
     "sourceJournal": "Frontiers in Veterinary Science",
     "sourceYear": "2024",
     "sourceDoi": "10.3389/fvets.2024.1419234",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11239099/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11239099/",
+    "heroImage": {
+      "src": "images/diagrams/camel-reproductive-didelphys.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي للجهاز التناسلي لناقة برحم مزدوج كامل وعنقين منفصلين ومبيضين.",
+      "caption": "الرحم المزدوج الكامل في الناقة: عنقان منفصلان وقرنان غير ملتحمين، ومبيضان.",
+      "depictsSpecies": "camel",
+      "depictsSystem": "Reproductive System"
+    }
   },
   {
     "id": "9",
@@ -389,7 +409,17 @@
     "sourceJournal": "Open Veterinary Journal",
     "sourceYear": "2024",
     "sourceDoi": "10.5455/OVJ.2024.v14.i7.22",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11338617/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11338617/",
+    "heroImage": {
+      "src": "images/diagrams/camel-digestive-fat-necrosis.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لالتنكر الدهني في بطن ناقة يضغط على حلقات الأمعاء.",
+      "caption": "التنكر الدهني في البطن: كتل دهنية بين الأمعاء تضغط على حلقة من الأمعاء.",
+      "depictsSpecies": "camel",
+      "depictsSystem": "Digestive System"
+    }
   },
   {
     "id": "10",
@@ -431,7 +461,17 @@
     "sourceJournal": "Veterinary Sciences",
     "sourceYear": "2026",
     "sourceDoi": "10.3390/vetsci13070722",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13431562/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13431562/",
+    "heroImage": {
+      "src": "images/diagrams/dog-cardiovascular-pericardium.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لقلب كلب داخل كيس التامور منتفخ بسائل كيلوسي.",
+      "caption": "القلب داخل كيس التامور: السائل الكيلوسي متجمع بين القلب والكيس، وقناة لمفية تصل إليه.",
+      "depictsSpecies": "dog",
+      "depictsSystem": "Cardiovascular System"
+    }
   },
   {
     "id": "11",
@@ -473,7 +513,17 @@
     "sourceJournal": "Open Veterinary Journal",
     "sourceYear": "2025",
     "sourceDoi": "10.5455/OVJ.2025.v15.i10.55",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12613198/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12613198/",
+    "heroImage": {
+      "src": "images/diagrams/cat-nervous-spinal-cord.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمقطع في فقرة قطة يوضح الحبل الشوكي وردب سحائي ظهري وتكهف داخلي.",
+      "caption": "مقطع مبسط في الفقرة: ردب سحائي ظهري يضغط الحبل الشوكي، وتكهف داخل الحبل.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Nervous System"
+    }
   },
   {
     "id": "12",

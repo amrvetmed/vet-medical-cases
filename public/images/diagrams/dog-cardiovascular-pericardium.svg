@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog heart inside a pericardial sac distended by chylous fluid</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 116 C 372 116 250 250 250 420 C 250 604 396 724 600 724 C 804 724 950 604 950 420 C 950 250 828 116 600 116 Z"/>
+  </g>
+<g fill="#ffffff" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 296 C 566 236 470 240 448 306 C 424 378 486 452 600 560 C 714 452 776 378 752 306 C 730 240 634 236 600 296 Z"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.4">
+    <path d="M 600 320 L 600 524"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.4">
+    <path d="M 512 372 C 552 350 590 352 596 372"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.4">
+    <path d="M 688 372 C 648 350 610 352 604 372"/>
+  </g>
+<g fill="#49c48c" stroke="#49c48c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="324" cy="292" r="9"/>
+    <circle cx="296" cy="430" r="8"/>
+    <circle cx="334" cy="566" r="7"/>
+    <circle cx="876" cy="292" r="9"/>
+    <circle cx="904" cy="452" r="8"/>
+    <circle cx="866" cy="574" r="7"/>
+    <circle cx="600" cy="168" r="8"/>
+    <circle cx="600" cy="686" r="7"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 946 626 C 886 606 846 566 826 524"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 826 524 L 844 534"/>
+    <path d="M 826 524 L 816 542"/>
+  </g>
+</svg>
