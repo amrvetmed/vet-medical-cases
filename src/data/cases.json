@@ -108,60 +108,6 @@
     }
   },
   {
-    "id": "3",
-    "title": "علاج عيب جلدي واسع في قط بغشاء جنيني بقري",
-    "titleEn": "A large feline skin defect managed with a xenogeneic bovine amniotic membrane",
-    "animalType": "cat",
-    "animalTypeAr": "قطط",
-    "breed": "Domestic cat",
-    "age": "8 months",
-    "gender": "female",
-    "historyEn": "An 8-month-old female domestic cat weighing 1.9 kg, unvaccinated, was presented to a clinic in Alexandria, Egypt, in June 2025 with severe purulent discharge from the subcutaneous tissue and extensive sloughing of the skin over the dorsolateral trunk. The lesion covered about 12 to 15 per cent of the body surface area and had appeared a few days after a large single dose of subcutaneous fluids given while the cat was treated for calicivirus infection.",
-    "clinicalSignsEn": [
-      "Extensive skin sloughing over the dorsolateral trunk, about 12–15% of body surface area",
-      "Purulent discharge from exposed subcutaneous tissue",
-      "Wet, fragile and friable skin consistent with necrosis and secondary infection",
-      "Lethargy, hyperthermia and markedly reduced appetite"
-    ],
-    "diagnosisEn": "Extensive skin necrosis with secondary infection after subcutaneous fluid therapy, managed as a large open wound. Bovine amniotic membrane preserved in 1% propolis was used as a xenogeneic biological dressing.",
-    "differentialDiagnosisEn": [
-      "Necrosis from pressure or from the volume of the fluid bolus",
-      "Bacterial pyoderma with necrosis",
-      "Burn or thermal injury",
-      "Ischaemic skin necrosis",
-      "Skin lesions associated with calicivirus infection"
-    ],
-    "treatmentProtocolEn": "The cat was first stabilised and the infection brought under control: amoxicillin–clavulanic acid at 15 mg/kg every 12 hours for five days, wound cleaning twice daily with sterile saline and povidone-iodine, and amikacin spray applied over the exposed subcutaneous layer. After five to seven days the wound bed was dry and clean enough for grafting. Bovine amniotic membrane preserved in 1% propolis was applied under general anaesthesia with xylazine (0.5 mg/kg), ketamine (5 mg/kg) and propofol, after debridement. A second membrane application followed 30 days later.",
-    "outcomeEn": "The wound closed progressively, from 97.1 cm² at the start to complete epithelialisation by day 33, with full functional recovery and hair regrowth by day 74. No recurrence, infection or excessive scarring was reported.",
-    "practicalTipsEn": "Read the sequence, not just the dressing: the membrane went on only after several days of antibiotics and cleaning had turned a wet infected wound into a dry, clean bed. Skipping that preparation is the usual reason a biological dressing fails. The report also shows why a large skin defect in a cat is worth photographing and measuring at every visit.",
-    "educationalNotesEn": "A teaching case on wound bed preparation and on the difference between a graft and a dressing. Note the measured endpoints, surface area at the start and days to epithelialisation, which is how wound progress should be recorded rather than described vaguely.",
-    "images": [],
-    "category": "أمراض الجلد",
-    "categoryEn": "Dermatology",
-    "system": "Integumentary System",
-    "systemEn": "Integumentary System",
-    "date": "2026-03-25",
-    "veterinarian": "عيادة بيطرية — الإسكندرية، مصر",
-    "difficulty": "intermediate",
-    "origin": "egypt",
-    "sourceTitle": "Successful management of a large feline skin defect using xenogeneic bovine amniotic membrane: a case report",
-    "sourceAuthors": "Alaa Waleed, Howaida Abu-Ahmed, Mostafa Kassem, Hoda Elkhenany",
-    "sourceJournal": "BMC Veterinary Research",
-    "sourceYear": "2026",
-    "sourceDoi": "10.1186/s12917-026-05389-9",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064387/",
-    "heroImage": {
-      "src": "images/diagrams/cat-integumentary-skin-defect.svg",
-      "kind": "diagram",
-      "width": 1200,
-      "height": 800,
-      "alt": "رسم توضيحي لمقطع في جلد القطة يوضح فقدان كامل السماكة وتغطيته بغشاء.",
-      "caption": "مقطع مبسط في الجلد: فقدان كامل سماكة الجلد، وغطاء غشائي مشدود بين حواف العيب.",
-      "depictsSpecies": "cat",
-      "depictsSystem": "Integumentary System"
-    }
-  },
-  {
     "id": "4",
     "title": "داء الديكتوفيم في كلبة: إصابة كلوية وخارج كلوية",
     "titleEn": "Dioctophymosis in a dog with renal and extra-renal colonization",
@@ -1078,8 +1024,8 @@
   },
   {
     "id": "25",
-    "title": "علاج عيب جلدي كبير في قطة بغشاء سلوي بقري محفوظ بالبروبوليس",
-    "titleEn": "Successful management of a large feline skin defect using xenogeneic bovine amniotic membrane: a case report",
+    "title": "علاج عيب جلدي واسع في قطة بغشاء سلوي بقري محفوظ بالبروبوليس",
+    "titleEn": "Successful management of a large feline skin defect with xenogeneic bovine amniotic membrane preserved in propolis",
     "animalType": "cat",
     "animalTypeAr": "قطط",
     "breed": "Domestic cat",
@@ -1099,7 +1045,7 @@
     "practicalTipsEn": "The sequence in this report is worth copying: control infection and dry the wound bed before applying a biological dressing, keep a large raw area covered instead of rushing to close it, and judge progress by measuring the wound rather than by eye. When the measured healing rate flattens, a second application is one option rather than simply waiting longer.",
     "educationalNotesEn": "A useful example of objective wound follow-up: standardised photographs with a ruler for scale, area measured in ImageJ, and a daily healing rate calculated between time points. That arithmetic, not impression, is what showed healing was slowing before day 30.",
     "images": [],
-    "category": "أمراض جلدية",
+    "category": "أمراض الجلد",
     "categoryEn": "Skin disorders",
     "system": "Integumentary System",
     "systemEn": "Integumentary System",
@@ -1112,7 +1058,28 @@
     "sourceJournal": "BMC Veterinary Research",
     "sourceYear": "2026",
     "sourceDoi": "10.1186/s12917-026-05389-9",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064387/"
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064387/",
+    "differentialDiagnosisEn": [
+      "Necrosis from pressure or from the volume of the fluid bolus",
+      "Bacterial pyoderma with necrosis",
+      "Burn or thermal injury",
+      "Ischaemic skin necrosis",
+      "Skin lesions associated with calicivirus infection"
+    ],
+    "heroImage": {
+      "src": "images/cases/25/cat-dorsal-skin-defect.webp",
+      "kind": "photo",
+      "width": 1200,
+      "height": 1051,
+      "alt": "قطة بعيب جلدي كامل السماكة على الجانب الظهري من الرقبة والجذع، صورة من مقال الحالة.",
+      "caption": "القطة في أول يوم: فقدان كامل لسماكة الجلد على الجانب الظهري من الرقبة والجذع.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Integumentary System",
+      "credit": "Waleed et al., BMC Veterinary Research, 2026",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064387/"
+    }
   },
   {
     "id": "26",
