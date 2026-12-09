@@ -230,6 +230,35 @@
   margin-bottom: 0;
 }
 
+.lesson-bullets {
+  list-style: none;
+  margin: 0.9rem 0 1.1rem;
+  padding: 0;
+}
+
+.lesson-bullets > li {
+  unicode-bidi: plaintext;
+  position: relative;
+  line-height: 1.95;
+  margin-bottom: 0.6rem;
+  padding-inline-start: 1.5rem;
+}
+
+.lesson-bullets > li:last-child {
+  margin-bottom: 0;
+}
+
+.lesson-bullets > li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0.25rem;
+  top: 0.9rem;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 9999px;
+  background: #49c48c;
+}
+
 .lesson-list-num {
   position: absolute;
   inset-inline-start: 0;

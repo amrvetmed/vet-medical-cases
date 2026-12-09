@@ -48,7 +48,10 @@ export function withTerms(text: string): ReactNode {
   return parts;
 }
 
-type Item = { kind: 'p'; text: string } | { kind: 'li'; number: number; text: string };
+type Item =
+  | { kind: 'p'; text: string }
+  | { kind: 'li'; number: number; text: string }
+  | { kind: 'ul'; text: string };
 
 const circledItem = (text: string) => {
   const m = text.match(/^\s*([①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮])\s*(.+)$/);
@@ -68,6 +71,10 @@ function toBlocks(body: string[]): Item[] {
   for (const raw of body) {
     const line = raw.trim();
     if (!line) continue;
+    if (line.startsWith('- ')) {
+      out.push({ kind: 'ul', text: line.slice(2).trim() });
+      continue;
+    }
     const item = circledItem(line) || numberedItem(line);
     if (item) out.push({ kind: 'li', number: item.number, text: item.text });
     else out.push({ kind: 'p', text: line });
@@ -106,6 +113,23 @@ export function LessonParagraphs({ body }: { body: string[] }) {
         </p>,
       );
       i += 1;
+      continue;
+    }
+    if (block.kind === 'ul') {
+      const bullets: string[] = [];
+      while (i < blocks.length && blocks[i].kind === 'ul') {
+        bullets.push((blocks[i] as Extract<Item, { kind: 'ul' }>).text);
+        i += 1;
+      }
+      rendered.push(
+        <ul key={`ul${key++}`} className="lesson-bullets">
+          {bullets.map((text, j) => (
+            <li key={j} dir="auto">
+              {withTerms(text)}
+            </li>
+          ))}
+        </ul>,
+      );
       continue;
     }
     const run: Extract<Item, { kind: 'li' }>[] = [];
