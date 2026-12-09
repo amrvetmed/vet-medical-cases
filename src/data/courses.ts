@@ -4849,6 +4849,281 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
 
+  {
+    slug: "babesiosis",
+    courseSlug: "pets-diseases",
+    order: 23,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "داء البابيزيا في الكلاب (Babesiosis)",
+    titleEn: "Babesiosis",
+    sourcePages: "الجزء التاني، صفحات 29–41",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- داء البابيزيا (babesiosis) مرض طفيلي بينقله القراد (tick-borne protozoal disease)، والطفيلي بيصيب كريات الدم الحمرا (RBCs).",
+          "- المرض بيعمل أنيميا (anemia) وصفراء (jaundice) ومرض على مستوى الجسم كله (systemic illness).",
+          "- شدة المرض بتختلف من حالات مابتبانش عليها أعراض خالص (subclinical) لحد حالات مهددة للحياة (life-threatening).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- المسبب طفيلي من جنس البابيزيا (Babesia)، وبيتبع شعبة الأبيكومبليكسا (phylum Apicomplexa).",
+          "- الخلية اللي بيصيبها الطفيلي هي كرية الدم الحمرا (target cell: RBC).",
+        ],
+      },
+      {
+        headingAr: "الأنواع Species",
+        body: [
+          "- في نوعين أساسيين: الشكل الكبير (large form) والشكل الصغير (small form)، وكمان فيه أنواع أقل شيوعًا.",
+          "- بابيزيا الكلاب (Babesia canis) هي الشكل الكبير، ومنتشرة في أوروبا وأفريقيا وآسيا والأمريكتين.",
+          "- بابيزيا جيبسوني (Babesia gibsoni) هي الشكل الصغير، ومنتشرة في آسيا وأمريكا والشرق الأوسط.",
+        ],
+        table: {
+          head: ["النوع (Species)", "الشكل (Form)", "القراد الناقل (Tick vector)"],
+          rows: [
+            [
+              "بابيزيا الكلاب (Babesia canis)",
+              "الشكل الكبير (large form)",
+              "بتنتقل بقراد ديرماسينتور (Dermacentor reticulatus)",
+            ],
+            [
+              "بابيزيا جيبسوني (Babesia gibsoni)",
+              "الشكل الصغير (small form)",
+              "بتنتقل بقراد هيموفيزاليس (Haemaphysalis bispinosa)",
+            ],
+            [
+              "بابيزيا فوجيلي (Babesia vogeli)",
+              "أقل شيوعًا (rare)",
+              "بتنتقل بالقراد البني للكلاب (Rhipicephalus sanguineus)",
+            ],
+            [
+              "بابيزيا روسي (Babesia rossi)",
+              "أقل شيوعًا (rare)",
+              "بتنتقل بالوراثة في القراد (transovarial transmission)",
+            ],
+          ],
+        },
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- الطفيلي بيعيش جوه كريات الدم الحمرا (intraerythrocytic)، ودورة حياته بتتم في عائلين (two hosts): القراد الناقل (tick vector) والثدييات (mammal).",
+          "- 1) القراد بيمتص كريات دم حمرا مصابة (tick ingests infected RBCs)، والتكاثر الجنسي (gametogony) بيحصل في أمعاء القراد.",
+          "- الانتقال في القراد بيحصل بطريقتين: انتقال بين الأطوار (trans-stadial) زي ما بيحصل في (Babesia canis) من اليرقة (larva) للحورية (nymph) للبالغ (adult)، وانتقال بالوراثة (transovarial) زي ما بيحصل في (Babesia rossi & Babesia vogeli) من الأنثى المصابة لنسلها.",
+          "- 2) الطور المعدي (infective stage): القراد بيعض الكلب، والسبوروزويت (sporozoites) بتوصل للدم مع اللعاب (via saliva) وتدخل كريات الدم الحمرا، والطور المعدي بيتكون في الغدة اللعابية للقراد (sporoblast in the salivary gland).",
+          "- الطفيلي بيدخل الكرية بمركب قمي (apical complex) بيخترق بيه غشاء الكرية (penetration).",
+          "- 3) التكاثر اللاجنسي جوه كريات الدم الحمرا (asexual reproduction = binary fission = merogony) بينتج ميروزويت (merozoites)، والكريات بتنفجر (RBCs rupture) وده اللي بيعمل الهيموجلوبين في البول (hemoglobinuria)، والدورة بتكمل.",
+          "- الانتقال من كلب لكلب (host-to-host) بيحصل كمان بالعض (dog bites) زي ما بيحصل في (Babesia gibsoni & Babesia conradae)، وبالنقل بالدم (blood transfusion)، وبالانتقال من الأم للجراء (vertical transmission from mother to puppies).",
+        ],
+      },
+      {
+        headingAr: "إزاي المرض بيضر الكلب Pathogenesis",
+        body: [
+          "- شدة المرض بتعتمد على نوع الطفيلي (species) واستجابة المناعة (immune response) وحالة الكلب الصحية؛ الشكل الكبير (large form) أخطر، والجراء الصغيرة وضعف المناعة (immunocompromised) أخطر.",
+          "- أ) دخول الطفيلي وإصابته للكرية: السبوروزويت بيلتصق بمستقبلات معينة (specific receptors)، وبيستهلك الهيموجلوبين والمواد الغذائية (Hb & nutrients)، والميروزويت بتفجّر الكريات.",
+          "- ب) تكسير كريات الدم الحمرا (RBC destruction) بيعمل أنيميا انحلالية (hemolytic anemia)، والجهاز المناعي بيهاجم الكريات المصابة وده بيعمل أنيميا انحلالية مناعية (IMHA).",
+          "- ج) استجابة التهابية على مستوى الجسم (systemic inflammatory response): الهيموجلوبين ووسطاء الالتهاب (inflammatory mediators) بيعملوا حرارة وضعف وخلل في الأعضاء.",
+          "- د) تلف الأعضاء (organ damage): تضخم الطحال (splenomegaly) لأنه بيكسر الكريات المصابة، وتضخم الكبد (liver enlargement)، وتخثر منتشر جوه الأوعية (DIC) في الإصابات الشديدة لما التخثر يخرج عن السيطرة ويعمل خلل في الأعضاء.",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الحالات الشديدة (severe): حرارة (fever) وخمول وضعف (lethargy & weakness)، وأغشية مخاطية شاحبة (pale mucous membranes) بسبب الأنيميا، وصفراء في اللثة والعين (jaundice = icterus)، وبول غامق أحمر أو بني (hemoglobinuria)، وتضخم الطحال (enlarged spleen)، وقيء ونقص وزن (vomiting & weight loss)، وفشل أعضاء وصدمة وموت (organ failure, shock, death).",
+          "- الحالات الخفيفة (mild): حرارة متقطعة (intermittent fever)، وأنيميا خفيفة (mild anemia)، وضعف شهية (poor appetite)، ونقص وزن، والكلب بيبان طبيعي بس بيضعف تحت الإجهاد (weak under stress).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- مسحة دم مصبوغة بصبغة جيمزا (Giemsa-stained blood smear) بالفحص بالميكروسكوب: البابيزيا بتتشاف جوه كريات الدم الحمرا.",
+          "- اختبار الـ PCR: بيكشف حمض نووي للبابيزيا (Babesia DNA) وبيأكد النوع.",
+          "- السيرولوجي (serology) باختبارات (IFA & ELISA): بيكشف الأجسام المضادة (antibodies) وبيبقى مفيد بعد العدوى.",
+          "- صورة دم كاملة (CBC): أنيميا ونقص الصفائح (thrombocytopenia).",
+          "- تحاليل كيمياء حيوية (biochemistry): زيادة البيليروبين (bilirubin) وإنزيمات الكبد (ALT & AST).",
+          "- اختبار كومبس (Coomb's test) في حالات الأنيميا الانحلالية المناعية، عشان يأكد التكسير المناعي (immune-mediated hemolysis).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- إيميدوكارب ديبروبيونات (imidocarb dipropionate) بجرعة 6.6 مجم/كجم في العضل (IM) جرعة واحدة أو تتكرر بعد أسبوعين، وفعّال مع (Babesia canis).",
+          "- أتوفاكيون (atovaquone) بجرعة 13.5 مجم/كجم من وزن الجسم كل 8 ساعات لمدة 10 أيام.",
+          "- أزيثرومايسين (azithromycin) بجرعة 10 مجم/كجم كل 24 ساعة لمدة 10 أيام، وهو الأفضل مع (Babesia gibsoni).",
+          "- رعاية داعمة (supportive care): محاليل بالوريد (IV fluids) لدعم الكلى، ونقل دم (blood transfusion) لو الأنيميا شديدة، وكورتيزون (corticosteroids) للتكسير المناعي والتفاعل الالتهابي، وتسكين الألم بمضادات الالتهاب غير الستيرويدية (NSAIDs)، ودعم تغذية بغذاء جيد (nutritional support).",
+        ],
+      },
+      {
+        headingAr: "الوقاية Prevention",
+        body: [
+          "- التحكم في القراد (tick control measures) ومبيدات القراد الموضعية (topical tick preventatives).",
+          "- فحص الكلب للقراد بانتظام (regular tick checks) خصوصًا بعد الخروج والأنشطة الخارجية (after outdoor activity).",
+          "- منع عراك الكلاب (avoid dog fights)، لأن (Babesia gibsoni) بتنتقل بالعض.",
+          "- فحص الكلاب المتبرعة بالدم (screening of blood donors).",
+        ],
+      },
+      {
+        headingAr: "المآل والخلاصة Prognosis & conclusion",
+        body: [
+          "- المآل كويس في الحالات الخفيفة مع العلاج المبكر (good prognosis)، ومتحفظ لحد سيئ في الحالات الشديدة اللي فيها مضاعفات زي فشل الأعضاء (guarded to poor).",
+          "- داء البابيزيا مرض خطير بس ممكن منعه؛ والتشخيص والعلاج المبكر بيحسّنوا فرص النجاة (improve survival).",
+          "- إجراءات الوقاية زي التحكم في القراد وفحص الكلاب بتقلل انتشار المرض (reduce spread).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "hepatozoonosis",
+    courseSlug: "pets-diseases",
+    order: 24,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "داء الهيباتوزون في الكلاب (Hepatozoonosis)",
+    titleEn: "Hepatozoonosis",
+    sourcePages: "الجزء التاني، صفحات 41–46",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- داء الهيباتوزون (hepatozoonosis) مرض طفيلي بينقله القراد (tick-borne protozoal disease)، ومسببه طفيلي من جنس (Hepatozoon spp.).",
+          "- الفرق المهم إن الكلب بياخد العدوى ببلع القراد المصاب (ingesting an infected tick) مش بلدغة القراد (not by being bitten).",
+          "- المرض بيعمل حالة شديدة على مستوى الجسم: حرارة وألم عضلي وأنيميا وخلل في الأعضاء (fever, muscle pain, anemia, organ dysfunction).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- طفيلي الهيباتوزون الكلبي (Hepatozoon canis) وموجود في العالم كله: أوروبا وآسيا وأفريقيا وأمريكا الجنوبية.",
+          "- طفيلي الهيباتوزون الأمريكي (Hepatozoon americanum) وبيعمل شكل أخطر، وموجود في الولايات المتحدة.",
+          "- الطفيلي بيتبع شعبة الأبيكومبليكسا (Apicomplexa) زي البابيزيا، بس طريق العدوى وطريقة إحداث المرض مختلفين (unique transmission & pathogenesis).",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة Life cycle",
+        body: [
+          "- 1) بلع المفصليات المصابة (ingestion of the infected arthropod): العائل النهائي (definitive host) هو القراد، والانتقال بيحصل لما العائل الفقري (vertebrate host) يبلع القراد المصاب.",
+          "- 2) تحرر السبوروزويت ودخولها للعائل الفقري (sporozoite release & infection of the intermediate host): السبوروزويت بتتحرر من القراد المبلوع جوه المعدة (stomach) وبتخترق جدار الأمعاء (gut wall)، وبعدين بتدخل الدم أو الجهاز الليمفاوي (blood stream or lymphatic system) وتهاجر لأنسجة مختلفة، وأهمها العضلات (muscle cells) والكبد (liver) والطحال (spleen) ونخاع العظم (bone marrow).",
+          "- 3) التكاثر اللاجنسي (merogony): السبوروزويت بتتحول لميروزويت (merozoites) جوه خلايا العائل عن طريق الانشطار (schizogony).",
+          "- 4) تكوين الجامونت (gametogony): بعض الميروزويت بتتحول لجامونت (gamonts) وبتدور في الدم جوه كريات الدم البيضا (leukocytes = WBCs)، والطور ده هو اللي بيضمن انتقال الطفيلي للعائل النهائي.",
+          "- 5) الانتقال للقراد (transmission to the definitive host): القراد لما يتغذى على دم الكلب المصاب بيمتص كريات الدم البيضا اللي فيها الجامونت، وجوه أمعاء القراد الجامونت بتتحول لجاميتات (gametes) والتكاثر الجنسي بيعمل زيجوت (zygote).",
+          "- 6) تكوين السبوروزويت (sporogony): الزيجوت بيعمل سبوروجوني جوه القراد وينتج سبوروزويت معدية بتتجمع في تجويف جسم القراد (hemocoel) أو الأكياس (oocysts)، وأول ما عائل فقري تاني يبلع القراد المصاب الدورة بتبدأ من جديد.",
+        ],
+      },
+      {
+        headingAr: "إحداث المرض والأعراض Pathogenesis & clinical signs",
+        body: [
+          "- الهيباتوزون الكلبي (Hepatozoon canis) في الكلاب الطبيعية المناعة (immunocompetent) غالبًا مابيعملش أعراض أو بيعمل أعراض خفيفة، وفي الحالات الشديدة بيعمل حرارة وأنيميا وخمول ونقص وزن.",
+          "- الهيباتوزون الأمريكي (Hepatozoon americanum) بيعمل داء الهيباتوزون الكلبي الأمريكي (American canine hepatozoonosis = ACH)، وهو مرض شديد بيتميز بحرارة وألم عضلي ونقص وزن والتهاب مزمن (chronic inflammation).",
+          "- الطفيلي بيصيب العضلات وكريات الدم البيضا، وده اللي بيعمل الحرارة وألم العضل والضعف (fever, muscle pain & weakness).",
+        ],
+      },
+      {
+        headingAr: "الخلاصة Conclusion",
+        body: [
+          "- داء الهيباتوزون مرض شديد بينقله القراد، وطريقة انتقاله فريدة لأنها ببلع القراد (ingestion of ticks).",
+          "- التشخيص المبكر والعلاج الطويل (early diagnosis & long-term treatment) ضروريين لتحسين جودة حياة الكلب (quality of life).",
+          "- أحسن حماية هي منع بلع القراد (preventing tick ingestion): تحكم دوري في القراد (periodic tick control) وفحص الحيوان بانتظام (regular check of the animal).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "ehrlichiosis",
+    courseSlug: "pets-diseases",
+    order: 25,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الإرليخيا في الكلاب (Ehrlichiosis)",
+    titleEn: "Ehrlichiosis",
+    sourcePages: "الجزء التاني، صفحات 47–51",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- الإرليخيا (ehrlichiosis) مرض بكتيري بينقله القراد (tick-borne bacterial disease)، ومسببه أنواع مختلفة من (Ehrlichia spp.).",
+          "- بيصيب كريات الدم البيضا بالأساس (primarily affects WBCs)، وده بيودي لأنيميا واضطرابات نزفية وخلل في الأعضاء (bleeding disorders, organ dysfunction).",
+          "- المرض منتشر في المناطق الاستوائية وشبه الاستوائية (tropical & subtropical regions).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- الإرليخيا بكتيريا سالبة الجرام (Gram-negative = G-ve) بتعيش جوه الخلايا (intracellular bacteria) وبتتبع عائلة الأنابلازما (family Anaplasmataceae).",
+          "- النوع (Ehrlichia canis) بيعمل الإرليخيا الأحادية في الكلاب (canine monocytic ehrlichiosis = CME).",
+        ],
+      },
+      {
+        headingAr: "طريقة الانتقال Transmission",
+        body: [
+          "- بتنتقل أساسًا بالقراد الناقل (tick vectors).",
+          "- ممكن تنتقل كمان بنقل الدم (blood transfusion) في الكلاب.",
+        ],
+      },
+      {
+        headingAr: "دورة الحياة وإحداث المرض Life cycle & pathogenesis",
+        body: [
+          "- 1) القراد بيعض كلب مصاب ويمتص كريات دم بيضا مصابة بالإرليخيا (ingests Ehrlichia-infected WBCs).",
+          "- 2) البكتيريا بتتكاثر جوه القراد (multiply inside the tick)، وبتنتقل لعائل جديد لما القراد يتغذى تاني.",
+          "- 3) البكتيريا بتدخل مجرى دم الكلب الجديد (blood stream) وبتصيب الخلايا الأحادية (monocytes).",
+          "- 4) البكتيريا بتتكاثر جوه كريات الدم البيضا (replicate inside WBCs)، وده بيعمل كبت مناعي والتهاب (immune suppression & inflammation).",
+          "- 5) العدوى بتنتشر للطحال والغدد الليمفاوية ونخاع العظم (spleen, lymph nodes, bone marrow)، وده بيودي لأنيميا ونقص الصفائح (thrombocytopenia) وإصابة أعضاء متعددة (multi-organ involvement).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الطور الحاد (acute phase) من أسبوع لـ 3 أسابيع بعد العدوى: حرارة وخمول وفقدان شهية وتضخم الغدد الليمفاوية (swollen lymph nodes) وأنيميا خفيفة، وميول نزفية خفيفة (mild bleeding tendencies) بسبب نقص الصفائح: نزيف من الأنف (nosebleeds) ونقط حمرا في الجلد (petechiae). والشفاء ممكن مع العلاج المبكر (recovery possible with early treatment).",
+          "- الطور تحت الإكلينيكي (subclinical phase) من أسابيع لشهور: مافيش أعراض ظاهرة، والبكتيريا بتفضل عايشة في الطحال ونخاع العظم (persist in spleen & bone marrow).",
+          "- بعض الكلاب بتتخلص من العدوى (clear the infection) والباقي بيكمل لمرض مزمن (progress to chronic disease).",
+          "- الطور المزمن (chronic phase): أنيميا ونقص صفائح شديد (severe anemia & thrombocytopenia) بيودي لنزيف غير متحكم فيه (uncontrolled bleeding)، ولثة شاحبة (pale gums) وضعف ونقص وزن، وأعراض عصبية (neurological symptoms) زي عدم الاتزان (ataxia) والتشنجات (seizures)، وفشل أعضاء متعددة في الكلية والكبد ونخاع العظم (multiple organ failure)، ومعدل وفيات عالي لو ماتعالجش (high fatality rate if untreated).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- صورة دم كاملة (CBC): أنيميا ونقص صفائح.",
+          "- مسحة دم (blood smear): الإرليخيا بتتشاف جوه كريات الدم البيضا.",
+          "- سيرولوجي (serology) باختبارات (IFA & ELISA): بيكشف الأجسام المضادة (antibodies).",
+          "- اختبار الـ PCR: بيكشف حمض نووي للإرليخيا (Ehrlichia DNA) وبيبقى أكتر تحديدًا (specific).",
+          "- سحب نخاع العظم (bone marrow aspiration) في الحالات المزمنة، عشان يأكد كبت نخاع العظم (bone marrow suppression)، وده فحص متقدم (advanced).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- دوكسيسيكلين (doxycycline) بجرعة 5 مجم/كجم بالفم (PO = per os) لمدة 28 يوم، وهو خط العلاج الأول (first line treatment).",
+          "- إيميدوكارب ديبروبيونات (imidocarb dipropionate) في الحالات الشديدة.",
+          "- رعاية داعمة (supportive care): محاليل بالوريد للجفاف (IV fluids for dehydration)، ونقل دم للأنيميا الشديدة (blood transfusion)، وكورتيزون للمضاعفات المناعية (corticosteroids for immune-mediated complications)، وتسكين الألم ودعم تغذية (pain management & nutritional support).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- التحكم في القراد (tick control).",
+          "- فحص القراد على الكلاب بانتظام (regular tick check on dogs).",
+          "- منع عراك الكلاب (avoid dog fights).",
+          "- فحص الكلاب المتبرعة بالدم (screening of blood donors).",
+        ],
+      },
+      {
+        headingAr: "المآل والخلاصة Prognosis & conclusion",
+        body: [
+          "- المآل كويس لو اتعالج بدري في الطور الحاد (good prognosis if treated early in the acute phase).",
+          "- متحفظ في الحالات المزمنة بسبب المضاعفات الشديدة (guarded in chronic cases)، والانتكاس ممكن (relapses possible) وبيحتاج متابعة على المدى الطويل (long-term monitoring).",
+          "- الإرليخيا مرض مهدد للحياة بينقله القراد وبيصيب كريات الدم البيضا وبيعمل مرض شديد على مستوى الجسم، والتشخيص المبكر وعلاج الدوكسيسيكلين أساسيين للشفاء، ومنع إصابة الكلب بالقراد أحسن طريقة لحمايته.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
