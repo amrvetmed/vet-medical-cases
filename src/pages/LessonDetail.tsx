@@ -75,7 +75,7 @@ export function LessonDetail() {
                       {section.table.rows.map((row, j) => (
                         <tr key={j} className={j % 2 ? 'bg-[#fafafa]' : 'bg-white'}>
                           {row.map((cell, k) => (
-                            <td key={k} className="border border-[#eeeeee] px-3 py-2.5 align-top text-[#2f2f2f] leading-[1.85]">
+                            <td key={k} dir="auto" className="border border-[#eeeeee] px-3 py-2.5 align-top text-[#2f2f2f] leading-[1.85]">
                               <LessonCell text={cell} />
                             </td>
                           ))}

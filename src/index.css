@@ -196,6 +196,7 @@
 }
 
 .lesson-paragraph {
+  unicode-bidi: plaintext;
   font-size: 15px;
   line-height: 1.95;
   margin-bottom: 0.9rem;
@@ -218,6 +219,7 @@
 }
 
 .lesson-list > li {
+  unicode-bidi: plaintext;
   position: relative;
   line-height: 1.95;
   margin-bottom: 0.6rem;

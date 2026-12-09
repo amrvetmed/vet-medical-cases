@@ -37,9 +37,9 @@ export function withTerms(text: string): ReactNode {
     if (words > 8 || run.length > 45) continue;
     if (start > last) parts.push(<Fragment key={`t${key++}`}>{text.slice(last, start)}</Fragment>);
     parts.push(
-      <span key={`l${key++}`} className="lesson-term">
+      <bdi key={`l${key++}`} className="lesson-term">
         {run}
-      </span>,
+      </bdi>,
     );
     last = start + run.length;
   }
@@ -80,7 +80,7 @@ export function LessonList({ items }: { items: { number: number; text: string }[
   return (
     <ol className="lesson-list">
       {items.map((item, i) => (
-        <li key={i}>
+        <li key={i} dir="auto">
           <span className="lesson-list-num" dir="ltr">
             {item.number}.
           </span>
@@ -101,7 +101,7 @@ export function LessonParagraphs({ body }: { body: string[] }) {
     const block = blocks[i];
     if (block.kind === 'p') {
       rendered.push(
-        <p key={`p${key++}`} className="lesson-paragraph">
+        <p key={`p${key++}`} dir="auto" className="lesson-paragraph">
           {withTerms(block.text)}
         </p>,
       );
