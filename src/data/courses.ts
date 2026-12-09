@@ -3383,6 +3383,123 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
+  {
+    slug: "leptospirosis",
+    courseSlug: "pets-diseases",
+    order: 4,
+    lectureAr: "المحاضرة 12",
+    titleAr: "اللبتوسبيرا في الكلاب (Canine leptospirosis)",
+    titleEn: "Canine leptospirosis",
+    sourcePages: "صفحات 29–35",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض بكتيري (bacterial disease) بيسببه اللبتوسبيرا (Leptospira spp.)، وبيصيب الكلاب وغيرها من الحيوانات بما فيها الإنسان.",
+          "- اسمه كمان تايفس الكلاب (canine typhus)، وبيصيب كذلك الأغنام والماعز (sheep & goats).",
+          "- مرض حيواني المنشأ (zoonotic disease) بينتقل من الحيوان للإنسان، وده اللي بيخليه مشكلة صحة عامة مهمة (significant public health concern).",
+        ],
+      },
+      {
+        headingAr: "المسبب Etiology",
+        body: [
+          "- بكتيريا حلزونية (spirochete bacteria) اسمها Leptospira interrogans.",
+          "- ليها سيروفارات كتير (various serovars / strains) بتصيب الكلاب، وأشهرها: L. canicola & L. icterohaemorrhagiae & L. grippotyphosa & L. pomona.",
+          "- عدد السيروفارات حوالي 250 سيروفار.",
+          "- البكتيريا بتحب البيئة القلوية الرطبة (alkaline moisture).",
+        ],
+      },
+      {
+        headingAr: "الوبائيات وطرق العدوى Epidemiology & transmission",
+        body: [
+          "- موجودة في العالم كله (worldwide) لكن أشيع في البيئات الدافئة الرطبة (warm & humid environments).",
+          "- الكلاب بتتصاب عن طريق:",
+          "- تلامس مباشر مع البول المصاب (direct contact with infected urine).",
+          "- مياه أو تربة أو أكل ملوث (contaminated water, soil or food).",
+          "- جروح عض (bite wounds) أو أكل أنسجة مصابة (ingestion of infected tissues).",
+          "- انتقال مشيمي من الأم للجراء (placental transmission from mother to puppies).",
+          "- الفئران هي الخازن والمصدر الأساسي للبتوسبيرا (rats are the main reservoir & carrier)، وده اللي بيخلي التحكم في القوارض جزء من الوقاية.",
+        ],
+      },
+      {
+        headingAr: "عوامل الخطر Risk factors",
+        body: [
+          "- التعرض للحياة البرية والقوارض (exposure to wildlife / rodents).",
+          "- نمط حياة خارج البيت والسباحة في المياه الراكدة (outdoor lifestyle, swimming in stagnant water).",
+          "- الأمطار الغزيرة أو الفيضان (heavy rainfall or flooding)، لأن المياه الراكدة بتحتفظ بالبكتيريا.",
+        ],
+      },
+      {
+        headingAr: "الباثوجينيسيس Pathophysiology",
+        body: [
+          "- البكتيريا بتخترق الأغشية المخاطية أو الجلد المجروح (penetrate mucous membranes or broken skin).",
+          "- بتنتشر بالدم (spread through the bloodstream / bacteremia).",
+          "- الأعضاء المستهدفة (target organs): الكبد & الكلى & الجهاز العصبي المركزي & العين & الأعضاء التناسلية.",
+          "- ممكن توصل لـ: إصابة كلوية حادة (acute kidney injury, AKI) & التهاب كبد (hepatitis) & التهاب أوعية (vasculitis / blood vessel inflammation) & متلازمة نزيف رئوي (pulmonary hemorrhage syndrome).",
+          "- في الأنثى الحامل: إجهاض (abortion) وبول دموي (bloody urine).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Clinical signs",
+        body: [
+          "- الأعراض بتتراوح من بسيطة لشديدة وبتعتمد على العضو أو الجهاز المصاب (depend on the affected organ or system).",
+          "- هزال (emaciation) & خمول (lethargy) & مشاكل في الأسنان (teeth problems) & نزيف من الأنف (epistaxis).",
+          "- بول لونه من الليموني للبرتقالي الغامق (lemon to deep orange urine).",
+          "- قلة البول أو انقطاعه (oliguria or anuria) وده بيوصل للفشل الكلوي (renal failure).",
+          "- التهاب ملتحمة (conjunctivitis) & إسهال دموي وترجيع (bloody diarrhea & vomiting) & ألم بطني (abdominal pain) & يرقان (icterus) & عطش شديد (polydipsia).",
+          "- العدوى الحادة الشديدة (acute / severe infection): حمى & خمول & فقدان شهية & ترجيع & إسهال & جفاف.",
+          "- يرقان (jaundice) وده اصفرار اللثة والعينين والجلد.",
+          "- زيادة العطش والتبول (↑ thirst and urination) مع فشل كلوي.",
+          "- ألم عضلي وتيبس ورفض الحركة (muscle pain, stiffness, reluctance to move).",
+          "- صعوبة تنفس (difficulty in breathing) لو الرئتين اتأثروا.",
+          "- العدوى المزمنة (chronic infection): بعض الكلاب بتظهر عليها أعراض بسيطة أو مفيش أعراض خالص لكنها بتفضل تفرز البكتيريا (continue to shed bacteria) & وبتجيلها أمراض كلوية أو كبدية مزمنة (chronic kidney or liver disease).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- التاريخ المرضي والعلامات الإكلينيكية (history & clinical signs): تعرض خارج البيت & تلامس مع مياه & تعامل مع حياة برية.",
+          "- صورة الدم (CBC): زيادة كرات الدم البيضاء (leukocytosis) & نقص الصفائح الدموية (thrombocytopenia)، وده بيفرقها عن البارفو والديستمبر اللي فيهم نقص كرات بيضاء (leukopenia).",
+          "- كيمياء الدم (serum biochemistry): إنزيمات الكبد عالية (↑ liver enzymes) & زيادة اليوريا والكرياتينين في الدم (azotemia) مع الفشل الكلوي.",
+          "- تحليل البول (urinalysis): بروتين في البول (proteinuria) & أسطوانات حبيبية (granular casts).",
+          "- اختبارات اللبتوسبيرا النوعية (specific leptospira testing):",
+          "- اختبار التلازن المجهري (microscopic agglutination test, MAT): بيكشف الأجسام المضادة (antibodies) وهو المعيار الذهبي (gold standard).",
+          "- تفاعل البلمرة المتسلسل (PCR): بيكشف DNA البكتيريا في الدم والبول.",
+          "- الإليزا (ELISA): بيكشف الأجسام المضادة.",
+          "- ملحوظة عن الإليزا (ELISA) من الملزمة: طبق 96 بئر (96 well) مطلي بمولد الضد (Ag) بتاع اللبتوسبيرا، بنضيف السيرم (serum) ونحضنه في درجة حرارة الغرفة 30 دقيقة، فلو فيه أجسام مضادة في السيرم بترتبط بمولد الضد، وبعدها بنغسل (washing) علشان نشيل اللي مش مرتبط، وبنضيف جسم مضاد مرتبط بإنزيم (enzyme-conjugated Ab)، وبعدين المادة الأساسية (substrate) ولو الإنزيم موجود بيتكسر ويطلع لون (color) وده معناه نتيجة إيجابية (+ve).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- المضاد الحيوي هو أساس العلاج (antibiotic therapy):",
+          "- دوكسيسيكلين (doxycycline) بجرعة 5 مجم لكل كجم كل 12 ساعة، وده اللي بيقضي على حالة الحمل (carrier state).",
+          "- أمبيسيلين (ampicillin) أو بنسلين (penicillin) للحالات الحادة، أو أموكسيسيلين (amoxicillin) بجرعة 22 مجم لكل كجم كل 12 ساعة.",
+          "- دوكسيسيكلين (doxycycline) بجرعة 5 مجم لكل كجم بالفم كل 12 ساعة لمدة 3 أسابيع هو الدواء المفضل (drug of choice) لتنظيف البكتيريا من الأنسجة أو القضاء على حالة الحمل.",
+          "- ملحوظة من الملزمة: أموكسيسيلين للحالة الحادة، ودوكسيسيكلين للحالة الحاملة (carrier state) لأنه بيمنع إفراز البكتيريا بعد كده.",
+          "- رعاية داعمة (supportive care): محاليل وريدية (IV fluids) للجفاف ودعم الكلى.",
+          "- مضادات قيء (anti-nausea medications) زي ondansetron & metoclopramide.",
+          "- التحكم في الألم (pain management) بأفيونات (opioids) أو مضادات التهاب غير ستيرويدية (NSAIDs) بحذر (with caution).",
+          "- علاج بالأكسجين (oxygen therapy) في أمراض الرئة الشديدة.",
+          "- الحالات الشديدة ممكن تحتاج حجز بالمستشفى (hospitalization).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- التحصين (vaccination): لقاح اللبتوسبيرا بيحمي من أكتر من سيروفار (multiple serovars).",
+          "- بينصح بيه للكلاب المعرضة للخطر (at-risk dogs) زي الكلاب اللي عايشة بره البيت (outdoor) وكلاب المزارع (farm) وكلاب الصيد (hunting).",
+          "- الجرعات الأولى سلسلة من جرعتين (initial series of two doses) وبعدها جرعة سنوية (annual boosters).",
+          "- ملحوظة من الملزمة عن اللقاح الأساسي (core vaccine) في مصر: بيحتوي على خمسة فيروسات وبكتيريا، والفيروسات هي CPV & CDV & أدينو فيروس التهاب الكبد (CAV-1) & أدينو فيروس خناق الكلاب (CAV-2)، ومعاهم 2 لبتوسبيرا، وبيتعطى جرعتين أو 3 وبعدها جرعة سنوية.",
+          "- التحكم البيئي (environmental management): تجنب مصادر المياه الراكدة (avoid stagnant water sources) والتحكم في تعداد القوارض (control rodent populations).",
+          "- احتياطات الحيوانية المنشأ (zoonotic precautions): لبس جوانتي (gloves) عند التعامل مع بول الكلب المصاب، وتطهير الأماكن الملوثة كويس بمحلول الكلور (bleach solution).",
+          "- خلاصة (conclusion): اللبتوسبيرا مرض خطير وممكن يكون قاتل وبيصيب أكتر من جهاز، والتشخيص والعلاج المبكر بيرفعوا نسبة النجاة، والتحصين والتحكم البيئي أساس الوقاية، ولأنه مرض حيواني المنشأ فالمالكين والأطباء لازم ياخدوا حذرهم عند التعامل مع الكلب المصاب.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
