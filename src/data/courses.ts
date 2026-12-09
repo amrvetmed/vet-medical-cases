@@ -698,7 +698,7 @@ const lessonsRaw: CourseLesson[] = [
       {
         headingAr: "③ Horse sickness fever (Mild form)",
         body: [
-          "Mild fever lasting 3 أيام؛ Reduced appetite؛ Moderate dyspnea؛ التهاب ملتحمة غير صديدي (non-purulent conjunctivitis).",
+          "حمى بسيطة بتستمر 3 أيام؛ قلة شهية؛ صعوبة تنفس متوسطة؛ التهاب ملتحمة غير صديدي.",
         ],
       },
       {
