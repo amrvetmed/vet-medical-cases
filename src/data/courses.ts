@@ -4361,6 +4361,121 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
 
+  {
+    slug: "fleas",
+    courseSlug: "pets-diseases",
+    order: 16,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "البراغيث في الكلاب والقطط (Fleas)",
+    titleEn: "Fleas",
+    sourcePages: "الجزء التاني، صفحات 15–20",
+    sections: [
+      {
+        headingAr: "مقدمة: الطفيليات الخارجية Ectoparasites",
+        body: [
+          "- الطفيليات الخارجية (ectoparasites) كائنات بتعيش على السطح الخارجي للعائل (external surface of their host) وبتسبب مشاكل صحية في الكلاب.",
+          "- مش بس بتعمل تهيج وتلف مباشر للجلد (direct irritation and damage to the skin)، لكن كمان بتعمل كنواقل (vectors) لمجموعة من المسببات المعدية.",
+          "- القراد (ticks) بينقل البابيزيا (Babesia) والأنابلازما (Anaplasma).",
+          "- البراغيث بتنقل الديدان الشريطية (Dipylidium / tape worm of dogs).",
+          "- الناموس (mosquitoes) بينقل الدودة القلبية (Dirofilaria / heart worm of dogs).",
+          "- الطور اللي بيضر العائل هو الطور البالغ الأنثى (the harmful stage on the host is the adult female).",
+          "- الحشرات دي بتفرز مواد مسببة للحساسية (allergenic substances).",
+        ],
+      },
+      {
+        headingAr: "البراغيث: المبدأ Fleas",
+        body: [
+          "- حوالي 1% بس من البراغيث بتكون على الحيوان، و99% في البيئة المحيطة (environment) على شكل بيض (eggs) ويرقات (larvae) وعذارى (pupae).",
+          "- عشان كده المكافحة محتاجة استعمال متكرر للمبيدات (frequent application of insecticides) ومعاها تحكم في البيئة (environmental control).",
+          "- فيه مستحضرات فيها منظمات نمو الحشرات (insect growth regulators / IGR) زي Omni Guard و BARS، ودي بتعمل إزالة مؤقتة (temporary elimination) وبعدها رجوع تاني (recurrence) لو مفيش استمرار في العلاج.",
+        ],
+      },
+      {
+        headingAr: "دورة حياة براغيث الكلاب Life cycle of dog fleas",
+        body: [
+          "- الدورة فيها أربع أطوار (four stages): بيضة (egg) & يرقة (larva) & عذراء (pupa) & حشرة بالغة (adult).",
+          "- الدورة كلها بتاخد من أسبوعين لعدة شهور (two weeks to several months) حسب الظروف البيئية زي درجة الحرارة والرطوبة (temperature and humidity).",
+        ],
+      },
+      {
+        headingAr: "طور البيضة Egg stage",
+        body: [
+          "- عمر البيضة (life span of eggs) من يوم لـ 10 أيام.",
+          "- البرغوث الأنثى بيحط البيض على فرو الكلب بعد ما يتغذى على الدم (female fleas lay eggs on the dog's fur after feeding on blood).",
+          "- البيض صغير وأبيض وشكله بيضاوي (tiny, white and oval shaped).",
+          "- البيض بيقع من الكلب في البيئة (eggs fall off the dog into the environment) زي السجاد والفرش والأثاث أو المناطق الخارجية (carpets, bedding, furniture or outdoor areas).",
+          "- في خلال 1–10 أيام البيض بيفقس ليرقات (eggs hatch into larvae) حسب درجة الحرارة والرطوبة.",
+        ],
+      },
+      {
+        headingAr: "طور اليرقة Larva stage",
+        body: [
+          "- اليرقات صغيرة ودودية الشكل ومن غير أرجل (tiny, worm-like and legless)، وجسمها أبيض شبه شفاف (white, semi-transparent) وراسها بني (brown head).",
+          "- بتتجنب النور وتختبئ في ألياف السجاد أو الفرش أو التربة (avoid light and hide in carpet fibers, bedding, or soil).",
+          "- بتتغذى على بقايا عضوية (organic debris) وفضلات البراغيث البالغة (flea dirt / adult flea feces) وقشور الجلد (skin flakes).",
+          "- بعد 5–20 يوم اليرقة بتعمل شرنقة حرير (silk cocoon) وتتحول لعذراء (pupae).",
+        ],
+      },
+      {
+        headingAr: "طور العذراء Pupa stage",
+        body: [
+          "- العذراء جوه شرنقة لزجة (sticky cocoon) بتجذب التراب والبقايا للتمويه (camouflage).",
+          "- العذراء ممكن تفضل ساكنة (dormant) أيام أو أسابيع أو شهور لحد ما الظروف المناسبة تيجي عشان تخرج (emerge).",
+          "- الحرارة وثاني أكسيد الكربون (CO2) والاهتزازات من عائل محتمل (heat, CO2, vibrations from a potential host) هي اللي بتخلي البرغوث يخرج.",
+        ],
+      },
+      {
+        headingAr: "طور البرغوث البالغ Adult stage",
+        body: [
+          "- أول ما يخرج، البرغوث البالغ بيدور على عائل (dog, cat, or human) ويبدأ يتغذى في خلال ساعات.",
+          "- محتاج دم عشان يعيش ويتكاثر (require blood to survive and reproduce).",
+          "- البراغيث البالغة ممكن تعيش أسابيع لشهور على الكلب (several weeks to months)، وبتضع لحد 50 بيضة في اليوم (up to 50 eggs/day).",
+          "- من غير عائل البرغوث البالغ بيموت في خلال أيام لأسبوعين (a few days to two weeks).",
+        ],
+      },
+      {
+        headingAr: "نقاط مفتاحية Key points",
+        body: [
+          "- درجة الحرارة المثالية (optimal temperature) من 21 لـ 29 درجة مئوية.",
+          "- كسر دورة حياة البرغوث أساسي للتحكم (breaking the flea life cycle is essential for control)، وعلاج الحيوان والبيت والفناء (pet, home, and yard) ضروري عشان تتشال كل الأطوار.",
+          "- البراغيث البالغة بتعمل 5% بس من إجمالي عدد البراغيث، والباقي بيض ويرقات وعذارى في البيئة.",
+        ],
+      },
+      {
+        headingAr: "الأعراض الإكلينيكية Clinical signs",
+        body: [
+          "- التهاب جلد (dermatitis) في الكلب بسبب البراغيث.",
+          "- حكة شديدة (intense itching) وخربشة (scratching).",
+          "- فقدان شعر (hair loss)، خصوصًا حول قاعدة الذيل (especially around tail base).",
+          "- جلد أحمر ملتهب مع قشور (red inflamed skin + crust).",
+          "- وجود فضلات البراغيث (presence of flea dirts) في شعر الكلب.",
+          "- البراغيث ممكن تعمل التهاب جلد تحسسي (allergic dermatitis) والتهاب جلد بسبب وجودها على الحيوان.",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- فحص بالعين (visual inspection) للبراغيث أو فضلات البراغيث (fleas or flea dirt).",
+        ],
+      },
+      {
+        headingAr: "العلاج والتحكم Treatment & control",
+        body: [
+          "- بما إن 95% من البراغيث في البيئة (بيض ويرقات وعذارى) و5% بس بالغة على الكلب، فمحتاج خطة متعددة الخطوات (multi-step approach) عشان تتشال خالص.",
+          "- علاج موضعي (topical / spot-on) زي ريفوليوشن (Revolution).",
+          "- شامبو البراغيث (flea shampoos): راحة مؤقتة (temporary relief) بس مش حل طويل المدى (not a long-term solution).",
+          "- أطواق البراغيث (flea collars) زي كاريود (Kariode): بتعمل انتشار للمادة الفعالة على الجلد (dissemination) ووقاية لفترة.",
+          "- مشط البراغيث (flea comb): أمشاط بأسنان دقيقة بتشيل البراغيث وفضلاتها من الفرو، وبتتغمس في ماء صابوني (soapy water) عشان البراغيث تغرق؛ والاستخدام المتكرر بيشيل البيض والبراغيث الكبيرة وبيساعد في تقليل أعدادها على الحيوان.",
+          "- استحمام الكلب لو محتاج (bathe your dog if needed) بشامبو براغيث أو صابون لطيف (mild dish soap)، وتجنب الاستحمام الزيادة (avoid over-bathing) لأنه بينشف جلد الكلب.",
+          "- تحكم بيئي (environmental control): تفريغ بالمكنسة (vacuuming) وغسيل فرش الحيوانات (washing pet bedding)، والتفريغ المتكرر بيشيل البيض واليرقات والعذارى من السجاد.",
+          "- علاج كل الحيوانات في البيت (treating all pets in the household)، لأن الحيوانات التانية ممكن تكون مصدر عدوى مستمر.",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
