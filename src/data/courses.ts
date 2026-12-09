@@ -4143,6 +4143,69 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
 
+  {
+    slug: "feline-panleukopenia",
+    courseSlug: "pets-diseases",
+    order: 13,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "التهاب الأمعاء الفيروسي في القطط (Feline Panleukopenia)",
+    titleEn: "Feline Panleukopenia",
+    sourcePages: "الجزء التاني، صفحتين 2–3",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض فيروسي قاتل ومعدي بيصيب القطط (fatal contagious disease affecting cats).",
+          "- بيتميز بـ (characterized by): حمى (fever) & قيء (vomiting) & إسهال (diarrhea) & إجهاض (abortion) & نقص في كريات الدم البيضاء (panleukopenia) & نسبة وفيات عالية (high fatality rate).",
+          "- الفيروس قريب من فيروس البارفو في الكلاب، وفيه تشابه في الأعراض بين القطط والكلاب.",
+          "- فيروس البارفو اللي بيصيب الكلاب حصل له تحور (mutation) وطلع منه فيروس البانليوكوبينيا في القطط (feline panleukopenia).",
+        ],
+      },
+      {
+        headingAr: "الصور الإكلينيكية Clinical forms",
+        body: [
+          "- الأعراض بتظهر في 3 صور (3 forms):",
+          "- الصورة فوق الحادة (peracute): موت مفاجئ (sudden death)، والعضو المستهدف (target tissue) هو عضلة القلب (myocardium).",
+          "- الصورة الحادة (acute) وهي الأشيع (most common): حمى (fever) & إسهال (diarrhea) & إجهاض (abortion) & قيء (vomiting) & جفاف (dehydration) & أعراض عصبية في القطط حديثة الولادة (nervous signs in neonates).",
+          "- نسبة كبيرة من القطط حديثة الولادة بتموت (neonates).",
+          "- الصورة تحت الإكلينيكية (subclinical): الأعراض بسيطة وبتستمر حوالي 3–4 أيام، وبعدها القطة بتعمل مناعة جزئية (partial immunity).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- تاريخ الحالة (case history).",
+          "- الأعراض (signs).",
+          "- الباثولوجي الإكلينيكي (clinical pathology)، وبيبان فيه نقص كريات الدم البيضاء (panleukopenia).",
+          "- عزل الفيروس (virus isolation).",
+          "- السيرولوجي (serology).",
+          "- تفاعل البلمرة المتسلسل (PCR).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- علاج بالسوائل (fluid therapy).",
+          "- مضاد حيوي واسع المجال (broad spectrum antibiotic).",
+          "- مضاد للقيء (anti-emetic) زي دانجت 4 مجم (Danget 4 mg).",
+          "- فيتامينات (vitamins).",
+          "- نقل دم (blood transfusion).",
+          "- مصل مضاد (anti-serum).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- التحصين (vaccination).",
+          "- عزل الحيوان المصاب (isolation of infected animal).",
+          "- تطهير البيئة (environmental disinfection).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
