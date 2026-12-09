@@ -51,7 +51,7 @@ const coursesRaw: Course[] = [
     titleEn: "Canine & Feline Diseases",
     descriptionAr: "كورس أمراض الكلاب والقطط: الفيروسية زي Parvovirus & Distemper & Rabies، والبكتيرية زي Leptospirosis & Kennel cough، والفطرية، وأمراض القطط زي Panleukopenia & FIP & FeLV، والطفيليات الخارجية والداخلية والأمراض المنقولة بالقراد.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
-    lessonsCount: 26,
+    lessonsCount: 27,
   },
 ];
 
@@ -3949,6 +3949,193 @@ const lessonsRaw: CourseLesson[] = [
         body: [
           "- العلاج (treatment): علاج داعم (supportive care) & مضاد فيروسات (antiviral) & مضادات حيوية للعدوى البكتيرية الثانوية (antibiotics for secondary bacterial infection).",
           "- الوقاية (prevention): تحصين أساسي (core vaccination) & نظافة (hygiene).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "chlamydia-felis",
+    courseSlug: "pets-diseases",
+    order: 10,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الكلاميديا في القطط (Chlamydia felis)",
+    titleEn: "Chlamydia felis",
+    sourcePages: "صفحات 57–60 + جدول المقارنة صفحة 62",
+    sections: [
+      {
+        headingAr: "التصنيف Classification",
+        body: [
+          "- المملكة (domain): بكتيريا (Bacteria).",
+          "- الشعبة (phylum): Chlamydiae.",
+          "- الجنس (genus): Chlamydia.",
+          "- النوع (spp.): Chlamydia felis.",
+        ],
+      },
+      {
+        headingAr: "خصائص البكتيريا Characteristics",
+        body: [
+          "- بكتيريا إجبارية داخل الخلية (obligate intracellular bacterium)، يعني مش بتقدر تنمو برة خلايا العائل (cannot grow outside host cells).",
+          "- سالبة الجرام (Gram-negative / G-ve)، بس مش بتتصبغ كويس بالصبغة التقليدية (doesn't stain well with traditional Gram staining).",
+          "- ليها دورة حياة مميزة من مرحلتين (unique biphasic life cycle):",
+          "- الجسم الابتدائي (elementary body / EB): الصورة المعدية (infectious)، وبيبقى خارج الخلية (extracellular).",
+          "- الجسم الشبكي (reticulate body / RB): الصورة اللي بتتكاثر (replicative)، وبيبقى جوه الخلية (intracellular).",
+        ],
+      },
+      {
+        headingAr: "طريقة الإمراض Pathogenesis",
+        body: [
+          "- البكتيريا بتلتصق بخلايا الغشاء المخاطي للأنف والملتحمة (attached to nasal mucosa & conjunctiva epithelium) وبتدخلها.",
+          "- جوه الخلية بتتحول للجسم الشبكي (reticulate body / RB) وبتتكاثر (replicate)، وده بيسبب تحلل الخلية (cell lysis).",
+          "- تحلل الخلية بيودي لالتهاب (inflammation)، واللي بيبان على شكل التهاب ملتحمة (conjunctivitis) وإفراز من العين (ocular discharge).",
+          "- العدوى ممكن تبقى مزمنة (chronic)، خصوصًا في القطة اللي مش بتتعالج (untreated cat).",
+        ],
+      },
+      {
+        headingAr: "الانتقال Transmission",
+        body: [
+          "- تلامس مباشر مع إفرازات العين والأنف والفم (direct contact with ocular, nasal, oral secretions).",
+          "- شائعة في البيئات اللي فيها قطط كتير (multi-cat environments) زي الملاجئ (shelters) وبيوت التربية (catteries) ومزارع التربية (breeding facilities).",
+          "- الحاملين (carriers) ممكن يفرزوا البكتيريا بشكل متقطع (shed bacteria intermittently).",
+        ],
+      },
+      {
+        headingAr: "الأعراض الإكلينيكية Clinical signs",
+        body: [
+          "- بتسبب التهاب ملتحمة في الأساس (primarily causes conjunctivitis)، وممكن ترتبط بأعراض تنفسية علوية بسيطة (mild upper respiratory signs).",
+          "- أعراض العين (ocular signs) هي الأهم (main):",
+          "- التهاب ملتحمة (conjunctivitis)، وغالبًا في عين واحدة الأول (often unilateral at first) وبعدين في الاتنين (then bilateral).",
+          "- تورم الملتحمة (chemosis).",
+          "- احتقان (hyperemia).",
+          "- إفراز من العين من مايي لمخاطي صديدي (ocular discharge, watery to mucopurulent).",
+          "- تشنج الجفن (blepharospasm / squinting).",
+          "- إصابة بسيطة في القرنية (mild corneal involvement)، ونادرة (rare).",
+          "- أعراض تنفسية (respiratory signs)، وهي أقل شيوعًا (less common): عطس (sneezing) وإفراز أنفي (nasal discharge) وحمى بسيطة (mild fever) وفقدان شهية (inappetence).",
+          "- التهاب الملتحمة المزمن أو المتكرر (chronic or recurrent conjunctivitis) هو العلامة المميزة (hallmark).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- الدوكسيسيكلين (doxycycline) بجرعة من 5 لـ 10 مجم/كجم بالفم أو بالوريد (5–10 mg/kg PO or IV) مرة واحدة يوميًا (once daily).",
+          "- مدة العلاج (duration): 3–4 أسابيع على الأقل، أو أسبوعين بعد اختفاء الأعراض (2 weeks beyond resolution of signs).",
+          "- الدوكسيسيكلين فعّال ضد الشكل العيني والتنفسي (effective against both ocular & respiratory forms).",
+          "- البديل (alternative): أزيثرومايسين (azithromycin).",
+          "- الالتزام بمدة العلاج مهم جدًا، لأن العدوى بترجع تاني (recurrence) لو العلاج وقف بدري.",
+          "- مضاد حيوي موضعي (topical antibiotic): مرهم تتراسيكلين (tetracycline ointment) ممكن يستخدم مع العلاج الجهازي (systemic treatment)، بس مش كفاية لوحده (not sufficient alone).",
+          "- رعاية داعمة (supportive care): تنظيف العين بانتظام (clear eye regularly)، وتشجيع الشرب والتغذية (encourage hydration & feeding).",
+          "- ملحوظة (note): عالج كل القطط المخالطة (treat all in-contact cats) لو ظهرت عليها أعراض.",
+          "- رعاية تمريضية (nursing): القطط المريضة محتاجة رعاية، وتقليل الإجهاد بيشيل خطر انتشار العدوى (reduce stress to lower spread).",
+        ],
+      },
+      {
+        headingAr: "مقارنة بين الهربس والكاليسي والكلاميديا Comparison",
+        body: [
+          "- الجدول ده بيقارن أهم علامات كل مسبب من التلاتة، زي ما هو مرسوم في الملزمة.",
+        ],
+        table: {
+          head: ["الهربس (FHV-1)", "الكاليسي (FCV)", "الكلاميديا (Chlamydia)"],
+          rows: [
+            [
+              "التهاب ملتحمة & التهاب قرنية & تقرحات القرنية (conjunctivitis · keratitis · corneal ulcer)",
+              "تقرح الفم في اللسان واللثة والحنك الصلب (oral ulcer: tongue, gum, hard palate) · تسلخ وغرغرينا في اللسان (sloughing & gangrene) · وقوع الأسنان في الحالات الشديدة (falling of teeth) + أعراض تنفسية (resp. signs)",
+              "إصابة العين (eye) · عين واحدة الأول وبعدين الاتنين (unilateral then bilateral) · حامل ويفرز البكتيريا (carrier & shedding) · انتكاس (recurrence)",
+            ],
+          ],
+        },
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "bordetella-bronchiseptica",
+    courseSlug: "pets-diseases",
+    order: 11,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "البورديتيلا في القطط (Bordetella bronchiseptica)",
+    titleEn: "Bordetella bronchiseptica",
+    sourcePages: "صفحة 60",
+    sections: [
+      {
+        headingAr: "المسبب Cause",
+        body: [
+          "- المسبب بكتيريا (bacteria)، والعدوى شبه الكحة المعدية في الكلاب (similar to kennel cough in dogs).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Signs",
+        body: [
+          "- كحة (coughing).",
+          "- إفراز أنفي (nasal discharge).",
+          "- حمى (fever).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- مزرعة (culture).",
+          "- تفاعل البلمرة المتسلسل (PCR).",
+        ],
+      },
+      {
+        headingAr: "العلاج والوقاية Treatment & prevention",
+        body: [
+          "- العلاج (treatment): دوكسيسيكلين (doxycycline).",
+          "- الوقاية (prevention): فيه لقاح متاح (vaccine available)، وهو من اللقاحات غير الأساسية (non-core).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "feline-mycoplasma",
+    courseSlug: "pets-diseases",
+    order: 12,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "الميكوبلازما في القطط (Mycoplasma spp.)",
+    titleEn: "Mycoplasma spp.",
+    sourcePages: "صفحة 61",
+    sections: [
+      {
+        headingAr: "المسبب Cause",
+        body: [
+          "- المسبب بكتيريا من غير جدار خلوي (bacteria without a cell wall).",
+          "- بتصيب الجهاز التنفسي السفلي (lower respiratory tract).",
+        ],
+      },
+      {
+        headingAr: "الأعراض Signs",
+        body: [
+          "- التهاب رئوي من بسيط لشديد (mild to severe pneumonia).",
+        ],
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- تفاعل البلمرة المتسلسل (PCR).",
+          "- مزرعة (culture).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- دوكسيسيكلين (doxycycline).",
+        ],
+      },
+      {
+        headingAr: "أسباب غير محددة Non-specific causes",
+        body: [
+          "- دي أسباب تانية بتدخل في تفريق أعراض الجهاز التنفسي، ومرسومة في الملزمة تحت عنوان غير محدد (non-specific):",
+          "- أزمة شعبية (bronchial asthma).",
+          "- حساسية (allergy).",
+          "- التهاب رئوي بأي سبب (pneumonia, whatever cause).",
+          "- أورام في طلائية الغشاء الأنفي (cancer in epithelium of nasal membrane).",
         ],
       },
     ],
