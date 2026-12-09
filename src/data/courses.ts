@@ -4156,6 +4156,7 @@ const lessonsRaw: CourseLesson[] = [
         headingAr: "التعريف Definition",
         body: [
           "- مرض فيروسي قاتل ومعدي بيصيب القطط (fatal contagious disease affecting cats).",
+          "- ومعروف كمان باسم نقص كريات الدم البيضاء المعدي.",
           "- بيتميز بـ (characterized by): حمى (fever) & قيء (vomiting) & إسهال (diarrhea) & إجهاض (abortion) & نقص في كريات الدم البيضاء (panleukopenia) & نسبة وفيات عالية (high fatality rate).",
           "- الفيروس قريب من فيروس البارفو في الكلاب، وفيه تشابه في الأعراض بين القطط والكلاب.",
           "- فيروس البارفو اللي بيصيب الكلاب حصل له تحور (mutation) وطلع منه فيروس البانليوكوبينيا في القطط (feline panleukopenia).",
@@ -4199,6 +4200,90 @@ const lessonsRaw: CourseLesson[] = [
           "- التحصين (vaccination).",
           "- عزل الحيوان المصاب (isolation of infected animal).",
           "- تطهير البيئة (environmental disinfection).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
+  {
+    slug: "feline-infectious-peritonitis",
+    courseSlug: "pets-diseases",
+    order: 14,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "التهاب البريتون المعدي في القطط (Feline Infectious Peritonitis / FIP)",
+    titleEn: "Feline Infectious Peritonitis",
+    sourcePages: "الجزء التاني، صفحات 4–6",
+    sections: [
+      {
+        headingAr: "التعريف Definition",
+        body: [
+          "- مرض خطير وغالبًا قاتل بيصيب القطط (serious and often fatal disease affecting cats).",
+          "- المسبب (caused by): تحور في فيروس كورونا في القطط (mutation of feline coronavirus / FCoV).",
+          "- أغلب القطط اللي بتاخد الفيروس مش بتتعب، أو بيظهر عليها أعراض هضمية بسيطة (mild gastrointestinal signs) بس.",
+          "- بس في بعض القطط الفيروس بيعمل تحور (mutates) ويبقى صورة أخطر من الفيروس، والصورة دي هي اللي بتوصل لـ FIP.",
+        ],
+      },
+      {
+        headingAr: "الصورتين الأساسيتين Two main forms",
+        body: [
+          "- فيه صورتين أساسيتين للمرض (2 main forms):",
+          "- الصورة الرطبة (effusive / wet FIP): بتبقى فيها زيادة في السوائل (fluid)، وسوائل بتتجمع في البطن أو الصدر (accumulation of fluid in the abdomen or chest)، وده بيودي لصعوبة تنفس (breathing difficulty) أو انتفاخ البطن (swollen abdomen).",
+          "- الصورة الجافة (non-effusive / dry FIP): بتصيب أعضاء مختلفة (various organs) زي العين (eyes) والمخ (brain) والكلى (kidneys) والكبد (liver)، والأعراض بتختلف حسب الأعضاء اللي اتأثرت (signs vary depending on which organs are involved).",
+          "- فيه كمان صورة مختلطة (mixed form).",
+        ],
+      },
+      {
+        headingAr: "مقارنة بين الصورتين Comparison of the two forms",
+        body: [
+          "- الجدول ده بيقارن الصورة الرطبة والجافة زي ما هما مرسومين في الملزمة.",
+        ],
+        table: {
+          head: ["الصورة الرطبة (wet / effusive)", "الصورة الجافة (dry / non-effusive)"],
+          rows: [
+            ["مدة المرض: أسابيع (weeks)", "مدة المرض: شهور لسنة (months to a year)"],
+            ["حمى مزمنة متكررة (chronic recurrent fever)", "زيادة استهلاك المياه (increased water consumption)"],
+            ["تجميع سوائل في تجويف البطن (accumulation of fluid in abdominal cavity)", "جس البطن ممكن يكشف كتل (abdominal palpation may reveal masses)"],
+            ["انتفاخ البطن وصوت رجرجة (abdominal distension and thrill sound)", "كتل في البطن (masses in abdomen)"],
+            ["ضيق تنفس (dyspnea) وفقدان وزن (weight loss)", "مفيش سوائل (no exudate)"],
+            ["سوائل بتخرج بالبزل (exudate) وانتفاخ البطن (distension of abdomen)", "الأعراض بتختلف حسب الأعضاء المصابة (signs vary depending on the organs involved)"],
+          ],
+        },
+      },
+      {
+        headingAr: "التشخيص Diagnosis",
+        body: [
+          "- تاريخ الحالة (history).",
+          "- الأعراض (signs).",
+          "- الصفة التشريحية (post mortem / PM).",
+          "- تفاعل البلمرة المتسلسل (PCR).",
+          "- الفحص الباثولوجي النسيجي (histopathological exam).",
+          "- اختبار التألق المناعي (fluorescent antibody test / FAT).",
+          "- الكيمياء المناعية النسيجية (immunohistochemistry).",
+        ],
+      },
+      {
+        headingAr: "العلاج Treatment",
+        body: [
+          "- الحالة دي prognosisها سيئ (bad prognosis).",
+          "- كورتيكوستيرويدات (corticosteroids).",
+          "- فيتامينات (vitamins).",
+          "- مضادات حيوية واسعة المجال (broad spectrum antibiotics).",
+        ],
+      },
+      {
+        headingAr: "الوقاية والتحكم Prevention & control",
+        body: [
+          "- التحكم في سرطان الدم في القطط (feline leukemia) لأنه عامل مهيئ (predisposing cause).",
+          "- تجنب الإجهاد (avoidance of stress)، لأن الإجهاد بيعمل تحور للفيروس (stress leads to mutation).",
+          "- التحصين (vaccination).",
+        ],
+      },
+      {
+        headingAr: "الصفة التشريحية Post mortem (PM)",
+        body: [
+          "- تضخم في العقد اللمفاوية المساريقية (enlarged mesenteric lymph nodes) مع التهاب بريتون (peritonitis) ونزف نقطي (petechiation).",
         ],
       },
     ],
