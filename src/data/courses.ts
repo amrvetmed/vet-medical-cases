@@ -3897,6 +3897,65 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
 
+  {
+    slug: "feline-calicivirus",
+    courseSlug: "pets-diseases",
+    order: 9,
+    lectureAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    titleAr: "فيروس الكاليسي في القطط (Feline Calicivirus / FCV)",
+    titleEn: "Feline Calicivirus",
+    sourcePages: "صفحة 56 + أول صفحة 57",
+    sections: [
+      {
+        headingAr: "النوع والانتقال Type & transmission",
+        body: [
+          "- النوع (type): فيروس RNA من غير غلاف (non-enveloped RNA virus).",
+          "- العائلة (family): Caliciviridae.",
+          "- الانتقال (transmission):",
+          "- رذاذ (aerosols).",
+          "- تلامس مباشر (direct contact).",
+          "- أدوات وأشياء ملوثة (fomites).",
+          "- الفيروس ده أكثر ثباتًا في البيئة من فيروس الهربس (more stable in environment than FHV-1).",
+        ],
+      },
+      {
+        headingAr: "طريقة الإمراض Pathogenesis",
+        body: [
+          "- بيصيب الخلايا الطلائية في الفم والأنف والملتحمة (infects oral, nasal and conjunctival epithelium).",
+          "- بعض السلالات بتسبب مرض جهازي شديد الضراوة (some strains cause virulent systemic disease / VSD-FCV).",
+        ],
+      },
+      {
+        headingAr: "الأعراض الإكلينيكية Clinical signs",
+        body: [
+          "- تقرحات في الفم (oral ulcers) في اللسان والحنك الصلب (tongue, hard palate).",
+          "- عطس وإفراز أنفي (sneezing, nasal discharge).",
+          "- التهاب ملتحمة (conjunctivitis).",
+          "- عرج (lameness)، وبيتسمى متلازمة القطط الصغيرة العرجاء (limping kitten syndrome).",
+          "- في حالات المرض الجهازي الشديد (VSD-FCV): مرض جهازي (systemic illness) & تورم في الوجه (facial edema) & نسبة وفيات عالية (high mortality).",
+        ],
+      },
+      {
+        headingAr: "إصابة الفم الشديدة Severe oral involvement",
+        body: [
+          "- في الحالات الشديدة اللي بتوصل للفم، الإصابة ممكن توصل لتقرح (ulceration) واحتقان (congestion).",
+          "- غرغرينا وتسلخ في اللسان واللثة (gangrene and sloughing of tongue & gum).",
+          "- وقوع الأسنان (falling of teeth).",
+          "- سيلان لعاب وريحة كريهة من الفم (saliva & bad smell).",
+        ],
+      },
+      {
+        headingAr: "العلاج والوقاية Treatment & prevention",
+        body: [
+          "- العلاج (treatment): علاج داعم (supportive care) & مضاد فيروسات (antiviral) & مضادات حيوية للعدوى البكتيرية الثانوية (antibiotics for secondary bacterial infection).",
+          "- الوقاية (prevention): تحصين أساسي (core vaccination) & نظافة (hygiene).",
+        ],
+      },
+    ],
+    examPoints: [
+    ],
+  },
+
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
