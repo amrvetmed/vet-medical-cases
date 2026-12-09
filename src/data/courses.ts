@@ -38,7 +38,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 1",
     titleAr: "خناق الخيل",
     titleEn: "Strangles",
-    sourcePages: "صفحات 24–1 (المحاضرة+ أسئلة المراجعة)",
+    sourcePages: "صفحة 4",
     sections: [
       {
         headingAr: "التعريف",
@@ -194,6 +194,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 2",
     titleAr: "الرعام",
     titleEn: "Glanders (Farcy)",
+    sourcePages: "صفحة 11",
     sections: [
       {
         headingAr: "التعريف",
@@ -273,6 +274,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "تكملة المحاضرة 2",
     titleAr: "الأمراض الشبيهة بالرعام",
     titleEn: "Epizootic and ulcerative lymphangitis, sporotrichosis",
+    sourcePages: "صفحة 14",
     sections: [
       {
         headingAr: "التعريف",
@@ -386,7 +388,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 3",
     titleAr: "الكزاز",
     titleEn: "Tetanus",
-    sourcePages: "صفحات 53–37 (دفتر)Tetanus 1–23",
+    sourcePages: "صفحة 18",
     sections: [
       {
         headingAr: "التعريف",
@@ -498,7 +500,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 4",
     titleAr: "الزحار (Sleepy foal disease)",
     titleEn: "Shigellosis",
-    sourcePages: "صفحات 71–54 (دفتر)18–1",
+    sourcePages: "صفحة 23",
     sections: [
       {
         headingAr: "التعريف",
@@ -560,6 +562,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 4",
     titleAr: "حمى الخيل الأفريقية",
     titleEn: "African Horse Sickness (AHS)",
+    sourcePages: "صفحة 25",
     sections: [
       {
         headingAr: "التعريف",
@@ -658,6 +661,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 5",
     titleAr: "أنفلونزا الخيل",
     titleEn: "Equine Influenza (EI)",
+    sourcePages: "صفحة 30",
     sections: [
       {
         headingAr: "التعريف",
@@ -760,7 +764,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 6 — Lec 8 part 1",
     titleAr: "التهاب الشرايين الفيروسي في الخيل",
     titleEn: "Equine Viral Arteritis (EVA)",
-    sourcePages: "صفحات 91–84 (دفتر Infectious Cellulitis / Pink eye —)8–1",
+    sourcePages: "صفحة 34",
     sections: [
       {
         headingAr: "التعريف",
@@ -850,7 +854,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 7",
     titleAr: "التهاب الأنف والرئة الفيروسي في الخيل",
     titleEn: "Equine Viral Rhinopneumonitis (EVR)",
-    sourcePages: "صفحات 98–92 (دفتر)15–9",
+    sourcePages: "صفحة 37",
     sections: [
       {
         headingAr: "التعريف",
@@ -951,7 +955,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 8",
     titleAr: "التهاب المخ والنخاع في الخيل",
     titleEn: "Equine Encephalomyelitis",
-    sourcePages: "صفحات 115–99 (منها 115–110 مكررة)",
+    sourcePages: "صفحة 41",
     sections: [
       {
         headingAr: "التعريف",
@@ -1010,6 +1014,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 8",
     titleAr: "أنيميا الخيل المعدية",
     titleEn: "Equine Infectious Anemia (EIA)",
+    sourcePages: "صفحة 43",
     sections: [
       {
         headingAr: "التعريف",
@@ -1064,6 +1069,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 8",
     titleAr: "تسمم الذرة العفنة",
     titleEn: "Moldy corn disease (equine encephalomalacia)",
+    sourcePages: "صفحة 45",
     sections: [
       {
         headingAr: "التعريف",
@@ -1094,7 +1100,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 9 — Lec 10 part 1",
     titleAr: "السترونجيلس",
     titleEn: "Strongylosis",
-    sourcePages: "صفحات 121–116 (دفتر جديد، ص)6–1",
+    sourcePages: "صفحة 46",
     sections: [
       {
         headingAr: "التعريف",
@@ -1165,6 +1171,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "تكملة المحاضرة 9",
     titleAr: "الهابرونيميازس والديدان المعوية والبوتس والدورين",
     titleEn: "Habronemiasis, Horse bots, Dourine",
+    sourcePages: "صفحة 48",
     sections: [
       {
         headingAr: "التعريف",
@@ -1269,6 +1276,7 @@ const lessonsRaw: CourseLesson[] = [
     lectureAr: "المحاضرة 10",
     titleAr: "الجرب والأوكسيورس",
     titleEn: "Mange and Oxyuris",
+    sourcePages: "صفحة 52",
     sections: [
       {
         headingAr: "التعريف",
