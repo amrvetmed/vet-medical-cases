@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Camel calf: heart displaced outside the thoracic cavity at the base of the neck</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 556 96 L 556 214" stroke="#06474a" stroke-width="34"/>
+    <path d="M 556 96 L 556 214" stroke="#f0f9f4" stroke-width="20"/>
+    <path d="M 644 96 L 644 214" stroke="#06474a" stroke-width="34"/>
+    <path d="M 644 96 L 644 214" stroke="#f0f9f4" stroke-width="20"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="600" cy="386" rx="252" ry="172"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" opacity="0.45" stroke-linecap="round">
+    <path d="M 430 268 C 396 330 396 442 430 504"/>
+    <path d="M 512 240 C 476 320 476 452 512 532"/>
+    <path d="M 688 240 C 724 320 724 452 688 532"/>
+    <path d="M 770 268 C 804 330 804 442 770 504"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="12" stroke-linecap="round">
+    <path d="M 392 496 C 430 528 500 548 548 554"/>
+    <path d="M 652 554 C 700 548 770 528 808 496"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 430 L 600 596"/>
+    <path d="M 586 580 L 600 596 L 614 580"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" opacity="0.6">
+    <ellipse cx="600" cy="690" rx="104" ry="92"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 752 C 548 722 526 682 550 652 C 570 628 596 640 600 662 C 604 640 630 628 650 652 C 674 682 652 722 600 752 Z"/>
+  </g>
+</svg>

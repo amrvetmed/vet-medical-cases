@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Broiler: pale enlarged liver with haemorrhagic spots and swollen kidneys</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="600" cy="404" rx="310" ry="214"/>
+  </g>
+<g fill="#e6f3ec" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <path d="M 452 214 L 556 214 C 566 214 572 222 572 232 L 572 298 C 572 308 566 316 556 316 L 452 316 C 442 316 436 308 436 298 L 436 232 C 436 222 442 214 452 214 Z"/>
+    <path d="M 748 214 L 644 214 C 634 214 628 222 628 232 L 628 298 C 628 308 634 316 644 316 L 748 316 C 758 316 764 308 764 298 L 764 232 C 764 222 758 214 748 214 Z"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <path d="M 466 408 C 466 350 522 322 592 322 C 634 322 656 350 656 388 L 656 470 C 656 520 618 548 566 548 C 506 548 466 500 466 440 Z"/>
+    <ellipse cx="722" cy="404" rx="96" ry="104"/>
+  </g>
+<g fill="#b4232a">
+    <circle cx="536" cy="382" r="11"/>
+    <circle cx="580" cy="430" r="9"/>
+    <circle cx="516" cy="468" r="8"/>
+    <circle cx="610" cy="486" r="10"/>
+    <circle cx="704" cy="372" r="9"/>
+    <circle cx="742" cy="434" r="11"/>
+    <circle cx="700" cy="470" r="8"/>
+  </g>
+</svg>
