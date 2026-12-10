@@ -8,7 +8,7 @@ export function Discussion() {
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto">
             <Badge className="bg-white/10 text-white mb-3">النقاش العام</Badge>
-            <h1 className="text-3xl md:text-4xl font-bold mb-3">نقاش بين الأطباء</h1>
+            <h1 className="text-3xl md:text-4xl font-bold mb-3">مناقشة الحالات</h1>
             <p className="text-white/80 leading-relaxed">
               افتح موضوع، اسأل عن حالة، أو شارك خبرتك مع زمايلك. مفيش حساب مطلوب.
             </p>

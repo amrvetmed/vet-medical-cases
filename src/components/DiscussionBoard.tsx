@@ -573,6 +573,9 @@ export function DiscussionBoard() {
                 <p className="mt-2 text-xs text-[#9a9a9a]">
                   مش محتاج تسجيل دخول. الاسم اللي بتكتبه هو اللي هيظهر.
                 </p>
+                <p className="mt-1 text-xs text-[#9a9a9a]">
+                  الأسماء مش متحقق منها، وكل واحد مسؤول عن كلامه.
+                </p>
               </div>
             )}
 

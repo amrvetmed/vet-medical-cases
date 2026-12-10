@@ -51,7 +51,7 @@ const ROUTES: { path: string; title: string; description: string }[] = [
     path: "discussion",
     title: "النقاش العام | VetMed",
     description:
-      "مساحة نقاش بين الأطباء البيطريين والطلاب: افتح موضوع، اسأل عن حالة، أو شارك خبرتك. مفيش حساب مطلوب.",
+      "مساحة مناقشة حالات: افتح موضوع، اسأل عن حالة، أو شارك خبرتك. مفيش حساب مطلوب.",
   },
   {
     path: "companies",
