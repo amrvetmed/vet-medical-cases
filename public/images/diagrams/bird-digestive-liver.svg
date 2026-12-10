@@ -1,24 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
   <title>Broiler: pale enlarged liver with haemorrhagic spots and swollen kidneys</title>
   <rect width="1200" height="800" fill="#ffffff"/>
-<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="600" cy="404" rx="310" ry="214"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="600" cy="404" rx="312" ry="216"/>
   </g>
 <g fill="#e6f3ec" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
-    <path d="M 452 214 L 556 214 C 566 214 572 222 572 232 L 572 298 C 572 308 566 316 556 316 L 452 316 C 442 316 436 308 436 298 L 436 232 C 436 222 442 214 452 214 Z"/>
-    <path d="M 748 214 L 644 214 C 634 214 628 222 628 232 L 628 298 C 628 308 634 316 644 316 L 748 316 C 758 316 764 308 764 298 L 764 232 C 764 222 758 214 748 214 Z"/>
+    <path d="M 452 214 C 424 214 408 234 410 258 C 412 286 434 306 466 306 L 552 306 C 566 306 574 296 574 282 L 574 238 C 574 224 566 214 552 214 Z"/>
+    <path d="M 748 214 C 776 214 792 234 790 258 C 788 286 766 306 734 306 L 648 306 C 634 306 626 296 626 282 L 626 238 C 626 224 634 214 648 214 Z"/>
   </g>
-<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
-    <path d="M 466 408 C 466 350 522 322 592 322 C 634 322 656 350 656 388 L 656 470 C 656 520 618 548 566 548 C 506 548 466 500 466 440 Z"/>
-    <ellipse cx="722" cy="404" rx="96" ry="104"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="8" stroke-linejoin="round">
+    <path d="M 470 412 C 470 352 528 322 598 322 C 642 322 664 352 664 392 L 664 472 C 664 524 622 552 566 552 C 504 552 470 500 470 442 Z"/>
+    <ellipse cx="730" cy="414" rx="94" ry="102"/>
   </g>
 <g fill="#b4232a">
-    <circle cx="536" cy="382" r="11"/>
-    <circle cx="580" cy="430" r="9"/>
-    <circle cx="516" cy="468" r="8"/>
-    <circle cx="610" cy="486" r="10"/>
-    <circle cx="704" cy="372" r="9"/>
-    <circle cx="742" cy="434" r="11"/>
-    <circle cx="700" cy="470" r="8"/>
+    <circle cx="536" cy="384" r="12"/>
+    <circle cx="584" cy="432" r="10"/>
+    <circle cx="516" cy="470" r="9"/>
+    <circle cx="616" cy="490" r="11"/>
+    <circle cx="560" cy="512" r="8"/>
+    <circle cx="706" cy="376" r="10"/>
+    <circle cx="748" cy="436" r="12"/>
+    <circle cx="702" cy="474" r="9"/>
   </g>
 </svg>
