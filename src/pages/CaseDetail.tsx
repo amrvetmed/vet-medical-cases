@@ -114,19 +114,19 @@ export function CaseDetail() {
             <div className="flex flex-wrap items-center gap-6 text-sm text-[#717171]">
               <div className="flex items-center gap-2">
                 <User className="w-4 h-4" />
-                <span>{caseItem.veterinarian}</span>
+                <span dir="ltr">{caseItem.veterinarian}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Calendar className="w-4 h-4" />
-                <span>{caseItem.date}</span>
+                <span dir="ltr">{caseItem.date}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Stethoscope className="w-4 h-4" />
-                <span>{caseItem.breed}</span>
+                <span dir="ltr">{caseItem.breed}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Activity className="w-4 h-4" />
-                <span>{caseItem.age}</span>
+                <span dir="ltr">{caseItem.age}</span>
               </div>
             </div>
           </div>
@@ -367,12 +367,16 @@ export function CaseDetail() {
                   <Separator />
                   <div>
                     <p className="text-sm text-[#717171]">السلالة</p>
-                    <p className="font-semibold text-[#06474a]">{caseItem.breed}</p>
+                    <p className="font-semibold text-[#06474a]">
+                      <span dir="ltr">{caseItem.breed}</span>
+                    </p>
                   </div>
                   <Separator />
                   <div>
                     <p className="text-sm text-[#717171]">العمر</p>
-                    <p className="font-semibold text-[#06474a]">{caseItem.age}</p>
+                    <p className="font-semibold text-[#06474a]">
+                      <span dir="ltr">{caseItem.age}</span>
+                    </p>
                   </div>
                   <Separator />
                   <div>

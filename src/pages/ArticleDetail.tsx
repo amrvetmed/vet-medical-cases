@@ -42,7 +42,7 @@ export function ArticleDetail() {
             <Badge className="bg-white/10 text-white">{article.category}</Badge>
             <span className="inline-flex items-center gap-1 text-sm text-white/70">
               <Calendar className="w-4 h-4" />
-              {article.date}
+              <span dir="ltr">{article.date}</span>
             </span>
             {article.readMinutes ? (
               <span className="text-sm text-white/70">{article.readMinutes} دقائق قراءة</span>

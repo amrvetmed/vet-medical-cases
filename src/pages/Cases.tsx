@@ -259,7 +259,7 @@ export function Cases() {
                     <div className="flex items-center justify-between mt-4 pt-4 border-t border-[#eaeaea]">
                       <div className="text-sm text-[#717171]">
                         <p>{caseItem.veterinarian}</p>
-                        <p className="text-xs">{caseItem.date}</p>
+                        <p className="text-xs" dir="ltr">{caseItem.date}</p>
                       </div>
                       <Link
                         to={`/cases/${caseItem.id}`}

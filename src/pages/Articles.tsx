@@ -171,7 +171,7 @@ export function Articles() {
                         <Badge variant="outline" className="text-[#49c48c] border-[#49c48c]">
                           {article.category}
                         </Badge>
-                        <span className="text-xs text-[#717171]">{article.date}</span>
+                        <span className="text-xs text-[#717171]" dir="ltr">{article.date}</span>
                       </div>
                       <h3 className="text-lg font-semibold text-[#06474a] mb-2 line-clamp-2">
                         {article.title}
