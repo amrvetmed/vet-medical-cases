@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Ewe: bicornuate uterus with a placenta in one horn, and bacteria shed after abortion</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 566 508 C 520 430 440 372 372 344" stroke="#06474a" stroke-width="96"/>
+    <path d="M 566 508 C 520 430 440 372 372 344" stroke="#f0f9f4" stroke-width="78"/>
+    <path d="M 634 508 C 680 430 760 372 828 344" stroke="#06474a" stroke-width="96"/>
+    <path d="M 634 508 C 680 430 760 372 828 344" stroke="#f0f9f4" stroke-width="78"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <ellipse cx="600" cy="530" rx="76" ry="58"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round">
+    <path d="M 566 580 L 566 700" stroke="#06474a" stroke-width="52"/>
+    <path d="M 566 580 L 566 700" stroke="#f0f9f4" stroke-width="34"/>
+    <path d="M 634 580 L 634 700" stroke="#06474a" stroke-width="52"/>
+    <path d="M 634 580 L 634 700" stroke="#f0f9f4" stroke-width="34"/>
+  </g>
+<g fill="#e6f3ec" stroke="#06474a" stroke-width="7">
+    <ellipse cx="372" cy="336" rx="86" ry="96"/>
+  </g>
+<g fill="#49c48c">
+    <circle cx="340" cy="300" r="13"/>
+    <circle cx="404" cy="304" r="13"/>
+    <circle cx="338" cy="368" r="13"/>
+    <circle cx="404" cy="372" r="13"/>
+    <circle cx="372" cy="336" r="13"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 600 706 L 600 758"/>
+    <path d="M 586 744 L 600 758 L 614 744"/>
+  </g>
+<g fill="#b4232a">
+    <circle cx="586" cy="770" r="7"/>
+    <circle cx="614" cy="770" r="7"/>
+    <circle cx="600" cy="784" r="7"/>
+  </g>
+</svg>
