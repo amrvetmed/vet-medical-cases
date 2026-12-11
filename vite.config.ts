@@ -77,7 +77,15 @@ const ROUTES: { path: string; title: string; description: string }[] = [
   },
 ]
 
-type Page = { dir: string; url: string; title: string; description: string }
+type Link = { url: string; label: string }
+type Page = {
+  dir: string
+  url: string
+  title: string
+  description: string
+  body?: string
+  links?: Link[]
+}
 
 // Builds robots.txt, sitemap.xml, the canonical / social tags in <head>, and one
 // real index.html per route, so every address answers 200 instead of the GitHub
@@ -91,7 +99,113 @@ function seoFiles(): Plugin {
   const esc = (s: string) =>
     s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
 
-  const pages = (): Page[] => [
+  // كل صفحة لازم يكون في الـ HTML بتاعها نص حقيقي ولينكات داخلية. الموقع
+  // Single Page App، فمن غير ده الـ body بيطلع فاضي لأي زائر أو بوت مش بيشغّل
+  // جافاسكريبت، واللينكات الداخلية كلها بتختفي. النص ده React بيشيله أول ما يشتغل.
+  const withLinks = (list: Page[]): Page[] => {
+    const mainLinks: Link[] = [
+      { url: routeUrl("cases"), label: "الحالات السريرية" },
+      { url: routeUrl("courses"), label: "الكورسات" },
+      { url: routeUrl("articles"), label: "المقالات" },
+      { url: routeUrl("categories"), label: "التصنيفات" },
+      { url: routeUrl("discussion"), label: "النقاش العام" },
+    ]
+    const caseLinks: Link[] = veterinaryCases.map((c) => ({
+      url: routeUrl(`cases/${c.id}`),
+      label: c.title,
+    }))
+    const articleLinks: Link[] = articles.map((a) => ({
+      url: routeUrl(`articles/${a.id}`),
+      label: a.title,
+    }))
+    const courseLinks: Link[] = courses.map((c) => ({
+      url: routeUrl(`courses/${c.animalSlug}/${c.slug}`),
+      label: c.titleAr,
+    }))
+    const animalLinks: Link[] = animals.map((a) => ({
+      url: routeUrl(`courses/${a.slug}`),
+      label: a.nameAr,
+    }))
+    const lessonsOf = (courseSlug: string): Link[] =>
+      lessons
+        .filter((l) => l.courseSlug === courseSlug)
+        .sort((a, b) => a.order - b.order)
+        .map((l) => ({
+          url: routeUrl(
+            `courses/${courses.find((c) => c.slug === courseSlug)?.animalSlug}/${l.courseSlug}/${l.slug}`,
+          ),
+          label: `${l.lectureAr} — ${l.titleAr}`,
+        }))
+    const clean = (links: Link[], self: string, n: number): Link[] => {
+      const seen = new Set<string>()
+      return links
+        .filter((l) => l.url !== self && !seen.has(l.url) && seen.add(l.url))
+        .slice(0, n)
+    }
+    return list.map((page) => {
+      const seg = page.dir.split("/")
+      let links: Link[] = mainLinks
+      if (seg[0] === "cases" && seg[1]) {
+        const c = veterinaryCases.find((x) => x.id === seg[1])
+        const sameCategory = veterinaryCases
+          .filter((x) => x.category === c?.category && x.id !== seg[1])
+          .map((x) => ({ url: routeUrl(`cases/${x.id}`), label: x.title }))
+        links = clean(
+          [{ url: routeUrl("cases"), label: "كل الحالات السريرية" }, ...sameCategory, ...caseLinks],
+          page.url,
+          8,
+        )
+      } else if (seg[0] === "articles" && seg[1]) {
+        links = clean(
+          [{ url: routeUrl("articles"), label: "كل المقالات" }, ...articleLinks],
+          page.url,
+          8,
+        )
+      } else if (seg[0] === "courses" && seg.length === 2) {
+        const mine = courses.filter((c) => c.animalSlug === seg[1]).map((c) => ({
+          url: routeUrl(`courses/${c.animalSlug}/${c.slug}`),
+          label: c.titleAr,
+        }))
+        links = clean([{ url: routeUrl("courses"), label: "كل الكورسات" }, ...mine, ...animalLinks], page.url, 8)
+      } else if (seg[0] === "courses" && seg.length >= 4) {
+        const courseSlug = seg[2]
+        const course = courses.find((c) => c.slug === courseSlug)
+        const courseUrl = routeUrl(`courses/${course?.animalSlug}/${courseSlug}`)
+        links = clean(
+          [
+            { url: courseUrl, label: `كل دروس ${course?.titleAr ?? "الكورس"}` },
+            { url: routeUrl(`courses/${course?.animalSlug}/${courseSlug}/exam`), label: "امتحان الكورس" },
+            ...lessonsOf(courseSlug),
+          ],
+          page.url,
+          10,
+        )
+      } else if (seg[0] === "courses" && seg.length === 3) {
+        const course = courses.find((c) => c.slug === seg[2])
+        links = clean(
+          [
+            { url: routeUrl(`courses/${seg[1]}`), label: animals.find((a) => a.slug === seg[1])?.nameAr ?? "الكورسات" },
+            { url: routeUrl(`courses/${seg[1]}/${seg[2]}/exam`), label: `امتحان ${course?.titleAr ?? "الكورس"}` },
+            ...lessonsOf(seg[2]),
+          ],
+          page.url,
+          12,
+        )
+      } else if (seg[0] === "companies" && seg[1]) {
+        links = clean(
+          [
+            { url: routeUrl("companies"), label: "كل الشركات" },
+            ...companies.map((c) => ({ url: routeUrl(`companies/${c.id}`), label: c.name })),
+          ],
+          page.url,
+          8,
+        )
+      }
+      return { ...page, body: page.body ?? page.description, links }
+    })
+  }
+
+  const pages = (): Page[] => withLinks([
     ...ROUTES.map((r) => ({
       dir: r.path,
       url: routeUrl(r.path),
@@ -148,9 +262,26 @@ function seoFiles(): Plugin {
       title: `${c.title} | VetMed`,
       description: `حالة سريرية منشورة: ${c.title} — ${c.animalTypeAr}، ${c.category}. ملخص تعليمي بالتاريخ المرضي والأعراض والتشخيص والعلاج والنتيجة، مع مصدرها المنشور.`,
     })),
-  ]
+  ])
 
-  const withMeta = (html: string, url: string, title: string, description: string) => {
+  // نص ثابت جوه #root: بيتشال أول ما React يشتغل، وبيفضل موجود في الـ HTML
+  // لأي حد بيقرأ الصفحة من غير جافاسكريبت.
+  const fallback = (page: Page): string => {
+    const items = (page.links ?? [])
+      .map((l) => `<li style="margin:4px 0"><a href="${l.url}" style="color:#2f7d63">${esc(l.label)}</a></li>`)
+      .join("")
+    return (
+      `<div style="max-width:760px;margin:0 auto;padding:28px 20px;font-family:system-ui,'Segoe UI',sans-serif;line-height:1.8;color:#1f2937" dir="rtl">` +
+      `<h1 style="color:#06474a;font-size:26px;margin:0 0 12px">${esc(page.title.split(" | ")[0])}</h1>` +
+      `<p style="margin:0 0 18px">${esc(page.body ?? page.description)}</p>` +
+      (items ? `<ul style="padding-inline-start:22px;margin:0 0 18px">${items}</ul>` : "") +
+      `<p style="margin:0"><a href="${routeUrl("")}" style="color:#06474a;font-weight:700">VetMed — التعليم البيطري</a></p>` +
+      `</div>`
+    )
+  }
+
+  const withMeta = (html: string, page: Page) => {
+    const { url, title, description } = page
     const t = esc(title)
     const d = esc(description)
     const swap = (source: string, pattern: RegExp, value: string) =>
@@ -163,6 +294,9 @@ function seoFiles(): Plugin {
     out = swap(out, /(<meta property="og:description" content=")[^"]*(")/, d)
     out = swap(out, /(<meta name="twitter:title" content=")[^"]*(")/, t)
     out = swap(out, /(<meta name="twitter:description" content=")[^"]*(")/, d)
+    out = out
+      .replace(/(<div id="root">)<!--seo-->[\s\S]*?<!--\/seo-->(<\/div>)/, (_m, a, b) => `${a}${fallback(page)}${b}`)
+      .replace('<div id="root"></div>', () => `<div id="root">${fallback(page)}</div>`)
     return out
   }
 
@@ -187,7 +321,24 @@ function seoFiles(): Plugin {
         `<meta name="twitter:description" content="${desc}" />`,
         `<meta name="twitter:image" content="${image}" />`,
       ].join("\n    ")
-      return { html: html.replace("</head>", `  ${tags}\n  </head>`), tags: [] }
+      const home: Page = {
+        dir: "",
+        url: routeUrl(""),
+        title,
+        description: desc,
+        body: desc,
+        links: [
+          { url: routeUrl("cases"), label: "الحالات السريرية" },
+          { url: routeUrl("courses"), label: "الكورسات" },
+          { url: routeUrl("articles"), label: "المقالات" },
+          { url: routeUrl("categories"), label: "التصنيفات" },
+          ...veterinaryCases.slice(0, 6).map((c) => ({ url: routeUrl(`cases/${c.id}`), label: c.title })),
+        ],
+      }
+      const withHome = html
+        .replace("</head>", `  ${tags}\n  </head>`)
+        .replace('<div id="root"></div>', () => `<div id="root"><!--seo-->${fallback(home)}<!--/seo--></div>`)
+      return { html: withHome, tags: [] }
     },
     generateBundle() {
       // كل صورة مذكورة في heroImage لازم تكون موجودة في public فعلاً، وإلا
@@ -232,7 +383,7 @@ function seoFiles(): Plugin {
         mkdirSync(dir, { recursive: true })
         writeFileSync(
           path.join(dir, "index.html"),
-          withMeta(template, page.url, page.title, page.description),
+          withMeta(template, page),
           "utf-8",
         )
       }
