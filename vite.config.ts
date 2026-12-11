@@ -85,6 +85,7 @@ type Page = {
   description: string
   body?: string
   links?: Link[]
+  jsonLd?: Record<string, unknown>
 }
 
 // Builds robots.txt, sitemap.xml, the canonical / social tags in <head>, and one
@@ -201,7 +202,114 @@ function seoFiles(): Plugin {
           8,
         )
       }
-      return { ...page, body: page.body ?? page.description, links }
+      // Article + BreadcrumbList لكل صفحة حالة أو مقال أو درس. مش بيانات
+      // مخترعة: العنوان والوصف والصورة والمصدر كلهم من نفس الملفات اللي
+      // الصفحة بتتبني منها.
+      const SITE = routeUrl("")
+      const org = { "@type": "Organization", name: "VetMed", url: SITE }
+      const crumbs = (trail: { name: string; url: string }[]) => ({
+        "@type": "BreadcrumbList",
+        itemListElement: trail.map((t, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: t.name,
+          item: t.url,
+        })),
+      })
+      const imageOf = (img?: { src?: string }) => (img?.src ? [abs(img.src)] : undefined)
+      let jsonLd: Record<string, unknown> | undefined
+      if (seg[0] === "cases" && seg[1]) {
+        const c = veterinaryCases.find((x) => x.id === seg[1])
+        if (c) {
+          const article: Record<string, unknown> = {
+            "@type": "Article",
+            headline: c.title,
+            description: page.description,
+            inLanguage: "ar",
+            mainEntityOfPage: { "@type": "WebPage", "@id": page.url },
+            publisher: org,
+            author: org,
+            ...(c.date && /^\d{4}-\d{2}-\d{2}$/.test(c.date) ? { datePublished: c.date } : {}),
+            ...(c.titleEn ? { alternativeHeadline: c.titleEn } : {}),
+            ...(imageOf(c.heroImage) ? { image: imageOf(c.heroImage) } : {}),
+            ...(c.sourceUrl ? { isBasedOn: c.sourceUrl } : {}),
+          }
+          jsonLd = {
+            "@context": "https://schema.org",
+            "@graph": [
+              article,
+              crumbs([
+                { name: "VetMed", url: SITE },
+                { name: "الحالات السريرية", url: routeUrl("cases") },
+                { name: c.title, url: page.url },
+              ]),
+            ],
+          }
+        }
+      } else if (seg[0] === "articles" && seg[1]) {
+        const a = articles.find((x) => x.id === seg[1])
+        if (a) {
+          const article: Record<string, unknown> = {
+            "@type": "Article",
+            headline: a.title,
+            description: page.description,
+            inLanguage: "ar",
+            mainEntityOfPage: { "@type": "WebPage", "@id": page.url },
+            publisher: org,
+            author: org,
+            ...(a.titleEn ? { alternativeHeadline: a.titleEn } : {}),
+            ...(imageOf(a.heroImage) ? { image: imageOf(a.heroImage) } : {}),
+            ...(a.sourceUrl ? { isBasedOn: a.sourceUrl } : {}),
+          }
+          jsonLd = {
+            "@context": "https://schema.org",
+            "@graph": [
+              article,
+              crumbs([
+                { name: "VetMed", url: SITE },
+                { name: "المقالات", url: routeUrl("articles") },
+                { name: a.title, url: page.url },
+              ]),
+            ],
+          }
+        }
+      } else if (seg[0] === "courses" && seg.length === 4 && seg[3] !== "exam") {
+        const course = courses.find((c) => c.slug === seg[2])
+        const animal = animals.find((a) => a.slug === seg[1])
+        const lesson = lessons.find((l) => l.slug === seg[3] && l.courseSlug === seg[2])
+        if (course && lesson) {
+          const article: Record<string, unknown> = {
+            "@type": "Article",
+            headline: lesson.titleAr,
+            description: page.description,
+            inLanguage: "ar",
+            mainEntityOfPage: { "@type": "WebPage", "@id": page.url },
+            publisher: org,
+            author: org,
+            isPartOf: {
+              "@type": "Course",
+              name: course.titleAr,
+              url: routeUrl(`courses/${course.animalSlug}/${course.slug}`),
+              provider: org,
+            },
+            ...(lesson.titleEn ? { alternativeHeadline: lesson.titleEn } : {}),
+          }
+          jsonLd = {
+            "@context": "https://schema.org",
+            "@graph": [
+              article,
+              crumbs([
+                { name: "VetMed", url: SITE },
+                { name: "الكورسات", url: routeUrl("courses") },
+                { name: animal?.nameAr ?? "الكورسات", url: routeUrl(`courses/${seg[1]}`) },
+                { name: course.titleAr, url: routeUrl(`courses/${course.animalSlug}/${course.slug}`) },
+                { name: lesson.titleAr, url: page.url },
+              ]),
+            ],
+          }
+        }
+      }
+      return { ...page, body: page.body ?? page.description, links, jsonLd }
     })
   }
 
@@ -294,6 +402,10 @@ function seoFiles(): Plugin {
     out = swap(out, /(<meta property="og:description" content=")[^"]*(")/, d)
     out = swap(out, /(<meta name="twitter:title" content=")[^"]*(")/, t)
     out = swap(out, /(<meta name="twitter:description" content=")[^"]*(")/, d)
+    if (page.jsonLd) {
+      const json = JSON.stringify(page.jsonLd).replace(/</g, "\\u003c")
+      out = out.replace("</head>", () => `  <script type="application/ld+json">${json}</script>\n  </head>`)
+    }
     out = out
       .replace(/(<div id="root">)<!--seo-->[\s\S]*?<!--\/seo-->(<\/div>)/, (_m, a, b) => `${a}${fallback(page)}${b}`)
       .replace('<div id="root"></div>', () => `<div id="root">${fallback(page)}</div>`)
