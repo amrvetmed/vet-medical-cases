@@ -5,6 +5,7 @@ import type { AnimalGroup, Course, CourseLesson } from './course-types';
 import { validateCourses } from './validateCourses';
 import { cattleBacterialLessons } from './cattle-bacterial';
 import { cattleViralLessons } from './cattle-viral';
+import { cattleParasiticLessons } from './cattle-parasitic';
 
 const animalsRaw: AnimalGroup[] = [
   {
@@ -78,6 +79,15 @@ const coursesRaw: Course[] = [
     descriptionAr: "كورس أمراض الأبقار الفيروسية: الحمى القلاعية والتهاب الفم الحويصلي، والإسهال الفيروسي والمرض المخاطي، والـ Malignant Catarrh والـ IBR & IPV، والحمى الظرفية، والجلد العقدي، والأشكال الجلدية للـ BHV-2، وجدي البقر والجاموس، والثآليل، وسرطان الدم اللمفاوي، وأكاباني، والـ BSE، والتهاب الجلد الصديدي والتهاب الحلمة.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
     lessonsCount: 16,
+  },
+  {
+    slug: "cattle-parasitic",
+    animalSlug: "cattle",
+    titleAr: "أمراض الأبقار الطفيلية",
+    titleEn: "Parasitic Diseases of Cattle",
+    descriptionAr: "كورس أمراض الأبقار الطفيلية: الفاشيولا والديدان المخروطية، والتهاب المعدة والأمعاء الطفيلي والتهاب الشعب الدودي، ومقدمة عن القراد ونقل طفيليات الدم، والبابيزيا والتيليريا والأنابلازما.",
+    creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    lessonsCount: 8,
   },
 ];
 
@@ -5505,6 +5515,7 @@ const lessonsRaw: CourseLesson[] = [
   },
   ...cattleBacterialLessons,
   ...cattleViralLessons,
+  ...cattleParasiticLessons,
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);

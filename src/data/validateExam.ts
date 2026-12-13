@@ -5,9 +5,9 @@ import type { ExamQuestion } from './exam-types';
 
 const ARABIC = /[\u0600-\u06FF]/;
 const HEX64 = /^[a-f0-9]{64}$/;
-const EXPECTED_QUESTIONS = 20;
+const DEFAULT_EXPECTED_QUESTIONS = 20;
 const MAX_PER_LESSON = 2;
-const MIN_LESSONS = 12;
+const DEFAULT_MIN_LESSONS = 12;
 
 const decode = (b64: string) => {
   try {
@@ -19,8 +19,14 @@ const decode = (b64: string) => {
   }
 };
 
-export function validateExam(questions: ExamQuestion[], lessonSlugs: string[]): ExamQuestion[] {
+export function validateExam(
+  questions: ExamQuestion[],
+  lessonSlugs: string[],
+  options: { expectedQuestions?: number; minLessons?: number } = {},
+): ExamQuestion[] {
   const problems: string[] = [];
+  const EXPECTED_QUESTIONS = options.expectedQuestions ?? DEFAULT_EXPECTED_QUESTIONS;
+  const MIN_LESSONS = options.minLessons ?? DEFAULT_MIN_LESSONS;
   const known = new Set(lessonSlugs);
 
   if (questions.length !== EXPECTED_QUESTIONS) {
