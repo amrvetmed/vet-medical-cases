@@ -4,6 +4,7 @@ import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { BottomNav } from '@/components/BottomNav';
 import { ScrollToTop } from '@/components/ScrollToTop';
+import { DeepLinkHistory } from '@/components/DeepLinkHistory';
 import { VisitCounter } from '@/components/VisitCounter';
 
 // كل صفحة في ملف لوحدها وبتتحمّل وقت ما تفتحها بس. ده بيخلّي أول فتحة على
@@ -51,6 +52,7 @@ function PageLoading() {
 function App() {
   return (
     <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+      <DeepLinkHistory />
       <ScrollToTop />
       <VisitCounter />
       <div className="min-h-screen bg-white flex flex-col">

@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Stethoscope } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { BackButton } from '@/components/BackButton';
 
 const navLinks = [
   { path: '/', label: 'الرئيسية' },
@@ -26,6 +27,8 @@ export function Navigation() {
   // وبعد أول تمرير بيرجع أبيض بنص غامق زي باقي الموقع.
   const overDarkHero = /^\/(courses\/[^/]+\/[^/]+|tips(\/|$))/.test(location.pathname);
   const onDark = overDarkHero && !isScrolled && !isOpen;
+  // زرار الرجوع بيظهر في كل صفحة ما عدا الرئيسية
+  const showBack = location.pathname !== '/';
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,8 +64,10 @@ export function Navigation() {
     >
       <nav className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 group">
+          {/* الرجوع + اللوجو */}
+          <div className="flex min-w-0 items-center gap-2">
+            {showBack && <BackButton onDark={onDark} />}
+            <Link to="/" className="flex min-w-0 items-center gap-2 group">
             <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-300 ${onDark ? 'bg-white/15 group-hover:bg-white/25' : 'bg-[#06474a] group-hover:bg-[#49c48c]'}`}>
               <Stethoscope className="w-5 h-5 text-white" />
             </div>
@@ -73,6 +78,8 @@ export function Navigation() {
               <span className={`text-xs ${onDark ? 'text-white/70' : 'text-[#717171]'}`}>التعليم البيطري</span>
             </div>
           </Link>
+
+          </div>
 
           {/* Desktop Navigation */}
           <div className="hidden xl:flex items-center gap-1">
