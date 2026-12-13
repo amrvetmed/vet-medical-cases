@@ -26,7 +26,10 @@ export function Navigation() {
   const location = useLocation();
   // صفحات الكورس والدرس بتبدأ بهيرو غامق، فالهيدر بيفضل شفاف ونصه أبيض فوقه،
   // وبعد أول تمرير بيرجع أبيض بنص غامق زي باقي الموقع.
-  const overDarkHero = /^\/(courses\/[^/]+\/[^/]+|tips(\/|$))/.test(location.pathname);
+  // صفحات الكورس والدرس والنصائح بس هي اللي ليها هيدر غامق؛ صفحة الامتحان ملهاش هيدر غامق
+  const overDarkHero =
+    /^\/tips(\/|$)/.test(location.pathname) ||
+    (/^\/courses\/[^/]+\/[^/]+(\/[^/]+)?$/.test(location.pathname) && !/\/exam$/.test(location.pathname));
   const onDark = overDarkHero && !isScrolled && !isOpen;
   // زرار الرجوع بيظهر في كل صفحة ما عدا الرئيسية
   const showBack = location.pathname !== '/';

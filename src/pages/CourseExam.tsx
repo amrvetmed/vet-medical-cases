@@ -83,7 +83,7 @@ export function CourseExam() {
   };
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="mx-auto max-w-3xl px-4 pt-24 pb-10 md:pt-28">
       <nav className="mb-6 text-sm text-[var(--muted-ink)]">
         <Link to="/courses" className="hover:underline">الكورسات</Link>
         <span className="mx-2">/</span>
