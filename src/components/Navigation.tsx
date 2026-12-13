@@ -24,7 +24,7 @@ export function Navigation() {
   const location = useLocation();
   // صفحات الكورس والدرس بتبدأ بهيرو غامق، فالهيدر بيفضل شفاف ونصه أبيض فوقه،
   // وبعد أول تمرير بيرجع أبيض بنص غامق زي باقي الموقع.
-  const overDarkHero = /^\/courses\/[^/]+\/[^/]+/.test(location.pathname);
+  const overDarkHero = /^\/(courses\/[^/]+\/[^/]+|tips(\/|$))/.test(location.pathname);
   const onDark = overDarkHero && !isScrolled;
 
   useEffect(() => {
