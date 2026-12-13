@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Filter, ChevronLeft, Stethoscope } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import { NewBadge } from '@/components/NewBadge';
+import { isNew } from '@/lib/new-content';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -233,6 +235,7 @@ export function Cases() {
                   )}
                   <CardContent className="p-6">
                     <div className="flex items-center gap-2 mb-3 flex-wrap">
+                      {isNew('case', caseItem.id) && <NewBadge />}
                       <Badge className="bg-[var(--brand)] text-white">
                         {caseItem.animalTypeAr}
                       </Badge>

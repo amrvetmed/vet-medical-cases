@@ -1,6 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, ListOrdered } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import { NewBadge } from '@/components/NewBadge';
+import { isNew } from '@/lib/new-content';
 import { ResumeCard } from '@/components/ResumeCard';
 import { useProgressMap } from '@/lib/app-store';
 import { Card, CardContent } from '@/components/ui/card';
@@ -83,6 +85,7 @@ export function CourseLessons() {
                         {done ? '✓' : lesson.order}
                       </span>
                       <div className="min-w-0 flex-1">
+                        {isNew('lesson', `${course.slug}/${lesson.slug}`) && <NewBadge className="mb-1" />}
                         <p className="font-semibold text-[var(--ink)] leading-snug">{lesson.titleAr}</p>
                         <p className="text-xs text-[var(--muted-ink)] mt-0.5">
                           {lesson.lectureAr}

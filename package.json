@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "added:index": "node scripts/added-index.mjs",
+    "prebuild": "node scripts/added-index.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
