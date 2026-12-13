@@ -212,6 +212,11 @@ export function Cases() {
           {filteredCases.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {filteredCases.map((caseItem, index) => (
+                <Link
+                  to={`/cases/${caseItem.id}`}
+                  aria-label={caseItem.title}
+                  className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+                >
                 <Card
                   key={caseItem.id}
                   className="card-hover overflow-hidden border-0 shadow-lg bg-white"
@@ -261,16 +266,14 @@ export function Cases() {
                         <p>{caseItem.veterinarian}</p>
                         <p className="text-xs" dir="ltr">{caseItem.date}</p>
                       </div>
-                      <Link
-                        to={`/cases/${caseItem.id}`}
-                        className="text-[#49c48c] hover:text-[#3db37d] text-sm font-medium inline-flex items-center gap-1"
-                      >
+                      <span className="text-[#49c48c] text-sm font-medium inline-flex items-center gap-1">
                         عرض التفاصيل
                         <ChevronLeft className="w-4 h-4" />
-                      </Link>
+                      </span>
                     </div>
                   </CardContent>
                 </Card>
+                </Link>
               ))}
             </div>
           ) : (

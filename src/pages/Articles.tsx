@@ -118,6 +118,12 @@ export function Articles() {
               <Badge className="bg-[#f0f9f4] text-[#06474a]">مقال مميز</Badge>
             </div>
             <Card className="overflow-hidden border-0 shadow-xl">
+              {/* الكارت المميز كله لينك واحد */}
+              <Link
+                to={`/articles/${featuredArticle.id}`}
+                aria-label={featuredArticle.title}
+                className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+              >
               <CardContent className="p-8 lg:p-12">
                 <div className="flex flex-wrap items-center gap-3 mb-4">
                   <Badge className="bg-[#49c48c] text-white">{featuredArticle.category}</Badge>
@@ -143,13 +149,12 @@ export function Articles() {
                     {featuredArticle.readMinutes ?? 4} دقائق قراءة
                   </span>
                 </div>
-                <Link to={`/articles/${featuredArticle.id}`}>
-                  <Button className="bg-[#06474a] hover:bg-[#0a5a5e] text-white">
-                    قراءة المقال
-                    <ChevronLeft className="w-4 h-4 mr-2" />
-                  </Button>
-                </Link>
+                <span className="inline-flex h-9 items-center justify-center gap-2 rounded-md bg-[#06474a] px-4 py-2 text-sm font-medium text-white">
+                  قراءة المقال
+                  <ChevronLeft className="w-4 h-4" />
+                </span>
               </CardContent>
+              </Link>
             </Card>
           </div>
         </section>

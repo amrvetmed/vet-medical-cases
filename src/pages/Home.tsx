@@ -210,37 +210,61 @@ export function Home() {
                 icon: Stethoscope,
                 title: 'حالات سريرية',
                 description: 'حالات بيطرية حقيقية مع تفاصيل التشخيص والعلاج كما وردت في المصدر',
+                href: '/cases',
               },
               {
                 icon: BookOpen,
                 title: 'محتوى تعليمي',
-                description: 'مقالات تعليمية من أحدث ما نُشر في الأدبيات البيطرية',
+                description: 'كورسات مرتبة درس ورا درس، ومقالات من أحدث ما نُشر في الأدبيات البيطرية',
+                href: '/courses',
+                extra: { href: '/articles', label: 'المقالات' },
               },
               {
                 icon: Users,
                 title: 'نصائح عملية',
-                description: 'نصائح عملية مستخلصة من الحالات المنشورة',
+                description: 'نصائح عملية من طبيب بيطري شغال في العيادة',
+                href: '/tips',
               },
               {
                 icon: Award,
                 title: 'محتوى متجدد',
                 description: 'حالات ومقالات جديدة بتتضاف باستمرار من أحدث ما اتنشر علميًا',
+                href: '/articles',
               },
             ].map((service, index) => (
               <Card
                 key={index}
-                className="reveal card-hover border-[#eaeaea] bg-white"
+                className="reveal card-hover flex flex-col border-[#eaeaea] bg-white"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <CardContent className="p-6 text-center">
-                  <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mx-auto mb-4">
-                    <service.icon className="w-8 h-8 text-[#49c48c]" />
-                  </div>
-                  <h3 className="text-lg font-semibold text-[#06474a] mb-2">
-                    {service.title}
-                  </h3>
-                  <p className="text-[#717171] text-sm">{service.description}</p>
-                </CardContent>
+                {/* الكارت كله لينك واحد: الضغط على أي حاجة فيه بتفتح القسم */}
+                <Link
+                  to={service.href}
+                  aria-label={service.title}
+                  className="block flex-1 rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+                >
+                  <CardContent className={`p-6 text-center ${'extra' in service && service.extra ? 'pb-3' : ''}`}>
+                    <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mx-auto mb-4">
+                      <service.icon className="w-8 h-8 text-[#49c48c]" />
+                    </div>
+                    <h3 className="text-lg font-semibold text-[#06474a] mb-2">
+                      {service.title}
+                    </h3>
+                    <p className="text-[#717171] text-sm">{service.description}</p>
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-[#2f7d63]">
+                      افتح القسم
+                      <ChevronLeft className="h-4 w-4" />
+                    </span>
+                  </CardContent>
+                </Link>
+                {'extra' in service && service.extra ? (
+                  <Link
+                    to={service.extra.href}
+                    className="mx-auto mb-5 block w-fit rounded-full border border-[#49c48c] px-3 py-1 text-xs font-semibold text-[#2f7d63] hover:bg-[#f0f9f4]"
+                  >
+                    {service.extra.label}
+                  </Link>
+                ) : null}
               </Card>
             ))}
           </div>
@@ -273,6 +297,12 @@ export function Home() {
                   key={caseItem.id}
                   className="card-hover overflow-hidden border-0 shadow-lg bg-white"
                 >
+                  {/* الكارت كله لينك واحد: أي ضغطة جواه بتفتح الحالة */}
+                  <Link
+                    to={`/cases/${caseItem.id}`}
+                    aria-label={caseItem.title}
+                    className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+                  >
                   <CardContent className="p-6">
                     <div className="flex items-center gap-2 mb-3 flex-wrap">
                       <Badge className="bg-[#06474a] text-white">{caseItem.animalTypeAr}</Badge>
@@ -291,14 +321,12 @@ export function Home() {
                     <p className="text-sm text-[#717171] mb-3 line-clamp-2 text-right" dir="ltr">
                       {caseItem.titleEn}
                     </p>
-                    <Link
-                      to={`/cases/${caseItem.id}`}
-                      className="text-[#49c48c] hover:text-[#3db37d] text-sm font-medium inline-flex items-center gap-1"
-                    >
+                    <span className="text-[#49c48c] text-sm font-medium inline-flex items-center gap-1">
                       عرض التفاصيل
                       <ChevronLeft className="w-4 h-4" />
-                    </Link>
+                    </span>
                   </CardContent>
+                  </Link>
                 </Card>
               ))}
             </div>
@@ -402,19 +430,23 @@ export function Home() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {latestArticles.map((article) => (
                 <Card key={article.id} className="card-hover border-0 shadow-lg bg-white">
+                  {/* الكارت كله لينك واحد */}
+                  <Link
+                    to={`/articles/${article.id}`}
+                    aria-label={article.title}
+                    className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+                  >
                   <CardContent className="p-6">
                     <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">{article.category}</Badge>
                     <h3 className="text-lg font-semibold text-[#06474a] mb-2">{article.title}</h3>
                     <p className="text-xs text-[#717171] mb-2 line-clamp-2" dir="ltr">{article.titleEn}</p>
                     <p className="text-sm text-[#717171] line-clamp-3 text-left" dir="ltr">{article.excerpt}</p>
-                    <Link
-                      to={`/articles/${article.id}`}
-                      className="mt-4 inline-flex items-center gap-1 text-[#49c48c] hover:text-[#3db37d] text-sm font-medium"
-                    >
+                    <span className="mt-4 inline-flex items-center gap-1 text-[#49c48c] text-sm font-medium">
                       اقرأ المقال
                       <ChevronLeft className="w-4 h-4" />
-                    </Link>
+                    </span>
                   </CardContent>
+                  </Link>
                 </Card>
               ))}
             </div>
@@ -460,6 +492,12 @@ export function Home() {
             {animals.map((animal) => {
               return (
                 <Card key={animal.slug} className="card-hover border-0 shadow-lg bg-white">
+                  {/* الكارت كله لينك واحد */}
+                  <Link
+                    to={`/courses/${animal.slug}`}
+                    aria-label={animal.nameAr}
+                    className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+                  >
                   <CardContent className="p-6">
                     <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">
                       {animal.courses} كورس · {animal.lessons} درس
@@ -468,14 +506,12 @@ export function Home() {
                     <p className="text-sm text-[#717171] mb-4 leading-relaxed line-clamp-2">
                       {animal.descriptionAr}
                     </p>
-                    <Link
-                      to={`/courses/${animal.slug}`}
-                      className="inline-flex items-center gap-1 text-[#49c48c] hover:text-[#3db37d] text-sm font-medium"
-                    >
+                    <span className="inline-flex items-center gap-1 text-[#49c48c] text-sm font-medium">
                       ابدأ من الكورسات
                       <ChevronLeft className="w-4 h-4" />
-                    </Link>
+                    </span>
                   </CardContent>
+                  </Link>
                 </Card>
               );
             })}
