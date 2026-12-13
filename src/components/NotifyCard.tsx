@@ -173,7 +173,7 @@ export function NotifyCard() {
             <div className="mt-3 space-y-2 border-t border-[var(--line)] pt-3">
               <p className="text-xs leading-relaxed text-[var(--muted-ink)]">
                 الإشعارات اتفعّلت. النص اللي تحت ده هو اللي بيخلّي الإشعارات توصل لموبايلك، فاضغط
-                «انسخ» وابعته لإنستنكت على واتساب وهو يكمّل الباقي.
+                «انسخ» وابعته لإنستنكت في التطبيق وهو يكمّل الباقي.
               </p>
               <textarea
                 readOnly
