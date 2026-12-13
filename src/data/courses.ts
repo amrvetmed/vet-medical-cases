@@ -3,6 +3,7 @@
 // (لو حقل ناقص أو رجع اسم محاضر أو طلع درس أقصر من اللازم، البناء بيفشل).
 import type { AnimalGroup, Course, CourseLesson } from './course-types';
 import { validateCourses } from './validateCourses';
+import { cattleBacterialLessons } from './cattle-bacterial';
 
 const animalsRaw: AnimalGroup[] = [
   {
@@ -22,6 +23,12 @@ const animalsRaw: AnimalGroup[] = [
     nameAr: "الكلاب والقطط",
     nameEn: "Dogs & Cats",
     descriptionAr: "أمراض الكلاب والقطط، ملخصات محاضرات مرتبة درس ورا درس.",
+  },
+  {
+    slug: "cattle",
+    nameAr: "الأبقار",
+    nameEn: "Cattle",
+    descriptionAr: "أمراض الأبقار، ملخصات محاضرات مرتبة درس ورا درس.",
   },
 ];
 
@@ -52,6 +59,15 @@ const coursesRaw: Course[] = [
     descriptionAr: "كورس أمراض الكلاب والقطط: الفيروسية زي Parvovirus & Distemper & Rabies، والبكتيرية زي Leptospirosis & Kennel cough، والفطرية، وأمراض القطط زي Panleukopenia & FIP & FeLV، والطفيليات الخارجية والداخلية والأمراض المنقولة بالقراد.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
     lessonsCount: 31,
+  },
+  {
+    slug: "cattle-bacterial",
+    animalSlug: "cattle",
+    titleAr: "أمراض الأبقار البكتيرية",
+    titleEn: "Bacterial Diseases of Cattle",
+    descriptionAr: "كورس أمراض الأبقار البكتيرية: أمراض الجلد زي ESD & IBK & Lumpy Jaw & Wooden Tongue، والكلوستريديا زي Blackleg & Bacillary Hemoglobinuria، والضرع والتناسلية زي Mastitis & Brucella & TB & Johne's disease، والتنفسية زي Hemorrhagic septicemia & CBPP & Shipping fever، وكمان Leptospirosis & Anthrax.",
+    creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    lessonsCount: 15,
   },
 ];
 
@@ -5477,7 +5493,7 @@ const lessonsRaw: CourseLesson[] = [
     examPoints: [
     ],
   },
-
+  ...cattleBacterialLessons,
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);

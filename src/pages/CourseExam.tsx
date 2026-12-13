@@ -3,6 +3,8 @@ import { Link, useParams } from 'react-router-dom';
 import { EXAM_SALT, HORSES_EXAM } from '../data/exam';
 import { SHEEP_EXAM, SHEEP_EXAM_SALT } from '../data/sheep-exam';
 import { PETS_EXAM, PETS_EXAM_SALT } from '../data/pets-exam';
+import { CATTLE_BACTERIAL_EXAM, CATTLE_BACTERIAL_EXAM_SALT } from '../data/cattle-bacterial-exam';
+import type { ExamQuestion } from '../data/exam-types';
 import { getAnimal, getCourse } from '@/data/courses-index';
 
 /**
@@ -35,10 +37,15 @@ const decodeExplanation = (b64: string) => {
 export function CourseExam() {
   const { animal = 'horses', course = 'horse-diseases' } = useParams();
   const base = `/courses/${animal}/${course}`;
-  const isSheep = course === 'sheep-diseases';
-  const isPets = course === 'pets-diseases';
-  const questions = isSheep ? SHEEP_EXAM : isPets ? PETS_EXAM : HORSES_EXAM;
-  const salt = isSheep ? SHEEP_EXAM_SALT : isPets ? PETS_EXAM_SALT : EXAM_SALT;
+  const exams: Record<string, { questions: ExamQuestion[]; salt: string }> = {
+    'horse-diseases': { questions: HORSES_EXAM, salt: EXAM_SALT },
+    'sheep-diseases': { questions: SHEEP_EXAM, salt: SHEEP_EXAM_SALT },
+    'pets-diseases': { questions: PETS_EXAM, salt: PETS_EXAM_SALT },
+    'cattle-bacterial': { questions: CATTLE_BACTERIAL_EXAM, salt: CATTLE_BACTERIAL_EXAM_SALT },
+  };
+  const exam = exams[course] ?? exams['horse-diseases'];
+  const questions = exam.questions;
+  const salt = exam.salt;
   const animalRec = getAnimal(animal);
   const courseRec = getCourse(course);
 
