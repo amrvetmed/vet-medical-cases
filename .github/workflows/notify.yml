@@ -65,12 +65,10 @@ jobs:
         env:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
+          PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
         run: |
-          if [ -z "$PUSH_SUBSCRIPTION" ]; then
-            echo "::warning::PUSH_SUBSCRIPTION is not set yet, so no notification was sent. Open the app and save the subscription it copies."
-            exit 0
-          fi
           mkdir -p /tmp/pushsend && cd /tmp/pushsend
           npm init -y > /dev/null
           npm i web-push@3 > /dev/null
@@ -97,12 +95,10 @@ jobs:
         env:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
+          PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
         run: |
-          if [ -z "$PUSH_SUBSCRIPTION" ]; then
-            echo "::warning::PUSH_SUBSCRIPTION is not set yet, so no notification was sent. Open the app and save the subscription it copies."
-            exit 0
-          fi
           mkdir -p /tmp/pushsend && cd /tmp/pushsend
           npm init -y > /dev/null
           npm i web-push@3 > /dev/null

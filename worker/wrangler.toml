@@ -1,0 +1,10 @@
+name = "vetmed-push"
+main = "push-store.js"
+compatibility_date = "2026-11-01"
+
+# مخزن اشتراكات الإشعارات (KV). الاسم ده عام، والمفاتيح بتبقى hash للـ endpoint.
+[[kv_namespaces]]
+binding = "PUSH_KV"
+id = "e6eb76883d7d4f8b8f30d03565318e1d"
+
+# المفتاح السري لقراءة القائمة بيتحط من بره: wrangler secret put PUSH_SHARED_SECRET

@@ -6,9 +6,23 @@ export const VAPID_PUBLIC_KEY =
   'BKOVEviizJKEQGqXiOinau_unXyesdntIABnXlBkYscncGGZ9mjF5ac5ng10t3nnCDiazrjOgSBDXXjiAXSV8Yk';
 
 // اسم السر اللي بيتحفظ فيه الاشتراك، وصفحة إضافته في الريبو.
-export const SUBSCRIPTION_SECRET_NAME = 'PUSH_SUBSCRIPTION';
-export const SECRET_PAGE_URL =
-  'https://github.com/amrvetmed/vet-medical-cases/settings/secrets/actions/new';
+// مخزن الاشتراكات: عامل Cloudflare صغير بياخد الاشتراك ويحفظه، والتسليم من GitHub Actions.
+export const PUSH_STORE_URL = 'https://vetmed-push.amrvetmed.workers.dev';
+
+// بتبعت الاشتراك للمخزن. المسار ده كتابة بس، ومفيش أي مفتاح بيوصل للمتصفح.
+export async function storeSubscription(sub: PushSubscription): Promise<boolean> {
+  const body = sub.toJSON();
+  try {
+    const res = await fetch(`${PUSH_STORE_URL}/subscribe`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ endpoint: body.endpoint, keys: body.keys }),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
 
 export function pushSupported(): boolean {
   return (
