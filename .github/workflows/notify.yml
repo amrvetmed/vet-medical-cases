@@ -67,7 +67,6 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
           PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
-          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
         run: |
           mkdir -p /tmp/pushsend && cd /tmp/pushsend
           npm init -y > /dev/null
@@ -97,7 +96,6 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
           PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
-          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
         run: |
           mkdir -p /tmp/pushsend && cd /tmp/pushsend
           npm init -y > /dev/null

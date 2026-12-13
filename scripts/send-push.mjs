@@ -1,6 +1,5 @@
 // يبعت الإشعار من GitHub Actions لكل المشتركين المحفوظين في المخزن.
 // القائمة بتيجي من الـ Worker بمفتاح سري، والاشتراكات الميتة بتتشال.
-// لو PUSH_SUBSCRIPTION موجود (المسار القديم لجهاز واحد) بيتبعت له كمان.
 import { readFileSync } from 'node:fs';
 import webpush from 'web-push';
 
@@ -8,7 +7,6 @@ const publicKey = process.env.VAPID_PUBLIC_KEY;
 const privateKey = process.env.VAPID_PRIVATE_KEY;
 const storeUrl = (process.env.PUSH_STORE_URL || '').replace(/\/$/, '');
 const sharedSecret = process.env.PUSH_SHARED_SECRET;
-const legacySubscription = process.env.PUSH_SUBSCRIPTION;
 const subject = 'https://github.com/amrvetmed/vet-medical-cases';
 
 if (!publicKey || !privateKey) {
@@ -49,17 +47,6 @@ async function loadSubscribers() {
     console.log('subscribers in the store:', subscribers.length);
   } else {
     console.log('PUSH_STORE_URL or PUSH_SHARED_SECRET is missing, so no fan-out list.');
-  }
-  if (legacySubscription) {
-    try {
-      const legacy = JSON.parse(legacySubscription);
-      if (!subscribers.some((s) => s.subscription.endpoint === legacy.endpoint)) {
-        subscribers.push({ id: null, subscription: legacy });
-        console.log('plus the single saved subscription (legacy path)');
-      }
-    } catch {
-      console.log('PUSH_SUBSCRIPTION is not valid JSON, ignoring it');
-    }
   }
   return subscribers;
 }
