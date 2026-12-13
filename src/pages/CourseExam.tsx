@@ -92,11 +92,11 @@ export function CourseExam() {
         <Link to={base} className="hover:underline">{courseRec?.titleAr ?? course}</Link>
       </nav>
 
-      <h1 className="mb-2 text-2xl font-bold text-[#111827]">
+      <h1 className="mb-2 text-2xl font-bold text-[var(--ink)]">
         امتحان كورس {courseRec?.titleAr ?? ''}
         <span className="ms-2 text-sm font-normal text-[var(--muted-ink)]">Course exam</span>
       </h1>
-      <p className="mb-8 text-sm text-[#4b5563]" dir="rtl">
+      <p className="mb-8 text-sm text-[var(--muted-ink)]" dir="rtl">
         {questions.length} سؤال اختيار من متعدد، إنجليزي. كل سؤال بيتجاوب مرة واحدة، وبعدها
         بيظهر الاختيار الصح وشرح قصير بيرجّعك للدرس. النتيجة في الآخر ومعاها الدروس اللي
         محتاجة مراجعة.
@@ -107,7 +107,7 @@ export function CourseExam() {
           const state = answers[q.id];
           return (
             <li key={q.id} className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-5" dir="ltr">
-              <p className="mb-4 text-base font-semibold text-[#111827]" dir="ltr">
+              <p className="mb-4 text-base font-semibold text-[var(--ink)]" dir="ltr">
                 {qi + 1}. {q.prompt}
               </p>
               <ul className="space-y-2">
@@ -127,10 +127,10 @@ export function CourseExam() {
                           locked && isCorrect
                             ? 'border-[#49c48c] bg-[var(--tint)] font-semibold text-[var(--ok-ink)]'
                             : isPicked
-                              ? 'border-[#dc2626] bg-[#fef2f2] text-[#7f1d1d]'
+                              ? 'border-[var(--danger-line)] bg-[var(--danger-bg)] text-[var(--danger-ink)]'
                               : locked
-                                ? 'border-[var(--line)] bg-[var(--surface)] text-[#9ca3af]'
-                                : 'border-[var(--line)] bg-[var(--surface)] text-[#1f2937] hover:border-[#49c48c] hover:bg-[#f7fdfa]',
+                                ? 'border-[var(--line)] bg-[var(--surface)] text-[var(--muted-ink)]'
+                                : 'border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] hover:border-[#49c48c] hover:bg-[var(--tint)]',
                         ].join(' ')}
                       >
                         <span className="me-2 font-mono text-xs text-[var(--muted-ink)]">
@@ -145,7 +145,7 @@ export function CourseExam() {
                 })}
               </ul>
               {state && (
-                <div className="mt-4 rounded-lg bg-[#f9fafb] p-3 text-sm text-[#374151]" dir="ltr">
+                <div className="mt-4 rounded-lg bg-[var(--page)] p-3 text-sm text-[var(--ink)]" dir="ltr">
                   <p>{decodeExplanation(q.explanationB64)}</p>
                   <Link
                     to={`${base}/${q.lesson}`}
@@ -186,7 +186,7 @@ export function CourseExam() {
             ) : (
               <>
                 <p className="mt-3 text-sm font-semibold text-[#7f1d1d]">Reread these lessons:</p>
-                <ul className="mt-2 space-y-1 text-sm text-[#374151]">
+                <ul className="mt-2 space-y-1 text-sm text-[var(--ink)]">
                   {missed.map((q) => (
                     <li key={q.id}>
                       Question {questions.findIndex((x) => x.id === q.id) + 1} —{' '}

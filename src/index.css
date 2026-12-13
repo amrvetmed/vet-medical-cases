@@ -459,3 +459,18 @@
   color: var(--muted-ink);
   opacity: 1;
 }
+
+/* أزرار النعناع في الوضع الليلي: النص الغامق بيقرا أوضح من الأبيض */
+[data-theme='dark'] [class*="bg-[#49c48c]"][class*="text-white"],
+[data-theme='dark'] [class*="bg-[#3db37d]"][class*="text-white"],
+[data-theme='dark'] [class*="bg-[var(--accent)]"][class*="text-white"] {
+  color: #06231f;
+}
+[data-theme='dark'] [class*="bg-[#49c48c]"][class*="text-white"] svg,
+[data-theme='dark'] [class*="bg-[#3db37d]"][class*="text-white"] svg {
+  color: #06231f;
+}
+/* شريحة «صورة» تحت الصور: لونها في الغامق بيحتاج يفتح شوية عشان تقرا */
+[data-theme='dark'] [class*="text-[#3f9c74]"] {
+  color: var(--accent-ink);
+}

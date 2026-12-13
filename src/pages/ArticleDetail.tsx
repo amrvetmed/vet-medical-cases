@@ -59,7 +59,7 @@ export function ArticleDetail() {
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-3 gap-10">
             <article className="lg:col-span-2">
-              <div className="text-[17px] text-[#333] leading-8 text-left" dir="ltr">
+              <div className="text-[17px] text-[var(--ink)] leading-8 text-left" dir="ltr">
                 {paragraphs.map((p, i) => (
                   <div key={i}>
                     <p className="mb-5">{p}</p>
