@@ -10,6 +10,7 @@ import { veterinaryCases } from '@/data/cases';
 import { Comments } from '@/components/Comments';
 import { ContentFigure } from '@/components/ContentFigure';
 import { SaveButton } from '@/components/SaveButton';
+import { ShareButton } from '@/components/ShareButton';
 
 export function CaseDetail() {
   const { id } = useParams<{ id: string }>();
@@ -92,7 +93,7 @@ export function CaseDetail() {
               </Link>
             </Button>
 
-            <div className="mb-4">
+            <div className="mb-4 flex flex-wrap items-center gap-2">
               <SaveButton
                 tone="light"
                 item={{
@@ -102,6 +103,11 @@ export function CaseDetail() {
                   href: `/cases/${caseItem.id}`,
                   meta: `${caseItem.animalTypeAr} · ${caseItem.category}`,
                 }}
+              />
+              <ShareButton
+                title={`${caseItem.title} | VetMed`}
+                text={`${caseItem.title} — حالة سريرية على VetMed`}
+                path={`cases/${caseItem.id}`}
               />
             </div>
 

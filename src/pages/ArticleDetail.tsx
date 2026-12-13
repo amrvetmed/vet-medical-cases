@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { ContentFigure } from '@/components/ContentFigure';
 import { Card, CardContent } from '@/components/ui/card';
 import { articles } from '@/data/articles';
+import { ShareButton } from '@/components/ShareButton';
 
 export function ArticleDetail() {
   const { id } = useParams();
@@ -52,6 +53,14 @@ export function ArticleDetail() {
           <p className="text-base md:text-lg text-white/80 leading-relaxed" dir="ltr">
             {article.titleEn}
           </p>
+          <div className="mt-5">
+            <ShareButton
+              tone="dark"
+              title={`${article.title} | VetMed`}
+              text={`${article.title} — مقال على VetMed`}
+              path={`articles/${article.id}`}
+            />
+          </div>
         </div>
       </section>
 

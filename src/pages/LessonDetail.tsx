@@ -6,6 +6,7 @@ import { getAnimal, getCourse, getLesson, lessonNeighbours } from '@/data/course
 import { headingLabel } from '@/data/course-headings';
 import { LessonCell, LessonHeading, LessonList, LessonParagraphs } from '@/components/LessonText';
 import { SaveButton } from '@/components/SaveButton';
+import { ShareButton } from '@/components/ShareButton';
 import { setLessonDone, setResume, useProgressMap } from '@/lib/app-store';
 
 export function LessonDetail() {
@@ -59,7 +60,7 @@ export function LessonDetail() {
           <h1 className="text-2xl md:text-4xl font-bold leading-tight">{lesson.titleAr}</h1>
           {lesson.titleEn && <p className="text-white/70 mt-2 text-sm md:text-base">{lesson.titleEn}</p>}
           {lesson.summaryAr && <p className="text-white/80 mt-4 leading-relaxed">{lesson.summaryAr}</p>}
-          <div className="mt-4">
+          <div className="mt-4 flex flex-wrap items-center gap-2">
             <SaveButton
               item={{
                 type: 'lesson',
@@ -68,6 +69,12 @@ export function LessonDetail() {
                 href: `${base}/${lesson.slug}`,
                 meta: course.titleAr,
               }}
+            />
+            <ShareButton
+              tone="dark"
+              title={`${lesson.titleAr} | ${course.titleAr} | VetMed`}
+              text={`${lesson.titleAr} — درس على VetMed`}
+              path={`courses/${animalSlug}/${course.slug}/${lesson.slug}`}
             />
           </div>
         </div>
