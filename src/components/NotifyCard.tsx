@@ -86,12 +86,19 @@ export function NotifyCard() {
               <Bell className="mt-0.5 h-4 w-4 shrink-0 text-[#49c48c]" />
               الإشعارات مقفولة للموقع من كروم، ومحتاجة تتفتح من إعدادات كروم نفسه:
             </p>
-            <ol className="mt-2 list-decimal space-y-1 pe-5 text-xs leading-relaxed text-[var(--muted-ink)]">
-              <li>افتح تطبيق كروم نفسه، مش تطبيق VetMed.</li>
-              <li>اضغط النقاط التلاتة فوق، وبعدها الإعدادات.</li>
-              <li>إعدادات المواقع، وبعدها الإشعارات.</li>
-              <li>دوّر على VetMed في القائمة واختار «السماح».</li>
-              <li>ارجع هنا واضغط «فعّل» تاني.</li>
+            <ol className="mt-2 space-y-1 text-xs leading-relaxed text-[var(--muted-ink)]">
+              {[
+                'افتح تطبيق كروم نفسه، مش تطبيق VetMed.',
+                'اضغط النقاط التلاتة فوق، وبعدها الإعدادات.',
+                'إعدادات المواقع، وبعدها الإشعارات.',
+                'دوّر على VetMed في القائمة واختار «السماح».',
+                'ارجع هنا واضغط «فعّل» تاني.',
+              ].map((step, i) => (
+                <li key={step} className="flex gap-1.5">
+                  <span className="shrink-0 font-semibold text-[#49c48c]">{i + 1}.</span>
+                  <span>{step}</span>
+                </li>
+              ))}
             </ol>
             <p className="mt-2 font-mono text-[10px] leading-relaxed text-[var(--muted-ink)]" dir="ltr">
               Notification.permission = {detail ? detail.permission : 'denied'}
