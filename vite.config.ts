@@ -89,6 +89,65 @@ const ROUTES: { path: string; title: string; description: string }[] = [
   },
 ]
 
+// نسخة صغيرة من المحتوى للصفحة الرئيسية: الأرقام وأحدث ٣ حالات وأحدث ٣
+// مقالات وقائمة الحيوانات. الصفحة الرئيسية مش محتاجة تحمّل كل دروس الكورسات
+// وكل نص الحالات عشان تعرض الأرقام، والفرق كبير على النت البطيء.
+// الأرقام بتتحسب من نفس الملفات الحقيقية وقت البناء، فمفيش أي نسخة تانية تتأخر
+// عن المحتوى.
+function contentIndex(): Plugin {
+  const VIRTUAL = "virtual:content-index"
+  const RESOLVED = "\0" + VIRTUAL
+  return {
+    name: "vetmed-content-index",
+    resolveId(id) {
+      if (id === VIRTUAL) return RESOLVED
+      return null
+    },
+    load(id) {
+      if (id !== RESOLVED) return null
+      const index = {
+        counts: {
+          cases: veterinaryCases.length,
+          articles: articles.length,
+          lessons: lessons.length,
+        },
+        latestCases: [...veterinaryCases]
+          .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
+          .slice(0, 3)
+          .map((c) => ({
+            id: c.id,
+            title: c.title,
+            titleEn: c.titleEn,
+            animalTypeAr: c.animalTypeAr,
+            system: c.system,
+            sourceYear: c.sourceYear ?? "",
+            origin: c.origin ?? "",
+          })),
+        latestArticles: articles.slice(0, 3).map((a) => ({
+          id: a.id,
+          title: a.title,
+          titleEn: a.titleEn,
+          category: a.category,
+          excerpt: a.excerpt,
+        })),
+        animals: animals
+          .map((a) => {
+            const mine = courses.filter((c) => c.animalSlug === a.slug)
+            return {
+              slug: a.slug,
+              nameAr: a.nameAr,
+              descriptionAr: a.descriptionAr,
+              courses: mine.length,
+              lessons: lessons.filter((l) => mine.some((c) => c.slug === l.courseSlug)).length,
+            }
+          })
+          .filter((a) => a.lessons > 0),
+      }
+      return `export const contentIndex = ${JSON.stringify(index)};\nexport default contentIndex;\n`
+    },
+  }
+}
+
 type Link = { url: string; label: string }
 type Page = {
   dir: string
@@ -596,10 +655,34 @@ function seoFiles(): Plugin {
 // https://vite.dev/config/
 export default defineConfig({
   base: BASE,
-  plugins: [inspectAttr(), react(), pwaFiles(), seoFiles()],
+  plugins: [inspectAttr(), react(), pwaFiles(), seoFiles(), contentIndex()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
+    },
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        // الملفات الكبيرة بتتقسم لقطع منفصلة، كل صفحة بتنزّل اللي محتاجاه بس:
+        // نص الحالات لوحده، ونص دروس الكورسات لوحده، ومكتبات React لوحدها.
+        // كده زائر الصفحة الرئيسية مش بينزّل كل دروس الكورسات، والكاش بيفضل
+        // صح لما المحتوى يتغير من غير ما يتغير الكود.
+        manualChunks(id) {
+          if (id.includes("node_modules")) {
+            if (/[\\/]node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/.test(id)) return "vendor-react"
+            if (id.includes("lucide-react")) return "vendor-icons"
+            if (id.includes("firebase") || id.includes("@firebase")) return "vendor-firebase"
+            // باقي المكتبات بتتقسم لوحدها مع الصفحات اللي بتستخدمها، مش كلها في
+            // ملف واحد بينزل مع أي صفحة.
+          }
+          const data = id.replace(/\\/g, "/").split("/src/data/")[1]
+          if (!data) return
+          if (/^(courses|courses-index|course-|course\.|cattle-|calf|sheep|pets|exam)/.test(data)) return "content-courses"
+          if (/^(cases|articles|validateCases)/.test(data)) return "content-cases"
+          return
+        },
+      },
     },
   },
 });

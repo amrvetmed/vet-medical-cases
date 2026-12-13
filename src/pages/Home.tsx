@@ -5,9 +5,10 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
-// استورد بياناتك هنا
-import { veterinaryCases, articles } from '@/data/cases';
-import { animals, courses, lessons } from '@/data/courses';
+// الصفحة الرئيسية بتعرض أرقام وأحدث ٣ حالات وأحدث ٣ مقالات وقائمة الحيوانات.
+// البيانات دي بتتولد وقت البناء من نفس ملفات المحتوى (virtual:content-index)،
+// فالصفحة مش بتحتاج تنزّل نص كل الحالات ودروس الكورسات عشان تظهر.
+import { contentIndex } from 'virtual:content-index';
 
 export function Home() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -31,17 +32,17 @@ export function Home() {
     return () => observer.disconnect();
   }, []);
 
-  // الأرقام بتتحسب من المحتوى الفعلي، فبتزيد وتنقص لوحدها مع الحالات والمقالات
+  // الأرقام بتتحسب من المحتوى الفعلي وقت البناء، فبتزيد وتنقص لوحدها مع الحالات والمقالات
   const stats = {
-    cases: veterinaryCases.length,
-    articles: articles.length,
-    lessons: lessons.length,
+    cases: contentIndex.counts.cases,
+    articles: contentIndex.counts.articles,
+    lessons: contentIndex.counts.lessons,
   };
 
-  // أحدث الحالات المنشورة، الأحدث الأول
-  const latestCases = [...veterinaryCases]
-    .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
-    .slice(0, 3);
+  // أحدث الحالات المنشورة، الأحدث الأول (جاهزة من البناء)
+  const latestCases = contentIndex.latestCases;
+  const latestArticles = contentIndex.latestArticles;
+  const animals = contentIndex.animals;
 
   return (
     <div className="min-h-screen">
@@ -332,9 +333,9 @@ export function Home() {
             </Link>
           </div>
 
-          {articles.length > 0 ? (
+          {latestArticles.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {articles.slice(0, 3).map((article) => (
+              {latestArticles.map((article) => (
                 <Card key={article.id} className="card-hover border-0 shadow-lg bg-white">
                   <CardContent className="p-6">
                     <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">{article.category}</Badge>
@@ -392,16 +393,11 @@ export function Home() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {animals.map((animal) => {
-              const animalCourses = courses.filter((c) => c.animalSlug === animal.slug);
-              const lessonCount = lessons.filter((l) =>
-                animalCourses.some((c) => c.slug === l.courseSlug)
-              ).length;
-              if (lessonCount === 0) return null;
               return (
                 <Card key={animal.slug} className="card-hover border-0 shadow-lg bg-white">
                   <CardContent className="p-6">
                     <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">
-                      {animalCourses.length} كورس · {lessonCount} درس
+                      {animal.courses} كورس · {animal.lessons} درس
                     </Badge>
                     <h3 className="text-lg font-semibold text-[#06474a] mb-2">{animal.nameAr}</h3>
                     <p className="text-sm text-[#717171] mb-4 leading-relaxed line-clamp-2">
