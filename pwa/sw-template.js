@@ -27,6 +27,54 @@ self.addEventListener('message', (event) => {
   if (event.data === 'SKIP_WAITING') self.skipWaiting();
 });
 
+// الإشعارات: الرسالة بتيجي من GitHub Actions بعد كل نشر فيه محتوى جديد.
+// نفس الـ service worker ده هو اللي بيستقبلها، فمافيش أي مكتبة إضافية في الصفحة.
+self.addEventListener('push', (event) => {
+  let payload = {};
+  try {
+    payload = event.data ? event.data.json() : {};
+  } catch (e) {
+    payload = { body: event.data ? event.data.text() : '' };
+  }
+  const scope = self.registration.scope;
+  const icon = new URL('icons/icon-192.png', scope).href;
+  event.waitUntil(
+    self.registration.showNotification(payload.title || 'VetMed', {
+      body: payload.body || '',
+      icon: icon,
+      badge: icon,
+      tag: payload.tag || 'vetmed-new-content',
+      renotify: true,
+      dir: 'rtl',
+      lang: 'ar',
+      data: { url: payload.url || scope },
+    }),
+  );
+});
+
+// الضغط على الإشعار بيفتح الموقع على القسم اللي فيه الجديد، أو بيرجع لنافذة مفتوحة.
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const target = (event.notification.data && event.notification.data.url) || self.registration.scope;
+  event.waitUntil(
+    (async () => {
+      const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+      for (const client of windows) {
+        if (client.url.indexOf(self.registration.scope) === 0) {
+          await client.focus();
+          try {
+            await client.navigate(target);
+          } catch (e) {
+            /* لو المتصفح رفض التنقل، النافذة بتتفتح زي ما هي */
+          }
+          return;
+        }
+      }
+      await self.clients.openWindow(target);
+    })(),
+  );
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;

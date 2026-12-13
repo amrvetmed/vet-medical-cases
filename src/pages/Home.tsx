@@ -12,6 +12,7 @@ import { contentIndex } from 'virtual:content-index';
 // نصائح من الفيلد: الشريط بيعرض مقتطفات من النصائح الحقيقية اللي وصلت.
 import { fieldTips } from '@/data/tips';
 import { NewSinceStrip } from '@/components/NewSinceStrip';
+import { NotifyCard } from '@/components/NotifyCard';
 
 export function Home() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -135,6 +136,9 @@ export function Home() {
       </section>
 
       <NewSinceStrip />
+
+      {/* إشعارات المحتوى الجديد: الاشتراك بيتعمل هنا، والتسليم من GitHub Actions. */}
+      <NotifyCard />
 
       {/* نصائح من الفيلد: مقتطفات من النصائح الحقيقية اللي وصلت، الأحدث الأول،
           بتتحرك بالسحب بالإصبع. ولو مفيش ولا نصيحة لسه، مفيش شريط فاضي —

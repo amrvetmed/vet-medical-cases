@@ -1,0 +1,110 @@
+name: Notify new content
+
+# بيبعت إشعار واحد بعد كل نشر ناجح فيه محتوى جديد.
+# المقارنة بين فهرس العناصر قبل الكوميت وبعده، فالتعديلات وإعادة النشر
+# وكوميتات الوركفلو لوحدها ما بتطلعش إشعار.
+
+on:
+  workflow_run:
+    workflows: ["Deploy to GitHub Pages"]
+    types: [completed]
+  # التشغيل اليدوي بيبعت إشعار تجريبي واحد بس، عشان نتأكد إن التسليم شغال
+  # من غير ما نستنى نشر محتوى جديد.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notify-new-content
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the deployed commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Index the deployed commit
+        run: |
+          node scripts/added-index.mjs
+          cp src/data/added-index.ts /tmp/new-index.ts
+
+      - name: Index the commit before it
+        run: |
+          HEAD_SHA=$(git rev-parse HEAD)
+          git checkout -q "$(git rev-parse HEAD^)"
+          node scripts/added-index.mjs
+          cp src/data/added-index.ts /tmp/old-index.ts
+          git checkout -q "$HEAD_SHA"
+
+      - name: Work out what is new
+        id: diff
+        run: |
+          node scripts/notify-new.mjs /tmp/old-index.ts /tmp/new-index.ts > /tmp/payload.json
+          cat /tmp/payload.json
+          COUNT=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/payload.json','utf8')).count)")
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          echo "new content: $COUNT"
+
+      - name: Send the notification
+        if: steps.diff.outputs.count != '0'
+        env:
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
+        run: |
+          if [ -z "$PUSH_SUBSCRIPTION" ]; then
+            echo "::warning::PUSH_SUBSCRIPTION is not set yet, so no notification was sent. Open the app and save the subscription it copies."
+            exit 0
+          fi
+          mkdir -p /tmp/pushsend && cd /tmp/pushsend
+          npm init -y > /dev/null
+          npm i web-push@3 > /dev/null
+          cp "$GITHUB_WORKSPACE/scripts/send-push.mjs" /tmp/pushsend/
+          node /tmp/pushsend/send-push.mjs
+
+  # إشعار تجريبي: بيتشغل بالإيد بس، ومش بيدخل في حساب المحتوى الجديد.
+  test:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Write the test payload
+        run: node scripts/test-payload.mjs > /tmp/payload.json
+
+      - name: Send the test notification
+        env:
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
+        run: |
+          if [ -z "$PUSH_SUBSCRIPTION" ]; then
+            echo "::warning::PUSH_SUBSCRIPTION is not set yet, so no notification was sent. Open the app and save the subscription it copies."
+            exit 0
+          fi
+          mkdir -p /tmp/pushsend && cd /tmp/pushsend
+          npm init -y > /dev/null
+          npm i web-push@3 > /dev/null
+          cp "$GITHUB_WORKSPACE/scripts/send-push.mjs" /tmp/pushsend/
+          node /tmp/pushsend/send-push.mjs
