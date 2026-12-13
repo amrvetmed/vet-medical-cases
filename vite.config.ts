@@ -8,6 +8,7 @@ import { articles } from "./src/data/articles"
 import { companies } from "./src/data/companies"
 import { fieldTips } from "./src/data/tips"
 import { animals, courses, lessons } from "./src/data/courses"
+import { addedIndex } from "./src/data/added-index"
 
 // The site address lives in site.config.json, so renaming the repo or moving to
 // a custom domain means editing that one file instead of several.
@@ -633,8 +634,35 @@ function seoFiles(): Plugin {
         fileName: "robots.txt",
         source: `User-agent: *\nAllow: /\n\nSitemap: ${abs("sitemap.xml")}\n`,
       })
+      // lastmod حقيقي: تاريخ أول ظهور للمحتوى من فهرس added-index، مش تاريخ البناء.
+      // ده اللي بيقول لمحركات البحث إن الصفحة اتغيرت فعلاً.
+      const newest = (keys: string[]) => {
+        const list = keys.map((k) => addedIndex[k]).filter(Boolean) as string[]
+        return list.length ? list.sort().slice(-1)[0].slice(0, 10) : undefined
+      }
+      const caseKeys = Object.keys(addedIndex).filter((k) => k.startsWith("case:"))
+      const articleKeys = Object.keys(addedIndex).filter((k) => k.startsWith("article:"))
+      const lessonKeys = Object.keys(addedIndex).filter((k) => k.startsWith("lesson:"))
+      const lastmodFor = (url: string): string | undefined => {
+        const p2 = url.replace(routeUrl(""), "").replace(/\/$/, "")
+        const seg = p2.split("/")
+        if (p2 === "") return newest(Object.keys(addedIndex))
+        if (seg[0] === "cases" && seg.length === 2) return addedIndex[`case:${seg[1]}`]?.slice(0, 10)
+        if (seg[0] === "articles" && seg.length === 2) return addedIndex[`article:${seg[1]}`]?.slice(0, 10)
+        if (seg[0] === "courses" && seg.length === 3) return addedIndex[`lesson:${seg[1]}/${seg[2]}`]?.slice(0, 10)
+        if (seg[0] === "cases") return newest(caseKeys)
+        if (seg[0] === "articles") return newest(articleKeys)
+        if (seg[0] === "courses") return newest(lessonKeys)
+        if (seg[0] === "categories") return newest([...caseKeys, ...articleKeys, ...lessonKeys])
+        return undefined
+      }
       const urls = [routeUrl(""), ...pages().map((p) => p.url)]
-        .map((u) => `  <url><loc>${u}</loc></url>`)
+        .map((u) => {
+          const lastmod = lastmodFor(u)
+          return lastmod
+            ? `  <url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`
+            : `  <url><loc>${u}</loc></url>`
+        })
         .join("\n")
       this.emitFile({
         type: "asset",
