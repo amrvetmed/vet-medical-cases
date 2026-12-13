@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cat heart: patent ductus arteriosus joining the aorta and the pulmonary artery, with a left to right shunt</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 380 700 L 380 300 C 380 250 420 224 470 224" stroke="#06474a" stroke-width="92"/>
+    <path d="M 380 700 L 380 300 C 380 250 420 224 470 224" stroke="#f0f9f4" stroke-width="72"/>
+    <path d="M 700 700 L 700 320 C 700 270 740 244 790 244" stroke="#06474a" stroke-width="76"/>
+    <path d="M 700 700 L 700 320 C 700 270 740 244 790 244" stroke="#f0f9f4" stroke-width="56"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 400 360 L 676 360" stroke="#06474a" stroke-width="64"/>
+    <path d="M 400 360 L 676 360" stroke="#f0f9f4" stroke-width="44"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 470 360 L 630 360"/>
+    <path d="M 610 342 L 632 360 L 610 378"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="5" opacity="0.4" stroke-linecap="round">
+    <path d="M 300 740 L 900 740"/>
+  </g>
+</svg>
