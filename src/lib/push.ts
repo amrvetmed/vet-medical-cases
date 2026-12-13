@@ -43,17 +43,38 @@ export async function existingSubscription(): Promise<PushSubscription | null> {
   return reg.pushManager.getSubscription();
 }
 
+// نتيجة محاولة الاشتراك. بنرجّع المرحلة اللي وقفت بالظبط بدل ما نرمي خطأ عام،
+// عشان الشاشة تقول السبب الحقيقي بدل «جرّب تاني».
+export type SubscribeResult =
+  | { ok: true; sub: PushSubscription }
+  | {
+      ok: false;
+      stage: 'permission' | 'subscribe';
+      permission: string;
+      error: string;
+    };
+
 // لازم تتنادى من ضغطة إصبع، عشان المتصفح يقبل طلب الإذن.
-export async function subscribeToNewContent(): Promise<PushSubscription> {
-  const permission = await Notification.requestPermission();
-  if (permission !== 'granted') throw new Error('permission');
-  const reg = await navigator.serviceWorker.ready;
-  const already = await reg.pushManager.getSubscription();
-  if (already) return already;
-  return reg.pushManager.subscribe({
-    userVisibleOnly: true,
-    applicationServerKey: keyBytes(VAPID_PUBLIC_KEY) as unknown as BufferSource,
-  });
+export async function subscribeToNewContent(): Promise<SubscribeResult> {
+  let permission = 'unknown';
+  try {
+    permission = await Notification.requestPermission();
+    if (permission !== 'granted') {
+      return { ok: false, stage: 'permission', permission, error: `requestPermission returned ${permission}` };
+    }
+    const reg = await navigator.serviceWorker.ready;
+    const already = await reg.pushManager.getSubscription();
+    if (already) return { ok: true, sub: already };
+    const sub = await reg.pushManager.subscribe({
+      userVisibleOnly: true,
+      applicationServerKey: keyBytes(VAPID_PUBLIC_KEY) as unknown as BufferSource,
+    });
+    return { ok: true, sub };
+  } catch (err) {
+    const name = err instanceof Error ? err.name : 'Error';
+    const message = err instanceof Error ? err.message : String(err);
+    return { ok: false, stage: 'subscribe', permission, error: `${name}: ${message}` };
+  }
 }
 
 export function subscriptionText(sub: PushSubscription): string {
