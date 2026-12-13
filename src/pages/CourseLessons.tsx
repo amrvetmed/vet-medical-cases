@@ -25,8 +25,8 @@ export function CourseLessons() {
   }
 
   return (
-    <div className="min-h-screen pt-20">
-      <section className="section-padding bg-[#06474a] text-white">
+    <div className="min-h-screen">
+      <section className="bg-[#06474a] text-white pt-24 pb-10 px-4 sm:px-6 lg:px-8 md:pt-28 md:pb-14">
         <div className="container-custom mx-auto">
           <nav className="text-sm text-white/60 mb-4 flex items-center gap-1 flex-wrap">
             <Link to="/courses" className="hover:text-white">الكورسات</Link>

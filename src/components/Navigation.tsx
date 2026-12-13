@@ -21,6 +21,10 @@ export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+  // صفحات الكورس والدرس بتبدأ بهيرو غامق، فالهيدر بيفضل شفاف ونصه أبيض فوقه،
+  // وبعد أول تمرير بيرجع أبيض بنص غامق زي باقي الموقع.
+  const overDarkHero = /^\/courses\/[^/]+\/[^/]+/.test(location.pathname);
+  const onDark = overDarkHero && !isScrolled;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -47,14 +51,14 @@ export function Navigation() {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-full bg-[#06474a] flex items-center justify-center group-hover:bg-[#49c48c] transition-colors duration-300">
+            <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-300 ${onDark ? 'bg-white/15 group-hover:bg-white/25' : 'bg-[#06474a] group-hover:bg-[#49c48c]'}`}>
               <Stethoscope className="w-5 h-5 text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="text-lg font-bold text-[#06474a] leading-tight">
+              <span className={`text-lg font-bold leading-tight ${onDark ? 'text-white' : 'text-[#06474a]'}`}>
                 VetMed
               </span>
-              <span className="text-xs text-[#717171]">التعليم البيطري</span>
+              <span className={`text-xs ${onDark ? 'text-white/70' : 'text-[#717171]'}`}>التعليم البيطري</span>
             </div>
           </Link>
 
@@ -88,7 +92,7 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="xl:hidden p-2 rounded-lg text-[#06474a] hover:bg-[#f0f9f4] transition-colors"
+            className={`xl:hidden p-2 rounded-lg transition-colors ${onDark ? 'text-white hover:bg-white/15' : 'text-[#06474a] hover:bg-[#f0f9f4]'}`}
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
