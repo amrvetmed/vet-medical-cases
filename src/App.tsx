@@ -14,6 +14,9 @@ import { Support } from '@/pages/Support';
 import { Contact } from '@/pages/Contact';
 import { Jobs } from '@/pages/Jobs';
 import { Discussion } from '@/pages/Discussion';
+import { Search } from '@/pages/Search';
+import { Saved } from '@/pages/Saved';
+import { BottomNav } from '@/components/BottomNav';
 import { Courses } from '@/pages/Courses';
 import { AnimalCourses } from '@/pages/AnimalCourses';
 import { CourseLessons } from '@/pages/CourseLessons';
@@ -29,7 +32,7 @@ function App() {
       <VisitCounter />
       <div className="min-h-screen bg-white flex flex-col">
         <Navigation />
-        <main className="flex-1">
+        <main className="flex-1 pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
@@ -49,9 +52,12 @@ function App() {
             <Route path="/support" element={<Support />} />
             <Route path="/jobs" element={<Jobs />} />
             <Route path="/discussion" element={<Discussion />} />
+            <Route path="/search" element={<Search />} />
+            <Route path="/saved" element={<Saved />} />
           </Routes>
         </main>
         <Footer />
+        <BottomNav />
       </div>
     </Router>
   );

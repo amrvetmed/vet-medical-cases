@@ -1,6 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, ListOrdered } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import { ResumeCard } from '@/components/ResumeCard';
+import { useProgressMap } from '@/lib/app-store';
 import { Card, CardContent } from '@/components/ui/card';
 import { getAnimal, getCourse, lessonsOfCourse } from '@/data/courses-index';
 
@@ -9,6 +11,7 @@ export function CourseLessons() {
   const animal = getAnimal(animalSlug);
   const course = getCourse(courseSlug);
   const lessons = lessonsOfCourse(courseSlug);
+  const progressMap = useProgressMap();
 
   if (!animal || !course) {
     return (
@@ -41,6 +44,22 @@ export function CourseLessons() {
 
       <section className="section-padding">
         <div className="container-custom mx-auto max-w-3xl">
+          <ResumeCard courseSlug={course.slug} />
+          {(() => {
+            const done = (progressMap[course.slug] ?? []).length;
+            const pct = Math.round((done / Math.max(1, lessons.length)) * 100);
+            return (
+              <div className="mb-6">
+                <div className="mb-1 flex items-center justify-between text-xs text-[#717171]">
+                  <span>خلّصت {done} من {lessons.length} درس</span>
+                  <span>{pct}%</span>
+                </div>
+                <div className="h-2 overflow-hidden rounded-full bg-[#eef2f1]">
+                  <div className="h-full rounded-full bg-[#49c48c]" style={{ width: `${pct}%` }} />
+                </div>
+              </div>
+            );
+          })()}
           <h2 className="text-xl font-bold text-[#06474a] mb-6 flex items-center gap-2">
             <ListOrdered className="w-5 h-5 text-[#49c48c]" />
             الدروس

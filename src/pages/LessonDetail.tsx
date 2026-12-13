@@ -1,15 +1,31 @@
+import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ChevronRight, ChevronLeft, BookOpen, AlertCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { getAnimal, getCourse, getLesson, lessonNeighbours } from '@/data/courses-index';
 import { headingLabel } from '@/data/course-headings';
 import { LessonCell, LessonHeading, LessonList, LessonParagraphs } from '@/components/LessonText';
+import { SaveButton } from '@/components/SaveButton';
+import { setLessonDone, setResume, useProgressMap } from '@/lib/app-store';
 
 export function LessonDetail() {
   const { animal: animalSlug, course: courseSlug, lesson: lessonSlug } = useParams();
   const animal = getAnimal(animalSlug);
   const course = getCourse(courseSlug);
   const lesson = getLesson(courseSlug, lessonSlug);
+  const progressMap = useProgressMap();
+
+  // مكان الوقوف بيتسجّل أول ما الدرس يتفتح، عشان يرجّعه له من غير تدوير.
+  useEffect(() => {
+    if (animal && course && lesson) {
+      setResume(course.slug, {
+        lessonSlug: lesson.slug,
+        title: lesson.titleAr,
+        href: `/courses/${animal.slug}/${course.slug}/${lesson.slug}`,
+        at: Date.now(),
+      });
+    }
+  }, [animal, course, lesson]);
 
   if (!animal || !course || !lesson) {
     return (
@@ -43,6 +59,17 @@ export function LessonDetail() {
           <h1 className="text-2xl md:text-4xl font-bold leading-tight">{lesson.titleAr}</h1>
           {lesson.titleEn && <p className="text-white/70 mt-2 text-sm md:text-base">{lesson.titleEn}</p>}
           {lesson.summaryAr && <p className="text-white/80 mt-4 leading-relaxed">{lesson.summaryAr}</p>}
+          <div className="mt-4">
+            <SaveButton
+              item={{
+                type: 'lesson',
+                id: `${course.slug}/${lesson.slug}`,
+                title: lesson.titleAr,
+                href: `${base}/${lesson.slug}`,
+                meta: course.titleAr,
+              }}
+            />
+          </div>
         </div>
       </section>
 
@@ -137,6 +164,35 @@ export function LessonDetail() {
               </Link>
             )}
           </nav>
+
+          <div className="mt-8 rounded-xl border border-[#e6ecea] bg-[#fbfdfb] p-4">
+            {(() => {
+              const done = (progressMap[course.slug] ?? []).includes(lesson.slug);
+              const doneCount = (progressMap[course.slug] ?? []).length;
+              return done ? (
+                <div className="flex items-start gap-3">
+                  <span className="mt-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-[#49c48c] text-white text-xs">✓</span>
+                  <div>
+                    <p className="text-sm font-bold text-[#06474a]">خلّصت الدرس ده</p>
+                    <p className="text-xs text-[#717171] mt-1">
+                      {doneCount} من {total} درس في {course.titleAr}. اللي بعده جاهز.
+                    </p>
+                  </div>
+                </div>
+              ) : (
+                <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                  <p className="text-sm text-[#06474a] font-medium">خلصت الدرس؟ علّمه عشان تعرف وصلت فين.</p>
+                  <button
+                    type="button"
+                    onClick={() => setLessonDone(course.slug, lesson.slug, true)}
+                    className="rounded-lg bg-[#06474a] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#0a5a5d]"
+                  >
+                    خلّصت الدرس ده
+                  </button>
+                </div>
+              );
+            })()}
+          </div>
 
           <div className="mt-6 text-center">
             <Link to={base} className="text-sm text-[#06474a] hover:text-[#49c48c]">

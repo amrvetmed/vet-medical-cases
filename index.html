@@ -14,6 +14,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="keywords" content="طب بيطري, تعليم بيطري, حالات بيطرية, كلية الطب البيطري, بيطرة, حيوانات, قطط, كلاب" />
     <meta name="author" content="VetMed" />
     <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#06474a" />
+    <link rel="manifest" href="/vet-medical-cases/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/vet-medical-cases/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="VetMed" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
     
     
     <!-- Favicon -->
@@ -26,6 +33,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4RGJ7R8"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+    <div id="splash" aria-hidden="true">
+      <div class="splash-mark">
+        <svg viewBox="0 0 512 512" width="88" height="88" aria-hidden="true">
+          <rect width="512" height="512" rx="112" fill="#0a5a5d" />
+          <path d="M150 168 L256 368 L362 168" fill="none" stroke="#49c48c" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="256" cy="140" r="26" fill="#ffffff" />
+        </svg>
+      </div>
+      <div class="splash-name">VetMed</div>
+      <div class="splash-sub">التعليم البيطري</div>
+      <div class="splash-bar"><span></span></div>
+    </div>
+    <style>
+      #splash { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 10px; background: #06474a;
+        transition: opacity .38s ease, visibility .38s ease; }
+      #splash.splash-hide { opacity: 0; visibility: hidden; pointer-events: none; }
+      #splash .splash-mark svg { display: block; }
+      #splash .splash-name { color: #fff; font: 700 22px/1.2 system-ui, 'Segoe UI', sans-serif; letter-spacing: .02em; }
+      #splash .splash-sub { color: rgba(255,255,255,.65); font: 500 13px/1.2 system-ui, 'Segoe UI', sans-serif; }
+      #splash .splash-bar { width: 132px; height: 3px; margin-top: 8px; border-radius: 3px;
+        background: rgba(255,255,255,.18); overflow: hidden; }
+      #splash .splash-bar span { display: block; width: 42%; height: 100%; border-radius: 3px;
+        background: #49c48c; animation: splashslide 1.15s ease-in-out infinite; }
+      @keyframes splashslide { 0% { transform: translateX(-110%); } 100% { transform: translateX(250%); } }
+      @media (prefers-reduced-motion: reduce) { #splash .splash-bar span { animation: none; width: 100%; } }
+    </style>
     <div id="root"></div>
     <script type="module" src="./src/main.tsx"></script>
   </body>

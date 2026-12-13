@@ -9,6 +9,7 @@ import { Alert, AlertDescription } from '@/components/ui/alert';
 import { veterinaryCases } from '@/data/cases';
 import { Comments } from '@/components/Comments';
 import { ContentFigure } from '@/components/ContentFigure';
+import { SaveButton } from '@/components/SaveButton';
 
 export function CaseDetail() {
   const { id } = useParams<{ id: string }>();
@@ -90,6 +91,19 @@ export function CaseDetail() {
                 العودة للحالات
               </Link>
             </Button>
+
+            <div className="mb-4">
+              <SaveButton
+                tone="light"
+                item={{
+                  type: 'case',
+                  id: caseItem.id,
+                  title: caseItem.title,
+                  href: `/cases/${caseItem.id}`,
+                  meta: `${caseItem.animalTypeAr} · ${caseItem.category}`,
+                }}
+              />
+            </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
               <Badge className="bg-[#06474a] text-white">{caseItem.animalTypeAr}</Badge>

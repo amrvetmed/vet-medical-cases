@@ -1,5 +1,5 @@
 import path from "path"
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 import { inspectAttr } from 'kimi-plugin-inspect-react'
@@ -48,6 +48,18 @@ const ROUTES: { path: string; title: string; description: string }[] = [
     description: "مقالات تعليمية في الطب البيطري للطلاب والخريجين، بتتضاف تدريجياً.",
   },
   {
+    path: "search",
+    title: "بحث سريع | VetMed",
+    description:
+      "ابحث في كل حالات الموقع والمقالات ودروس الكورسات من مكان واحد، بالعربي أو بالإنجليزي، من غير نت.",
+  },
+  {
+    path: "saved",
+    title: "المحفوظات | VetMed",
+    description:
+      "الحالات والدروس اللي حفظتها على جهازك، في مكان واحد، ترجع لها في أي وقت.",
+  },
+  {
     path: "discussion",
     title: "النقاش العام | VetMed",
     description:
@@ -92,6 +104,84 @@ type Page = {
 // real index.html per route, so every address answers 200 instead of the GitHub
 // Pages 404 fallback. All of it from SITE_URL + BASE, so the /vet-medical-cases
 // path is never missed.
+// المانيفست والـ service worker وصفحة الأوفلاين: بيتولدوا وقت البناء، عشان
+// أسماء الملفات المتغيرة (assets) تدخل في الكاش وكل نشر يبقى نسخة جديدة.
+function pwaFiles(): Plugin {
+  return {
+    name: "vetmed-pwa",
+    apply: "build",
+    closeBundle() {
+      const dist = path.resolve(__dirname, "dist")
+      let shell: string
+      try {
+        shell = readFileSync(path.join(dist, "index.html"), "utf-8")
+      } catch {
+        return
+      }
+      const assetRefs = [...shell.matchAll(/(?:src|href)="([^"]*assets\/[^"]+)"/g)].map((m) => m[1])
+      const assetFiles = existsSync(path.join(dist, "assets"))
+        ? readdirSync(path.join(dist, "assets")).map((f) => `assets/${f}`)
+        : []
+      const iconFiles = existsSync(path.join(dist, "icons"))
+        ? readdirSync(path.join(dist, "icons")).filter((f) => f.endsWith(".png")).map((f) => `icons/${f}`)
+        : []
+      const precache = [
+        BASE,
+        `${BASE}index.html`,
+        `${BASE}offline.html`,
+        `${BASE}manifest.webmanifest`,
+        ...new Set([...assetRefs.map((a) => (a.startsWith("/") ? a : `${BASE}${a.replace(/^\.\//, "")}`)), ...assetFiles.map((f) => `${BASE}${f}`)]),
+        ...iconFiles.map((f) => `${BASE}${f}`),
+      ]
+      // النسخة بتتغير لو أي ملف في الكاش اتغير حجمه، مش بس اسم الـ bundle.
+      const bytes = precache.reduce((sum, u) => {
+        try {
+          return sum + statSync(path.join(dist, u.replace(BASE, ""))).size
+        } catch {
+          return sum
+        }
+      }, 0)
+      const version = (
+        (assetFiles.find((f) => f.endsWith(".js")) ?? "v1").replace(/[^A-Za-z0-9]/g, "").slice(-10) +
+        "-" +
+        String(bytes)
+      ).toLowerCase()
+
+      const manifest = {
+        name: "VetMed — التعليم البيطري",
+        short_name: "VetMed",
+        description:
+          "حالات بيطرية سريرية ومقالات وكورسات مرتبة، تفتح من الشاشة الرئيسية وتشتغل من غير نت.",
+        lang: "ar",
+        dir: "rtl",
+        start_url: BASE,
+        scope: BASE,
+        display: "standalone",
+        orientation: "portrait",
+        background_color: "#ffffff",
+        theme_color: "#06474a",
+        icons: [
+          { src: `${BASE}icons/icon-192.png`, sizes: "192x192", type: "image/png", purpose: "any" },
+          { src: `${BASE}icons/icon-512.png`, sizes: "512x512", type: "image/png", purpose: "any" },
+          { src: `${BASE}icons/icon-maskable-512.png`, sizes: "512x512", type: "image/png", purpose: "maskable" },
+        ],
+      }
+      writeFileSync(path.join(dist, "manifest.webmanifest"), JSON.stringify(manifest, null, 2), "utf-8")
+
+      const template = readFileSync(path.resolve(__dirname, "pwa", "sw-template.js"), "utf-8")
+      const sw = template
+        .replace("__VERSION__", version)
+        .replace("__PRECACHE__", JSON.stringify(precache, null, 2))
+        .replace("__SHELL__", `${BASE}index.html`)
+        .replace("__OFFLINE__", `${BASE}offline.html`)
+      writeFileSync(path.join(dist, "sw.js"), sw, "utf-8")
+
+      const offline = readFileSync(path.resolve(__dirname, "pwa", "offline.html"), "utf-8")
+      writeFileSync(path.join(dist, "offline.html"), offline, "utf-8")
+    },
+  }
+}
+
 function seoFiles(): Plugin {
   const abs = (p = "") => `${SITE_URL}${BASE}${p}`
   // Routes are served from a folder with its own index.html, so the live address
@@ -506,7 +596,7 @@ function seoFiles(): Plugin {
 // https://vite.dev/config/
 export default defineConfig({
   base: BASE,
-  plugins: [inspectAttr(), react(), seoFiles()],
+  plugins: [inspectAttr(), react(), pwaFiles(), seoFiles()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
