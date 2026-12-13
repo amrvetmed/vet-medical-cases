@@ -65,13 +65,22 @@ export function CourseLessons() {
             الدروس
           </h2>
           <ol className="space-y-3">
-            {lessons.map((lesson) => (
+            {lessons.map((lesson) => {
+              const done = (progressMap[course.slug] ?? []).includes(lesson.slug);
+              return (
               <li key={lesson.slug}>
                 <Link to={`/courses/${animal.slug}/${course.slug}/${lesson.slug}`} className="group block">
                   <Card className="border border-[#e6e6e6] hover:border-[#49c48c] hover:shadow-md transition-all duration-300">
                     <CardContent className="p-4 flex items-center gap-4">
-                      <span className="w-9 h-9 shrink-0 rounded-full bg-[#f0f9f4] text-[#06474a] flex items-center justify-center text-sm font-bold group-hover:bg-[#49c48c] group-hover:text-white transition-colors">
-                        {lesson.order}
+                      <span
+                        aria-label={done ? 'درس مكتمل' : `الدرس ${lesson.order}`}
+                        className={`w-9 h-9 shrink-0 rounded-full flex items-center justify-center text-sm font-bold transition-colors ${
+                          done
+                            ? 'bg-[#49c48c] text-white'
+                            : 'bg-[#f0f9f4] text-[#06474a] group-hover:bg-[#49c48c] group-hover:text-white'
+                        }`}
+                      >
+                        {done ? '✓' : lesson.order}
                       </span>
                       <div className="min-w-0 flex-1">
                         <p className="font-semibold text-[#06474a] leading-snug">{lesson.titleAr}</p>
@@ -80,12 +89,14 @@ export function CourseLessons() {
                           {lesson.titleEn ? ` · ${lesson.titleEn}` : ''}
                         </p>
                       </div>
+                      {done && <span className="shrink-0 text-xs font-semibold text-[#2f7d63]">تم</span>}
                       <ChevronLeft className="w-5 h-5 shrink-0 text-[#49c48c] opacity-0 group-hover:opacity-100 transition-opacity" />
                     </CardContent>
                   </Card>
                 </Link>
               </li>
-            ))}
+              );
+            })}
           </ol>
           <Link to={`/courses/${animal.slug}/${course.slug}/exam`} className="group block mt-6">
             <Card className="border border-[#49c48c] bg-[#f0f9f4] hover:shadow-md transition-all duration-300">
