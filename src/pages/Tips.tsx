@@ -12,9 +12,9 @@ export function Tips() {
           <nav className="mb-4 flex items-center gap-1 text-sm text-white/60">
             <Link to="/" className="hover:text-white">الرئيسية</Link>
             <span>/</span>
-            <span className="text-white">نصائح من الميدان</span>
+            <span className="text-white">نصائح من الفيلد</span>
           </nav>
-          <h1 className="text-3xl md:text-4xl font-bold mb-3">نصائح من الميدان</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-3">نصائح من الفيلد</h1>
           <p className="text-white/80 leading-relaxed">
             نصائح عملية من طبيب بيطري شغال في العيادة: حاجات بتفرق في الشغل اليومي، مكتوبة زي ما هي من غير تنظير.
           </p>
@@ -28,7 +28,7 @@ export function Tips() {
               <Lightbulb className="mx-auto mb-3 h-9 w-9 text-[#b9c6c2]" />
               <h2 className="mb-2 text-lg font-bold text-[#06474a]">القسم لسه فاضي</h2>
               <p className="mx-auto max-w-md text-sm leading-relaxed text-[#717171]">
-                أول ما توصل أول نصيحة من الميدان هتظهر هنا هي وكل اللي بعدها. مفيش نصائح مكتوبة من عندنا.
+                أول ما توصل أول نصيحة من الفيلد هتظهر هنا هي وكل اللي بعدها. مفيش نصائح مكتوبة من عندنا.
               </p>
               <Link
                 to="/cases"

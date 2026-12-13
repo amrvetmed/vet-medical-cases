@@ -50,9 +50,9 @@ const ROUTES: { path: string; title: string; description: string }[] = [
   },
   {
     path: "tips",
-    title: "نصائح من الميدان | VetMed",
+    title: "نصائح من الفيلد | VetMed",
     description:
-      "نصائح عملية من طبيب بيطري شغال في العيادة: حاجات بتفرق في الشغل اليومي، مكتوبة زي ما هي من الميدان.",
+      "نصائح عملية من طبيب بيطري شغال في العيادة: حاجات بتفرق في الشغل اليومي، مكتوبة زي ما هي من الفيلد.",
   },
   {
     path: "search",
@@ -523,8 +523,8 @@ function seoFiles(): Plugin {
     ...fieldTips.map((t) => ({
       dir: `tips/${t.slug}`,
       url: routeUrl(`tips/${t.slug}`),
-      title: `${t.title} | نصائح من الميدان | VetMed`,
-      description: `${t.title} — نصيحة من الميدان${t.author ? ` من ${t.author}` : ""}: ${t.body.slice(0, 140)}`,
+      title: `${t.title} | نصائح من الفيلد | VetMed`,
+      description: `${t.title} — نصيحة من الفيلد${t.author ? ` من ${t.author}` : ""}: ${t.body.slice(0, 140)}`,
     })),
     ...veterinaryCases.map((c) => ({
       dir: `cases/${c.id}`,

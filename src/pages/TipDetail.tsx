@@ -26,11 +26,11 @@ export function TipDetail() {
           <nav className="mb-4 flex items-center gap-1 text-sm text-white/60">
             <Link to="/" className="hover:text-white">الرئيسية</Link>
             <span>/</span>
-            <Link to="/tips" className="hover:text-white">نصائح من الميدان</Link>
+            <Link to="/tips" className="hover:text-white">نصائح من الفيلد</Link>
           </nav>
           <div className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs text-white">
             <Lightbulb className="h-3.5 w-3.5" />
-            نصيحة من الميدان
+            نصيحة من الفيلد
           </div>
           <h1 className="text-2xl font-bold leading-tight md:text-3xl">{tip.title}</h1>
           <p className="mt-3 text-sm text-white/70">

@@ -194,7 +194,7 @@ export function Home() {
               <Lightbulb className="h-5 w-5" />
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block text-base font-bold text-[#06474a] md:text-lg">نصائح من الميدان</span>
+              <span className="block text-base font-bold text-[#06474a] md:text-lg">نصائح من الفيلد</span>
               <span className="mt-0.5 block text-sm text-[#717171]">نصائح عملية من طبيب بيطري شغال في العيادة.</span>
             </span>
             <ArrowLeft className="h-5 w-5 shrink-0 text-[#49c48c]" />
