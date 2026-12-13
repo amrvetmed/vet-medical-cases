@@ -4,6 +4,7 @@ import { EXAM_SALT, HORSES_EXAM } from '../data/exam';
 import { SHEEP_EXAM, SHEEP_EXAM_SALT } from '../data/sheep-exam';
 import { PETS_EXAM, PETS_EXAM_SALT } from '../data/pets-exam';
 import { CATTLE_BACTERIAL_EXAM, CATTLE_BACTERIAL_EXAM_SALT } from '../data/cattle-bacterial-exam';
+import { CATTLE_VIRAL_EXAM, CATTLE_VIRAL_EXAM_SALT } from '../data/cattle-viral-exam';
 import type { ExamQuestion } from '../data/exam-types';
 import { getAnimal, getCourse } from '@/data/courses-index';
 
@@ -42,6 +43,7 @@ export function CourseExam() {
     'sheep-diseases': { questions: SHEEP_EXAM, salt: SHEEP_EXAM_SALT },
     'pets-diseases': { questions: PETS_EXAM, salt: PETS_EXAM_SALT },
     'cattle-bacterial': { questions: CATTLE_BACTERIAL_EXAM, salt: CATTLE_BACTERIAL_EXAM_SALT },
+    'cattle-viral': { questions: CATTLE_VIRAL_EXAM, salt: CATTLE_VIRAL_EXAM_SALT },
   };
   const exam = exams[course] ?? exams['horse-diseases'];
   const questions = exam.questions;

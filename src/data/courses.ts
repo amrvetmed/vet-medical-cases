@@ -4,6 +4,7 @@
 import type { AnimalGroup, Course, CourseLesson } from './course-types';
 import { validateCourses } from './validateCourses';
 import { cattleBacterialLessons } from './cattle-bacterial';
+import { cattleViralLessons } from './cattle-viral';
 
 const animalsRaw: AnimalGroup[] = [
   {
@@ -68,6 +69,15 @@ const coursesRaw: Course[] = [
     descriptionAr: "كورس أمراض الأبقار البكتيرية: أمراض الجلد زي ESD & IBK & Lumpy Jaw & Wooden Tongue، والكلوستريديا زي Blackleg & Bacillary Hemoglobinuria، والضرع والتناسلية زي Mastitis & Brucella & TB & Johne's disease، والتنفسية زي Hemorrhagic septicemia & CBPP & Shipping fever، وكمان Leptospirosis & Anthrax.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
     lessonsCount: 15,
+  },
+  {
+    slug: "cattle-viral",
+    animalSlug: "cattle",
+    titleAr: "أمراض الأبقار الفيروسية",
+    titleEn: "Viral Diseases of Cattle",
+    descriptionAr: "كورس أمراض الأبقار الفيروسية: الحمى القلاعية والتهاب الفم الحويصلي، والإسهال الفيروسي والمرض المخاطي، والـ Malignant Catarrh والـ IBR & IPV، والحمى الظرفية، والجلد العقدي، والأشكال الجلدية للـ BHV-2، وجدي البقر والجاموس، والثآليل، وسرطان الدم اللمفاوي، وأكاباني، والـ BSE، والتهاب الجلد الصديدي والتهاب الحلمة.",
+    creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    lessonsCount: 16,
   },
 ];
 
@@ -5494,6 +5504,7 @@ const lessonsRaw: CourseLesson[] = [
     ],
   },
   ...cattleBacterialLessons,
+  ...cattleViralLessons,
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
