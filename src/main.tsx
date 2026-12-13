@@ -11,12 +11,18 @@ root.render(
   </StrictMode>,
 )
 
-// شاشة البداية بتتشال أول ما التطبيق يظهر، عشان مفيش شاشة فاضية.
+// شاشة البداية: بتتشال أول ما التطبيق يرسم، لكن مش قبل ما تعدّي لحظة قصيرة
+// عشان ما تبقاش وميض بيلمع ويختفي. لو الجهاز بطيء والتطبيق اتأخر، بتتشال على طول.
+const SPLASH_MIN_MS = 700
+
 requestAnimationFrame(() => {
   const splash = document.getElementById('splash')
   if (!splash) return
-  splash.classList.add('splash-hide')
-  window.setTimeout(() => splash.remove(), 420)
+  const wait = Math.max(0, SPLASH_MIN_MS - performance.now())
+  window.setTimeout(() => {
+    splash.classList.add('splash-hide')
+    window.setTimeout(() => splash.remove(), 400)
+  }, wait)
 })
 
 // الـ service worker: بيخلي الموقع يشتغل أوفلاين وبيتحدّث لوحده مع كل نشر.
