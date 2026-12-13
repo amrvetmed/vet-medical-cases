@@ -6,6 +6,7 @@ import { inspectAttr } from 'kimi-plugin-inspect-react'
 import { veterinaryCases } from "./src/data/cases"
 import { articles } from "./src/data/articles"
 import { companies } from "./src/data/companies"
+import { fieldTips } from "./src/data/tips"
 import { animals, courses, lessons } from "./src/data/courses"
 
 // The site address lives in site.config.json, so renaming the repo or moving to
@@ -46,6 +47,12 @@ const ROUTES: { path: string; title: string; description: string }[] = [
     path: "articles",
     title: "المقالات | VetMed",
     description: "مقالات تعليمية في الطب البيطري للطلاب والخريجين، بتتضاف تدريجياً.",
+  },
+  {
+    path: "tips",
+    title: "نصائح من الميدان | VetMed",
+    description:
+      "نصائح عملية من طبيب بيطري شغال في العيادة: حاجات بتفرق في الشغل اليومي، مكتوبة زي ما هي من الميدان.",
   },
   {
     path: "search",
@@ -512,6 +519,12 @@ function seoFiles(): Plugin {
       url: routeUrl(`courses/${c.animalSlug}/${c.slug}/exam`),
       title: `امتحان كورس ${c.titleAr} | VetMed`,
       description: `امتحان كورس ${c.titleAr}: ${lessons.filter((l) => l.courseSlug === c.slug).length} درس، و20 سؤال اختيار من متعدد بالإنجليزي، كل سؤال مربوط بدرسه وشرح بيرجّعك لصفحته.`,
+    })),
+    ...fieldTips.map((t) => ({
+      dir: `tips/${t.slug}`,
+      url: routeUrl(`tips/${t.slug}`),
+      title: `${t.title} | نصائح من الميدان | VetMed`,
+      description: `${t.title} — نصيحة من الميدان${t.author ? ` من ${t.author}` : ""}: ${t.body.slice(0, 140)}`,
     })),
     ...veterinaryCases.map((c) => ({
       dir: `cases/${c.id}`,

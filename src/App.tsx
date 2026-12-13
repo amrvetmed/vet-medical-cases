@@ -30,6 +30,8 @@ const AnimalCourses = lazy(() => import('@/pages/AnimalCourses').then((m) => ({ 
 const CourseLessons = lazy(() => import('@/pages/CourseLessons').then((m) => ({ default: m.CourseLessons })));
 const LessonDetail = lazy(() => import('@/pages/LessonDetail').then((m) => ({ default: m.LessonDetail })));
 const CourseExam = lazy(() => import('@/pages/CourseExam').then((m) => ({ default: m.CourseExam })));
+const Tips = lazy(() => import('@/pages/Tips').then((m) => ({ default: m.Tips })));
+const TipDetail = lazy(() => import('@/pages/TipDetail').then((m) => ({ default: m.TipDetail })));
 
 // شاشة الانتظار دي بتظهر لحظة تحميل صفحة جديدة على نت بطيء، عشان الشاشة
 // متبقاش فاضية من غير أي إشارة إن فيه حاجة بتحصل.
@@ -76,6 +78,8 @@ function App() {
               <Route path="/discussion" element={<Discussion />} />
               <Route path="/search" element={<Search />} />
               <Route path="/saved" element={<Saved />} />
+              <Route path="/tips" element={<Tips />} />
+              <Route path="/tips/:slug" element={<TipDetail />} />
             </Routes>
           </Suspense>
         </main>

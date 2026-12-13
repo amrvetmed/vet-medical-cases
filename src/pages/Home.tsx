@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, Stethoscope, BookOpen, Users, Award, ChevronLeft, BookOpen as BookIcon } from 'lucide-react';
+import { ArrowLeft, Stethoscope, BookOpen, Users, Award, ChevronLeft, BookOpen as BookIcon, Lightbulb } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -179,6 +179,26 @@ export function Home() {
               </Card>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Field tips entry point: قسم منفصل، ومكانه هنا عشان يوصل له من الرئيسية
+          من غير ما نزحم الشريط السفلي بتاب سادس. */}
+      <section className="px-4 pb-2 sm:px-6 lg:px-8">
+        <div className="container-custom mx-auto">
+          <Link
+            to="/tips"
+            className="group flex items-center gap-4 rounded-2xl border border-[#e6ecea] bg-[#f0f9f4] p-4 transition-colors hover:border-[#49c48c] md:p-5"
+          >
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#2f7d63]">
+              <Lightbulb className="h-5 w-5" />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-base font-bold text-[#06474a] md:text-lg">نصائح من الميدان</span>
+              <span className="mt-0.5 block text-sm text-[#717171]">نصائح عملية من طبيب بيطري شغال في العيادة.</span>
+            </span>
+            <ArrowLeft className="h-5 w-5 shrink-0 text-[#49c48c]" />
+          </Link>
         </div>
       </section>
 

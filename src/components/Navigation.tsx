@@ -10,6 +10,7 @@ const navLinks = [
   { path: '/articles', label: 'المقالات' },
   { path: '/courses', label: 'الكورسات' },
   { path: '/categories', label: 'التصنيفات' },
+  { path: '/tips', label: 'نصائح من الميدان' },
   { path: '/discussion', label: 'النقاش العام' },
   { path: '/companies', label: 'الشركات' },
   { path: '/jobs', label: 'الوظائف' },
