@@ -9,8 +9,8 @@ const navLinks = [
   { path: '/cases', label: 'الحالات البيطرية' },
   { path: '/articles', label: 'المقالات' },
   { path: '/courses', label: 'الكورسات' },
-  { path: '/categories', label: 'التصنيفات' },
   { path: '/tips', label: 'نصائح من الفيلد' },
+  { path: '/categories', label: 'التصنيفات' },
   { path: '/discussion', label: 'النقاش العام' },
   { path: '/companies', label: 'الشركات' },
   { path: '/jobs', label: 'الوظائف' },
@@ -25,7 +25,7 @@ export function Navigation() {
   // صفحات الكورس والدرس بتبدأ بهيرو غامق، فالهيدر بيفضل شفاف ونصه أبيض فوقه،
   // وبعد أول تمرير بيرجع أبيض بنص غامق زي باقي الموقع.
   const overDarkHero = /^\/(courses\/[^/]+\/[^/]+|tips(\/|$))/.test(location.pathname);
-  const onDark = overDarkHero && !isScrolled;
+  const onDark = overDarkHero && !isScrolled && !isOpen;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -40,10 +40,21 @@ export function Navigation() {
     setIsOpen(false);
   }, [location]);
 
+  // والقائمة مفتوحة، الصفحة اللي وراها ما تتسكرولش.
+  useEffect(() => {
+    if (!isOpen) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [isOpen]);
+
   return (
+    <>
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+        isScrolled || isOpen
           ? 'bg-white/95 backdrop-blur-md shadow-md'
           : 'bg-transparent'
       }`}
@@ -93,24 +104,28 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
+            aria-expanded={isOpen}
+            aria-label={isOpen ? 'إغلاق القائمة' : 'فتح القائمة'}
             className={`xl:hidden p-2 rounded-lg transition-colors ${onDark ? 'text-white hover:bg-white/15' : 'text-[#06474a] hover:bg-[#f0f9f4]'}`}
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
 
-        {/* Mobile Navigation */}
-        <div
-          className={`xl:hidden overflow-hidden transition-all duration-300 ${
-            isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-          }`}
-        >
-          <div className="py-4 space-y-2 bg-white rounded-xl shadow-lg mb-4">
+      </nav>
+
+    </header>
+
+      {/* قائمة الموبايل: لوحة بتغطي الشاشة كلها تحت الهيدر، عشان صفحة اللي
+          وراها ما تبانش وما تتلمسش وهي مفتوحة. */}
+      {isOpen && (
+        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-contain bg-white xl:hidden md:top-20">
+          <div className="space-y-1 px-4 pb-8 pt-3">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`block px-4 py-3 text-sm font-medium transition-colors ${
+                className={`block rounded-lg px-4 py-3 text-sm font-medium transition-colors ${
                   location.pathname === link.path
                     ? 'text-[#06474a] bg-[#f0f9f4] border-r-4 border-[#49c48c]'
                     : 'text-[#717171] hover:text-[#06474a] hover:bg-[#f9f9fa]'
@@ -119,7 +134,7 @@ export function Navigation() {
                 {link.label}
               </Link>
             ))}
-            <div className="px-4 pt-2">
+            <div className="pt-3">
               <Button
                 asChild
                 className="w-full bg-[#49c48c] hover:bg-[#3db37d] text-white"
@@ -129,7 +144,7 @@ export function Navigation() {
             </div>
           </div>
         </div>
-      </nav>
-    </header>
+      )}
+    </>
   );
 }

@@ -341,3 +341,24 @@
 /* Exam points: each item keeps its own direction, so a Latin-led point cannot
    drag the previous item's full stop to the front of the line. */
 .lesson-exam li, .lesson-exam p, .lesson-exam span { unicode-bidi: plaintext; }
+
+/* شريط مقتطفات النصائح في الرئيسية: بيسحب بالإصبع، ومن غير شريط تمرير ظاهر */
+.tips-strip {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  /* عشان أول كارت يوقف عند نفس مسافة البادينج بتاع الصفحة، ما يتقصش من بره */
+  scroll-padding-inline: 1rem;
+}
+.tips-strip::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@media (min-width: 640px) {
+  .tips-strip { scroll-padding-inline: 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .tips-strip { scroll-padding-inline: 2rem; }
+}

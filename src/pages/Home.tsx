@@ -9,6 +9,8 @@ import { Badge } from '@/components/ui/badge';
 // البيانات دي بتتولد وقت البناء من نفس ملفات المحتوى (virtual:content-index)،
 // فالصفحة مش بتحتاج تنزّل نص كل الحالات ودروس الكورسات عشان تظهر.
 import { contentIndex } from 'virtual:content-index';
+// نصائح من الفيلد: الشريط بيعرض مقتطفات من النصائح الحقيقية اللي وصلت.
+import { fieldTips } from '@/data/tips';
 
 export function Home() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -43,6 +45,11 @@ export function Home() {
   const latestCases = contentIndex.latestCases;
   const latestArticles = contentIndex.latestArticles;
   const animals = contentIndex.animals;
+
+  // الأحدث الأول، وآخر ٨ نصائح بس في الشريط
+  const homeTips = [...fieldTips]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 8);
 
   return (
     <div className="min-h-screen">
@@ -126,6 +133,64 @@ export function Home() {
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent" />
       </section>
 
+      {/* نصائح من الفيلد: مقتطفات من النصائح الحقيقية اللي وصلت، الأحدث الأول،
+          بتتحرك بالسحب بالإصبع. ولو مفيش ولا نصيحة لسه، مفيش شريط فاضي —
+          بس لينك هادي للقسم. */}
+      {homeTips.length > 0 ? (
+        <section className="bg-white pt-10 md:pt-14">
+          <div className="container-custom mx-auto">
+            <div className="mb-4 flex items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+              <div className="flex min-w-0 items-center gap-2">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#f0f9f4] text-[#2f7d63]">
+                  <Lightbulb className="h-4 w-4" />
+                </span>
+                <h2 className="truncate text-xl font-bold text-[#06474a] md:text-2xl">نصائح من الفيلد</h2>
+              </div>
+              <Link
+                to="/tips"
+                className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-[#49c48c] hover:text-[#3db37d]"
+              >
+                كل النصائح
+                <ChevronLeft className="h-4 w-4" />
+              </Link>
+            </div>
+
+            <div
+              dir="rtl"
+              className="tips-strip flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-4 pb-3 sm:px-6 lg:px-8"
+            >
+              {homeTips.map((tip) => (
+                <Link
+                  key={tip.slug}
+                  to={`/tips/${tip.slug}`}
+                  className="flex w-[78vw] max-w-[300px] shrink-0 snap-start flex-col rounded-2xl border border-[#e6ecea] bg-[#fbfdfb] p-4 transition-colors hover:border-[#49c48c]"
+                >
+                  <h3 className="line-clamp-2 font-bold leading-snug text-[#06474a]">{tip.title}</h3>
+                  <p className="mt-1.5 line-clamp-3 text-sm leading-relaxed text-[#717171]">{tip.body}</p>
+                  <span className="mt-auto inline-flex items-center gap-1 pt-3 text-xs font-semibold text-[#2f7d63]">
+                    اقرأ النصيحة
+                    <ArrowLeft className="h-3.5 w-3.5" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : (
+        <section className="bg-white pt-6">
+          <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
+            <Link
+              to="/tips"
+              className="group inline-flex items-center gap-2 rounded-xl border border-[#e6ecea] bg-white px-4 py-2.5 text-sm font-medium text-[#06474a] transition-colors hover:border-[#49c48c]"
+            >
+              <Lightbulb className="h-4 w-4 shrink-0 text-[#49c48c]" />
+              نصائح من الفيلد
+              <ArrowLeft className="h-4 w-4 shrink-0 text-[#49c48c]" />
+            </Link>
+          </div>
+        </section>
+      )}
+
       {/* Services Section */}
       <section className="section-padding bg-white">
         <div className="container-custom mx-auto">
@@ -179,26 +244,6 @@ export function Home() {
               </Card>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Field tips entry point: قسم منفصل، ومكانه هنا عشان يوصل له من الرئيسية
-          من غير ما نزحم الشريط السفلي بتاب سادس. */}
-      <section className="px-4 pb-2 sm:px-6 lg:px-8">
-        <div className="container-custom mx-auto">
-          <Link
-            to="/tips"
-            className="group flex items-center gap-4 rounded-2xl border border-[#e6ecea] bg-[#f0f9f4] p-4 transition-colors hover:border-[#49c48c] md:p-5"
-          >
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#2f7d63]">
-              <Lightbulb className="h-5 w-5" />
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-base font-bold text-[#06474a] md:text-lg">نصائح من الفيلد</span>
-              <span className="mt-0.5 block text-sm text-[#717171]">نصائح عملية من طبيب بيطري شغال في العيادة.</span>
-            </span>
-            <ArrowLeft className="h-5 w-5 shrink-0 text-[#49c48c]" />
-          </Link>
         </div>
       </section>
 
