@@ -258,11 +258,14 @@ export function Home() {
                   </CardContent>
                 </Link>
                 {'extra' in service && service.extra ? (
+                  /* صف تاني بعرض الكارت: هدف لمس مريح للتصفح بالمقالات */
                   <Link
                     to={service.extra.href}
-                    className="mx-auto mb-5 block w-fit rounded-full border border-[#49c48c] px-3 py-1 text-xs font-semibold text-[#2f7d63] hover:bg-[#f0f9f4]"
+                    data-card-extra
+                    className="mt-auto flex min-h-[48px] w-full items-center justify-center gap-1 rounded-b-xl border-t border-[#e6ecea] px-4 py-3 text-sm font-semibold text-[#2f7d63] transition-colors hover:bg-[#f0f9f4] active:bg-[#f0f9f4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
                   >
                     {service.extra.label}
+                    <ChevronLeft className="h-4 w-4" />
                   </Link>
                 ) : null}
               </Card>
