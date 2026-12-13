@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog trachea: a mass on the dorsal wall filling most of the lumen</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="8" stroke-linejoin="round">
+    <path d="M 180 300 L 1020 300 C 1044 300 1060 316 1060 340 L 1060 460 C 1060 484 1044 500 1020 500 L 180 500 C 156 500 140 484 140 460 L 140 340 C 140 316 156 300 180 300 Z"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" opacity="0.55">
+    <path d="M 230 310 L 230 490"/>
+    <path d="M 320 310 L 320 490"/>
+    <path d="M 410 310 L 410 490"/>
+    <path d="M 500 310 L 500 490"/>
+    <path d="M 800 310 L 800 490"/>
+    <path d="M 890 310 L 890 490"/>
+    <path d="M 980 310 L 980 490"/>
+  </g>
+<g fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round">
+    <path d="M 560 300 C 640 300 700 330 700 400 C 700 470 640 500 560 500 C 590 450 590 350 560 300 Z"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 760 400 L 860 400"/>
+    <path d="M 838 380 L 860 400 L 838 420"/>
+  </g>
+</svg>

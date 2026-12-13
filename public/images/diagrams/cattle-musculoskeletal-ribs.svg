@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cow rib cage: swellings on the eighth to tenth ribs and the sternum</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 380 120 L 380 680"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.6">
+    <path d="M 380 180 C 560 200 700 300 760 470"/>
+    <path d="M 380 250 C 550 275 680 370 735 520"/>
+    <path d="M 380 320 C 540 345 660 430 710 560"/>
+    <path d="M 380 520 C 520 530 620 570 670 620"/>
+    <path d="M 380 590 C 500 600 580 630 620 665"/>
+</g>
+<g fill="none" stroke="#06474a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 380 390 C 530 410 650 490 700 600"/>
+</g>
+<g fill="#e6f3ec" stroke="#06474a" stroke-width="8">
+    <ellipse cx="596" cy="484" rx="62" ry="48" transform="rotate(22 596 484)"/>
+    <ellipse cx="686" cy="614" rx="46" ry="36" transform="rotate(30 686 614)"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 470 330 L 540 420"/>
+    <path d="M 520 400 L 540 420 L 512 430"/>
+  </g>
+</svg>
