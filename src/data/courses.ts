@@ -6,6 +6,7 @@ import { validateCourses } from './validateCourses';
 import { cattleBacterialLessons } from './cattle-bacterial';
 import { cattleViralLessons } from './cattle-viral';
 import { cattleParasiticLessons } from './cattle-parasitic';
+import { calfLessons } from './calf';
 
 const animalsRaw: AnimalGroup[] = [
   {
@@ -88,6 +89,15 @@ const coursesRaw: Course[] = [
     descriptionAr: "كورس أمراض الأبقار الطفيلية: الفاشيولا والديدان المخروطية، والتهاب المعدة والأمعاء الطفيلي والتهاب الشعب الدودي، ومقدمة عن القراد ونقل طفيليات الدم، والبابيزيا والتيليريا والأنابلازما.",
     creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
     lessonsCount: 8,
+  },
+  {
+    slug: "calf-diseases",
+    animalSlug: "cattle",
+    titleAr: "أمراض العجول",
+    titleEn: "Infectious Diseases of Calves",
+    descriptionAr: "كورس أمراض العجول: الإسكارس والكوكسيديا، والإسهال المعدي بأسبابه المختلفة، ومرض الجهاز التنفسي البقري، والتنخر الفموي والخناق في العجول، والتهاب السرة والتهاب المفاصل الصديدي.",
+    creditAr: "ملخص مذاكرة من ملاحظات المحاضرات",
+    lessonsCount: 7,
   },
 ];
 
@@ -5516,6 +5526,7 @@ const lessonsRaw: CourseLesson[] = [
   ...cattleBacterialLessons,
   ...cattleViralLessons,
   ...cattleParasiticLessons,
+  ...calfLessons,
 ];
 
 export const { animals, courses, lessons } = validateCourses(animalsRaw, coursesRaw, lessonsRaw);
