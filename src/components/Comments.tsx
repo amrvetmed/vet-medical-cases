@@ -56,17 +56,17 @@ function CommentRow({
   currentUser: CommentUser | null;
 }) {
   return (
-    <div className={`flex gap-3 ${isReply ? 'py-3' : 'py-4'} border-b border-[#f0f0f0] last:border-0`}>
+    <div className={`flex gap-3 ${isReply ? 'py-3' : 'py-4'} border-b border-[var(--line)] last:border-0`}>
       <Avatar name={item.name} photo={item.photo} small={isReply} />
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2 flex-wrap">
-          <span className="font-semibold text-[#06474a] text-sm">{item.name || 'طبيب بيطري'}</span>
+          <span className="font-semibold text-[var(--ink)] text-sm">{item.name || 'طبيب بيطري'}</span>
           {item.uid && currentUser && item.uid === currentUser.uid && (
-            <span className="text-[10px] px-1.5 py-0.5 rounded bg-[#f0f9f4] text-[#3f9c74]">انت</span>
+            <span className="text-[10px] px-1.5 py-0.5 rounded bg-[var(--tint)] text-[#3f9c74]">انت</span>
           )}
-          <span className="text-xs text-[#9a9a9a]">{arabicTime(item.createdAt)}</span>
+          <span className="text-xs text-[var(--muted-ink)]">{arabicTime(item.createdAt)}</span>
         </div>
-        <p className="mt-1 text-sm text-[#3d3d3d] leading-relaxed whitespace-pre-wrap break-words">
+        <p className="mt-1 text-sm text-[var(--ink)] leading-relaxed whitespace-pre-wrap break-words">
           {item.text}
         </p>
         <div className="mt-2 flex items-center gap-1">
@@ -76,14 +76,14 @@ function CommentRow({
               variant="ghost"
               size="sm"
               onClick={() => onReply(item)}
-              className="text-[#717171] hover:text-[#06474a] h-8 px-2"
+              className="text-[var(--muted-ink)] hover:text-[var(--ink)] h-8 px-2"
             >
               <CornerDownLeft className="w-3.5 h-3.5 ml-1" />
               رد
             </Button>
           )}
           {replyCount ? (
-            <span className="text-xs text-[#9a9a9a]">
+            <span className="text-xs text-[var(--muted-ink)]">
               {replyCount === 1 ? 'رد واحد' : `${replyCount} ردود`}
             </span>
           ) : null}
@@ -96,7 +96,7 @@ function CommentRow({
           size="sm"
           disabled={busy}
           onClick={() => onDelete(item)}
-          className="text-[#b42318] hover:text-[#b42318] hover:bg-red-50 shrink-0"
+          className="text-[var(--danger-ink)] hover:text-[var(--danger-ink)] hover:bg-red-50 shrink-0"
           title="حذف التعليق"
         >
           {busy ? <Loader2 className="w-4 h-4 animate-spin" /> : <Trash2 className="w-4 h-4" />}
@@ -402,8 +402,8 @@ export function Comments({ caseId }: { caseId: string }) {
   );
 
   const replyBox = (parent: CommentItem) => (
-    <div className="mt-2 mr-9 rounded-lg bg-[#f9f9fa] p-3">
-      <p className="text-xs text-[#717171] mb-2">بترد على {parent.name || 'تعليق'}</p>
+    <div className="mt-2 mr-9 rounded-lg bg-[var(--page)] p-3">
+      <p className="text-xs text-[var(--muted-ink)] mb-2">بترد على {parent.name || 'تعليق'}</p>
       {!user?.name && <div className="mb-2">{nameField('w-full sm:w-64')}</div>}
       <textarea
         value={replyText}
@@ -411,7 +411,7 @@ export function Comments({ caseId }: { caseId: string }) {
         maxLength={MAX_LENGTH}
         rows={2}
         placeholder="اكتب ردك..."
-        className="w-full rounded-lg border border-[#dcdcdc] p-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y bg-white"
+        className="w-full rounded-lg border border-[var(--line-strong)] p-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y bg-[var(--surface)]"
       />
       <div className="mt-2 flex items-center gap-2 justify-end">
         <Button
@@ -445,19 +445,19 @@ export function Comments({ caseId }: { caseId: string }) {
 
   return (
     <Card className="border-0 shadow-lg" dir="rtl">
-      <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
+      <CardHeader className="bg-[var(--tint)] border-b border-[var(--line)]">
         <div className="flex items-center justify-between gap-3 flex-wrap">
-          <CardTitle className="text-[#06474a] flex items-center gap-2">
+          <CardTitle className="text-[var(--ink)] flex items-center gap-2">
             <MessageCircle className="w-5 h-5" />
             النقاش
-            {!loading && <span className="text-sm font-normal text-[#717171]">({comments.length})</span>}
+            {!loading && <span className="text-sm font-normal text-[var(--muted-ink)]">({comments.length})</span>}
           </CardTitle>
           <div className="flex items-center gap-2">
             {mockMode && (
               <span className="text-xs px-2 py-1 rounded bg-amber-100 text-amber-800">وضع تجريبي</span>
             )}
             {user?.name ? (
-              <span className="text-xs text-[#717171] hidden sm:inline">{user.name}</span>
+              <span className="text-xs text-[var(--muted-ink)] hidden sm:inline">{user.name}</span>
             ) : null}
             {isAdmin && (
               <Button
@@ -496,7 +496,7 @@ export function Comments({ caseId }: { caseId: string }) {
 
       <CardContent className="p-5">
         {error && (
-          <div className="mb-4 flex items-start gap-2 rounded-lg bg-red-50 text-[#b42318] text-sm p-3">
+          <div className="mb-4 flex items-start gap-2 rounded-lg bg-red-50 text-[var(--danger-ink)] text-sm p-3">
             <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
             <span>{error}</span>
           </div>
@@ -504,26 +504,26 @@ export function Comments({ caseId }: { caseId: string }) {
 
         {adminView && isAdmin ? (
           <div>
-            <p className="text-sm text-[#717171] mb-3">
+            <p className="text-sm text-[var(--muted-ink)] mb-3">
               كل التعليقات والردود على كل الحالات. تقدر تحذف أي تعليق، أو تحظر صاحبه من الكتابة تاني.
             </p>
             {allComments.length === 0 ? (
-              <p className="text-sm text-[#717171]">مفيش تعليقات لسه.</p>
+              <p className="text-sm text-[var(--muted-ink)]">مفيش تعليقات لسه.</p>
             ) : (
               <div className="space-y-1">
                 {allComments.map((item) => (
-                  <div key={item.id} className="border-b border-[#f0f0f0] py-3 last:border-0">
-                    <div className="flex items-center gap-2 flex-wrap text-xs text-[#717171] mb-1">
-                      <span className="font-semibold text-[#06474a]">{item.name || 'بدون اسم'}</span>
+                  <div key={item.id} className="border-b border-[var(--line)] py-3 last:border-0">
+                    <div className="flex items-center gap-2 flex-wrap text-xs text-[var(--muted-ink)] mb-1">
+                      <span className="font-semibold text-[var(--ink)]">{item.name || 'بدون اسم'}</span>
                       <span>{arabicTime(item.createdAt)}</span>
-                      <span className="px-2 py-0.5 rounded bg-[#f5f5f5]">
+                      <span className="px-2 py-0.5 rounded bg-[var(--page)]">
                         {caseTitles[item.caseId] || item.caseId}
                       </span>
                       {item.parentId && (
-                        <span className="px-2 py-0.5 rounded bg-[#eef6f1] text-[#3f9c74]">رد</span>
+                        <span className="px-2 py-0.5 rounded bg-[var(--tint)] text-[#3f9c74]">رد</span>
                       )}
                     </div>
-                    <p className="text-sm text-[#3d3d3d] whitespace-pre-wrap break-words">{item.text}</p>
+                    <p className="text-sm text-[var(--ink)] whitespace-pre-wrap break-words">{item.text}</p>
                     <div className="flex items-center gap-2 mt-2">
                       <Button
                         type="button"
@@ -531,7 +531,7 @@ export function Comments({ caseId }: { caseId: string }) {
                         variant="ghost"
                         disabled={busyId === item.id}
                         onClick={() => handleDelete(item)}
-                        className="text-[#b42318] hover:text-[#b42318] hover:bg-red-50"
+                        className="text-[var(--danger-ink)] hover:text-[var(--danger-ink)] hover:bg-red-50"
                       >
                         <Trash2 className="w-4 h-4 ml-1" /> حذف
                       </Button>
@@ -541,7 +541,7 @@ export function Comments({ caseId }: { caseId: string }) {
                         variant="ghost"
                         disabled={busyId === item.uid}
                         onClick={() => toggleBan(item.uid)}
-                        className={banned[item.uid] ? 'text-[#06474a]' : 'text-[#717171]'}
+                        className={banned[item.uid] ? 'text-[var(--ink)]' : 'text-[var(--muted-ink)]'}
                       >
                         {banned[item.uid] ? (
                           <>
@@ -562,7 +562,7 @@ export function Comments({ caseId }: { caseId: string }) {
         ) : (
           <>
             {authBlocked ? (
-              <div className="mb-5 flex items-start gap-2 rounded-lg bg-[#fff7ed] text-[#9a3412] text-sm p-3">
+              <div className="mb-5 flex items-start gap-2 rounded-lg bg-[var(--warn-bg)] text-[#9a3412] text-sm p-3">
                 <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
                 <span>{authBlocked}</span>
               </div>
@@ -580,10 +580,10 @@ export function Comments({ caseId }: { caseId: string }) {
                   maxLength={MAX_LENGTH}
                   rows={3}
                   placeholder="اكتب تعليقك أو سؤالك عن الحالة..."
-                  className="w-full rounded-lg border border-[#dcdcdc] p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y"
+                  className="w-full rounded-lg border border-[var(--line-strong)] p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y"
                 />
                 <div className="mt-2 flex items-center justify-between gap-3">
-                  <span className="text-xs text-[#9a9a9a]">
+                  <span className="text-xs text-[var(--muted-ink)]">
                     {text.trim().length}/{MAX_LENGTH}
                   </span>
                   <Button
@@ -604,7 +604,7 @@ export function Comments({ caseId }: { caseId: string }) {
                     ابعت التعليق
                   </Button>
                 </div>
-                <p className="mt-2 text-xs text-[#9a9a9a]">
+                <p className="mt-2 text-xs text-[var(--muted-ink)]">
                   مش محتاج تسجيل دخول. الاسم اللي بتكتبه هو اللي هيظهر.
                 </p>
               </div>
@@ -612,16 +612,16 @@ export function Comments({ caseId }: { caseId: string }) {
 
             {loading ? (
               stalled ? (
-                <p className="text-sm text-[#717171]">
+                <p className="text-sm text-[var(--muted-ink)]">
                   النقاش مش بيتحمّل دلوقتي. حدّث الصفحة بعد شوية.
                 </p>
               ) : (
-                <div className="flex items-center gap-2 text-sm text-[#717171]">
+                <div className="flex items-center gap-2 text-sm text-[var(--muted-ink)]">
                   <Loader2 className="w-4 h-4 animate-spin" /> بنحمّل التعليقات...
                 </div>
               )
             ) : comments.length === 0 ? (
-              <p className="text-sm text-[#717171]">مفيش تعليقات على الحالة دي لسه. ابدأ النقاش.</p>
+              <p className="text-sm text-[var(--muted-ink)]">مفيش تعليقات على الحالة دي لسه. ابدأ النقاش.</p>
             ) : (
               <div>
                 {topLevel.map((item) => {

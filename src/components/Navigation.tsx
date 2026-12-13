@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Stethoscope } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ThemeToggle, ThemeRow } from '@/components/ThemeToggle';
 import { BackButton } from '@/components/BackButton';
 
 const navLinks = [
@@ -58,7 +59,7 @@ export function Navigation() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled || isOpen
-          ? 'bg-white/95 backdrop-blur-md shadow-md'
+          ? 'bg-[var(--surface-glass)] backdrop-blur-md shadow-md'
           : 'bg-transparent'
       }`}
     >
@@ -68,14 +69,14 @@ export function Navigation() {
           <div className="flex min-w-0 items-center gap-2">
             {showBack && <BackButton onDark={onDark} />}
             <Link to="/" className="flex min-w-0 items-center gap-2 group">
-            <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-300 ${onDark ? 'bg-white/15 group-hover:bg-white/25' : 'bg-[#06474a] group-hover:bg-[#49c48c]'}`}>
+            <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-300 ${onDark ? 'bg-white/15 group-hover:bg-white/25' : 'bg-[var(--brand)] group-hover:bg-[#49c48c]'}`}>
               <Stethoscope className="w-5 h-5 text-white" />
             </div>
             <div className="flex flex-col">
-              <span className={`text-lg font-bold leading-tight ${onDark ? 'text-white' : 'text-[#06474a]'}`}>
+              <span className={`text-lg font-bold leading-tight ${onDark ? 'text-white' : 'text-[var(--ink)]'}`}>
                 VetMed
               </span>
-              <span className={`text-xs ${onDark ? 'text-white/70' : 'text-[#717171]'}`}>التعليم البيطري</span>
+              <span className={`text-xs ${onDark ? 'text-white/70' : 'text-[var(--muted-ink)]'}`}>التعليم البيطري</span>
             </div>
           </Link>
 
@@ -89,8 +90,8 @@ export function Navigation() {
                 to={link.path}
                 className={`px-4 py-2 text-sm font-medium rounded-lg transition-all duration-300 ${
                   location.pathname === link.path
-                    ? 'text-[#06474a] bg-[#f0f9f4]'
-                    : 'text-[#717171] hover:text-[#06474a] hover:bg-[#f0f9f4]'
+                    ? 'text-[var(--ink)] bg-[var(--tint)]'
+                    : 'text-[var(--muted-ink)] hover:text-[var(--ink)] hover:bg-[var(--tint)]'
                 }`}
               >
                 {link.label}
@@ -108,15 +109,18 @@ export function Navigation() {
             </Button>
           </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            aria-expanded={isOpen}
-            aria-label={isOpen ? 'إغلاق القائمة' : 'فتح القائمة'}
-            className={`xl:hidden p-2 rounded-lg transition-colors ${onDark ? 'text-white hover:bg-white/15' : 'text-[#06474a] hover:bg-[#f0f9f4]'}`}
-          >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          {/* سويتش الوضع الليلي + زرار قائمة الموبايل */}
+          <div className="flex items-center gap-2">
+            <ThemeToggle onDark={onDark} />
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              aria-expanded={isOpen}
+              aria-label={isOpen ? 'إغلاق القائمة' : 'فتح القائمة'}
+              className={`p-2 rounded-lg transition-colors xl:hidden ${onDark ? 'text-white hover:bg-white/15' : 'text-[var(--ink)] hover:bg-[var(--tint)]'}`}
+            >
+              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
 
       </nav>
@@ -126,7 +130,7 @@ export function Navigation() {
       {/* قائمة الموبايل: لوحة بتغطي الشاشة كلها تحت الهيدر، عشان صفحة اللي
           وراها ما تبانش وما تتلمسش وهي مفتوحة. */}
       {isOpen && (
-        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-contain bg-white xl:hidden md:top-20">
+        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-contain bg-[var(--surface)] xl:hidden md:top-20">
           <div className="space-y-1 px-4 pb-8 pt-3">
             {navLinks.map((link) => (
               <Link
@@ -134,8 +138,8 @@ export function Navigation() {
                 to={link.path}
                 className={`block rounded-lg px-4 py-3 text-sm font-medium transition-colors ${
                   location.pathname === link.path
-                    ? 'text-[#06474a] bg-[#f0f9f4] border-r-4 border-[#49c48c]'
-                    : 'text-[#717171] hover:text-[#06474a] hover:bg-[#f9f9fa]'
+                    ? 'text-[var(--ink)] bg-[var(--tint)] border-r-4 border-[#49c48c]'
+                    : 'text-[var(--muted-ink)] hover:text-[var(--ink)] hover:bg-[var(--page)]'
                 }`}
               >
                 {link.label}
@@ -148,6 +152,9 @@ export function Navigation() {
               >
                 <Link to="/cases">استكشف الحالات</Link>
               </Button>
+            </div>
+            <div className="pt-1">
+              <ThemeRow />
             </div>
           </div>
         </div>

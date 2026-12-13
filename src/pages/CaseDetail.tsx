@@ -41,7 +41,7 @@ export function CaseDetail() {
   if (!caseItem) {
     return (
       <div className="min-h-screen pt-32 text-center">
-        <h1 className="text-2xl font-bold text-[#06474a]">الحالة غير موجودة</h1>
+        <h1 className="text-2xl font-bold text-[var(--ink)]">الحالة غير موجودة</h1>
         <Button asChild className="mt-4">
           <Link to="/cases">العودة للحالات</Link>
         </Button>
@@ -76,15 +76,15 @@ export function CaseDetail() {
   };
 
   return (
-    <div className="min-h-screen pt-20 bg-[#f9f9fa]">
+    <div className="min-h-screen pt-20 bg-[var(--page)]">
       {/* Header */}
-      <section className="bg-white border-b border-[#eaeaea]">
+      <section className="bg-[var(--surface)] border-b border-[var(--line)]">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="reveal">
             <Button
               asChild
               variant="ghost"
-              className="mb-4 text-[#717171] hover:text-[#06474a]"
+              className="mb-4 text-[var(--muted-ink)] hover:text-[var(--ink)]"
             >
               <Link to="/cases">
                 <ArrowLeft className="w-4 h-4 ml-2" />
@@ -106,26 +106,26 @@ export function CaseDetail() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              <Badge className="bg-[#06474a] text-white">{caseItem.animalTypeAr}</Badge>
+              <Badge className="bg-[var(--brand)] text-white">{caseItem.animalTypeAr}</Badge>
               <Badge className={getDifficultyColor(caseItem.difficulty)}>
                 {getDifficultyLabel(caseItem.difficulty)}
               </Badge>
               <Badge variant="outline" className="text-[#49c48c] border-[#49c48c]">
                 {caseItem.category}
               </Badge>
-              <Badge variant="outline" className="text-[#06474a] border-[#06474a]">
+              <Badge variant="outline" className="text-[var(--ink)] border-[#06474a]">
                 {caseItem.system}
               </Badge>
             </div>
 
-            <h1 className="text-2xl md:text-3xl font-bold text-[#06474a] mb-2">
+            <h1 className="text-2xl md:text-3xl font-bold text-[var(--ink)] mb-2">
               {caseItem.title}
             </h1>
-            <p className="text-lg text-[#717171] mb-4 text-left" dir="ltr">
+            <p className="text-lg text-[var(--muted-ink)] mb-4 text-left" dir="ltr">
               {caseItem.titleEn}
             </p>
 
-            <div className="flex flex-wrap items-center gap-6 text-sm text-[#717171]">
+            <div className="flex flex-wrap items-center gap-6 text-sm text-[var(--muted-ink)]">
               <div className="flex items-center gap-2">
                 <User className="w-4 h-4" />
                 <span dir="ltr">{caseItem.veterinarian}</span>
@@ -166,14 +166,14 @@ export function CaseDetail() {
 
               {/* History */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
-                  <CardTitle className="flex items-center gap-2 text-[#06474a]">
+                <CardHeader className="bg-[var(--tint)] border-b border-[var(--line)]">
+                  <CardTitle className="flex items-center gap-2 text-[var(--ink)]">
                     <BookOpen className="w-5 h-5 text-[#49c48c]" />
                     التاريخ المرضي (History)
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <p className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                  <p className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">
                     {caseItem.historyEn ?? caseItem.history}
                   </p>
                 </CardContent>
@@ -181,8 +181,8 @@ export function CaseDetail() {
 
               {/* Clinical Signs */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
-                  <CardTitle className="flex items-center gap-2 text-[#06474a]">
+                <CardHeader className="bg-[var(--tint)] border-b border-[var(--line)]">
+                  <CardTitle className="flex items-center gap-2 text-[var(--ink)]">
                     <Activity className="w-5 h-5 text-[#49c48c]" />
                     الأعراض السريرية (Clinical Signs)
                   </CardTitle>
@@ -192,7 +192,7 @@ export function CaseDetail() {
                     {(caseItem.clinicalSignsEn ?? caseItem.clinicalSigns ?? []).map((sign, index) => (
                       <li
                         key={index}
-                        className="flex items-start gap-2 text-[#282828]"
+                        className="flex items-start gap-2 text-[var(--ink)]"
                       >
                         <span className="w-2 h-2 rounded-full bg-[#49c48c] mt-2 flex-shrink-0" />
                         {sign}
@@ -211,14 +211,14 @@ export function CaseDetail() {
 
               {/* Diagnosis */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#06474a] text-white">
+                <CardHeader className="bg-[var(--brand)] text-white">
                   <CardTitle className="flex items-center gap-2">
                     <Stethoscope className="w-5 h-5 text-[#49c48c]" />
                     التشخيص (Diagnosis)
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <p className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                  <p className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">
                     {caseItem.diagnosisEn ?? caseItem.diagnosis}
                   </p>
                 </CardContent>
@@ -226,7 +226,7 @@ export function CaseDetail() {
 
               {/* Differential Diagnosis */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#fff8e1] border-b border-[#ffe082]">
+                <CardHeader className="bg-[var(--warn-bg)] border-b border-[#ffe082]">
                   <CardTitle className="flex items-center gap-2 text-[#f57c00]">
                     <AlertCircle className="w-5 h-5" />
                     التشخيص التفريقي (Differential Diagnosis)
@@ -237,7 +237,7 @@ export function CaseDetail() {
                     {(caseItem.differentialDiagnosisEn ?? caseItem.differentialDiagnosis ?? []).map((diff, index) => (
                       <li
                         key={index}
-                        className="flex items-start gap-2 text-[#282828]"
+                        className="flex items-start gap-2 text-[var(--ink)]"
                       >
                         <span className="w-2 h-2 rounded-full bg-[#f57c00] mt-2 flex-shrink-0" />
                         {diff}
@@ -256,8 +256,8 @@ export function CaseDetail() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <div className="bg-[#f9f9fa] rounded-lg p-4 border border-[#eaeaea]">
-                    <pre dir="ltr" className="text-[#282828] whitespace-pre-wrap font-sans text-sm leading-relaxed text-left">
+                  <div className="bg-[var(--page)] rounded-lg p-4 border border-[var(--line)]">
+                    <pre dir="ltr" className="text-[var(--ink)] whitespace-pre-wrap font-sans text-sm leading-relaxed text-left">
                       {caseItem.treatmentProtocolEn ?? caseItem.treatmentProtocol}
                     </pre>
                   </div>
@@ -274,7 +274,7 @@ export function CaseDetail() {
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="p-6">
-                    <p className="text-[#282828] leading-relaxed text-left" dir="ltr">{caseItem.outcomeEn}</p>
+                    <p className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">{caseItem.outcomeEn}</p>
                   </CardContent>
                 </Card>
               )}
@@ -290,7 +290,7 @@ export function CaseDetail() {
                 <CardContent className="p-6">
                   <Alert className="bg-[#e3f2fd] border-[#90caf9]">
                     <Lightbulb className="w-5 h-5 text-[#1565c0]" />
-                    <AlertDescription className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                    <AlertDescription className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">
                       {caseItem.practicalTipsEn ?? caseItem.practicalTips}
                     </AlertDescription>
                   </Alert>
@@ -308,7 +308,7 @@ export function CaseDetail() {
                 <CardContent className="p-6">
                   <Alert className="bg-[#f3e5f5] border-[#ce93d8]">
                     <BookOpen className="w-5 h-5 text-[#7b1fa2]" />
-                    <AlertDescription className="text-[#282828] leading-relaxed text-left" dir="ltr">
+                    <AlertDescription className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">
                       {caseItem.educationalNotesEn ?? caseItem.educationalNotes}
                     </AlertDescription>
                   </Alert>
@@ -316,24 +316,24 @@ export function CaseDetail() {
               </Card>
               {/* Source */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#f9f9fa] border-b border-[#eaeaea]">
-                  <CardTitle className="flex items-center gap-2 text-[#06474a]">
+                <CardHeader className="bg-[var(--page)] border-b border-[var(--line)]">
+                  <CardTitle className="flex items-center gap-2 text-[var(--ink)]">
                     <ExternalLink className="w-5 h-5 text-[#49c48c]" />
                     المصدر (Source)
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6 space-y-3">
                   {caseItem.sourceTitle && (
-                    <p className="text-[#282828] font-medium leading-relaxed" dir="ltr">
+                    <p className="text-[var(--ink)] font-medium leading-relaxed" dir="ltr">
                       {caseItem.sourceTitle}
                     </p>
                   )}
                   {caseItem.sourceAuthors && (
-                    <p className="text-sm text-[#717171] leading-relaxed" dir="ltr">
+                    <p className="text-sm text-[var(--muted-ink)] leading-relaxed" dir="ltr">
                       {caseItem.sourceAuthors}
                     </p>
                   )}
-                  <p className="text-sm text-[#717171]" dir="ltr">
+                  <p className="text-sm text-[var(--muted-ink)]" dir="ltr">
                     {[caseItem.sourceJournal, caseItem.sourceYear].filter(Boolean).join(', ')}
                     {caseItem.sourceDoi ? ` · doi:${caseItem.sourceDoi}` : ''}
                   </p>
@@ -348,9 +348,9 @@ export function CaseDetail() {
                       اقرأ التقرير الأصلي (Read the original report)
                     </a>
                   )}
-                  <Alert className="bg-[#fff8e1] border-[#ffe082]">
+                  <Alert className="bg-[var(--warn-bg)] border-[#ffe082]">
                     <AlertCircle className="w-5 h-5 text-[#f57c00]" />
-                    <AlertDescription className="text-[#282828] text-sm leading-relaxed">
+                    <AlertDescription className="text-[var(--ink)] text-sm leading-relaxed">
                       This page is an educational summary written from the published case
                       report linked above. It is not the original article, and it is not
                       medical advice. Read the source before applying anything clinically.
@@ -370,48 +370,48 @@ export function CaseDetail() {
             <div className="space-y-6">
               {/* Case Info */}
               <Card className="reveal border-0 shadow-lg sticky top-28">
-                <CardHeader className="bg-[#06474a] text-white">
+                <CardHeader className="bg-[var(--brand)] text-white">
                   <CardTitle>معلومات الحالة</CardTitle>
                 </CardHeader>
                 <CardContent className="p-6 space-y-4">
                   <div>
-                    <p className="text-sm text-[#717171]">نوع الحيوان</p>
-                    <p className="font-semibold text-[#06474a]">{caseItem.animalTypeAr}</p>
+                    <p className="text-sm text-[var(--muted-ink)]">نوع الحيوان</p>
+                    <p className="font-semibold text-[var(--ink)]">{caseItem.animalTypeAr}</p>
                   </div>
                   <Separator />
                   <div>
-                    <p className="text-sm text-[#717171]">السلالة</p>
-                    <p className="font-semibold text-[#06474a]">
+                    <p className="text-sm text-[var(--muted-ink)]">السلالة</p>
+                    <p className="font-semibold text-[var(--ink)]">
                       <span dir="ltr">{caseItem.breed}</span>
                     </p>
                   </div>
                   <Separator />
                   <div>
-                    <p className="text-sm text-[#717171]">العمر</p>
-                    <p className="font-semibold text-[#06474a]">
+                    <p className="text-sm text-[var(--muted-ink)]">العمر</p>
+                    <p className="font-semibold text-[var(--ink)]">
                       <span dir="ltr">{caseItem.age}</span>
                     </p>
                   </div>
                   <Separator />
                   <div>
-                    <p className="text-sm text-[#717171]">الجنس</p>
-                    <p className="font-semibold text-[#06474a]">
+                    <p className="text-sm text-[var(--muted-ink)]">الجنس</p>
+                    <p className="font-semibold text-[var(--ink)]">
                       {caseItem.gender === 'male' ? 'ذكر' : caseItem.gender === 'female' ? 'أنثى' : 'غير محدد'}
                     </p>
                   </div>
                   <Separator />
                   <div>
-                    <p className="text-sm text-[#717171]">التصنيف</p>
-                    <p className="font-semibold text-[#06474a]">{caseItem.category}</p>
+                    <p className="text-sm text-[var(--muted-ink)]">التصنيف</p>
+                    <p className="font-semibold text-[var(--ink)]">{caseItem.category}</p>
                   </div>
                   <Separator />
                   <div>
-                    <p className="text-sm text-[#717171]">الجهاز</p>
-                    <p className="font-semibold text-[#06474a]">{caseItem.system}</p>
+                    <p className="text-sm text-[var(--muted-ink)]">الجهاز</p>
+                    <p className="font-semibold text-[var(--ink)]">{caseItem.system}</p>
                   </div>
                   <Separator />
                   <div>
-                    <p className="text-sm text-[#717171]">المستوى</p>
+                    <p className="text-sm text-[var(--muted-ink)]">المستوى</p>
                     <Badge className={getDifficultyColor(caseItem.difficulty)}>
                       {getDifficultyLabel(caseItem.difficulty)}
                     </Badge>
@@ -421,8 +421,8 @@ export function CaseDetail() {
 
               {/* Related Cases */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
-                  <CardTitle className="text-[#06474a]">حالات ذات صلة</CardTitle>
+                <CardHeader className="bg-[var(--tint)] border-b border-[var(--line)]">
+                  <CardTitle className="text-[var(--ink)]">حالات ذات صلة</CardTitle>
                 </CardHeader>
                 <CardContent className="p-4">
                   <div className="space-y-4">
@@ -437,12 +437,12 @@ export function CaseDetail() {
                         <Link
                           key={relatedCase.id}
                           to={`/cases/${relatedCase.id}`}
-                          className="block p-3 rounded-lg hover:bg-[#f9f9fa] transition-colors"
+                          className="block p-3 rounded-lg hover:bg-[var(--page)] transition-colors"
                         >
-                          <p className="font-medium text-[#06474a] text-sm line-clamp-2">
+                          <p className="font-medium text-[var(--ink)] text-sm line-clamp-2">
                             {relatedCase.title}
                           </p>
-                          <p className="text-xs text-[#717171] mt-1">
+                          <p className="text-xs text-[var(--muted-ink)] mt-1">
                             {relatedCase.category}
                           </p>
                         </Link>

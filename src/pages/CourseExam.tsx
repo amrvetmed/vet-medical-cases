@@ -84,7 +84,7 @@ export function CourseExam() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <nav className="mb-6 text-sm text-[#6b7280]">
+      <nav className="mb-6 text-sm text-[var(--muted-ink)]">
         <Link to="/courses" className="hover:underline">الكورسات</Link>
         <span className="mx-2">/</span>
         <Link to={`/courses/${animal}`} className="hover:underline">{animalRec?.nameAr ?? animal}</Link>
@@ -94,7 +94,7 @@ export function CourseExam() {
 
       <h1 className="mb-2 text-2xl font-bold text-[#111827]">
         امتحان كورس {courseRec?.titleAr ?? ''}
-        <span className="ms-2 text-sm font-normal text-[#6b7280]">Course exam</span>
+        <span className="ms-2 text-sm font-normal text-[var(--muted-ink)]">Course exam</span>
       </h1>
       <p className="mb-8 text-sm text-[#4b5563]" dir="rtl">
         {questions.length} سؤال اختيار من متعدد، إنجليزي. كل سؤال بيتجاوب مرة واحدة، وبعدها
@@ -106,7 +106,7 @@ export function CourseExam() {
         {questions.map((q, qi) => {
           const state = answers[q.id];
           return (
-            <li key={q.id} className="rounded-xl border border-[#e5e7eb] bg-white p-5" dir="ltr">
+            <li key={q.id} className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-5" dir="ltr">
               <p className="mb-4 text-base font-semibold text-[#111827]" dir="ltr">
                 {qi + 1}. {q.prompt}
               </p>
@@ -125,15 +125,15 @@ export function CourseExam() {
                         className={[
                           'w-full rounded-lg border px-4 py-2.5 text-left text-sm transition',
                           locked && isCorrect
-                            ? 'border-[#49c48c] bg-[#f0f9f4] font-semibold text-[#14532d]'
+                            ? 'border-[#49c48c] bg-[var(--tint)] font-semibold text-[var(--ok-ink)]'
                             : isPicked
                               ? 'border-[#dc2626] bg-[#fef2f2] text-[#7f1d1d]'
                               : locked
-                                ? 'border-[#e5e7eb] bg-white text-[#9ca3af]'
-                                : 'border-[#e5e7eb] bg-white text-[#1f2937] hover:border-[#49c48c] hover:bg-[#f7fdfa]',
+                                ? 'border-[var(--line)] bg-[var(--surface)] text-[#9ca3af]'
+                                : 'border-[var(--line)] bg-[var(--surface)] text-[#1f2937] hover:border-[#49c48c] hover:bg-[#f7fdfa]',
                         ].join(' ')}
                       >
-                        <span className="me-2 font-mono text-xs text-[#6b7280]">
+                        <span className="me-2 font-mono text-xs text-[var(--muted-ink)]">
                           {String.fromCharCode(65 + oi)}
                         </span>
                         {option}
@@ -149,7 +149,7 @@ export function CourseExam() {
                   <p>{decodeExplanation(q.explanationB64)}</p>
                   <Link
                     to={`${base}/${q.lesson}`}
-                    className="mt-2 inline-block text-xs font-semibold text-[#1f6f4f] hover:underline"
+                    className="mt-2 inline-block text-xs font-semibold text-[var(--accent-ink)] hover:underline"
                     dir="ltr"
                   >
                     Read the lesson: {q.lessonTitleAr}
@@ -161,10 +161,10 @@ export function CourseExam() {
         })}
       </ol>
 
-      <div className="mt-10 rounded-xl border border-[#49c48c] bg-[#f0f9f4] p-5">
+      <div className="mt-10 rounded-xl border border-[#49c48c] bg-[var(--tint)] p-5">
         {!showScore ? (
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="text-sm text-[#14532d]">
+            <p className="text-sm text-[var(--ok-ink)]">
               Answered {answered} of {questions.length}.
             </p>
             <button
@@ -178,11 +178,11 @@ export function CourseExam() {
           </div>
         ) : (
           <div dir="ltr">
-            <p className="text-lg font-bold text-[#14532d]">
+            <p className="text-lg font-bold text-[var(--ok-ink)]">
               Score: {score} / {questions.length}
             </p>
             {missed.length === 0 ? (
-              <p className="mt-2 text-sm text-[#14532d]">Nothing missed.</p>
+              <p className="mt-2 text-sm text-[var(--ok-ink)]">Nothing missed.</p>
             ) : (
               <>
                 <p className="mt-3 text-sm font-semibold text-[#7f1d1d]">Reread these lessons:</p>
@@ -190,7 +190,7 @@ export function CourseExam() {
                   {missed.map((q) => (
                     <li key={q.id}>
                       Question {questions.findIndex((x) => x.id === q.id) + 1} —{' '}
-                      <Link to={`${base}/${q.lesson}`} className="text-[#1f6f4f] hover:underline">
+                      <Link to={`${base}/${q.lesson}`} className="text-[var(--accent-ink)] hover:underline">
                         {q.lessonTitleAr}
                       </Link>
                     </li>
@@ -203,7 +203,7 @@ export function CourseExam() {
       </div>
 
       <p className="mt-8 text-center text-sm">
-        <Link to={base} className="text-[#1f6f4f] hover:underline">
+        <Link to={base} className="text-[var(--accent-ink)] hover:underline">
           رجوع لكورس {courseRec?.titleAr ?? ''}
         </Link>
       </p>

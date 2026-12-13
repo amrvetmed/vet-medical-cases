@@ -13,8 +13,8 @@ export function CompanyDetail() {
       <div className="min-h-screen pt-24 pb-16">
         <div className="container-custom mx-auto px-4 text-center">
           <Building2 className="w-16 h-16 text-[#49c48c] mx-auto mb-6" />
-          <h1 className="text-2xl font-bold text-[#06474a] mb-3">الشركة غير موجودة</h1>
-          <p className="text-[#717171] mb-6">يمكن اللينك قديم أو الشركة اتشالت.</p>
+          <h1 className="text-2xl font-bold text-[var(--ink)] mb-3">الشركة غير موجودة</h1>
+          <p className="text-[var(--muted-ink)] mb-6">يمكن اللينك قديم أو الشركة اتشالت.</p>
           <Link to="/companies" className="text-[#49c48c] font-medium hover:text-[#3db37d]">
             رجوع لكل الشركات
           </Link>
@@ -25,7 +25,7 @@ export function CompanyDetail() {
 
   return (
     <div className="min-h-screen pt-20">
-      <section className="bg-[#06474a] text-white py-12 md:py-16">
+      <section className="bg-[var(--brand)] text-white py-12 md:py-16">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             to="/companies"
@@ -39,7 +39,7 @@ export function CompanyDetail() {
               <img
                 src={company.logo}
                 alt={company.name}
-                className="w-16 h-16 rounded-xl object-contain bg-white p-1"
+                className="w-16 h-16 rounded-xl object-contain bg-[var(--surface)] p-1"
               />
             ) : (
               <div className="w-16 h-16 rounded-xl bg-white/10 flex items-center justify-center text-2xl font-bold">
@@ -57,26 +57,26 @@ export function CompanyDetail() {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-white">
+      <section className="py-10 md:py-14 bg-[var(--surface)]">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2">
-              <h2 className="text-xl font-bold text-[#06474a] mb-4">المنتجات</h2>
+              <h2 className="text-xl font-bold text-[var(--ink)] mb-4">المنتجات</h2>
               {company.products.length > 0 ? (
                 <div className="space-y-4">
                   {company.products.map((product, index) => (
-                    <Card key={`${product.name}-${index}`} className="border-[#eaeaea]">
+                    <Card key={`${product.name}-${index}`} className="border-[var(--line)]">
                       <CardContent className="p-5">
                         <div className="flex items-start gap-3">
                           <Package className="w-5 h-5 text-[#49c48c] mt-1 shrink-0" />
                           <div>
-                            <h3 className="font-semibold text-[#06474a]">{product.name}</h3>
+                            <h3 className="font-semibold text-[var(--ink)]">{product.name}</h3>
                             {product.nameEn ? (
-                              <p className="text-xs text-[#717171] mb-1" dir="ltr">
+                              <p className="text-xs text-[var(--muted-ink)] mb-1" dir="ltr">
                                 {product.nameEn}
                               </p>
                             ) : null}
-                            <p className="text-sm text-[#717171] leading-relaxed">
+                            <p className="text-sm text-[var(--muted-ink)] leading-relaxed">
                               {product.description}
                             </p>
                           </div>
@@ -86,19 +86,19 @@ export function CompanyDetail() {
                   ))}
                 </div>
               ) : (
-                <div className="rounded-xl border border-dashed border-[#eaeaea] bg-[#f9f9fa] p-8 text-center text-[#717171]">
+                <div className="rounded-xl border border-dashed border-[var(--line)] bg-[var(--page)] p-8 text-center text-[var(--muted-ink)]">
                   مفيش منتجات مضافة للشركة دي لحد الآن.
                 </div>
               )}
             </div>
 
             <aside>
-              <Card className="border-[#eaeaea] bg-[#f9f9fa]">
+              <Card className="border-[var(--line)] bg-[var(--page)]">
                 <CardContent className="p-6">
-                  <h2 className="font-bold text-[#06474a] mb-3">عن الشركة</h2>
-                  <p className="text-sm text-[#717171] leading-relaxed mb-4">{company.description}</p>
+                  <h2 className="font-bold text-[var(--ink)] mb-3">عن الشركة</h2>
+                  <p className="text-sm text-[var(--muted-ink)] leading-relaxed mb-4">{company.description}</p>
                   {company.descriptionEn ? (
-                    <p className="text-sm text-[#717171] leading-relaxed mb-4" dir="ltr">
+                    <p className="text-sm text-[var(--muted-ink)] leading-relaxed mb-4" dir="ltr">
                       {company.descriptionEn}
                     </p>
                   ) : null}
@@ -114,7 +114,7 @@ export function CompanyDetail() {
                     </a>
                   ) : null}
                   {company.contact ? (
-                    <p className="text-sm text-[#717171] mt-2">للتواصل: {company.contact}</p>
+                    <p className="text-sm text-[var(--muted-ink)] mt-2">للتواصل: {company.contact}</p>
                   ) : null}
                 </CardContent>
               </Card>

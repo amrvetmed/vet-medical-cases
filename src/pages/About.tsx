@@ -67,7 +67,7 @@ export function About() {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero Section */}
-      <section className="section-padding bg-[#06474a] text-white">
+      <section className="section-padding bg-[var(--brand)] text-white">
         <div className="container-custom mx-auto">
           <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">عن الموقع</Badge>
@@ -84,16 +84,16 @@ export function About() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-[var(--surface)]">
         <div className="container-custom mx-auto">
           <div className="grid md:grid-cols-2 gap-8">
-            <Card className="reveal border-[#eaeaea] overflow-hidden">
+            <Card className="reveal border-[var(--line)] overflow-hidden">
               <CardContent className="p-8">
-                <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mb-6">
+                <div className="w-16 h-16 rounded-2xl bg-[var(--tint)] flex items-center justify-center mb-6">
                   <Target className="w-8 h-8 text-[#49c48c]" />
                 </div>
-                <h2 className="text-2xl font-bold text-[#06474a] mb-4">رسالتنا</h2>
-                <p className="text-[#717171] leading-relaxed">
+                <h2 className="text-2xl font-bold text-[var(--ink)] mb-4">رسالتنا</h2>
+                <p className="text-[var(--muted-ink)] leading-relaxed">
                   تقديم تعليم بيطري عالي الجودة يجمع بين النظرية والتطبيق العملي،
                   لبناء جيل من الأطباء البيطريين المؤهلين القادرين على تقديم
                   أفضل رعاية صحية للحيوانات في العالم العربي.
@@ -101,13 +101,13 @@ export function About() {
               </CardContent>
             </Card>
 
-            <Card className="reveal border-[#eaeaea] overflow-hidden">
+            <Card className="reveal border-[var(--line)] overflow-hidden">
               <CardContent className="p-8">
-                <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mb-6">
+                <div className="w-16 h-16 rounded-2xl bg-[var(--tint)] flex items-center justify-center mb-6">
                   <Eye className="w-8 h-8 text-[#49c48c]" />
                 </div>
-                <h2 className="text-2xl font-bold text-[#06474a] mb-4">رؤيتنا</h2>
-                <p className="text-[#717171] leading-relaxed">
+                <h2 className="text-2xl font-bold text-[var(--ink)] mb-4">رؤيتنا</h2>
+                <p className="text-[var(--muted-ink)] leading-relaxed">
                   أن نكون المنصة التعليمية البيطرية الرائدة في العالم العربي،
                   وأن نساهم في رفع مستوى الرعاية الصحية للحيوانات من خلال
                   تعليم متميز ومحتوى علمي موثوق.
@@ -119,14 +119,14 @@ export function About() {
       </section>
 
       {/* Our Values */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">قيمنا</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-4">
+            <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">قيمنا</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)] mb-4">
               المبادئ التي نؤمن بها
             </h2>
-            <p className="text-[#717171]">
+            <p className="text-[var(--muted-ink)]">
               هذه هي القيم الأساسية التي توجه عملنا وتفاعلنا مع مجتمعنا
             </p>
           </div>
@@ -135,17 +135,17 @@ export function About() {
             {values.map((value, index) => (
               <Card
                 key={index}
-                className="reveal card-hover border-[#eaeaea] bg-white"
+                className="reveal card-hover border-[var(--line)] bg-[var(--surface)]"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardContent className="p-6 text-center">
-                  <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mx-auto mb-4">
+                  <div className="w-16 h-16 rounded-2xl bg-[var(--tint)] flex items-center justify-center mx-auto mb-4">
                     <value.icon className="w-8 h-8 text-[#49c48c]" />
                   </div>
-                  <h3 className="text-lg font-semibold text-[#06474a] mb-2">
+                  <h3 className="text-lg font-semibold text-[var(--ink)] mb-2">
                     {value.title}
                   </h3>
-                  <p className="text-[#717171] text-sm">{value.description}</p>
+                  <p className="text-[var(--muted-ink)] text-sm">{value.description}</p>
                 </CardContent>
               </Card>
             ))}
@@ -154,7 +154,7 @@ export function About() {
       </section>
 
       {/* Stats Section */}
-      <section className="section-padding bg-[#06474a]">
+      <section className="section-padding bg-[var(--brand)]">
         <div className="container-custom mx-auto">
           <div className="grid grid-cols-2 gap-8">
             {[
@@ -177,12 +177,12 @@ export function About() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="reveal">
-              <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">لماذا نحن</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-6">
+              <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">لماذا نحن</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)] mb-6">
                 لماذا تختار منصتنا؟
               </h2>
               <div className="space-y-6">
@@ -207,14 +207,14 @@ export function About() {
                   },
                 ].map((item, index) => (
                   <div key={index} className="flex gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-[#f0f9f4] flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-[var(--tint)] flex items-center justify-center flex-shrink-0">
                       <item.icon className="w-6 h-6 text-[#49c48c]" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-[#06474a] mb-1">
+                      <h3 className="font-semibold text-[var(--ink)] mb-1">
                         {item.title}
                       </h3>
-                      <p className="text-[#717171] text-sm">{item.description}</p>
+                      <p className="text-[var(--muted-ink)] text-sm">{item.description}</p>
                     </div>
                   </div>
                 ))}
@@ -222,11 +222,11 @@ export function About() {
             </div>
 
             <div className="reveal relative">
-              <div className="relative rounded-3xl overflow-hidden bg-[#f0f9f4] h-[500px] flex items-center justify-center">
+              <div className="relative rounded-3xl overflow-hidden bg-[var(--tint)] h-[500px] flex items-center justify-center">
                 <Award className="w-32 h-32 text-[#49c48c]" />
               </div>
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#49c48c]/10 rounded-full" />
-              <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-[#06474a]/10 rounded-full" />
+              <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-[var(--brand)]/10 rounded-full" />
             </div>
           </div>
         </div>

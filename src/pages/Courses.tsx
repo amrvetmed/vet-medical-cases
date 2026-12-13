@@ -8,7 +8,7 @@ import { coursesOfAnimal, lessonsCountOfAnimal } from '@/data/courses-index';
 export function Courses() {
   return (
     <div className="min-h-screen pt-20">
-      <section className="section-padding bg-[#06474a] text-white">
+      <section className="section-padding bg-[var(--brand)] text-white">
         <div className="container-custom mx-auto">
           <div className="text-center max-w-3xl mx-auto">
             <Badge className="bg-white/10 text-white mb-4">الكورسات</Badge>
@@ -29,17 +29,17 @@ export function Courses() {
               const lessonsCount = lessonsCountOfAnimal(animal.slug);
               return (
                 <Link key={animal.slug} to={`/courses/${animal.slug}`} className="group">
-                  <Card className="h-full border border-[#e6e6e6] hover:border-[#49c48c] hover:shadow-lg transition-all duration-300">
+                  <Card className="h-full border border-[var(--line)] hover:border-[#49c48c] hover:shadow-lg transition-all duration-300">
                     <CardContent className="p-6">
                       <div className="flex items-start justify-between mb-3">
-                        <div className="w-12 h-12 rounded-xl bg-[#f0f9f4] flex items-center justify-center text-[#06474a] group-hover:bg-[#49c48c] group-hover:text-white transition-colors">
+                        <div className="w-12 h-12 rounded-xl bg-[var(--tint)] flex items-center justify-center text-[var(--ink)] group-hover:bg-[#49c48c] group-hover:text-white transition-colors">
                           <GraduationCap className="w-6 h-6" />
                         </div>
                         <ChevronLeft className="w-5 h-5 text-[#49c48c] opacity-0 group-hover:opacity-100 transition-opacity" />
                       </div>
-                      <h2 className="text-xl font-bold text-[#06474a] mb-1">{animal.nameAr}</h2>
-                      <p className="text-sm text-[#717171] mb-4 leading-relaxed">{animal.descriptionAr}</p>
-                      <div className="flex items-center gap-4 text-xs text-[#717171]">
+                      <h2 className="text-xl font-bold text-[var(--ink)] mb-1">{animal.nameAr}</h2>
+                      <p className="text-sm text-[var(--muted-ink)] mb-4 leading-relaxed">{animal.descriptionAr}</p>
+                      <div className="flex items-center gap-4 text-xs text-[var(--muted-ink)]">
                         <span className="flex items-center gap-1">
                           <BookOpen className="w-4 h-4 text-[#49c48c]" />
                           {animalCourses.length} كورس

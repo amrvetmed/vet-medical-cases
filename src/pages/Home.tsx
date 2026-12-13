@@ -98,7 +98,7 @@ export function Home() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="border-[#06474a]/30 bg-white text-[#06474a] hover:bg-[#06474a] hover:text-white font-semibold px-8 py-6 text-lg"
+                  className="border-[#06474a]/30 bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--brand)] hover:text-white font-semibold px-8 py-6 text-lg"
                 >
                   <Link to="/about">تعرف علينا</Link>
                 </Button>
@@ -137,14 +137,14 @@ export function Home() {
           بتتحرك بالسحب بالإصبع. ولو مفيش ولا نصيحة لسه، مفيش شريط فاضي —
           بس لينك هادي للقسم. */}
       {homeTips.length > 0 ? (
-        <section className="bg-white pt-10 md:pt-14">
+        <section className="bg-[var(--surface)] pt-10 md:pt-14">
           <div className="container-custom mx-auto">
             <div className="mb-4 flex items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
               <div className="flex min-w-0 items-center gap-2">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#f0f9f4] text-[#2f7d63]">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[var(--tint)] text-[var(--accent-ink)]">
                   <Lightbulb className="h-4 w-4" />
                 </span>
-                <h2 className="truncate text-xl font-bold text-[#06474a] md:text-2xl">نصائح من الفيلد</h2>
+                <h2 className="truncate text-xl font-bold text-[var(--ink)] md:text-2xl">نصائح من الفيلد</h2>
               </div>
               <Link
                 to="/tips"
@@ -163,11 +163,11 @@ export function Home() {
                 <Link
                   key={tip.slug}
                   to={`/tips/${tip.slug}`}
-                  className="flex w-[78vw] max-w-[300px] shrink-0 snap-start flex-col rounded-2xl border border-[#e6ecea] bg-[#fbfdfb] p-4 transition-colors hover:border-[#49c48c]"
+                  className="flex w-[78vw] max-w-[300px] shrink-0 snap-start flex-col rounded-2xl border border-[var(--line)] bg-[var(--surface-2)] p-4 transition-colors hover:border-[#49c48c]"
                 >
-                  <h3 className="line-clamp-2 font-bold leading-snug text-[#06474a]">{tip.title}</h3>
-                  <p className="mt-1.5 line-clamp-3 text-sm leading-relaxed text-[#717171]">{tip.body}</p>
-                  <span className="mt-auto inline-flex items-center gap-1 pt-3 text-xs font-semibold text-[#2f7d63]">
+                  <h3 className="line-clamp-2 font-bold leading-snug text-[var(--ink)]">{tip.title}</h3>
+                  <p className="mt-1.5 line-clamp-3 text-sm leading-relaxed text-[var(--muted-ink)]">{tip.body}</p>
+                  <span className="mt-auto inline-flex items-center gap-1 pt-3 text-xs font-semibold text-[var(--accent-ink)]">
                     اقرأ النصيحة
                     <ArrowLeft className="h-3.5 w-3.5" />
                   </span>
@@ -177,11 +177,11 @@ export function Home() {
           </div>
         </section>
       ) : (
-        <section className="bg-white pt-6">
+        <section className="bg-[var(--surface)] pt-6">
           <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
             <Link
               to="/tips"
-              className="group inline-flex items-center gap-2 rounded-xl border border-[#e6ecea] bg-white px-4 py-2.5 text-sm font-medium text-[#06474a] transition-colors hover:border-[#49c48c]"
+              className="group inline-flex items-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[#49c48c]"
             >
               <Lightbulb className="h-4 w-4 shrink-0 text-[#49c48c]" />
               نصائح من الفيلد
@@ -192,14 +192,14 @@ export function Home() {
       )}
 
       {/* Services Section */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-[var(--surface)]">
         <div className="container-custom mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">ما نقدمه</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#06474a] mb-4">
+            <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">ما نقدمه</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)] mb-4">
               خدماتنا التعليمية المتخصصة
             </h2>
-            <p className="text-[#717171]">
+            <p className="text-[var(--muted-ink)]">
               نقدم محتوى تعليمي في تخصصات بيطرية متعددة للطلاب والخريجين
             </p>
           </div>
@@ -234,7 +234,7 @@ export function Home() {
             ].map((service, index) => (
               <Card
                 key={index}
-                className="reveal card-hover flex flex-col border-[#eaeaea] bg-white"
+                className="reveal card-hover flex flex-col border-[var(--line)] bg-[var(--surface)]"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 {/* الكارت كله لينك واحد: الضغط على أي حاجة فيه بتفتح القسم */}
@@ -244,14 +244,14 @@ export function Home() {
                   className="block flex-1 rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
                 >
                   <CardContent className={`p-6 text-center ${'extra' in service && service.extra ? 'pb-3' : ''}`}>
-                    <div className="w-16 h-16 rounded-2xl bg-[#f0f9f4] flex items-center justify-center mx-auto mb-4">
+                    <div className="w-16 h-16 rounded-2xl bg-[var(--tint)] flex items-center justify-center mx-auto mb-4">
                       <service.icon className="w-8 h-8 text-[#49c48c]" />
                     </div>
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-2">
+                    <h3 className="text-lg font-semibold text-[var(--ink)] mb-2">
                       {service.title}
                     </h3>
-                    <p className="text-[#717171] text-sm">{service.description}</p>
-                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-[#2f7d63]">
+                    <p className="text-[var(--muted-ink)] text-sm">{service.description}</p>
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-[var(--accent-ink)]">
                       افتح القسم
                       <ChevronLeft className="h-4 w-4" />
                     </span>
@@ -262,7 +262,7 @@ export function Home() {
                   <Link
                     to={service.extra.href}
                     data-card-extra
-                    className="mt-auto flex min-h-[48px] w-full items-center justify-center gap-1 rounded-b-xl border-t border-[#e6ecea] px-4 py-3 text-sm font-semibold text-[#2f7d63] transition-colors hover:bg-[#f0f9f4] active:bg-[#f0f9f4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
+                    className="mt-auto flex min-h-[48px] w-full items-center justify-center gap-1 rounded-b-xl border-t border-[var(--line)] px-4 py-3 text-sm font-semibold text-[var(--accent-ink)] transition-colors hover:bg-[var(--tint)] active:bg-[var(--tint)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
                   >
                     {service.extra.label}
                     <ChevronLeft className="h-4 w-4" />
@@ -275,12 +275,12 @@ export function Home() {
       </section>
 
       {/* Featured Cases Section */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
             <div className="reveal">
-              <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">حالات مميزة</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
+              <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">حالات مميزة</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)]">
                 أحدث الحالات البيطرية
               </h2>
             </div>
@@ -298,7 +298,7 @@ export function Home() {
               {latestCases.map((caseItem) => (
                 <Card
                   key={caseItem.id}
-                  className="card-hover overflow-hidden border-0 shadow-lg bg-white"
+                  className="card-hover overflow-hidden border-0 shadow-lg bg-[var(--surface)]"
                 >
                   {/* الكارت كله لينك واحد: أي ضغطة جواه بتفتح الحالة */}
                   <Link
@@ -308,20 +308,20 @@ export function Home() {
                   >
                   <CardContent className="p-6">
                     <div className="flex items-center gap-2 mb-3 flex-wrap">
-                      <Badge className="bg-[#06474a] text-white">{caseItem.animalTypeAr}</Badge>
-                      <Badge variant="outline" className="text-[#06474a] border-[#06474a]">
+                      <Badge className="bg-[var(--brand)] text-white">{caseItem.animalTypeAr}</Badge>
+                      <Badge variant="outline" className="text-[var(--ink)] border-[#06474a]">
                         {caseItem.system}
                       </Badge>
                       {caseItem.sourceYear && (
-                        <Badge variant="outline" className="text-[#717171] border-[#eaeaea]">
+                        <Badge variant="outline" className="text-[var(--muted-ink)] border-[var(--line)]">
                           {caseItem.origin === 'egypt' ? 'مصر' : 'دولي'} · {caseItem.sourceYear}
                         </Badge>
                       )}
                     </div>
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-1 line-clamp-2">
+                    <h3 className="text-lg font-semibold text-[var(--ink)] mb-1 line-clamp-2">
                       {caseItem.title}
                     </h3>
-                    <p className="text-sm text-[#717171] mb-3 line-clamp-2 text-right" dir="ltr">
+                    <p className="text-sm text-[var(--muted-ink)] mb-3 line-clamp-2 text-right" dir="ltr">
                       {caseItem.titleEn}
                     </p>
                     <span className="text-[#49c48c] text-sm font-medium inline-flex items-center gap-1">
@@ -334,12 +334,12 @@ export function Home() {
               ))}
             </div>
           ) : (
-            <div className="text-center py-16 bg-white rounded-2xl border border-dashed border-[#eaeaea]">
+            <div className="text-center py-16 bg-[var(--surface)] rounded-2xl border border-dashed border-[var(--line)]">
               <Stethoscope className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-[#06474a] mb-2">
+              <h3 className="text-xl font-semibold text-[var(--ink)] mb-2">
                 مفيش حالات منشورة
               </h3>
-              <p className="text-[#717171]">
+              <p className="text-[var(--muted-ink)]">
                 الحالات البيطرية ستظهر هنا بمجرد إضافتها
               </p>
             </div>
@@ -348,57 +348,57 @@ export function Home() {
       </section>
 
       {/* About Preview Section */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-[var(--surface)]">
         <div className="container-custom mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="reveal relative">
-              <div className="relative rounded-3xl overflow-hidden bg-[#f0f9f4] h-[500px] flex items-center justify-center">
+              <div className="relative rounded-3xl overflow-hidden bg-[var(--tint)] h-[500px] flex items-center justify-center">
                 <Award className="w-32 h-32 text-[#49c48c]" />
               </div>
               {/* Decorative Elements */}
               <div className="absolute -top-6 -right-6 w-32 h-32 bg-[#49c48c]/10 rounded-full" />
-              <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-[#06474a]/10 rounded-full" />
+              <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-[var(--brand)]/10 rounded-full" />
             </div>
 
             <div className="reveal space-y-6">
-              <Badge className="bg-[#f0f9f4] text-[#06474a]">من نحن</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
+              <Badge className="bg-[var(--tint)] text-[var(--ink)]">من نحن</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)]">
                 نحن نسعى لرفع مستوى التعليم البيطري
               </h2>
-              <p className="text-[#717171] leading-relaxed">
+              <p className="text-[var(--muted-ink)] leading-relaxed">
                 VetMed هي منصة تعليمية متخصصة تهدف إلى نشر المعرفة البيطرية للطلاب
                 والخريجين. نقدم حالات سريرية حقيقية مع تفاصيل التشخيص والعلاج كما وردت في المصادر،
                 بالإضافة إلى نصائح عملية للتعامل مع المواقف السريرية.
               </p>
-              <p className="text-[#717171] leading-relaxed">
+              <p className="text-[var(--muted-ink)] leading-relaxed">
                 نؤمن بأن التعلم العملي هو المفتاح لبناء جيل من الأطباء البيطريين
                 المؤهلين القادرين على تقديم أفضل رعاية صحية للحيوانات.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-4">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-[#f0f9f4] flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-xl bg-[var(--tint)] flex items-center justify-center">
                     <Award className="w-6 h-6 text-[#49c48c]" />
                   </div>
                   <div>
-                    <p className="font-semibold text-[#06474a]">محتوى موثوق</p>
-                    <p className="text-sm text-[#717171]">من مصادر علمية موثقة</p>
+                    <p className="font-semibold text-[var(--ink)]">محتوى موثوق</p>
+                    <p className="text-sm text-[var(--muted-ink)]">من مصادر علمية موثقة</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-[#f0f9f4] flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-xl bg-[var(--tint)] flex items-center justify-center">
                     <Users className="w-6 h-6 text-[#49c48c]" />
                   </div>
                   <div>
-                    <p className="font-semibold text-[#06474a]">متاح للجميع</p>
-                    <p className="text-sm text-[#717171]">مجاني وبدون تسجيل</p>
+                    <p className="font-semibold text-[var(--ink)]">متاح للجميع</p>
+                    <p className="text-sm text-[var(--muted-ink)]">مجاني وبدون تسجيل</p>
                   </div>
                 </div>
               </div>
 
               <Button
                 asChild
-                className="bg-[#06474a] hover:bg-[#0a5a5e] text-white font-semibold px-8"
+                className="bg-[var(--brand)] hover:bg-[#0a5a5e] text-white font-semibold px-8"
               >
                 <Link to="/about">
                   تعرف علينا أكثر
@@ -411,12 +411,12 @@ export function Home() {
       </section>
 
       {/* Latest Articles Section */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-[var(--surface)]">
         <div className="container-custom mx-auto">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
             <div className="reveal">
-              <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">المقالات</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
+              <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">المقالات</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)]">
                 أحدث المقالات التعليمية
               </h2>
             </div>
@@ -432,7 +432,7 @@ export function Home() {
           {latestArticles.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {latestArticles.map((article) => (
-                <Card key={article.id} className="card-hover border-0 shadow-lg bg-white">
+                <Card key={article.id} className="card-hover border-0 shadow-lg bg-[var(--surface)]">
                   {/* الكارت كله لينك واحد */}
                   <Link
                     to={`/articles/${article.id}`}
@@ -440,10 +440,10 @@ export function Home() {
                     className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
                   >
                   <CardContent className="p-6">
-                    <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">{article.category}</Badge>
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-2">{article.title}</h3>
-                    <p className="text-xs text-[#717171] mb-2 line-clamp-2" dir="ltr">{article.titleEn}</p>
-                    <p className="text-sm text-[#717171] line-clamp-3 text-left" dir="ltr">{article.excerpt}</p>
+                    <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-3">{article.category}</Badge>
+                    <h3 className="text-lg font-semibold text-[var(--ink)] mb-2">{article.title}</h3>
+                    <p className="text-xs text-[var(--muted-ink)] mb-2 line-clamp-2" dir="ltr">{article.titleEn}</p>
+                    <p className="text-sm text-[var(--muted-ink)] line-clamp-3 text-left" dir="ltr">{article.excerpt}</p>
                     <span className="mt-4 inline-flex items-center gap-1 text-[#49c48c] text-sm font-medium">
                       اقرأ المقال
                       <ChevronLeft className="w-4 h-4" />
@@ -454,12 +454,12 @@ export function Home() {
               ))}
             </div>
           ) : (
-            <div className="text-center py-16 bg-[#f9f9fa] rounded-2xl border border-dashed border-[#eaeaea]">
+            <div className="text-center py-16 bg-[var(--page)] rounded-2xl border border-dashed border-[var(--line)]">
               <BookIcon className="w-16 h-16 text-[#49c48c] mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-[#06474a] mb-2">
+              <h3 className="text-xl font-semibold text-[var(--ink)] mb-2">
                 مفيش مقالات منشورة
               </h3>
-              <p className="text-[#717171]">
+              <p className="text-[var(--muted-ink)]">
                 المقالات التعليمية ستظهر هنا بمجرد إضافتها
               </p>
             </div>
@@ -469,15 +469,15 @@ export function Home() {
 
 
       {/* Courses Section */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
             <div className="reveal">
-              <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">الكورسات</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#06474a]">
+              <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">الكورسات</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-[var(--ink)]">
                 كورسات مرتبة بالدروس
               </h2>
-              <p className="text-[#717171] mt-3 max-w-2xl leading-relaxed">
+              <p className="text-[var(--muted-ink)] mt-3 max-w-2xl leading-relaxed">
                 ملخصات محاضرات مرتبة درس ورا درس، من التعريف وطريقة الحدوث لحد التشخيص والعلاج والوقاية،
                 مع نقاط الامتحان في آخر كل درس.
               </p>
@@ -494,7 +494,7 @@ export function Home() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {animals.map((animal) => {
               return (
-                <Card key={animal.slug} className="card-hover border-0 shadow-lg bg-white">
+                <Card key={animal.slug} className="card-hover border-0 shadow-lg bg-[var(--surface)]">
                   {/* الكارت كله لينك واحد */}
                   <Link
                     to={`/courses/${animal.slug}`}
@@ -502,11 +502,11 @@ export function Home() {
                     className="block h-full rounded-xl transition-transform duration-150 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#49c48c]"
                   >
                   <CardContent className="p-6">
-                    <Badge className="bg-[#f0f9f4] text-[#06474a] mb-3">
+                    <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-3">
                       {animal.courses} كورس · {animal.lessons} درس
                     </Badge>
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-2">{animal.nameAr}</h3>
-                    <p className="text-sm text-[#717171] mb-4 leading-relaxed line-clamp-2">
+                    <h3 className="text-lg font-semibold text-[var(--ink)] mb-2">{animal.nameAr}</h3>
+                    <p className="text-sm text-[var(--muted-ink)] mb-4 leading-relaxed line-clamp-2">
                       {animal.descriptionAr}
                     </p>
                     <span className="inline-flex items-center gap-1 text-[#49c48c] text-sm font-medium">
@@ -523,9 +523,9 @@ export function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-[#f0f9f4]">
+      <section className="section-padding bg-[var(--tint)]">
         <div className="container-custom mx-auto">
-          <div className="reveal bg-[#06474a] rounded-3xl p-8 md:p-16 text-center relative overflow-hidden">
+          <div className="reveal bg-[var(--brand)] rounded-3xl p-8 md:p-16 text-center relative overflow-hidden">
             {/* Decorative Elements */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-[#49c48c]/10 rounded-full -translate-y-1/2 translate-x-1/2" />
             <div className="absolute bottom-0 left-0 w-48 h-48 bg-[#49c48c]/10 rounded-full translate-y-1/2 -translate-x-1/2" />
@@ -552,7 +552,7 @@ export function Home() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="border-white/30 text-white hover:bg-white/10 font-semibold px-8"
+                  className="border-white/30 text-white hover:bg-[var(--surface)]/10 font-semibold px-8"
                 >
                   <Link to="/contact">تواصل معنا</Link>
                 </Button>

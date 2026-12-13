@@ -362,3 +362,100 @@
 @media (min-width: 1024px) {
   .tips-strip { scroll-padding-inline: 2rem; }
 }
+
+
+/* ===================== الثيم: متغيرات الألوان ===================== */
+/* كل الألوان اللي الصفحات بتستخدمها بقت متغيرات، فالوضع الليلي بيغيّر قيمها
+   مرة واحدة بدل ما نلمس كل صفحة. الهوية (التيل الغامق والنعناع) ثابتة. */
+:root {
+  --brand: #06474a;
+  --brand-2: #0a5a5d;
+  --ink: #06474a;
+  --muted-ink: #717171;
+  --surface: #ffffff;
+  --surface-2: #fbfdfb;
+  --surface-glass: rgba(255, 255, 255, 0.95);
+  --page: #f9f9fa;
+  --line: #eaeaea;
+  --line-strong: #dcdcdc;
+  --tint: #f0f9f4;
+  --accent: #49c48c;
+  --accent-ink: #2f7d63;
+  --danger-ink: #8a1f1f;
+  --danger-bg: #fdf0f0;
+  --danger-line: #f3c2c2;
+  --warn-bg: #fff8e1;
+  --ok-ink: #14532d;
+  --figure-bg: #ffffff;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --brand: #06474a;
+  --brand-2: #0a5a5d;
+  --ink: #e9f4f1;
+  --muted-ink: #a5bab5;
+  --surface: #12292b;
+  --surface-2: #163133;
+  --surface-glass: rgba(15, 36, 39, 0.96);
+  --page: #0c1f21;
+  --line: #27433f;
+  --line-strong: #37564f;
+  --tint: #17352f;
+  --accent: #58d29a;
+  --accent-ink: #7fdcae;
+  --danger-ink: #ffb4ab;
+  --danger-bg: #33191a;
+  --danger-line: #6b2b2b;
+  --warn-bg: #332b16;
+  --ok-ink: #9ee6b8;
+  --figure-bg: #f3f7f5;
+  color-scheme: dark;
+
+  /* توكنز shadcn */
+  --background: 187 46% 9%;
+  --foreground: 160 25% 93%;
+  --card: 187 38% 12%;
+  --card-foreground: 160 25% 93%;
+  --popover: 187 38% 12%;
+  --popover-foreground: 160 25% 93%;
+  --primary: 168 55% 58%;
+  --primary-foreground: 187 46% 9%;
+  --secondary: 187 30% 18%;
+  --secondary-foreground: 160 25% 93%;
+  --muted: 187 30% 16%;
+  --muted-foreground: 160 12% 72%;
+  --accent: 187 30% 18%;
+  --accent-foreground: 160 25% 93%;
+  --border: 187 20% 22%;
+  --input: 187 20% 22%;
+  --ring: 153 52% 53%;
+}
+
+/* النصوص الطويلة في الدروس والجداول */
+[data-theme='dark'] .lesson-body { color: var(--ink); }
+[data-theme='dark'] .lesson-heading { color: var(--ink); border-bottom-color: var(--tint); }
+[data-theme='dark'] .lesson-heading-en { color: var(--muted-ink); }
+[data-theme='dark'] .lesson-term { color: #9fe6c6; background: #1b3b34; }
+[data-theme='dark'] .cell-num { color: var(--accent-ink); }
+[data-theme='dark'] .lesson-list-num { color: var(--ink); }
+[data-theme='dark'] .lesson-table-wrap table { color: var(--ink); }
+
+/* صور ورسومات الحالات: بتفضل على خلفية فاتحة عشان تتحرى صح */
+[data-theme='dark'] .content-figure img { background: var(--figure-bg); }
+[data-theme='dark'] table th, [data-theme='dark'] table td { border-color: var(--line); }
+
+/* الظلال على الغامق مش بتبان، فبنستخدم حدود */
+[data-theme='dark'] .card-hover:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
+
+/* حقول الكتابة في الوضع الليلي: النص والـ placeholder لازم يبانوا على الخلفية الغامقة */
+[data-theme='dark'] input,
+[data-theme='dark'] textarea,
+[data-theme='dark'] select {
+  color: var(--ink);
+}
+[data-theme='dark'] input::placeholder,
+[data-theme='dark'] textarea::placeholder {
+  color: var(--muted-ink);
+  opacity: 1;
+}

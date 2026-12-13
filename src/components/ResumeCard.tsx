@@ -10,12 +10,12 @@ export function ResumeCard({ courseSlug }: { courseSlug: string }) {
   return (
     <Link
       to={point.href}
-      className="mb-6 flex items-center gap-3 rounded-xl border border-[#49c48c]/40 bg-[#f0f9f4] p-4 hover:bg-[#e7f5ec] transition-colors"
+      className="mb-6 flex items-center gap-3 rounded-xl border border-[#49c48c]/40 bg-[var(--tint)] p-4 hover:bg-[#e7f5ec] transition-colors"
     >
-      <PlayCircle className="w-6 h-6 text-[#2f7d63] shrink-0" />
+      <PlayCircle className="w-6 h-6 text-[var(--accent-ink)] shrink-0" />
       <span className="flex-1">
-        <span className="block text-xs text-[#2f7d63] font-semibold">كمّل من هنا</span>
-        <span className="block text-sm text-[#06474a] font-medium leading-snug">{point.title}</span>
+        <span className="block text-xs text-[var(--accent-ink)] font-semibold">كمّل من هنا</span>
+        <span className="block text-sm text-[var(--ink)] font-medium leading-snug">{point.title}</span>
       </span>
     </Link>
   );

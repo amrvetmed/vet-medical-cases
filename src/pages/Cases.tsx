@@ -109,10 +109,10 @@ export function Cases() {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero Section */}
-      <section className="section-padding bg-[#06474a] text-white">
+      <section className="section-padding bg-[var(--brand)] text-white">
         <div className="container-custom mx-auto">
           <div className="text-center max-w-3xl mx-auto reveal">
-            <Badge className="bg-white/10 text-white mb-4">الحالات البيطرية</Badge>
+            <Badge className="bg-[var(--surface)]/10 text-white mb-4">الحالات البيطرية</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               استكشف الحالات السريرية
             </h1>
@@ -125,24 +125,24 @@ export function Cases() {
       </section>
 
       {/* Filters Section */}
-      <section className="py-8 bg-white border-b border-[#eaeaea] sticky top-16 md:top-20 z-40">
+      <section className="py-8 bg-[var(--surface)] border-b border-[var(--line)]">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-4">
             {/* Search */}
             <div className="relative flex-1">
-              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 text-[#717171]" />
+              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 text-[var(--muted-ink)]" />
               <Input
                 placeholder="البحث في الحالات..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="pr-10 border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+                className="pr-10 border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
               />
             </div>
 
             {/* Filters */}
             <div className="flex flex-wrap gap-3">
               <Select value={selectedAnimal} onValueChange={setSelectedAnimal}>
-                <SelectTrigger className="w-full sm:w-[140px] border-[#eaeaea]">
+                <SelectTrigger className="w-full sm:w-[140px] border-[var(--line)]">
                   <Filter className="w-4 h-4 ml-2" />
                   <SelectValue placeholder="نوع الحيوان" />
                 </SelectTrigger>
@@ -156,7 +156,7 @@ export function Cases() {
               </Select>
 
               <Select value={selectedSystem} onValueChange={setSelectedSystem}>
-                <SelectTrigger className="w-full sm:w-[160px] border-[#eaeaea]">
+                <SelectTrigger className="w-full sm:w-[160px] border-[var(--line)]">
                   <Stethoscope className="w-4 h-4 ml-2" />
                   <SelectValue placeholder="الجهاز" />
                 </SelectTrigger>
@@ -170,7 +170,7 @@ export function Cases() {
               </Select>
 
               <Select value={selectedDifficulty} onValueChange={setSelectedDifficulty}>
-                <SelectTrigger className="w-full sm:w-[140px] border-[#eaeaea]">
+                <SelectTrigger className="w-full sm:w-[140px] border-[var(--line)]">
                   <SelectValue placeholder="المستوى" />
                 </SelectTrigger>
                 <SelectContent>
@@ -191,7 +191,7 @@ export function Cases() {
                     setSelectedDifficulty('all');
                     setSelectedSystem('all');
                   }}
-                  className="border-[#eaeaea] text-[#717171]"
+                  className="border-[var(--line)] text-[var(--muted-ink)]"
                 >
                   إعادة ضبط
                 </Button>
@@ -200,14 +200,14 @@ export function Cases() {
           </div>
 
           {/* Results Count */}
-          <div className="mt-4 text-sm text-[#717171]">
+          <div className="mt-4 text-sm text-[var(--muted-ink)]">
             تم العثور على {filteredCases.length} حالة
           </div>
         </div>
       </section>
 
       {/* Cases Grid */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           {filteredCases.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -219,7 +219,7 @@ export function Cases() {
                 >
                 <Card
                   key={caseItem.id}
-                  className="card-hover overflow-hidden border-0 shadow-lg bg-white"
+                  className="card-hover overflow-hidden border-0 shadow-lg bg-[var(--surface)]"
                   style={{ animationDelay: `${index * 0.05}s` }}
                 >
                   {caseItem.images.length > 0 && (
@@ -233,7 +233,7 @@ export function Cases() {
                   )}
                   <CardContent className="p-6">
                     <div className="flex items-center gap-2 mb-3 flex-wrap">
-                      <Badge className="bg-[#06474a] text-white">
+                      <Badge className="bg-[var(--brand)] text-white">
                         {caseItem.animalTypeAr}
                       </Badge>
                       <Badge className={getDifficultyColor(caseItem.difficulty)}>
@@ -242,27 +242,27 @@ export function Cases() {
                       <Badge variant="outline" className="text-[#49c48c] border-[#49c48c]">
                         {caseItem.category}
                       </Badge>
-                      <Badge variant="outline" className="text-[#06474a] border-[#06474a]">
+                      <Badge variant="outline" className="text-[var(--ink)] border-[#06474a]">
                         {caseItem.system}
                       </Badge>
                       {caseItem.origin && (
-                        <Badge variant="outline" className="text-[#717171] border-[#eaeaea]">
+                        <Badge variant="outline" className="text-[var(--muted-ink)] border-[var(--line)]">
                           {caseItem.origin === 'egypt' ? 'مصر' : 'دولي'}
                           {caseItem.sourceYear ? ` · ${caseItem.sourceYear}` : ''}
                         </Badge>
                       )}
                     </div>
-                    <h3 className="text-lg font-semibold text-[#06474a] mb-1 line-clamp-2">
+                    <h3 className="text-lg font-semibold text-[var(--ink)] mb-1 line-clamp-2">
                       {caseItem.title}
                     </h3>
-                    <p className="text-sm text-[#717171] mb-2 line-clamp-2 text-right" dir="ltr">
+                    <p className="text-sm text-[var(--muted-ink)] mb-2 line-clamp-2 text-right" dir="ltr">
                       {caseItem.titleEn}
                     </p>
-                    <p className="text-[#717171] text-sm mb-2 text-left" dir="ltr">
+                    <p className="text-[var(--muted-ink)] text-sm mb-2 text-left" dir="ltr">
                       {caseItem.diagnosisEn ?? caseItem.diagnosis}
                     </p>
-                    <div className="flex items-center justify-between mt-4 pt-4 border-t border-[#eaeaea]">
-                      <div className="text-sm text-[#717171]">
+                    <div className="flex items-center justify-between mt-4 pt-4 border-t border-[var(--line)]">
+                      <div className="text-sm text-[var(--muted-ink)]">
                         <p>{caseItem.veterinarian}</p>
                         <p className="text-xs" dir="ltr">{caseItem.date}</p>
                       </div>
@@ -278,13 +278,13 @@ export function Cases() {
             </div>
           ) : (
             <div className="text-center py-16">
-              <div className="w-24 h-24 rounded-full bg-[#f0f9f4] flex items-center justify-center mx-auto mb-6">
+              <div className="w-24 h-24 rounded-full bg-[var(--tint)] flex items-center justify-center mx-auto mb-6">
                 <Search className="w-12 h-12 text-[#49c48c]" />
               </div>
-              <h3 className="text-xl font-semibold text-[#06474a] mb-2">
+              <h3 className="text-xl font-semibold text-[var(--ink)] mb-2">
                 لا توجد نتائج
               </h3>
-              <p className="text-[#717171]">
+              <p className="text-[var(--muted-ink)]">
                 لم نجد أي حالات تطابق معايير البحث. جرب تعديل الفلاتر.
               </p>
             </div>

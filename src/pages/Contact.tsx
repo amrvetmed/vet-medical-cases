@@ -5,7 +5,7 @@ import { SupportForm } from '@/components/SupportForm';
 export function Contact() {
   return (
     <div className="min-h-screen pt-16">
-      <section className="py-6 md:py-10 bg-[#06474a] text-white">
+      <section className="py-6 md:py-10 bg-[var(--brand)] text-white">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-2xl md:text-3xl font-bold mb-2">تواصل معنا</h1>
           <p className="text-white/80 text-sm md:text-base leading-relaxed">
@@ -14,7 +14,7 @@ export function Contact() {
         </div>
       </section>
 
-      <section className="py-6 md:py-10 bg-white">
+      <section className="py-6 md:py-10 bg-[var(--surface)]">
         <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto">
             <SupportForm />

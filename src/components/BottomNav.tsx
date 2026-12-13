@@ -15,7 +15,7 @@ export function BottomNav() {
   return (
     <nav
       aria-label="التنقل السريع"
-      className="md:hidden fixed bottom-0 inset-x-0 z-50 border-t border-[#e6ecea] bg-white/95 backdrop-blur-md"
+      className="md:hidden fixed bottom-0 inset-x-0 z-50 border-t border-[var(--line)] bg-[var(--surface-glass)] backdrop-blur-md"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
       <ul className="flex items-stretch">
@@ -27,7 +27,7 @@ export function BottomNav() {
                 to={path}
                 aria-current={active ? 'page' : undefined}
                 className={`flex flex-col items-center gap-0.5 pt-1.5 pb-2.5 text-[11px] font-medium ${
-                  active ? 'text-[#06474a]' : 'text-[#8a8a8a]'
+                  active ? 'text-[var(--ink)]' : 'text-[var(--muted-ink)]'
                 }`}
               >
                 <Icon className={`w-5 h-5 ${active ? 'text-[#49c48c]' : ''}`} />

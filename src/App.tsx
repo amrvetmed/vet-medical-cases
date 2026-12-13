@@ -43,8 +43,8 @@ function PageLoading() {
       role="status"
       aria-live="polite"
     >
-      <span className="w-8 h-8 rounded-full border-[3px] border-[#06474a]/15 border-t-[#49c48c] animate-spin" />
-      <span className="text-sm text-[#717171]">جارٍ التحميل…</span>
+      <span className="w-8 h-8 rounded-full border-[3px] border-[var(--brand)]/15 border-t-[#49c48c] animate-spin" />
+      <span className="text-sm text-[var(--muted-ink)]">جارٍ التحميل…</span>
     </div>
   );
 }
@@ -55,7 +55,7 @@ function App() {
       <DeepLinkHistory />
       <ScrollToTop />
       <VisitCounter />
-      <div className="min-h-screen bg-white flex flex-col">
+      <div className="min-h-screen bg-[var(--surface)] flex flex-col">
         <Navigation />
         <main className="flex-1 pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0">
           <Suspense fallback={<PageLoading />}>

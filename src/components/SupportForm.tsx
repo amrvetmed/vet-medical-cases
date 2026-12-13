@@ -94,7 +94,7 @@ export function SupportForm() {
 
       {status === 'sent' && (
         <div
-          className="mb-6 rounded-xl border border-[#b7e4c7] bg-[#f0f9f4] p-4 text-sm text-[#06474a] flex items-start gap-2"
+          className="mb-6 rounded-xl border border-[#b7e4c7] bg-[var(--tint)] p-4 text-sm text-[var(--ink)] flex items-start gap-2"
           role="status"
         >
           <CheckCircle2 className="w-5 h-5 text-[#49c48c] shrink-0 mt-0.5" />
@@ -103,7 +103,7 @@ export function SupportForm() {
       )}
       {status === 'failed' && (
         <div
-          className="mb-6 rounded-xl border border-[#f3c2c2] bg-[#fdf0f0] p-4 text-sm text-[#8a1f1f] flex items-start gap-2"
+          className="mb-6 rounded-xl border border-[var(--danger-line)] bg-[var(--danger-bg)] p-4 text-sm text-[var(--danger-ink)] flex items-start gap-2"
           role="alert"
         >
           <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
@@ -124,8 +124,8 @@ export function SupportForm() {
         />
 
         <div className="mb-5">
-          <label htmlFor="support-name" className="block text-sm font-medium text-[#06474a] mb-2">
-            الاسم <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="support-name" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            الاسم <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <Input
             id="support-name"
@@ -137,18 +137,18 @@ export function SupportForm() {
             aria-required="true"
             aria-invalid={errors.name ? 'true' : 'false'}
             aria-describedby={errors.name ? 'support-name-error' : undefined}
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
           {errors.name && (
-            <p id="support-name-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="support-name-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.name}
             </p>
           )}
         </div>
 
         <div className="mb-5">
-          <label htmlFor="support-contact" className="block text-sm font-medium text-[#06474a] mb-2">
-            إيميلك أو رقم تليفونك <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="support-contact" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            إيميلك أو رقم تليفونك <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <Input
             id="support-contact"
@@ -160,21 +160,21 @@ export function SupportForm() {
             aria-required="true"
             aria-invalid={errors.contact ? 'true' : 'false'}
             aria-describedby={errors.contact ? 'support-contact-error' : 'support-contact-hint'}
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
-          <p id="support-contact-hint" className="mt-2 text-xs text-[#717171]">
+          <p id="support-contact-hint" className="mt-2 text-xs text-[var(--muted-ink)]">
             بنستخدمه للرد عليك بس، ومش بيتنشر على الموقع.
           </p>
           {errors.contact && (
-            <p id="support-contact-error" className="mt-1 text-sm text-[#8a1f1f]">
+            <p id="support-contact-error" className="mt-1 text-sm text-[var(--danger-ink)]">
               {errors.contact}
             </p>
           )}
         </div>
 
         <div className="mb-6">
-          <label htmlFor="support-message" className="block text-sm font-medium text-[#06474a] mb-2">
-            رسالتك <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="support-message" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            رسالتك <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <textarea
             id="support-message"
@@ -186,10 +186,10 @@ export function SupportForm() {
             aria-required="true"
             aria-invalid={errors.message ? 'true' : 'false'}
             aria-describedby={errors.message ? 'support-message-error' : undefined}
-            className="w-full rounded-lg border border-[#eaeaea] px-3 py-2 text-sm focus:border-[#49c48c] focus:outline-none focus:ring-2 focus:ring-[#49c48c]/40"
+            className="w-full rounded-lg border border-[var(--line)] px-3 py-2 text-sm focus:border-[#49c48c] focus:outline-none focus:ring-2 focus:ring-[#49c48c]/40"
           />
           {errors.message && (
-            <p id="support-message-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="support-message-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.message}
             </p>
           )}

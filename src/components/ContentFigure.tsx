@@ -4,13 +4,13 @@ import type { ContentImage } from '@/types';
 // من الأول ومايحصلش قفزة في التصميم، والتحميل بيتأجل لحد ما تنزل لها.
 // تحت الصورة: وصفها، ومين صاحبها، وبأي ترخيص، ومنين — كل ده في شرائح منفصلة
 // عشان الأسماء اللاتينية ما تختلطش بترتيب السطر العربي.
-const chip = 'inline-flex items-center rounded border border-[#eaeaea] bg-[#fafafa] px-1.5 py-0.5';
+const chip = 'inline-flex items-center rounded border border-[var(--line)] bg-[var(--surface-2)] px-1.5 py-0.5';
 
 export function ContentFigure({ image }: { image: ContentImage }) {
   const src = `${import.meta.env.BASE_URL}${image.src.replace(/^\/+/, '')}`;
   const isPhoto = image.kind === 'photo';
   return (
-    <figure className="overflow-hidden rounded-xl border border-[#eaeaea] bg-white shadow-sm">
+    <figure className="overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--surface)] shadow-sm">
       <img
         src={src}
         width={image.width}
@@ -21,9 +21,9 @@ export function ContentFigure({ image }: { image: ContentImage }) {
         className="w-full h-auto"
         style={{ aspectRatio: `${image.width} / ${image.height}` }}
       />
-      <figcaption className="px-3 py-2.5 text-xs text-[#717171]" dir="rtl" style={{ textAlign: 'start' }}>
+      <figcaption className="px-3 py-2.5 text-xs text-[var(--muted-ink)]" dir="rtl" style={{ textAlign: 'start' }}>
         <div className="flex flex-wrap items-center gap-1.5" style={{ marginBottom: '0.375rem' }}>
-          <span className="rounded bg-[#f0f9f4] px-1.5 py-0.5 text-[#3f9c74]">
+          <span className="rounded bg-[var(--tint)] px-1.5 py-0.5 text-[#3f9c74]">
             {isPhoto ? 'صورة' : 'رسم توضيحي'}
           </span>
           {isPhoto && image.credit ? (

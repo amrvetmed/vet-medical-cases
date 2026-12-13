@@ -128,7 +128,7 @@ export function Categories() {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero Section */}
-      <section className="section-padding bg-[#06474a] text-white">
+      <section className="section-padding bg-[var(--brand)] text-white">
         <div className="container-custom mx-auto">
           <div className="text-center max-w-3xl mx-auto reveal">
             <Badge className="bg-white/10 text-white mb-4">التصنيفات</Badge>
@@ -144,11 +144,11 @@ export function Categories() {
       </section>
 
       {/* Animal Types */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-[var(--surface)]">
         <div className="container-custom mx-auto">
           <div className="mb-12 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">نوع الحيوان</Badge>
-            <h2 className="text-3xl font-bold text-[#06474a]">
+            <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">نوع الحيوان</Badge>
+            <h2 className="text-3xl font-bold text-[var(--ink)]">
               تصفح حسب نوع الحيوان
             </h2>
           </div>
@@ -161,13 +161,13 @@ export function Categories() {
                 className="reveal group"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
-                <Card className="card-hover border-[#eaeaea] h-full">
+                <Card className="card-hover border-[var(--line)] h-full">
                   <CardContent className="p-6 text-center">
                     <div className="flex justify-center mb-3">
                       <animal.icon className="w-8 h-8 text-[#49c48c]" />
                     </div>
-                    <h3 className="font-semibold text-[#06474a] mb-1">{animal.name}</h3>
-                    <p className="text-xs text-[#717171]">{animal.nameEn}</p>
+                    <h3 className="font-semibold text-[var(--ink)] mb-1">{animal.name}</h3>
+                    <p className="text-xs text-[var(--muted-ink)]">{animal.nameEn}</p>
                     <p className="text-sm text-[#49c48c] mt-2">{animal.count} حالة</p>
                   </CardContent>
                 </Card>
@@ -178,11 +178,11 @@ export function Categories() {
       </section>
 
       {/* Body Systems */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           <div className="mb-12 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">الأجهزة العضوية</Badge>
-            <h2 className="text-3xl font-bold text-[#06474a]">
+            <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">الأجهزة العضوية</Badge>
+            <h2 className="text-3xl font-bold text-[var(--ink)]">
               تصفح حسب الجهاز العضوي
             </h2>
           </div>
@@ -195,20 +195,20 @@ export function Categories() {
                 className="reveal group"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
-                <Card className="card-hover border-[#eaeaea] h-full">
+                <Card className="card-hover border-[var(--line)] h-full">
                   <CardContent className="p-6">
                     <div className="flex items-start gap-4">
-                      <div className="w-14 h-14 rounded-xl bg-[#f0f9f4] flex items-center justify-center flex-shrink-0">
+                      <div className="w-14 h-14 rounded-xl bg-[var(--tint)] flex items-center justify-center flex-shrink-0">
                         <system.icon className="w-7 h-7 text-[#49c48c]" />
                       </div>
                       <div className="flex-1">
-                        <h3 className="font-semibold text-[#06474a] mb-1">
+                        <h3 className="font-semibold text-[var(--ink)] mb-1">
                           {system.name}
                         </h3>
-                        <p className="text-xs text-[#717171] mb-2">
+                        <p className="text-xs text-[var(--muted-ink)] mb-2">
                           {system.nameEn}
                         </p>
-                        <p className="text-sm text-[#717171]">
+                        <p className="text-sm text-[var(--muted-ink)]">
                           {system.description}
                         </p>
                         <div className="flex items-center justify-between mt-4">
@@ -228,11 +228,11 @@ export function Categories() {
       </section>
 
       {/* Disease Categories */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-[var(--surface)]">
         <div className="container-custom mx-auto">
           <div className="mb-12 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">نوع المرض</Badge>
-            <h2 className="text-3xl font-bold text-[#06474a]">
+            <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">نوع المرض</Badge>
+            <h2 className="text-3xl font-bold text-[var(--ink)]">
               تصفح حسب نوع المرض
             </h2>
           </div>
@@ -245,18 +245,18 @@ export function Categories() {
                 className="reveal group"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
-                <Card className="card-hover border-[#eaeaea] h-full">
+                <Card className="card-hover border-[var(--line)] h-full">
                   <CardContent className="p-6">
                     <div className="flex items-center justify-between mb-4">
-                      <h3 className="font-semibold text-[#06474a]">
+                      <h3 className="font-semibold text-[var(--ink)]">
                         {disease.name}
                       </h3>
                       <Badge variant="outline" className="text-[#49c48c] border-[#49c48c]">
                         {disease.count}
                       </Badge>
                     </div>
-                    <p className="text-xs text-[#717171] mb-2">{disease.nameEn}</p>
-                    <p className="text-sm text-[#717171]">{disease.description}</p>
+                    <p className="text-xs text-[var(--muted-ink)] mb-2">{disease.nameEn}</p>
+                    <p className="text-sm text-[var(--muted-ink)]">{disease.description}</p>
                     <div className="flex items-center gap-2 mt-4 text-[#49c48c]">
                       <span className="text-sm">عرض الحالات</span>
                       <ChevronLeft className="w-4 h-4" />
@@ -270,11 +270,11 @@ export function Categories() {
       </section>
 
       {/* Difficulty Levels */}
-      <section className="section-padding bg-[#f9f9fa]">
+      <section className="section-padding bg-[var(--page)]">
         <div className="container-custom mx-auto">
           <div className="mb-12 reveal">
-            <Badge className="bg-[#f0f9f4] text-[#06474a] mb-4">مستوى الصعوبة</Badge>
-            <h2 className="text-3xl font-bold text-[#06474a]">
+            <Badge className="bg-[var(--tint)] text-[var(--ink)] mb-4">مستوى الصعوبة</Badge>
+            <h2 className="text-3xl font-bold text-[var(--ink)]">
               تصفح حسب مستوى الصعوبة
             </h2>
           </div>
@@ -287,15 +287,15 @@ export function Categories() {
                 className="reveal group"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <Card className="card-hover border-[#eaeaea] h-full">
+                <Card className="card-hover border-[var(--line)] h-full">
                   <CardContent className="p-6 text-center">
                     <Badge className={`${item.color} mb-4 text-lg px-4 py-1`}>
                       {item.level}
                     </Badge>
-                    <p className="text-xs text-[#717171] mb-4">{item.levelEn}</p>
-                    <p className="text-[#282828] mb-4">{item.description}</p>
+                    <p className="text-xs text-[var(--muted-ink)] mb-4">{item.levelEn}</p>
+                    <p className="text-[var(--ink)] mb-4">{item.description}</p>
                     <p className="text-2xl font-bold text-[#49c48c]">{item.count}</p>
-                    <p className="text-sm text-[#717171]">حالة</p>
+                    <p className="text-sm text-[var(--muted-ink)]">حالة</p>
                   </CardContent>
                 </Card>
               </Link>

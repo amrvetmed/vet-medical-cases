@@ -15,7 +15,7 @@ export function SaveButton({
   const idle =
     tone === 'dark'
       ? 'border-white/30 bg-white/10 text-white hover:bg-white/20'
-      : 'border-[#dcdcdc] bg-white text-[#06474a] hover:bg-[#f0f9f4]';
+      : 'border-[var(--line-strong)] bg-[var(--surface)] text-[var(--ink)] hover:bg-[var(--tint)]';
   return (
     <button
       type="button"
@@ -23,7 +23,7 @@ export function SaveButton({
       aria-pressed={saved}
       aria-label={saved ? 'إزالة من المحفوظات' : 'حفظ في المحفوظات'}
       className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-sm font-medium transition-colors ${
-        saved ? 'border-[#49c48c] bg-[#f0f9f4] text-[#2f7d63]' : idle
+        saved ? 'border-[#49c48c] bg-[var(--tint)] text-[var(--accent-ink)]' : idle
       } ${className}`}
     >
       {saved ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}

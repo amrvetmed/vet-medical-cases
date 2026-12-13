@@ -115,7 +115,7 @@ export function JobForm() {
 
       {status === 'sent' && (
         <div
-          className="mb-6 rounded-xl border border-[#b7e4c7] bg-[#f0f9f4] p-4 text-sm text-[#06474a] flex items-start gap-2"
+          className="mb-6 rounded-xl border border-[#b7e4c7] bg-[var(--tint)] p-4 text-sm text-[var(--ink)] flex items-start gap-2"
           role="status"
         >
           <CheckCircle2 className="w-5 h-5 text-[#49c48c] shrink-0 mt-0.5" />
@@ -124,7 +124,7 @@ export function JobForm() {
       )}
       {status === 'failed' && (
         <div
-          className="mb-6 rounded-xl border border-[#f3c2c2] bg-[#fdf0f0] p-4 text-sm text-[#8a1f1f] flex items-start gap-2"
+          className="mb-6 rounded-xl border border-[var(--danger-line)] bg-[var(--danger-bg)] p-4 text-sm text-[var(--danger-ink)] flex items-start gap-2"
           role="alert"
         >
           <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
@@ -144,8 +144,8 @@ export function JobForm() {
         />
 
         <div className="mb-5">
-          <label htmlFor="job-title" className="block text-sm font-medium text-[#06474a] mb-2">
-            عنوان الوظيفة <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="job-title" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            عنوان الوظيفة <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <Input
             id="job-title"
@@ -155,18 +155,18 @@ export function JobForm() {
             aria-required="true"
             aria-invalid={errors.title ? 'true' : 'false'}
             aria-describedby={errors.title ? 'job-title-error' : undefined}
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
           {errors.title && (
-            <p id="job-title-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="job-title-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.title}
             </p>
           )}
         </div>
 
         <div className="mb-5">
-          <label htmlFor="job-employer" className="block text-sm font-medium text-[#06474a] mb-2">
-            جهة العمل، اسم العيادة أو الشركة <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="job-employer" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            جهة العمل، اسم العيادة أو الشركة <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <Input
             id="job-employer"
@@ -176,18 +176,18 @@ export function JobForm() {
             aria-required="true"
             aria-invalid={errors.employer ? 'true' : 'false'}
             aria-describedby={errors.employer ? 'job-employer-error' : undefined}
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
           {errors.employer && (
-            <p id="job-employer-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="job-employer-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.employer}
             </p>
           )}
         </div>
 
         <div className="mb-5">
-          <label htmlFor="job-city" className="block text-sm font-medium text-[#06474a] mb-2">
-            المدينة <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="job-city" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            المدينة <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <Input
             id="job-city"
@@ -197,18 +197,18 @@ export function JobForm() {
             aria-required="true"
             aria-invalid={errors.city ? 'true' : 'false'}
             aria-describedby={errors.city ? 'job-city-error' : undefined}
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
           {errors.city && (
-            <p id="job-city-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="job-city-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.city}
             </p>
           )}
         </div>
 
         <div className="mb-5">
-          <label htmlFor="job-type" className="block text-sm font-medium text-[#06474a] mb-2">
-            نوع العمل <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="job-type" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            نوع العمل <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <select
             id="job-type"
@@ -218,7 +218,7 @@ export function JobForm() {
             aria-required="true"
             aria-invalid={errors.type ? 'true' : 'false'}
             aria-describedby={errors.type ? 'job-type-error' : undefined}
-            className="w-full h-10 rounded-lg border border-[#eaeaea] bg-white px-3 text-sm text-[#06474a] focus:border-[#49c48c] focus:outline-none focus:ring-2 focus:ring-[#49c48c]/40"
+            className="w-full h-10 rounded-lg border border-[var(--line)] bg-[var(--surface)] px-3 text-sm text-[var(--ink)] focus:border-[#49c48c] focus:outline-none focus:ring-2 focus:ring-[#49c48c]/40"
           >
             <option value="">اختار نوع العمل</option>
             {jobTypes.map((t) => (
@@ -228,15 +228,15 @@ export function JobForm() {
             ))}
           </select>
           {errors.type && (
-            <p id="job-type-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="job-type-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.type}
             </p>
           )}
         </div>
 
         <div className="mb-5">
-          <label htmlFor="job-description" className="block text-sm font-medium text-[#06474a] mb-2">
-            وصف مختصر للوظيفة <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="job-description" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            وصف مختصر للوظيفة <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <textarea
             id="job-description"
@@ -247,18 +247,18 @@ export function JobForm() {
             aria-required="true"
             aria-invalid={errors.description ? 'true' : 'false'}
             aria-describedby={errors.description ? 'job-description-error' : undefined}
-            className="w-full rounded-lg border border-[#eaeaea] px-3 py-2 text-sm focus:border-[#49c48c] focus:outline-none focus:ring-2 focus:ring-[#49c48c]/40"
+            className="w-full rounded-lg border border-[var(--line)] px-3 py-2 text-sm focus:border-[#49c48c] focus:outline-none focus:ring-2 focus:ring-[#49c48c]/40"
           />
           {errors.description && (
-            <p id="job-description-error" className="mt-2 text-sm text-[#8a1f1f]">
+            <p id="job-description-error" className="mt-2 text-sm text-[var(--danger-ink)]">
               {errors.description}
             </p>
           )}
         </div>
 
         <div className="mb-5">
-          <label htmlFor="job-contact" className="block text-sm font-medium text-[#06474a] mb-2">
-            طريقة التواصل: إيميل أو رقم <span className="text-[#8a1f1f]">*</span>
+          <label htmlFor="job-contact" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            طريقة التواصل: إيميل أو رقم <span className="text-[var(--danger-ink)]">*</span>
           </label>
           <Input
             id="job-contact"
@@ -268,28 +268,28 @@ export function JobForm() {
             aria-required="true"
             aria-invalid={errors.contact ? 'true' : 'false'}
             aria-describedby={errors.contact ? 'job-contact-error' : 'job-contact-hint'}
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
-          <p id="job-contact-hint" className="mt-2 text-xs text-[#717171]">
+          <p id="job-contact-hint" className="mt-2 text-xs text-[var(--muted-ink)]">
             بيتنشر مع الوظيفة بعد المراجعة، عشان اللي مهتم يقدر يتواصل معاك.
           </p>
           {errors.contact && (
-            <p id="job-contact-error" className="mt-1 text-sm text-[#8a1f1f]">
+            <p id="job-contact-error" className="mt-1 text-sm text-[var(--danger-ink)]">
               {errors.contact}
             </p>
           )}
         </div>
 
         <div className="mb-6">
-          <label htmlFor="job-name" className="block text-sm font-medium text-[#06474a] mb-2">
-            اسمك <span className="text-xs font-normal text-[#717171]">(اختياري)</span>
+          <label htmlFor="job-name" className="block text-sm font-medium text-[var(--ink)] mb-2">
+            اسمك <span className="text-xs font-normal text-[var(--muted-ink)]">(اختياري)</span>
           </label>
           <Input
             id="job-name"
             value={name}
             onChange={(e) => setName(e.target.value)}
             autoComplete="name"
-            className="border-[#eaeaea] focus:border-[#49c48c] focus:ring-[#49c48c]"
+            className="border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
           />
         </div>
 

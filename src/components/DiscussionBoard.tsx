@@ -402,18 +402,18 @@ export function DiscussionBoard() {
 
   return (
     <Card className="border-0 shadow-lg" dir="rtl">
-      <CardHeader className="bg-[#f0f9f4] border-b border-[#eaeaea]">
+      <CardHeader className="bg-[var(--tint)] border-b border-[var(--line)]">
         <div className="flex items-center justify-between gap-3 flex-wrap">
-          <CardTitle className="text-[#06474a] flex items-center gap-2">
+          <CardTitle className="text-[var(--ink)] flex items-center gap-2">
             <MessagesSquare className="w-5 h-5" />
             النقاش العام
             {!loading && (
-              <span className="text-sm font-normal text-[#717171]">({topics.length})</span>
+              <span className="text-sm font-normal text-[var(--muted-ink)]">({topics.length})</span>
             )}
           </CardTitle>
           <div className="flex items-center gap-2">
             {user?.name ? (
-              <span className="text-xs text-[#717171] hidden sm:inline">{user.name}</span>
+              <span className="text-xs text-[var(--muted-ink)] hidden sm:inline">{user.name}</span>
             ) : null}
             {isAdmin && (
               <Button
@@ -452,7 +452,7 @@ export function DiscussionBoard() {
 
       <CardContent className="p-5">
         {error && (
-          <div className="mb-4 flex items-start gap-2 rounded-lg bg-red-50 text-[#b42318] text-sm p-3">
+          <div className="mb-4 flex items-start gap-2 rounded-lg bg-red-50 text-[var(--danger-ink)] text-sm p-3">
             <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
             <span>{error}</span>
           </div>
@@ -460,26 +460,26 @@ export function DiscussionBoard() {
 
         {adminView && isAdmin ? (
           <div>
-            <p className="text-sm text-[#717171] mb-3">
+            <p className="text-sm text-[var(--muted-ink)] mb-3">
               كل المواضيع والردود. تقدر تحذف أي حاجة، أو تحظر صاحبها من الكتابة تاني.
             </p>
             {rows.length === 0 ? (
-              <p className="text-sm text-[#717171]">مفيش حاجة لسه.</p>
+              <p className="text-sm text-[var(--muted-ink)]">مفيش حاجة لسه.</p>
             ) : (
               <div className="space-y-1">
                 {rows
                   .slice()
                   .sort((a, b) => b.createdAt - a.createdAt)
                   .map((item) => (
-                    <div key={item.id} className="border-b border-[#f0f0f0] py-3 last:border-0">
-                      <div className="flex items-center gap-2 flex-wrap text-xs text-[#717171] mb-1">
-                        <span className="font-semibold text-[#06474a]">{item.name || 'بدون اسم'}</span>
+                    <div key={item.id} className="border-b border-[var(--line)] py-3 last:border-0">
+                      <div className="flex items-center gap-2 flex-wrap text-xs text-[var(--muted-ink)] mb-1">
+                        <span className="font-semibold text-[var(--ink)]">{item.name || 'بدون اسم'}</span>
                         <span>{arabicTime(item.createdAt)}</span>
-                        <span className="px-2 py-0.5 rounded bg-[#f5f5f5]">
+                        <span className="px-2 py-0.5 rounded bg-[var(--page)]">
                           {item.parentId ? 'رد' : 'موضوع'}
                         </span>
                       </div>
-                      <p className="text-sm text-[#3d3d3d] whitespace-pre-wrap break-words">
+                      <p className="text-sm text-[var(--ink)] whitespace-pre-wrap break-words">
                         {item.text}
                       </p>
                       <div className="flex items-center gap-2 mt-2">
@@ -489,7 +489,7 @@ export function DiscussionBoard() {
                           variant="ghost"
                           disabled={busyId === item.id}
                           onClick={() => removeRow(item)}
-                          className="text-[#b42318] hover:text-[#b42318] hover:bg-red-50"
+                          className="text-[var(--danger-ink)] hover:text-[var(--danger-ink)] hover:bg-red-50"
                         >
                           <Trash2 className="w-4 h-4 ml-1" /> حذف
                         </Button>
@@ -499,7 +499,7 @@ export function DiscussionBoard() {
                           variant="ghost"
                           disabled={busyId === item.uid}
                           onClick={() => toggleBan(item.uid)}
-                          className={banned[item.uid] ? 'text-[#06474a]' : 'text-[#717171]'}
+                          className={banned[item.uid] ? 'text-[var(--ink)]' : 'text-[var(--muted-ink)]'}
                         >
                           {banned[item.uid] ? (
                             <>
@@ -520,13 +520,13 @@ export function DiscussionBoard() {
         ) : (
           <>
             {authBlocked ? (
-              <div className="mb-5 flex items-start gap-2 rounded-lg bg-[#fff7ed] text-[#9a3412] text-sm p-3">
+              <div className="mb-5 flex items-start gap-2 rounded-lg bg-[var(--warn-bg)] text-[#9a3412] text-sm p-3">
                 <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
                 <span>{authBlocked}</span>
               </div>
             ) : (
-              <div className="mb-6 rounded-xl border border-[#eaeaea] bg-[#fbfdfb] p-4">
-                <p className="text-sm font-semibold text-[#06474a] mb-3">افتح موضوع جديد</p>
+              <div className="mb-6 rounded-xl border border-[var(--line)] bg-[var(--surface-2)] p-4">
+                <p className="text-sm font-semibold text-[var(--ink)] mb-3">افتح موضوع جديد</p>
                 {!user?.name && (
                   <div className="mb-2 flex items-center gap-2">
                     {name.trim() && <Avatar name={name} photo="" small />}
@@ -538,7 +538,7 @@ export function DiscussionBoard() {
                   onChange={(e) => setTitle(e.target.value)}
                   maxLength={MAX_TITLE}
                   placeholder="عنوان الموضوع"
-                  className="mb-2 w-full rounded-lg border border-[#dcdcdc] px-3 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#49c48c]"
+                  className="mb-2 w-full rounded-lg border border-[var(--line-strong)] px-3 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#49c48c]"
                 />
                 <textarea
                   value={body}
@@ -546,10 +546,10 @@ export function DiscussionBoard() {
                   maxLength={MAX_BODY}
                   rows={3}
                   placeholder="اكتب تفاصيل الموضوع... (اختياري)"
-                  className="w-full rounded-lg border border-[#dcdcdc] p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y"
+                  className="w-full rounded-lg border border-[var(--line-strong)] p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y"
                 />
                 <div className="mt-2 flex items-center justify-between gap-3">
-                  <span className="text-xs text-[#9a9a9a]">
+                  <span className="text-xs text-[var(--muted-ink)]">
                     {body.trim().length}/{MAX_BODY}
                   </span>
                   <Button
@@ -570,10 +570,10 @@ export function DiscussionBoard() {
                     انشر الموضوع
                   </Button>
                 </div>
-                <p className="mt-2 text-xs text-[#9a9a9a]">
+                <p className="mt-2 text-xs text-[var(--muted-ink)]">
                   مش محتاج تسجيل دخول. الاسم اللي بتكتبه هو اللي هيظهر.
                 </p>
-                <p className="mt-1 text-xs text-[#9a9a9a]">
+                <p className="mt-1 text-xs text-[var(--muted-ink)]">
                   الأسماء مش متحقق منها، وكل واحد مسؤول عن كلامه.
                 </p>
               </div>
@@ -581,16 +581,16 @@ export function DiscussionBoard() {
 
             {loading ? (
               stalled ? (
-                <p className="text-sm text-[#717171]">
+                <p className="text-sm text-[var(--muted-ink)]">
                   النقاش مش بيتحمّل دلوقتي. حدّث الصفحة بعد شوية.
                 </p>
               ) : (
-                <div className="flex items-center gap-2 text-sm text-[#717171]">
+                <div className="flex items-center gap-2 text-sm text-[var(--muted-ink)]">
                   <Loader2 className="w-4 h-4 animate-spin" /> بنحمّل المواضيع...
                 </div>
               )
             ) : topics.length === 0 ? (
-              <p className="text-sm text-[#717171]">
+              <p className="text-sm text-[var(--muted-ink)]">
                 مفيش مواضيع لسه. افتح أول موضوع وابدأ النقاش.
               </p>
             ) : (
@@ -600,7 +600,7 @@ export function DiscussionBoard() {
                   const parts = splitTopic(topic.text);
                   const open = openId === topic.id;
                   return (
-                    <div key={topic.id} className="border-b border-[#f0f0f0] last:border-0">
+                    <div key={topic.id} className="border-b border-[var(--line)] last:border-0">
                       <button
                         type="button"
                         onClick={() => setOpenId(open ? '' : topic.id)}
@@ -608,10 +608,10 @@ export function DiscussionBoard() {
                       >
                         <Avatar name={topic.name} photo={topic.photo} />
                         <span className="min-w-0 flex-1 block">
-                          <span className="block font-semibold text-[#06474a] text-sm leading-snug break-words">
+                          <span className="block font-semibold text-[var(--ink)] text-sm leading-snug break-words">
                             {parts.title}
                           </span>
-                          <span className="mt-1 block text-xs text-[#9a9a9a]">
+                          <span className="mt-1 block text-xs text-[var(--muted-ink)]">
                             {topic.name || 'طبيب بيطري'} · {arabicTime(topic.createdAt)} ·{' '}
                             {replies.length === 0
                               ? 'مفيش ردود'
@@ -621,16 +621,16 @@ export function DiscussionBoard() {
                           </span>
                         </span>
                         {open ? (
-                          <ChevronUp className="w-4 h-4 text-[#9a9a9a] shrink-0 mt-1" />
+                          <ChevronUp className="w-4 h-4 text-[var(--muted-ink)] shrink-0 mt-1" />
                         ) : (
-                          <ChevronDown className="w-4 h-4 text-[#9a9a9a] shrink-0 mt-1" />
+                          <ChevronDown className="w-4 h-4 text-[var(--muted-ink)] shrink-0 mt-1" />
                         )}
                       </button>
 
                       {open && (
                         <div className="pb-4 pr-4 sm:pr-12">
                           {parts.body && (
-                            <p className="text-sm text-[#3d3d3d] leading-relaxed whitespace-pre-wrap break-words mb-3">
+                            <p className="text-sm text-[var(--ink)] leading-relaxed whitespace-pre-wrap break-words mb-3">
                               {parts.body}
                             </p>
                           )}
@@ -643,19 +643,19 @@ export function DiscussionBoard() {
                               <Avatar name={reply.name} photo={reply.photo} small />
                               <div className="min-w-0 flex-1">
                                 <div className="flex items-center gap-2 flex-wrap">
-                                  <span className="font-semibold text-[#06474a] text-sm">
+                                  <span className="font-semibold text-[var(--ink)] text-sm">
                                     {reply.name || 'طبيب بيطري'}
                                   </span>
                                   {user && reply.uid === user.uid && (
-                                    <span className="text-[10px] px-1.5 py-0.5 rounded bg-[#f0f9f4] text-[#3f9c74]">
+                                    <span className="text-[10px] px-1.5 py-0.5 rounded bg-[var(--tint)] text-[#3f9c74]">
                                       انت
                                     </span>
                                   )}
-                                  <span className="text-xs text-[#9a9a9a]">
+                                  <span className="text-xs text-[var(--muted-ink)]">
                                     {arabicTime(reply.createdAt)}
                                   </span>
                                 </div>
-                                <p className="mt-1 text-sm text-[#3d3d3d] leading-relaxed whitespace-pre-wrap break-words">
+                                <p className="mt-1 text-sm text-[var(--ink)] leading-relaxed whitespace-pre-wrap break-words">
                                   {reply.text}
                                 </p>
                               </div>
@@ -666,7 +666,7 @@ export function DiscussionBoard() {
                                   size="sm"
                                   disabled={busyId === reply.id}
                                   onClick={() => removeRow(reply)}
-                                  className="text-[#b42318] hover:text-[#b42318] hover:bg-red-50 shrink-0"
+                                  className="text-[var(--danger-ink)] hover:text-[var(--danger-ink)] hover:bg-red-50 shrink-0"
                                   title="حذف الرد"
                                 >
                                   {busyId === reply.id ? (
@@ -679,7 +679,7 @@ export function DiscussionBoard() {
                             </div>
                           ))}
 
-                          <div className="mt-3 rounded-lg bg-[#f9f9fa] p-3">
+                          <div className="mt-3 rounded-lg bg-[var(--page)] p-3">
                             {!user?.name && <div className="mb-2">{nameField('w-full sm:w-64')}</div>}
                             <textarea
                               value={replyText}
@@ -687,10 +687,10 @@ export function DiscussionBoard() {
                               maxLength={MAX_LENGTH}
                               rows={2}
                               placeholder="اكتب ردك..."
-                              className="w-full rounded-lg border border-[#dcdcdc] p-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y bg-white"
+                              className="w-full rounded-lg border border-[var(--line-strong)] p-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#49c48c] resize-y bg-[var(--surface)]"
                             />
                             <div className="mt-2 flex items-center justify-between gap-2">
-                              <span className="text-xs text-[#9a9a9a]">
+                              <span className="text-xs text-[var(--muted-ink)]">
                                 {replyText.trim().length}/{MAX_LENGTH}
                               </span>
                               <Button
@@ -722,7 +722,7 @@ export function DiscussionBoard() {
                                 variant="ghost"
                                 disabled={busyId === topic.id}
                                 onClick={() => removeRow(topic)}
-                                className="text-[#b42318] hover:text-[#b42318] hover:bg-red-50"
+                                className="text-[var(--danger-ink)] hover:text-[var(--danger-ink)] hover:bg-red-50"
                                 title="حذف الموضوع"
                               >
                                 {busyId === topic.id ? (
