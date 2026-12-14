@@ -460,17 +460,43 @@
   opacity: 1;
 }
 
-/* أزرار النعناع في الوضع الليلي: النص الغامق بيقرا أوضح من الأبيض */
-[data-theme='dark'] [class*="bg-[#49c48c]"][class*="text-white"],
-[data-theme='dark'] [class*="bg-[#3db37d]"][class*="text-white"],
-[data-theme='dark'] [class*="bg-[var(--accent)]"][class*="text-white"] {
+/* أزرار النعناع في الوضع الليلي: النص الغامق بيقرا أوضح من الأبيض.
+   بنستخدم [class~=] مش [class*=] عشان نطابق الكلاس نفسه بس، مش نسخة
+   group-hover:bg-[#49c48c] اللي كانت بتلوّن أرقام الدروس الغامقة على غامق
+   وتخليها مش باينة خالص. */
+[data-theme='dark'] [class~="bg-[#49c48c]"][class~="text-white"],
+[data-theme='dark'] [class~="bg-[#3db37d]"][class~="text-white"],
+[data-theme='dark'] [class~="bg-[var(--accent)]"][class~="text-white"] {
   color: #06231f;
 }
-[data-theme='dark'] [class*="bg-[#49c48c]"][class*="text-white"] svg,
-[data-theme='dark'] [class*="bg-[#3db37d]"][class*="text-white"] svg {
+[data-theme='dark'] [class~="bg-[#49c48c]"][class~="text-white"] svg,
+[data-theme='dark'] [class~="bg-[#3db37d]"][class~="text-white"] svg {
   color: #06231f;
 }
+/* صناديق الحالة الملوّنة (نصايح الخريجين وملاحظات الطلاب): خلفيتها فاتحة ثابتة
+   والنص جواها بيفتح مع الوضع الليلي، فكان بيختفي. بنستخدم نسخة غامقة من نفس
+   اللون مع نص فاتح. */
+[data-theme='dark'] .case-box-tips {
+  background-color: #0f2438;
+  border-bottom-color: #2b5470;
+}
+[data-theme='dark'] .case-box-tips .case-box-title { color: #8fc3ea; }
+[data-theme='dark'] .case-body-tips {
+  background-color: #0f2438;
+  border-color: #2b5470;
+}
+[data-theme='dark'] .case-body-tips svg { color: #8fc3ea; }
+[data-theme='dark'] .case-box-notes {
+  background-color: #221a2b;
+  border-bottom-color: #5b3f6b;
+}
+[data-theme='dark'] .case-box-notes .case-box-title { color: #c9a6dd; }
+[data-theme='dark'] .case-body-notes {
+  background-color: #221a2b;
+  border-color: #5b3f6b;
+}
+[data-theme='dark'] .case-body-notes svg { color: #c9a6dd; }
 /* شريحة «صورة» تحت الصور: لونها في الغامق بيحتاج يفتح شوية عشان تقرا */
-[data-theme='dark'] [class*="text-[#3f9c74]"] {
+[data-theme='dark'] [class~="text-[#3f9c74]"] {
   color: var(--accent-ink);
 }

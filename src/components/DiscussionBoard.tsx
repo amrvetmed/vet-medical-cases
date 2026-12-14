@@ -604,7 +604,7 @@ export function DiscussionBoard() {
                       <button
                         type="button"
                         onClick={() => setOpenId(open ? '' : topic.id)}
-                        className="w-full text-right py-4 flex items-start gap-3 hover:bg-[#fbfbfb] rounded-lg px-1"
+                        className="w-full text-right py-4 flex items-start gap-3 hover:bg-[var(--tint)] rounded-lg px-1"
                       >
                         <Avatar name={topic.name} photo={topic.photo} />
                         <span className="min-w-0 flex-1 block">

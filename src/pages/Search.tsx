@@ -120,7 +120,7 @@ export function Search() {
                   const Icon = TypeIcon[hit.type];
                   return (
                     <li key={`${hit.type}-${hit.id}`}>
-                      <Link to={hit.href} className="flex items-start gap-3 py-3 hover:bg-[#f7faf9] -mx-2 px-2 rounded-lg">
+                      <Link to={hit.href} className="flex items-start gap-3 py-3 hover:bg-[var(--tint)] -mx-2 px-2 rounded-lg">
                         <Icon className="w-5 h-5 text-[#49c48c] mt-0.5 shrink-0" />
                         <span className="min-w-0">
                           <span className="block text-sm font-semibold text-[var(--ink)] leading-snug">{hit.title}</span>

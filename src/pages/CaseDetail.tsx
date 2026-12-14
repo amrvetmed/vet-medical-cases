@@ -287,14 +287,14 @@ export function CaseDetail() {
 
               {/* Practical Tips */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#e3f2fd] border-b border-[#90caf9]">
-                  <CardTitle className="flex items-center gap-2 text-[#1565c0]">
+                <CardHeader className="bg-[#e3f2fd] border-b border-[#90caf9] case-box-tips">
+                  <CardTitle className="flex items-center gap-2 text-[#1565c0] case-box-title">
                     <Lightbulb className="w-5 h-5" />
                     نصائح عملية للخريجين (Practical Tips for Graduates)
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <Alert className="bg-[#e3f2fd] border-[#90caf9]">
+                  <Alert className="bg-[#e3f2fd] border-[#90caf9] case-body-tips">
                     <Lightbulb className="w-5 h-5 text-[#1565c0]" />
                     <AlertDescription className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">
                       {caseItem.practicalTipsEn ?? caseItem.practicalTips}
@@ -305,14 +305,14 @@ export function CaseDetail() {
 
               {/* Educational Notes */}
               <Card className="reveal border-0 shadow-lg">
-                <CardHeader className="bg-[#f3e5f5] border-b border-[#ce93d8]">
-                  <CardTitle className="flex items-center gap-2 text-[#7b1fa2]">
+                <CardHeader className="bg-[#f3e5f5] border-b border-[#ce93d8] case-box-notes">
+                  <CardTitle className="flex items-center gap-2 text-[#7b1fa2] case-box-title">
                     <BookOpen className="w-5 h-5" />
                     ملاحظات تعليمية للطلاب (Educational Notes for Students)
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-6">
-                  <Alert className="bg-[#f3e5f5] border-[#ce93d8]">
+                  <Alert className="bg-[#f3e5f5] border-[#ce93d8] case-body-notes">
                     <BookOpen className="w-5 h-5 text-[#7b1fa2]" />
                     <AlertDescription className="text-[var(--ink)] leading-relaxed text-left" dir="ltr">
                       {caseItem.educationalNotesEn ?? caseItem.educationalNotes}
