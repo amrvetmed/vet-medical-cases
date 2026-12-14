@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog blood smear: a neutrophil carrying Hepatozoon gamonts, and a red cell with a Babesia piroplasm</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="8">
+    <ellipse cx="360" cy="380" rx="250" ry="200"/>
+  </g>
+<g fill="#e6f3ec" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <path d="M 300 300 C 350 260 420 300 400 350 C 450 350 470 410 430 450 C 400 490 340 480 330 440 C 290 450 250 400 270 360 C 250 330 270 310 300 300 Z"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="6">
+    <ellipse cx="352" cy="330" rx="46" ry="24" transform="rotate(-18 352 330)"/>
+    <ellipse cx="404" cy="410" rx="46" ry="24" transform="rotate(14 404 410)"/>
+  </g>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="8">
+    <circle cx="830" cy="420" r="150"/>
+  </g>
+<g fill="#b4232a">
+    <path d="M 800 420 C 800 390 820 375 840 378 C 866 382 878 405 872 430 C 866 456 838 466 818 452 C 802 441 798 430 800 420 Z"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 620 240 L 720 300"/>
+    <path d="M 700 278 L 722 302 L 692 306"/>
+  </g>
+</svg>
