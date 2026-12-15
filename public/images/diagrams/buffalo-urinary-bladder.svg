@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Buffalo calf: bladder with calculi at the neck, and a cystostomy tube through the abdominal wall</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+<g fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round">
+    <path d="M 470 240 C 340 240 280 340 280 430 C 280 530 360 590 470 590 L 640 590 C 750 590 820 520 820 420 C 820 320 760 240 640 240 Z"/>
+  </g>
+<g fill="#b4232a">
+    <circle cx="600" cy="530" r="20"/>
+    <circle cx="650" cy="556" r="15"/>
+    <circle cx="556" cy="560" r="13"/>
+    <circle cx="604" cy="574" r="11"/>
+  </g>
+<g fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 660 588 L 660 700 C 660 730 690 748 720 748 L 860 748" stroke="#06474a" stroke-width="56"/>
+    <path d="M 660 588 L 660 700 C 660 730 690 748 720 748 L 860 748" stroke="#f0f9f4" stroke-width="36"/>
+  </g>
+<g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 900 700 L 900 640"/>
+    <path d="M 886 660 L 900 640 L 914 660"/>
+  </g>
+</svg>
