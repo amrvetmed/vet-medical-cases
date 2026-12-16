@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Dog colon: inflamed mucosa with blood and mucus, and spiral-shaped Brachyspira bacteria from the faecal smear</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 250 420 C 430 350 700 500 950 410" stroke="#06474a" stroke-width="250" stroke-linecap="round" fill="none"/>
+  <path d="M 250 420 C 430 350 700 500 950 410" stroke="#f0f9f4" stroke-width="222" stroke-linecap="round" fill="none"/>
+  <g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" opacity="0.55">
+    <path d="M 340 320 C 330 380 330 460 345 520"/>
+    <path d="M 450 330 C 440 390 440 470 455 530"/>
+    <path d="M 560 355 C 550 415 550 495 565 555"/>
+    <path d="M 670 380 C 660 440 660 520 675 580"/>
+    <path d="M 780 385 C 770 440 770 510 785 560"/>
+    <path d="M 880 370 C 872 420 872 480 885 525"/>
+  </g>
+  <g fill="none" stroke="#b4232a" stroke-width="11" stroke-linecap="round">
+    <path d="M 400 505 C 450 490 500 512 545 498"/>
+    <path d="M 640 545 C 690 528 735 552 780 536"/>
+  </g>
+  <g fill="#49c48c" opacity="0.55">
+    <ellipse cx="590" cy="300" rx="34" ry="18"/>
+    <ellipse cx="700" cy="470" rx="26" ry="14"/>
+  </g>
+  <g fill="none" stroke="#49c48c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 520 660 C 552 636 562 610 540 594 C 518 578 496 594 514 612 C 532 630 562 620 584 596"/>
+  </g>
+  <g fill="none" stroke="#49c48c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 680 690 C 712 666 722 640 700 624 C 678 608 656 624 674 642 C 692 660 722 650 744 626"/>
+  </g>
+</svg>

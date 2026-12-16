@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Late-term mare: the prepubic tendon tears and the uterus drops through the gap in the ventral abdominal wall</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 320 140 C 190 280 190 480 300 590 L 900 590 C 1010 480 1010 280 880 140 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 430 430 C 430 300 770 300 770 430 C 770 520 700 700 600 700 C 500 700 430 520 430 430 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="600" cy="430" rx="90" ry="66" fill="#f0f9f4" stroke="#06474a" stroke-width="6"/>
+  <path d="M 308 592 L 518 612" stroke="#06474a" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 682 612 L 892 592" stroke="#06474a" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 532 612 L 668 612" stroke="#b4232a" stroke-width="15" stroke-linecap="round" stroke-dasharray="24 18" fill="none"/>
+  <path d="M 600 185 L 600 280" stroke="#49c48c" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M 568 250 L 600 292 L 632 250" stroke="#49c48c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
