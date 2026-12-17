@@ -13,6 +13,7 @@ import { contentIndex } from 'virtual:content-index';
 import { fieldTips } from '@/data/tips';
 import { NewSinceStrip } from '@/components/NewSinceStrip';
 import { NotifyCard } from '@/components/NotifyCard';
+import { ContinueCard } from '@/components/ContinueCard';
 
 export function Home() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -85,6 +86,11 @@ export function Home() {
                 نقدم حالات بيطرية حقيقية مفصلة للطلاب والخريجين، مع بروتوكول
                 العلاج كما ورد في المصدر الأصلي ورابطه، ونصائح عملية لتطوير مهاراتك المهنية.
               </p>
+              {/* الطالب الراجع بيكمّل آخر درس بضغطة واحدة من هنا */}
+              <div className="pt-4">
+                <ContinueCard />
+              </div>
+
               <div className="flex flex-wrap gap-4 pt-4">
                 <Button
                   asChild
