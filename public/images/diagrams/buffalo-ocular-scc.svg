@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Buffalo eye: a cauliflower-like mass growing on the lower eyelid beside the globe and third eyelid</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 280 400 C 430 235 770 235 920 400 C 770 565 430 565 280 400 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="600" cy="400" r="118" fill="#ffffff" stroke="#06474a" stroke-width="8"/>
+  <circle cx="600" cy="400" r="54" fill="#49c48c" fill-opacity="0.35" stroke="#06474a" stroke-width="6"/>
+  <circle cx="600" cy="400" r="20" fill="#06474a"/>
+  <path d="M 470 505 C 505 470 540 512 575 486 C 610 460 645 512 680 488 C 706 470 726 498 742 520 C 700 552 512 552 470 505 Z" fill="#b4232a" fill-opacity="0.85" stroke="#06474a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M 330 330 C 420 285 520 272 600 272" fill="none" stroke="#06474a" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <path d="M 905 355 C 930 400 930 410 905 445" fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="915" cy="470" r="14" fill="#49c48c" opacity="0.6"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Goat liver with small white foci and dilated bile ducts carrying coccidial stages</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 250 300 C 340 205 690 185 890 255 C 975 315 975 520 875 580 C 690 660 345 645 245 545 C 195 485 195 360 250 300 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 600 200 L 600 620" fill="none" stroke="#06474a" stroke-width="6" opacity="0.35"/>
+  <path d="M 330 470 C 470 430 700 500 880 440" fill="none" stroke="#06474a" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 330 470 C 470 430 700 500 880 440" fill="none" stroke="#e6f3ec" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#ffffff" stroke="#06474a" stroke-width="5">
+    <circle cx="380" cy="330" r="17"/>
+    <circle cx="470" cy="290" r="13"/>
+    <circle cx="560" cy="330" r="15"/>
+    <circle cx="700" cy="300" r="12"/>
+    <circle cx="790" cy="340" r="16"/>
+    <circle cx="430" cy="560" r="14"/>
+    <circle cx="560" cy="585" r="12"/>
+    <circle cx="720" cy="565" r="15"/>
+  </g>
+  <circle cx="930" cy="610" r="140" fill="#ffffff" stroke="#06474a" stroke-width="8"/>
+  <path d="M 830 660 C 880 610 980 660 1030 600" fill="none" stroke="#06474a" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 830 660 C 880 610 980 660 1030 600" fill="none" stroke="#e6f3ec" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#b4232a">
+    <circle cx="880" cy="640" r="9"/>
+    <circle cx="925" cy="628" r="8"/>
+    <circle cx="975" cy="628" r="9"/>
+  </g>
+</svg>
