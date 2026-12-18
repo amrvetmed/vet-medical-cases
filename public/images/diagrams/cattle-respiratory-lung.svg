@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Calf lung: cranioventral consolidation with a pulmonary abscess</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 600 120 L 600 300" stroke="#06474a" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <path d="M 600 300 C 560 300 540 330 520 340" stroke="#06474a" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M 600 300 C 640 300 660 330 680 340" stroke="#06474a" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M 545 335 C 430 320 300 400 285 530 C 270 650 350 700 460 690 C 545 682 590 610 590 520 L 590 340 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 655 335 C 770 320 900 400 915 530 C 930 650 850 700 740 690 C 655 682 610 610 610 520 L 610 340 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 560 560 C 500 540 400 560 350 610 C 320 645 350 690 420 688 C 500 685 560 645 570 590 Z" fill="#d6e7df" stroke="#06474a" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="445" cy="628" r="34" fill="#b4232a" fill-opacity="0.8" stroke="#06474a" stroke-width="6"/>
+  <circle cx="445" cy="628" r="12" fill="#ffffff"/>
+  <g fill="none" stroke="#06474a" stroke-width="5" opacity="0.4">
+    <path d="M 700 470 C 760 450 830 480 870 520"/>
+    <path d="M 700 560 C 760 545 830 570 865 600"/>
+    <path d="M 400 430 C 350 420 320 445 305 480"/>
+  </g>
+</svg>

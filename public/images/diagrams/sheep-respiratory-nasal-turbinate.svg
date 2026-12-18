@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Sheep nasal cavity in cross section: normal turbinates on one side, proliferative masses filling the other</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 300 400 C 300 250 460 170 640 170 C 830 170 950 270 950 400 C 950 530 830 630 640 630 C 460 630 300 550 300 400 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 640 178 L 640 622" fill="none" stroke="#06474a" stroke-width="10"/>
+  <path d="M 360 400 C 360 330 430 300 480 345 C 520 382 490 445 435 432 C 395 422 398 380 428 372" fill="#ffffff" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M 920 400 C 920 330 850 300 800 345 C 760 382 790 445 845 432 C 885 422 882 380 852 372" fill="#ffffff" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M 690 230 C 800 225 890 300 890 400 C 890 500 800 575 690 570 C 660 568 650 520 660 460 C 670 390 655 290 690 230 Z" fill="#d6e7df" stroke="#06474a" stroke-width="7" stroke-linejoin="round"/>
+  <g fill="none" stroke="#06474a" stroke-width="6" opacity="0.5">
+    <path d="M 700 300 C 760 300 800 340 795 390"/>
+    <path d="M 700 500 C 760 500 800 460 795 410"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.85">
+    <circle cx="720" cy="330" r="19"/>
+    <circle cx="775" cy="380" r="24"/>
+    <circle cx="722" cy="450" r="20"/>
+    <circle cx="778" cy="490" r="16"/>
+  </g>
+  <path d="M 660 250 C 690 258 700 300 694 350" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+</svg>
