@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Camel brain from above: a granuloma at the frontal pole pressing into both frontal lobes</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 600 300 C 470 250 330 290 300 380 C 270 470 300 560 380 600 C 480 650 720 650 820 600 C 900 560 930 470 900 380 C 870 290 730 250 600 300 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 600 320 L 600 640" fill="none" stroke="#06474a" stroke-width="7" opacity="0.45"/>
+  <g fill="none" stroke="#06474a" stroke-width="6" opacity="0.35">
+    <path d="M 380 400 C 450 420 470 470 440 510"/>
+    <path d="M 380 540 C 450 530 480 560 460 600"/>
+    <path d="M 820 400 C 750 420 730 470 760 510"/>
+    <path d="M 820 540 C 750 530 720 560 740 600"/>
+  </g>
+  <circle cx="600" cy="250" r="92" fill="#d6e7df" stroke="#06474a" stroke-width="8"/>
+  <circle cx="600" cy="250" r="44" fill="#b4232a" fill-opacity="0.78"/>
+  <g fill="none" stroke="#06474a" stroke-width="7" stroke-linecap="round" opacity="0.55">
+    <path d="M 520 330 C 540 300 560 288 585 282"/>
+    <path d="M 680 330 C 660 300 640 288 615 282"/>
+  </g>
+</svg>
