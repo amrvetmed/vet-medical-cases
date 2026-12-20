@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Calf brain with meningitis: haemorrhage over the cerebrum and brainstem, and pus in the meninges</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 300 330 C 300 220 420 170 560 175 C 700 180 790 230 800 300 C 810 360 780 400 740 420 L 740 500 C 740 560 690 600 620 600 C 540 600 480 560 470 500 C 400 470 300 420 300 330 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="none" stroke="#06474a" stroke-width="6" opacity="0.4">
+    <path d="M 360 300 C 420 280 470 300 490 340"/>
+    <path d="M 370 400 C 430 380 480 400 500 440"/>
+    <path d="M 620 240 C 680 235 730 265 745 310"/>
+    <path d="M 620 330 C 680 325 725 350 740 390"/>
+  </g>
+  <path d="M 470 500 C 430 540 400 580 400 630 C 400 690 470 720 540 700 C 590 686 610 640 600 600" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="#b4232a" fill-opacity="0.85">
+    <ellipse cx="420" cy="300" rx="34" ry="18" transform="rotate(-18 420 300)"/>
+    <ellipse cx="600" cy="215" rx="30" ry="15" transform="rotate(-8 600 215)"/>
+    <ellipse cx="700" cy="270" rx="26" ry="14" transform="rotate(20 700 270)"/>
+  </g>
+  <g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round">
+    <path d="M 340 460 C 400 440 440 470 460 500"/>
+    <path d="M 780 330 C 760 370 740 390 720 400"/>
+  </g>
+  <g fill="#49c48c" fill-opacity="0.5">
+    <circle cx="330" cy="470" r="13"/>
+    <circle cx="790" cy="320" r="12"/>
+  </g>
+</svg>
