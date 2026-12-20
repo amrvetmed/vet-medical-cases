@@ -9,6 +9,7 @@ import { CATTLE_PARASITIC_EXAM, CATTLE_PARASITIC_EXAM_SALT } from '../data/cattl
 import { CALF_EXAM, CALF_EXAM_SALT } from '../data/calf-exam';
 import type { ExamQuestion } from '../data/exam-types';
 import { getAnimal, getCourse } from '@/data/courses-index';
+import { clearExamAnswers, loadExam, saveExam, type ExamAnswer } from '@/lib/exam-store';
 
 /**
  * One exam for the whole course.
@@ -55,7 +56,18 @@ export function CourseExam() {
   const animalRec = getAnimal(animal);
   const courseRec = getCourse(course);
 
-  const [answers, setAnswers] = useState<Record<string, { picked: number; correct: number }>>({});
+  // الإجابات اللي اتجاوبت قبل كده على الجهاز، لو فيه. بتتفلتر على أسئلة
+  // الامتحان الحالية عشان لو المحتوى اتغير ما تظهرش إجابات لأسئلة مش موجودة.
+  const [answers, setAnswers] = useState<Record<string, ExamAnswer>>(() => {
+    const saved = loadExam(course).answers;
+    const valid: Record<string, ExamAnswer> = {};
+    for (const q of exam.questions) {
+      const a = saved[q.id];
+      if (a && typeof a.picked === 'number' && typeof a.correct === 'number') valid[q.id] = a;
+    }
+    return valid;
+  });
+  const [best, setBest] = useState(() => loadExam(course).best);
   const [busy, setBusy] = useState<string | null>(null);
   const [showScore, setShowScore] = useState(false);
 
@@ -69,6 +81,24 @@ export function CourseExam() {
     return a && a.picked !== a.correct;
   });
 
+  // أحسن نتيجة بتتسجل لما الطالب يجاوب الامتحان كله ويشوف نتيجته، مش نصّه،
+  // عشان الرقم يبقى نتيجة امتحان حقيقي ويقدر يقارن بيه المرة الجاية.
+  const revealScore = () => {
+    setShowScore(true);
+    if (answered === questions.length && (!best || score > best.score)) {
+      const nextBest = { score, total: questions.length, at: Date.now() };
+      setBest(nextBest);
+      saveExam(course, { answers, best: nextBest });
+    }
+  };
+
+  const restart = () => {
+    if (!window.confirm('تحب تمسح الإجابات اللي جاوبتها وتبدأ الامتحان من الأول؟')) return;
+    setAnswers({});
+    setShowScore(false);
+    clearExamAnswers(course);
+  };
+
   const pick = async (id: string, index: number) => {
     if (answers[id] || busy) return;
     const question = questions.find((q) => q.id === id);
@@ -78,7 +108,11 @@ export function CourseExam() {
       question.options.map((_, i) => sha256Hex(`${salt}${id}${i}`)),
     );
     const correct = hashes.findIndex((h) => h === question.answerHash);
-    setAnswers((prev) => ({ ...prev, [id]: { picked: index, correct } }));
+    setAnswers((prev) => {
+      const next = { ...prev, [id]: { picked: index, correct } };
+      saveExam(course, { answers: next, best });
+      return next;
+    });
     setBusy(null);
   };
 
@@ -101,6 +135,22 @@ export function CourseExam() {
         بيظهر الاختيار الصح وشرح قصير بيرجّعك للدرس. النتيجة في الآخر ومعاها الدروس اللي
         محتاجة مراجعة.
       </p>
+
+      {answered > 0 && (
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 py-3">
+          <span className="text-sm text-[var(--muted-ink)]">
+            إجاباتك محفوظة على الجهاز: جاوبت {answered} من {questions.length}.
+            {best ? ` أحسن نتيجة ${best.score} من ${best.total}.` : ''}
+          </span>
+          <button
+            type="button"
+            onClick={restart}
+            className="rounded-lg border border-[var(--line)] px-3 py-1.5 text-xs font-semibold text-[var(--ink)] hover:border-[#49c48c]"
+          >
+            ابدأ من جديد
+          </button>
+        </div>
+      )}
 
       <ol className="space-y-8" dir="ltr">
         {questions.map((q, qi) => {
@@ -134,7 +184,7 @@ export function CourseExam() {
                         ].join(' ')}
                       >
                         <span className="me-2 font-mono text-xs text-[var(--muted-ink)]">
-                          {String.fromCharCode(65 + oi)}
+                          {String.fromCharCode(65 + oi)}.
                         </span>
                         {option}
                         {locked && isCorrect && <span className="ms-2 text-xs">correct</span>}
@@ -169,7 +219,7 @@ export function CourseExam() {
             </p>
             <button
               type="button"
-              onClick={() => setShowScore(true)}
+              onClick={revealScore}
               disabled={answered === 0}
               className="rounded-lg bg-[#1f6f4f] px-5 py-2.5 text-sm font-semibold text-white disabled:opacity-40"
             >
@@ -185,7 +235,7 @@ export function CourseExam() {
               <p className="mt-2 text-sm text-[var(--ok-ink)]">Nothing missed.</p>
             ) : (
               <>
-                <p className="mt-3 text-sm font-semibold text-[#7f1d1d]">Reread these lessons:</p>
+                <p className="mt-3 text-sm font-semibold text-[var(--danger-ink)]">Reread these lessons:</p>
                 <ul className="mt-2 space-y-1 text-sm text-[var(--ink)]">
                   {missed.map((q) => (
                     <li key={q.id}>
