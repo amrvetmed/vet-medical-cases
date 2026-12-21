@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cattle skin in section: raised nodules in the dermis with central necrosis</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 220 420 C 300 380 380 400 460 430 C 540 460 620 420 700 400 C 780 380 880 400 980 440 L 980 700 L 220 700 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 220 420 C 300 380 380 400 460 430 C 540 460 620 420 700 400 C 780 380 880 400 980 440" fill="none" stroke="#06474a" stroke-width="9"/>
+  <g fill="#d6e7df" stroke="#06474a" stroke-width="7">
+    <circle cx="360" cy="470" r="52"/>
+    <circle cx="600" cy="452" r="60"/>
+    <circle cx="850" cy="466" r="46"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.8">
+    <circle cx="360" cy="470" r="20"/>
+    <circle cx="600" cy="452" r="24"/>
+    <circle cx="850" cy="466" r="18"/>
+  </g>
+  <g fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" opacity="0.8">
+    <path d="M 300 560 C 380 545 460 565 540 552"/>
+    <path d="M 640 566 C 720 550 800 570 880 556"/>
+  </g>
+</svg>
