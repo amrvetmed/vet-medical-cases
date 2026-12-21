@@ -2617,5 +2617,53 @@
     "sourceYear": "2026",
     "sourceDoi": "10.1155/tbed/8721034",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771613/"
+  },
+  {
+    "id": "54",
+    "title": "انسداد معوي كاذب مزمن في قط راجدول بسبب التهاب العضلات الملساء",
+    "titleEn": "Chronic intestinal pseudo-obstruction secondary to intestinal leiomyositis in a ragdoll cat",
+    "animalType": "cat",
+    "animalTypeAr": "قطط",
+    "breed": "Ragdoll",
+    "age": "1 year",
+    "gender": "male",
+    "historyEn": "A one-year-old neutered male Ragdoll with no previous history was seen by his vet for four weeks of poor appetite, intermittent diarrhoea and weight loss. He was collapsed on presentation with a palpable abdominal mass and was referred to an out-of-hours service.",
+    "clinicalSignsEn": [
+      "Dull, unable to walk, with a markedly distended abdomen and distended bowel loops but no palpable mass",
+      "Systolic blood pressure 63 mmHg, heart rate 120, respiratory rate 28, temperature 35.3 degrees Celsius, body condition 2 out of 9 and weight 2.87 kg, consistent with hypovolaemic distributive shock",
+      "Moderate non-regenerative anaemia with haemoglobin 4.8 g/dL and haematocrit 14 percent, neutrophilia, mild hypoalbuminaemia, hypocalcaemia, raised bile acids at 63.1 micromoles per litre and creatine kinase at 838 U/L",
+      "Bilateral superficial corneal ulcers and horizontal nystagmus with a left fast phase",
+      "Ultrasound showing fluid and gas-distended loops with hypoechoic blurred walls, reduced peristalsis, moderate peritoneal effusion and enlarged mesenteric lymph nodes, and CT suggesting a tubular structure in the left ventral abdomen"
+    ],
+    "diagnosisEn": "At laparotomy the intestine from mid-jejunum to caecum was severely distended and impacted with hard faeces. Histopathology of the ileo-caeco-colic junction showed severe architectural distortion with mucosal attenuation and ulceration, and, most importantly, both layers of the muscularis propria extensively infiltrated by lymphocytes, plasma cells and macrophages and progressively replaced by fibrous tissue, with the myenteric plexuses preserved. The diagnosis was intestinal leiomyositis with chronic intestinal pseudo-obstruction.",
+    "treatmentProtocolEn": "Balanced isotonic crystalloids with potassium, opioid analgesia, a ketamine and fentanyl infusion, maropitant, a single dose of dexamethasone given by the referring vet, and a canine xenotransfusion because no feline blood was available. An ileocaecal resection was done after the owners declined euthanasia at surgery. The cat needed vasopressors for hypotension after surgery.",
+    "outcomeEn": "The cat worsened over the next 24 hours and was euthanised because of the poor prognosis. Histology was submitted before euthanasia.",
+    "practicalTipsEn": "A young cat with weeks of vague gut signs who arrives in shock with a distended abdomen and no palpable obstruction can have a muscle disease rather than a blockage. Ultrasound showing dilated loops with reduced peristalsis and no mechanical cause should push you towards a functional obstruction, and full-thickness biopsy is the only way to name it.",
+    "educationalNotesEn": "Chronic intestinal pseudo-obstruction means failure to propel contents without a mechanical obstruction, and it is rare enough that feline reports before this one numbered three, linked to visceral myopathy, ganglioneuritis and muscle actin deficiency. This is the myopathic, inflammatory type, and the first in a Ragdoll. Two lessons worth keeping: the myenteric plexuses were intact, which is what separates it from a neuropathy, and the diagnosis arrived only after surgery, so the paper's real value is in describing the presentation rather than a treatment that worked.",
+    "images": [],
+    "heroImage": {
+      "src": "images/diagrams/cat-digestive-intestine.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لأمعاء قط متسعة مع جدار عضلي متليف والتهاب في العضلات الملساء.",
+      "caption": "الأمعاء: حلقات متسعة وجدار عضلي ملتهب متليف، وهو ما منع مرور المحتوى.",
+      "depictsSpecies": "cat",
+      "depictsSystem": "Digestive System"
+    },
+    "category": "أمراض الجهاز الهضمي",
+    "categoryEn": "Digestive disorders",
+    "system": "Digestive System",
+    "systemEn": "Digestive System",
+    "date": "2026",
+    "veterinarian": "Out-of-hours and internal medicine services, United Kingdom",
+    "difficulty": "advanced",
+    "origin": "international",
+    "sourceTitle": "Chronic intestinal pseudo-obstruction secondary to intestinal leiomyositis in a ragdoll cat",
+    "sourceAuthors": "Carmen W. W. Lau; Aimee Hope; Emma Donnelly",
+    "sourceJournal": "Frontiers in Veterinary Science",
+    "sourceYear": "2026",
+    "sourceDoi": "10.3389/fvets.2026.1842980",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13480069/"
   }
 ]

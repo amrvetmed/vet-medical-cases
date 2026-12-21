@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cat intestine: distended loops with a thickened, fibrotic muscle wall and narrowed lumen</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 220 300 C 340 220 470 300 470 400 C 470 500 340 580 220 500" fill="none" stroke="#06474a" stroke-width="120" stroke-linecap="round"/>
+  <path d="M 220 300 C 340 220 470 300 470 400 C 470 500 340 580 220 500" fill="none" stroke="#f0f9f4" stroke-width="78" stroke-linecap="round"/>
+  <path d="M 220 300 C 340 220 470 300 470 400 C 470 500 340 580 220 500" fill="none" stroke="#06474a" stroke-width="30" stroke-linecap="round" opacity="0.35"/>
+  <path d="M 620 260 C 740 220 880 280 900 380 C 920 480 800 560 680 540" fill="none" stroke="#06474a" stroke-width="130" stroke-linecap="round"/>
+  <path d="M 620 260 C 740 220 880 280 900 380 C 920 480 800 560 680 540" fill="none" stroke="#d6e7df" stroke-width="86" stroke-linecap="round"/>
+  <path d="M 620 260 C 740 220 880 280 900 380 C 920 480 800 560 680 540" fill="none" stroke="#b4232a" stroke-width="26" stroke-linecap="round" opacity="0.6"/>
+  <g fill="#49c48c" fill-opacity="0.5">
+    <circle cx="700" cy="330" r="16"/>
+    <circle cx="820" cy="400" r="18"/>
+    <circle cx="740" cy="480" r="14"/>
+  </g>
+</svg>
