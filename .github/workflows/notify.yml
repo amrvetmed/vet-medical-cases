@@ -1,19 +1,27 @@
 name: Notify new content
 
 # بيبعت إشعار واحد بعد كل نشر ناجح فيه محتوى جديد.
-# المقارنة بين فهرس العناصر قبل الكوميت وبعده، فالتعديلات وإعادة النشر
-# وكوميتات الوركفلو لوحدها ما بتطلعش إشعار.
+# المقارنة بين فهرس العناصر عند آخر كوميت اتنشر فعلاً وبين الكوميت اللي اتنشر
+# دلوقتي، مش بين الكوميت وأبوه: الدفعة الواحدة ممكن تشيل كذا كوميت محتوى،
+# والمقارنة مع الأب كانت بتشوف آخر كوميت بس وتضيّع الباقي.
 
 on:
   workflow_run:
     workflows: ["Deploy to GitHub Pages"]
     types: [completed]
-  # التشغيل اليدوي بيبعت إشعار تجريبي واحد بس، عشان نتأكد إن التسليم شغال
-  # من غير ما نستنى نشر محتوى جديد.
+  # التشغيل اليدوي: بيسأل عن المشتركين وبيبعت إشعار تجريبي.
+  # ولو اتبعتله since (كوميت) بيحسب الجديد من الكوميت ده بدل آخر نشر،
+  # وبيبعت إشعار حقيقي بالمحتوى اللي فات.
   workflow_dispatch:
+    inputs:
+      since:
+        description: "Commit to compare against, for a catch-up notification (leave empty for the normal test send)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: notify-new-content
@@ -43,10 +51,31 @@ jobs:
           node scripts/added-index.mjs
           cp src/data/added-index.ts /tmp/new-index.ts
 
-      - name: Index the commit before it
+      - name: Find the base commit
+        id: base
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           HEAD_SHA=$(git rev-parse HEAD)
-          git checkout -q "$(git rev-parse HEAD^)"
+          BASE=""
+          # أول كوميت نشر ناجح قبل ده، بشرط إنه يكون من أسلافه فعلاً.
+          for sha in $(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/deploy.yml/runs?status=success&per_page=30" \
+              | jq -r --arg head "$HEAD_SHA" '.workflow_runs[] | select(.head_sha != $head) | .head_sha'); do
+            if git merge-base --is-ancestor "$sha" "$HEAD_SHA" 2>/dev/null; then BASE="$sha"; break; fi
+          done
+          if [ -z "$BASE" ]; then
+            BASE=$(git rev-parse HEAD^)
+            echo "no earlier deploy found, comparing against the parent commit"
+          else
+            echo "comparing against the last deployed commit: $BASE"
+          fi
+          echo "base=$BASE" >> "$GITHUB_OUTPUT"
+
+      - name: Index the base commit
+        run: |
+          HEAD_SHA=$(git rev-parse HEAD)
+          git checkout -q "${{ steps.base.outputs.base }}"
           node scripts/added-index.mjs
           cp src/data/added-index.ts /tmp/old-index.ts
           git checkout -q "$HEAD_SHA"
@@ -59,6 +88,24 @@ jobs:
           COUNT=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/payload.json','utf8')).count)")
           echo "count=$COUNT" >> "$GITHUB_OUTPUT"
           echo "new content: $COUNT"
+
+      - name: Check the subscriber list
+        env:
+          PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
+          PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
+        run: |
+          if [ -z "$PUSH_STORE_URL" ] || [ -z "$PUSH_SHARED_SECRET" ]; then
+            echo "store not configured, skipping"
+            exit 0
+          fi
+          CODE=$(curl -s -o /tmp/subs.json -w "%{http_code}" -H "Authorization: Bearer $PUSH_SHARED_SECRET" "$PUSH_STORE_URL/subscribers")
+          echo "store status: $CODE"
+          node -e "
+            const d = JSON.parse(require('fs').readFileSync('/tmp/subs.json','utf8'));
+            const subs = d.subscribers || [];
+            const newest = subs.map(s => s.at).filter(Boolean).sort().slice(-1)[0] || 'none';
+            console.log('subscribers:', d.count, '| newest subscription added:', newest);
+          "
 
       - name: Send the notification
         if: steps.diff.outputs.count != '0'
@@ -76,7 +123,7 @@ jobs:
 
   # إشعار تجريبي: بيتشغل بالإيد بس، ومش بيدخل في حساب المحتوى الجديد.
   test:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.since == ''
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -91,6 +138,53 @@ jobs:
         run: node scripts/test-payload.mjs > /tmp/payload.json
 
       - name: Send the test notification
+        env:
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
+          PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
+        run: |
+          mkdir -p /tmp/pushsend && cd /tmp/pushsend
+          npm init -y > /dev/null
+          npm i web-push@3 > /dev/null
+          cp "$GITHUB_WORKSPACE/scripts/send-push.mjs" /tmp/pushsend/
+          node /tmp/pushsend/send-push.mjs
+
+  # إشعار تعويضي: بيتشغل بالإيد مع since، وبيبعت إشعار حقيقي بالمحتوى اللي
+  # فات من غير ما يستنى نشر جديد.
+  catchup:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.since != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Index the deployed commit
+        run: |
+          node scripts/added-index.mjs
+          cp src/data/added-index.ts /tmp/new-index.ts
+
+      - name: Index the since commit
+        run: |
+          HEAD_SHA=$(git rev-parse HEAD)
+          git checkout -q "${{ github.event.inputs.since }}"
+          node scripts/added-index.mjs
+          cp src/data/added-index.ts /tmp/old-index.ts
+          git checkout -q "$HEAD_SHA"
+
+      - name: Work out what is new
+        run: |
+          node scripts/notify-new.mjs /tmp/old-index.ts /tmp/new-index.ts > /tmp/payload.json
+          cat /tmp/payload.json
+
+      - name: Send the notification
         env:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
