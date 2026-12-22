@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
   <title>Horse trachea in section: a stalked mass hanging from the dorsal wall into the airway</title>
   <rect width="1200" height="800" fill="#ffffff"/>
-  <path d="M 250 300 C 400 260 800 260 950 300 L 950 520 C 800 560 400 560 250 520 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
-  <g fill="none" stroke="#06474a" stroke-width="8" opacity="0.5">
-    <path d="M 330 288 L 330 532"/>
-    <path d="M 440 276 L 440 544"/>
-    <path d="M 550 272 L 550 548"/>
-    <path d="M 660 272 L 660 548"/>
-    <path d="M 770 276 L 770 544"/>
-    <path d="M 880 288 L 880 532"/>
+  <rect x="240" y="290" width="720" height="220" rx="110" ry="110" fill="#f0f9f4" stroke="#06474a" stroke-width="9"/>
+  <g fill="none" stroke="#06474a" stroke-width="8" opacity="0.45">
+    <path d="M 400 292 L 400 508"/>
+    <path d="M 500 290 L 500 510"/>
+    <path d="M 600 290 L 600 510"/>
+    <path d="M 700 290 L 700 510"/>
+    <path d="M 800 292 L 800 508"/>
   </g>
-  <path d="M 600 268 L 600 340" fill="none" stroke="#06474a" stroke-width="14" stroke-linecap="round"/>
-  <path d="M 560 390 C 545 340 570 320 600 322 C 632 324 660 345 648 392 C 638 432 600 446 578 424 C 566 412 562 400 560 390 Z" fill="#d6e7df" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
-  <circle cx="604" cy="382" r="30" fill="#b4232a" fill-opacity="0.8"/>
-  <path d="M 350 470 C 430 452 520 470 600 486" fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 600 292 L 600 350" fill="none" stroke="#06474a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 556 398 C 542 348 566 328 598 330 C 632 332 660 352 648 400 C 638 440 596 452 574 430 C 562 418 558 408 556 398 Z" fill="#d6e7df" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="602" cy="390" r="30" fill="#b4232a" fill-opacity="0.8"/>
+  <path d="M 340 470 C 430 452 520 470 610 486" fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round"/>
 </svg>
