@@ -54,6 +54,7 @@ jobs:
         run: |
           node scripts/added-index.mjs
           cp src/data/added-index.ts /tmp/new-index.ts
+          git checkout -- src/data/added-index.ts
 
       - name: Find the base commit
         id: base
@@ -79,10 +80,11 @@ jobs:
       - name: Index the base commit
         run: |
           HEAD_SHA=$(git rev-parse HEAD)
-          git checkout -q "${{ steps.base.outputs.base }}"
+          git checkout -q -f "${{ steps.base.outputs.base }}"
           node scripts/added-index.mjs
           cp src/data/added-index.ts /tmp/old-index.ts
-          git checkout -q "$HEAD_SHA"
+          git checkout -- src/data/added-index.ts
+          git checkout -q -f "$HEAD_SHA"
 
       - name: Work out what is new
         id: diff
@@ -178,14 +180,16 @@ jobs:
         run: |
           node scripts/added-index.mjs
           cp src/data/added-index.ts /tmp/new-index.ts
+          git checkout -- src/data/added-index.ts
 
       - name: Index the since commit
         run: |
           HEAD_SHA=$(git rev-parse HEAD)
-          git checkout -q "${{ github.event.inputs.since }}"
+          git checkout -q -f "${{ github.event.inputs.since }}"
           node scripts/added-index.mjs
           cp src/data/added-index.ts /tmp/old-index.ts
-          git checkout -q "$HEAD_SHA"
+          git checkout -- src/data/added-index.ts
+          git checkout -q -f "$HEAD_SHA"
 
       - name: Work out what is new
         run: |
