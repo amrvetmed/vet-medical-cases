@@ -18,6 +18,10 @@ on:
         description: "Commit to compare against, for a catch-up notification (leave empty for the normal test send)"
         required: false
         default: ""
+      drop:
+        description: "Subscriber id to delete (leave empty unless you mean it)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -103,8 +107,12 @@ jobs:
           node -e "
             const d = JSON.parse(require('fs').readFileSync('/tmp/subs.json','utf8'));
             const subs = d.subscribers || [];
-            const newest = subs.map(s => s.at).filter(Boolean).sort().slice(-1)[0] || 'none';
-            console.log('subscribers:', d.count, '| newest subscription added:', newest);
+            console.log('subscribers:', d.count);
+            subs.forEach((s, i) => {
+              let host = 'unknown';
+              try { host = new URL(s.endpoint).host; } catch (e) {}
+              console.log('#' + i, 'added=' + (s.at || 'unknown'), 'host=' + host, 'id=' + String(s.id).slice(0, 12));
+            });
           "
 
       - name: Send the notification
@@ -196,3 +204,22 @@ jobs:
           npm i web-push@3 > /dev/null
           cp "$GITHUB_WORKSPACE/scripts/send-push.mjs" /tmp/pushsend/
           node /tmp/pushsend/send-push.mjs
+
+  # حذف اشتراك واحد بالمعرّف، بالإيد بس.
+  drop:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.drop != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete the subscription
+        env:
+          PUSH_STORE_URL: ${{ secrets.PUSH_STORE_URL }}
+          PUSH_SHARED_SECRET: ${{ secrets.PUSH_SHARED_SECRET }}
+          DROP_ID: ${{ github.event.inputs.drop }}
+        run: |
+          CODE=$(curl -s -o /tmp/drop.json -w "%{http_code}" -X DELETE \
+            -H "Content-Type: application/json" -H "Authorization: Bearer $PUSH_SHARED_SECRET" \
+            --data "{\"id\":\"$DROP_ID\"}" "$PUSH_STORE_URL/subscriber")
+          echo "delete status: $CODE"
+          cat /tmp/drop.json
+          CODE=$(curl -s -o /tmp/subs.json -w "%{http_code}" -H "Authorization: Bearer $PUSH_SHARED_SECRET" "$PUSH_STORE_URL/subscribers")
+          node -e "const d=JSON.parse(require('fs').readFileSync('/tmp/subs.json','utf8'));console.log('subscribers now:', d.count)"
