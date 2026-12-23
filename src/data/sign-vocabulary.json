@@ -1,0 +1,1294 @@
+{
+ "groups": [
+  {
+   "id": "general",
+   "ar": "الحالة العامة",
+   "en": "General"
+  },
+  {
+   "id": "digestive",
+   "ar": "الجهاز الهضمي",
+   "en": "Digestive"
+  },
+  {
+   "id": "respiratory",
+   "ar": "الجهاز التنفسي",
+   "en": "Respiratory"
+  },
+  {
+   "id": "locomotor",
+   "ar": "الحركة والعظام",
+   "en": "Movement and bone"
+  },
+  {
+   "id": "skin",
+   "ar": "الجلد",
+   "en": "Skin"
+  },
+  {
+   "id": "urinary",
+   "ar": "البول والكلى",
+   "en": "Urinary"
+  },
+  {
+   "id": "nervous",
+   "ar": "الأعصاب",
+   "en": "Nervous"
+  },
+  {
+   "id": "eyeear",
+   "ar": "العين والأذن",
+   "en": "Eye and ear"
+  },
+  {
+   "id": "repro",
+   "ar": "التناسل",
+   "en": "Reproduction"
+  },
+  {
+   "id": "bloodheart",
+   "ar": "الدم والقلب",
+   "en": "Blood and heart"
+  }
+ ],
+ "terms": [
+  {
+   "id": "lethargy",
+   "ar": "خمول وضعف",
+   "en": "Lethargy or weakness",
+   "group": "general",
+   "aliases": [
+    "خمول",
+    "ضعف",
+    "بلادة"
+   ],
+   "patterns": [
+    "letharg",
+    "weakness",
+    "weak\\b",
+    "depress",
+    "dullness",
+    "recumben",
+    "reduction in activity",
+    "reduced activity",
+    "inactivity"
+   ]
+  },
+  {
+   "id": "anorexia",
+   "ar": "فقدان الشهية",
+   "en": "Loss of appetite",
+   "group": "general",
+   "aliases": [
+    "قلة الأكل",
+    "مش بياكل",
+    "امتناع عن الأكل"
+   ],
+   "patterns": [
+    "anorexia",
+    "inappetence",
+    "reduced appetite",
+    "loss of appetite",
+    "off food",
+    "not eating",
+    "refus\\w* (food|feed)",
+    "decreased appetite"
+   ]
+  },
+  {
+   "id": "fever",
+   "ar": "حرارة عالية",
+   "en": "Fever",
+   "group": "general",
+   "aliases": [
+    "سخونة",
+    "حرارة"
+   ],
+   "patterns": [
+    "fever",
+    "pyrexia",
+    "hyperthermia",
+    "elevated temperature",
+    "high temperature",
+    "febrile"
+   ]
+  },
+  {
+   "id": "hypothermia",
+   "ar": "حرارة منخفضة",
+   "en": "Low body temperature",
+   "group": "general",
+   "aliases": [
+    "برودة"
+   ],
+   "patterns": [
+    "hypothermia",
+    "low body temperature",
+    "subnormal temperature"
+   ]
+  },
+  {
+   "id": "weight_loss",
+   "ar": "نزول الوزن",
+   "en": "Weight loss",
+   "group": "general",
+   "aliases": [
+    "نحافة",
+    "هزال"
+   ],
+   "patterns": [
+    "weight loss",
+    "emaciat",
+    "lost weight",
+    "loss of body weight",
+    "cachexia"
+   ]
+  },
+  {
+   "id": "poor_bcs",
+   "ar": "حالة جسمانية ضعيفة",
+   "en": "Poor body condition",
+   "group": "general",
+   "aliases": [
+    "جسم ضعيف",
+    "هزيل"
+   ],
+   "patterns": [
+    "poor body condition",
+    "low body condition",
+    "body condition score",
+    "thin\\b",
+    "poor condition"
+   ]
+  },
+  {
+   "id": "dehydration",
+   "ar": "جفاف",
+   "en": "Dehydration",
+   "group": "general",
+   "aliases": [
+    "مجفف",
+    "جفاف الجسم"
+   ],
+   "patterns": [
+    "dehydrat"
+   ]
+  },
+  {
+   "id": "death",
+   "ar": "نفوق",
+   "en": "Death or sudden death",
+   "group": "general",
+   "aliases": [
+    "موت",
+    "نافق"
+   ],
+   "patterns": [
+    "death",
+    "died",
+    "die\\b",
+    "mortalit",
+    "fatal"
+   ]
+  },
+  {
+   "id": "poor_growth",
+   "ar": "ضعف النمو",
+   "en": "Poor growth",
+   "group": "general",
+   "aliases": [
+    "بطء النمو"
+   ],
+   "patterns": [
+    "poor growth",
+    "stunted",
+    "growth retardation",
+    "failure to thrive"
+   ]
+  },
+  {
+   "id": "diarrhoea",
+   "ar": "إسهال",
+   "en": "Diarrhoea",
+   "group": "digestive",
+   "aliases": [
+    "اسهال",
+    "براز سايل"
+   ],
+   "patterns": [
+    "diarrh",
+    "loose (feces|faeces|stool)",
+    "watery (feces|faeces|stool)",
+    "scours",
+    "soft stool",
+    "liquid faeces",
+    "liquid feces"
+   ]
+  },
+  {
+   "id": "bloody_diarrhoea",
+   "ar": "إسهال دموي",
+   "en": "Bloody diarrhoea",
+   "group": "digestive",
+   "aliases": [
+    "اسهال دم",
+    "براز فيه دم"
+   ],
+   "patterns": [
+    "bloody diarrh",
+    "haemorrhagic diarrh",
+    "hemorrhagic diarrh",
+    "(blood|mucus).{0,40}(faeces|feces|stool)",
+    "(faeces|feces|stool).{0,40}blood"
+   ]
+  },
+  {
+   "id": "vomiting",
+   "ar": "قيء",
+   "en": "Vomiting",
+   "group": "digestive",
+   "aliases": [
+    "ترجيع",
+    "استفراغ"
+   ],
+   "patterns": [
+    "vomit",
+    "emesis",
+    "retching"
+   ]
+  },
+  {
+   "id": "abdominal_pain",
+   "ar": "ألم في البطن",
+   "en": "Abdominal pain",
+   "group": "digestive",
+   "aliases": [
+    "مغص",
+    "وجع بطن"
+   ],
+   "patterns": [
+    "abdominal pain",
+    "pain on abdominal",
+    "colic",
+    "tenesmus"
+   ]
+  },
+  {
+   "id": "abdominal_distension",
+   "ar": "انتفاخ البطن",
+   "en": "Abdominal distension",
+   "group": "digestive",
+   "aliases": [
+    "كرش منتفخ",
+    "انتفاخ"
+   ],
+   "patterns": [
+    "distend",
+    "distension",
+    "bloat",
+    "abdominal enlargement",
+    "tympan",
+    "swollen abdomen",
+    "ventral swelling",
+    "pear-shaped abdomen"
+   ]
+  },
+  {
+   "id": "constipation",
+   "ar": "إمساك أو تعذّر التبرّز",
+   "en": "Constipation or straining",
+   "group": "digestive",
+   "aliases": [
+    "امساك",
+    "حزق"
+   ],
+   "patterns": [
+    "constipation",
+    "straining",
+    "no faeces",
+    "absence of faeces",
+    "obstipation"
+   ]
+  },
+  {
+   "id": "jaundice",
+   "ar": "اصفرار",
+   "en": "Jaundice",
+   "group": "digestive",
+   "aliases": [
+    "يرقان",
+    "صفرة"
+   ],
+   "patterns": [
+    "jaundice",
+    "icterus",
+    "icteric"
+   ]
+  },
+  {
+   "id": "salivation",
+   "ar": "سيلان اللعاب",
+   "en": "Salivation or mouth lesions",
+   "group": "digestive",
+   "aliases": [
+    "لعاب",
+    "تقرحات الفم"
+   ],
+   "patterns": [
+    "salivat",
+    "ptyalism",
+    "oral ulcer",
+    "mouth ulcer",
+    "drooling"
+   ]
+  },
+  {
+   "id": "cough",
+   "ar": "كحة",
+   "en": "Cough",
+   "group": "respiratory",
+   "aliases": [
+    "سعال",
+    "كحه"
+   ],
+   "patterns": [
+    "cough"
+   ]
+  },
+  {
+   "id": "dyspnoea",
+   "ar": "صعوبة تنفس",
+   "en": "Difficulty breathing",
+   "group": "respiratory",
+   "aliases": [
+    "نهجان",
+    "ضيق نفس"
+   ],
+   "patterns": [
+    "dyspn",
+    "difficult breathing",
+    "labou?red breathing",
+    "respiratory distress",
+    "open mouth breathing",
+    "orthopn",
+    "panting",
+    "respiratory (involvement|signs|disease)"
+   ]
+  },
+  {
+   "id": "tachypnoea",
+   "ar": "سرعة التنفس",
+   "en": "Raised respiratory rate",
+   "group": "respiratory",
+   "aliases": [
+    "تنفس سريع"
+   ],
+   "patterns": [
+    "respiratory rate",
+    "tachypn",
+    "breaths per minute",
+    "polypn"
+   ]
+  },
+  {
+   "id": "nasal_discharge",
+   "ar": "إفرازات من الأنف",
+   "en": "Nasal discharge",
+   "group": "respiratory",
+   "aliases": [
+    "رشح",
+    "سيلان الأنف"
+   ],
+   "patterns": [
+    "nasal discharge",
+    "epistaxis",
+    "nose bleed",
+    "serous discharge",
+    "mucopurulent discharge"
+   ]
+  },
+  {
+   "id": "sneezing",
+   "ar": "عطس",
+   "en": "Sneezing",
+   "group": "respiratory",
+   "aliases": [
+    "عطسة"
+   ],
+   "patterns": [
+    "sneez"
+   ]
+  },
+  {
+   "id": "cyanosis",
+   "ar": "ازرقاق",
+   "en": "Cyanosis",
+   "group": "respiratory",
+   "aliases": [
+    "زُرقة"
+   ],
+   "patterns": [
+    "cyanosis",
+    "cyanotic"
+   ]
+  },
+  {
+   "id": "lung_sounds",
+   "ar": "أصوات غير طبيعية في الرئة",
+   "en": "Abnormal lung sounds",
+   "group": "respiratory",
+   "aliases": [
+    "خرخرة",
+    "صفير"
+   ],
+   "patterns": [
+    "crackl",
+    "wheez",
+    "lung sounds",
+    "bronchial",
+    "consolidat",
+    "rales"
+   ]
+  },
+  {
+   "id": "lameness",
+   "ar": "عرج",
+   "en": "Lameness",
+   "group": "locomotor",
+   "aliases": [
+    "عرجة",
+    "بيعرج"
+   ],
+   "patterns": [
+    "lameness",
+    "\\blame\\b",
+    "limping",
+    "reluctan\\w* to bear weight",
+    "weight[- ]bearing",
+    "non[- ]weight",
+    "abnormal gait"
+   ]
+  },
+  {
+   "id": "stiff_gait",
+   "ar": "مشية متيبسة",
+   "en": "Stiff gait or ataxia",
+   "group": "locomotor",
+   "aliases": [
+    "مشية غريبة",
+    "ترنح"
+   ],
+   "patterns": [
+    "stiff gait",
+    "ataxia",
+    "ataxic",
+    "staggering",
+    "incoordinat",
+    "wobbl"
+   ]
+  },
+  {
+   "id": "joint_swelling",
+   "ar": "تورم المفاصل",
+   "en": "Joint swelling",
+   "group": "locomotor",
+   "aliases": [
+    "مفصل وارم"
+   ],
+   "patterns": [
+    "joint swelling",
+    "swollen joint",
+    "arthritis",
+    "periarticular"
+   ]
+  },
+  {
+   "id": "bone_swelling",
+   "ar": "تورم في العظم",
+   "en": "Bone swelling",
+   "group": "locomotor",
+   "aliases": [
+    "ورم عظمي"
+   ],
+   "patterns": [
+    "bone swelling",
+    "osseous",
+    "bony (swelling|mass)",
+    "periosteal",
+    "callus"
+   ]
+  },
+  {
+   "id": "recumbency",
+   "ar": "عدم القدرة على الوقوف",
+   "en": "Unable to stand",
+   "group": "locomotor",
+   "aliases": [
+    "نايم مش بيقف",
+    "استلقاء"
+   ],
+   "patterns": [
+    "unable to stand",
+    "cannot stand",
+    "recumbent",
+    "downer",
+    "lateral recumbency"
+   ]
+  },
+  {
+   "id": "muscle_pain",
+   "ar": "ألم أو تصلب في العضلات",
+   "en": "Muscle pain or stiffness",
+   "group": "locomotor",
+   "aliases": [
+    "شد عضلي"
+   ],
+   "patterns": [
+    "muscle pain",
+    "myalgia",
+    "muscle stiffness",
+    "stiffness",
+    "rigid",
+    "muscle (volume|atrophy)",
+    "loss of muscle"
+   ]
+  },
+  {
+   "id": "back_pain",
+   "ar": "ألم في الظهر",
+   "en": "Back or neck pain",
+   "group": "locomotor",
+   "aliases": [
+    "ألم رقبة",
+    "ظهر"
+   ],
+   "patterns": [
+    "back pain",
+    "neck pain",
+    "spinal pain",
+    "hyperaesthesia",
+    "hyperesthesia"
+   ]
+  },
+  {
+   "id": "pruritus",
+   "ar": "حكة",
+   "en": "Itching",
+   "group": "skin",
+   "aliases": [
+    "هرش",
+    "حكه"
+   ],
+   "patterns": [
+    "prurit",
+    "itch",
+    "scratch",
+    "rubbing"
+   ]
+  },
+  {
+   "id": "alopecia",
+   "ar": "تساقط الشعر",
+   "en": "Hair loss",
+   "group": "skin",
+   "aliases": [
+    "فراغات في الشعر",
+    "صلع"
+   ],
+   "patterns": [
+    "alopecia",
+    "hair loss",
+    "bald",
+    "depilated"
+   ]
+  },
+  {
+   "id": "crusts",
+   "ar": "قشور وجلبات",
+   "en": "Crusts or scabs",
+   "group": "skin",
+   "aliases": [
+    "قشرة",
+    "جلبة"
+   ],
+   "patterns": [
+    "crust",
+    "scab",
+    "scale\\b",
+    "scaly"
+   ]
+  },
+  {
+   "id": "pustules",
+   "ar": "بثور وبقع",
+   "en": "Pustules or papules",
+   "group": "skin",
+   "aliases": [
+    "حبوب",
+    "دمامل"
+   ],
+   "patterns": [
+    "pustul",
+    "papul",
+    "vesicle",
+    "pimple"
+   ]
+  },
+  {
+   "id": "nodules",
+   "ar": "كتل وعقد",
+   "en": "Nodules or masses",
+   "group": "skin",
+   "aliases": [
+    "كتلة",
+    "ورم"
+   ],
+   "patterns": [
+    "nodul",
+    "mass\\b",
+    "masses",
+    "lump",
+    "tumour",
+    "tumor",
+    "neoplas"
+   ]
+  },
+  {
+   "id": "ulcers",
+   "ar": "تقرحات",
+   "en": "Ulcers",
+   "group": "skin",
+   "aliases": [
+    "قرحة",
+    "جرح مفتوح"
+   ],
+   "patterns": [
+    "ulcer",
+    "erosion",
+    "fistula",
+    "draining tract"
+   ]
+  },
+  {
+   "id": "erythema",
+   "ar": "احمرار الجلد",
+   "en": "Redness of the skin",
+   "group": "skin",
+   "aliases": [
+    "حمرة"
+   ],
+   "patterns": [
+    "erythem",
+    "redden",
+    "hyperaemi",
+    "hyperemi"
+   ]
+  },
+  {
+   "id": "wound",
+   "ar": "جرح",
+   "en": "Wound",
+   "group": "skin",
+   "aliases": [
+    "جرح",
+    "إصابة"
+   ],
+   "patterns": [
+    "wound",
+    "laceration",
+    "trauma",
+    "abrasion"
+   ]
+  },
+  {
+   "id": "ectoparasites",
+   "ar": "طفيليات خارجية",
+   "en": "External parasites",
+   "group": "skin",
+   "aliases": [
+    "قراد",
+    "براغيث",
+    "جرب"
+   ],
+   "patterns": [
+    "tick",
+    "flea",
+    "mite",
+    "mange",
+    "lice",
+    "parasit",
+    "myiasis",
+    "maggot"
+   ]
+  },
+  {
+   "id": "stranguria",
+   "ar": "تعذّر التبول",
+   "en": "Straining to urinate",
+   "group": "urinary",
+   "aliases": [
+    "بيحاول يبول",
+    "حبس البول"
+   ],
+   "patterns": [
+    "strangur",
+    "dysuria",
+    "inability to urinate",
+    "unable to urinate",
+    "no urine",
+    "anuria",
+    "oliguria"
+   ]
+  },
+  {
+   "id": "haematuria",
+   "ar": "دم في البول",
+   "en": "Blood in urine",
+   "group": "urinary",
+   "aliases": [
+    "بول فيه دم"
+   ],
+   "patterns": [
+    "haematuria",
+    "hematuria",
+    "blood in (the )?urine",
+    "red urine",
+    "discoloured urine",
+    "discolored urine"
+   ]
+  },
+  {
+   "id": "polyuria",
+   "ar": "كثرة التبول والعطش",
+   "en": "Increased thirst or urination",
+   "group": "urinary",
+   "aliases": [
+    "عطش",
+    "تبول كتير"
+   ],
+   "patterns": [
+    "polyuria",
+    "polydipsia",
+    "pu/pd",
+    "increased thirst",
+    "excessive drinking"
+   ]
+  },
+  {
+   "id": "seizures",
+   "ar": "تشنجات",
+   "en": "Seizures",
+   "group": "nervous",
+   "aliases": [
+    "تشنّج",
+    "صرع"
+   ],
+   "patterns": [
+    "seizure",
+    "convuls",
+    "epilep",
+    "fit\\b"
+   ]
+  },
+  {
+   "id": "tremor",
+   "ar": "رعشة",
+   "en": "Tremor",
+   "group": "nervous",
+   "aliases": [
+    "رجفة",
+    "رعشه"
+   ],
+   "patterns": [
+    "tremor",
+    "trembl",
+    "fasciculat"
+   ]
+  },
+  {
+   "id": "head_tilt",
+   "ar": "ميل الرأس",
+   "en": "Head tilt or nystagmus",
+   "group": "nervous",
+   "aliases": [
+    "راسه مايلة",
+    "دوخة"
+   ],
+   "patterns": [
+    "head tilt",
+    "nystagmus",
+    "vestibular",
+    "circling",
+    "head pressing"
+   ]
+  },
+  {
+   "id": "opisthotonus",
+   "ar": "تقوس الظهر للخلف",
+   "en": "Opisthotonus",
+   "group": "nervous",
+   "aliases": [
+    "تشنج تمددي"
+   ],
+   "patterns": [
+    "opisthoton",
+    "hyperextension of the (head|neck)"
+   ]
+  },
+  {
+   "id": "paresis",
+   "ar": "شلل جزئي",
+   "en": "Paresis or paralysis",
+   "group": "nervous",
+   "aliases": [
+    "شلل",
+    "ضعف الحركة"
+   ],
+   "patterns": [
+    "paresis",
+    "paralysis",
+    "parapleg",
+    "tetrapleg",
+    "plegia"
+   ]
+  },
+  {
+   "id": "strabismus",
+   "ar": "حَوَل في العين",
+   "en": "Strabismus",
+   "group": "nervous",
+   "aliases": [
+    "عين مايلة"
+   ],
+   "patterns": [
+    "strabismus",
+    "deviation of the eye",
+    "head and neck deviation"
+   ]
+  },
+  {
+   "id": "ocular_discharge",
+   "ar": "إفرازات من العين",
+   "en": "Eye discharge",
+   "group": "eyeear",
+   "aliases": [
+    "دموع",
+    "عين بتدمع"
+   ],
+   "patterns": [
+    "ocular discharge",
+    "eye discharge",
+    "lacrimation",
+    "epiphora",
+    "conjunctiv"
+   ]
+  },
+  {
+   "id": "corneal",
+   "ar": "عتامة أو قرحة القرنية",
+   "en": "Corneal opacity or ulcer",
+   "group": "eyeear",
+   "aliases": [
+    "قرنية",
+    "عين معتمة"
+   ],
+   "patterns": [
+    "corneal",
+    "cornea",
+    "keratitis",
+    "hypopyon",
+    "uveitis"
+   ]
+  },
+  {
+   "id": "ear_signs",
+   "ar": "إفرازات أو ألم في الأذن",
+   "en": "Ear discharge or pain",
+   "group": "eyeear",
+   "aliases": [
+    "ودن",
+    "أذن"
+   ],
+   "patterns": [
+    "ear discharge",
+    "otitis",
+    "ear (pain|scratching)",
+    "head shaking"
+   ]
+  },
+  {
+   "id": "scrotal_swelling",
+   "ar": "تورم الخصية",
+   "en": "Scrotal swelling",
+   "group": "repro",
+   "aliases": [
+    "خصية وارمة"
+   ],
+   "patterns": [
+    "scrotal",
+    "testicular",
+    "orchitis",
+    "epididym"
+   ]
+  },
+  {
+   "id": "vulvar_discharge",
+   "ar": "إفرازات من الفرج",
+   "en": "Vulvar discharge",
+   "group": "repro",
+   "aliases": [
+    "إفرازات مهبلية"
+   ],
+   "patterns": [
+    "vulvar discharge",
+    "vaginal discharge",
+    "vulv"
+   ]
+  },
+  {
+   "id": "abortion",
+   "ar": "إجهاض",
+   "en": "Abortion",
+   "group": "repro",
+   "aliases": [
+    "اجهاض"
+   ],
+   "patterns": [
+    "abortion",
+    "aborted",
+    "stillbirth",
+    "premature birth"
+   ]
+  },
+  {
+   "id": "udder",
+   "ar": "التهاب الضرع",
+   "en": "Udder or mammary swelling",
+   "group": "repro",
+   "aliases": [
+    "ضرع",
+    " mastitis"
+   ],
+   "patterns": [
+    "mastitis",
+    "udder",
+    "mammary"
+   ]
+  },
+  {
+   "id": "dystocia",
+   "ar": "تعسّر الولادة",
+   "en": "Difficulty giving birth",
+   "group": "repro",
+   "aliases": [
+    "ولادة متعسرة"
+   ],
+   "patterns": [
+    "dystocia",
+    "difficult birth",
+    "prolonged labour",
+    "prolonged labor"
+   ]
+  },
+  {
+   "id": "pale_mm",
+   "ar": "شحوب الأغشية المخاطية",
+   "en": "Pale mucous membranes",
+   "group": "bloodheart",
+   "aliases": [
+    "شحوب",
+    "أنيميا"
+   ],
+   "patterns": [
+    "pale mucous",
+    "pale membrane",
+    "pallor",
+    "anaemia",
+    "anemia",
+    "pale conjunctiv"
+   ]
+  },
+  {
+   "id": "lymph_nodes",
+   "ar": "تضخم الغدد الليمفاوية",
+   "en": "Enlarged lymph nodes",
+   "group": "bloodheart",
+   "aliases": [
+    "غدد وارمة"
+   ],
+   "patterns": [
+    "lymph node",
+    "lymphadenopath",
+    "enlarged (lymph )?nodes"
+   ]
+  },
+  {
+   "id": "oedema",
+   "ar": "تورم بالماء",
+   "en": "Oedema",
+   "group": "bloodheart",
+   "aliases": [
+    "استسقاء",
+    "ورم مائي"
+   ],
+   "patterns": [
+    "oedema",
+    "edema",
+    "fluid accumulation",
+    "ascites",
+    "effusion"
+   ]
+  },
+  {
+   "id": "murmur",
+   "ar": "لغط في القلب",
+   "en": "Heart murmur",
+   "group": "bloodheart",
+   "aliases": [
+    "صوت قلب"
+   ],
+   "patterns": [
+    "murmur",
+    "valvular",
+    "regurgitation"
+   ]
+  },
+  {
+   "id": "heart_rate",
+   "ar": "سرعة أو بطء ضربات القلب",
+   "en": "Abnormal heart rate",
+   "group": "bloodheart",
+   "aliases": [
+    "نبض"
+   ],
+   "patterns": [
+    "heart rate",
+    "beats per minute",
+    "tachycard",
+    "bradycard",
+    "arrhythm",
+    "pulse",
+    "pulsation"
+   ]
+  },
+  {
+   "id": "bleeding",
+   "ar": "نزيف",
+   "en": "Bleeding",
+   "group": "bloodheart",
+   "aliases": [
+    "دم"
+   ],
+   "patterns": [
+    "bleeding",
+    "haemorrhage",
+    "hemorrhage",
+    "petechia",
+    "ecchymos"
+   ]
+  },
+  {
+   "id": "swelling",
+   "ar": "تورم",
+   "en": "Swelling",
+   "group": "general",
+   "aliases": [
+    "ورم",
+    "منتفخ"
+   ],
+   "patterns": [
+    "swelling",
+    "swollen",
+    "enlarged",
+    "enlargement"
+   ]
+  },
+  {
+   "id": "pain",
+   "ar": "ألم",
+   "en": "Pain",
+   "group": "general",
+   "aliases": [
+    "وجع",
+    "ألم عند اللمس"
+   ],
+   "patterns": [
+    "pain",
+    "painful",
+    "tenderness"
+   ]
+  },
+  {
+   "id": "stress",
+   "ar": "إجهاد وتنفس سريع مع الإجهاد",
+   "en": "Exercise or stress intolerance",
+   "group": "general",
+   "aliases": [
+    "إجهاد"
+   ],
+   "patterns": [
+    "exercise intoleran",
+    "intoleran",
+    "fatigue",
+    "collapse",
+    "syncope"
+   ]
+  },
+  {
+   "id": "discharge_general",
+   "ar": "إفرازات أو صديد",
+   "en": "Discharge or pus",
+   "group": "skin",
+   "aliases": [
+    "صديد",
+    "إفراز"
+   ],
+   "patterns": [
+    "purulent",
+    "exudat",
+    "suppurat",
+    "pus\\b"
+   ]
+  },
+  {
+   "id": "skin_lesions",
+   "ar": "إصابات جلدية",
+   "en": "Skin lesions",
+   "group": "skin",
+   "aliases": [
+    "تقرحات جلدية"
+   ],
+   "patterns": [
+    "skin lesion",
+    "cutaneous lesion",
+    "dermatitis"
+   ]
+  },
+  {
+   "id": "skin_necrosis",
+   "ar": "تسلّخ أو تنكّر الجلد",
+   "en": "Skin sloughing or necrosis",
+   "group": "skin",
+   "aliases": [
+    "تسلخ",
+    "موت الجلد"
+   ],
+   "patterns": [
+    "slough",
+    "necro",
+    "gangren",
+    "friable",
+    "fragile skin"
+   ]
+  },
+  {
+   "id": "stupor",
+   "ar": "بلادة الوعي أو غيبوبة",
+   "en": "Stupor or coma",
+   "group": "nervous",
+   "aliases": [
+    "غيبوبة",
+    "مش واعي"
+   ],
+   "patterns": [
+    "stupor",
+    "obtund",
+    "coma\\b",
+    "semiconscious"
+   ]
+  },
+  {
+   "id": "blindness",
+   "ar": "فقدان البصر",
+   "en": "Blindness or absent menace reflex",
+   "group": "eyeear",
+   "aliases": [
+    "ما بيشوف",
+    "عمى"
+   ],
+   "patterns": [
+    "menace",
+    "blind",
+    "vision loss",
+    "visual deficit"
+   ]
+  },
+  {
+   "id": "rumen",
+   "ar": "حركة الكرش",
+   "en": "Rumen motility",
+   "group": "digestive",
+   "aliases": [
+    "الكرش",
+    "حركة الكرش"
+   ],
+   "patterns": [
+    "rumen",
+    "ruminal",
+    "rumination"
+   ]
+  },
+  {
+   "id": "air_sac",
+   "ar": "التهاب الأكياس الهوائية",
+   "en": "Air sac disease",
+   "group": "respiratory",
+   "aliases": [
+    "أكياس هوائية"
+   ],
+   "patterns": [
+    "air sac",
+    "airsacculitis"
+   ]
+  },
+  {
+   "id": "dysphagia",
+   "ar": "صعوبة البلع أو المضغ",
+   "en": "Difficulty eating or swallowing",
+   "group": "digestive",
+   "aliases": [
+    "بلع",
+    "مضغ"
+   ],
+   "patterns": [
+    "masticat",
+    "chewing",
+    "dysphagia",
+    "difficulty swallow",
+    "suckle"
+   ]
+  },
+  {
+   "id": "nasal_airflow",
+   "ar": "انسداد الأنف",
+   "en": "Reduced nasal airflow",
+   "group": "respiratory",
+   "aliases": [
+    "انسداد الأنف"
+   ],
+   "patterns": [
+    "airflow",
+    "nasal passage",
+    "stridor",
+    "stertor",
+    "tracheal rattle"
+   ]
+  },
+  {
+   "id": "nerve_reflex",
+   "ar": "ردود فعل عصبية غائبة",
+   "en": "Absent nerve reflexes",
+   "group": "nervous",
+   "aliases": [
+    "رد فعل",
+    "منعكس"
+   ],
+   "patterns": [
+    "reflex",
+    "hypotonic",
+    "atonic",
+    "flaccid"
+   ]
+  }
+ ]
+}
