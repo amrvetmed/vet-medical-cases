@@ -8,6 +8,7 @@ import { Separator } from '@/components/ui/separator';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { veterinaryCases } from '@/data/cases';
 import { Comments } from '@/components/Comments';
+import { LazyMount } from '@/components/LazyMount';
 import { ContentFigure } from '@/components/ContentFigure';
 import { SaveButton } from '@/components/SaveButton';
 import { ShareButton } from '@/components/ShareButton';
@@ -368,7 +369,9 @@ export function CaseDetail() {
               {/* النقاش قبل الحالات ذات الصلة: الكلام على الحالة جزء منها،
                   والحالات المشابهة دعوة للقراءة بعد ما يخلص. */}
               <div className="reveal mt-8">
-                <Comments caseId={caseItem.id} />
+                <LazyMount minHeight={200}>
+                  <Comments caseId={caseItem.id} />
+                </LazyMount>
               </div>
             </div>
 
