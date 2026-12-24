@@ -115,7 +115,7 @@ export function DoseCalculator() {
 
   const weight = parseNumber(weightRaw);
   const validWeight = weight !== null && weight > 0;
-  const canCalculate = Boolean(product) && Boolean(species) && validWeight;
+  const canCalculate = validWeight;
 
   const sourced = useMemo(() => {
     if (!entry || !validWeight) return null;
@@ -171,7 +171,7 @@ export function DoseCalculator() {
 
   // الحالة اللي بتتعرض: جرعة من المصدر، ولا تحويل يدوي.
   const sourcedMode = Boolean(entry && sourced);
-  const showManual = calculated && !sourcedMode;
+  const showManual = !(calculated && sourcedMode);
 
   const pickProduct = (p: DrugProduct) => {
     setProductId(p.id);
@@ -398,13 +398,7 @@ export function DoseCalculator() {
       <div ref={resultRef} className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
         <h2 className="text-sm font-bold text-[var(--ink)] mb-3">النتيجة</h2>
 
-        {!calculated ? (
-          <div className="rounded-lg border border-dashed border-[var(--line)] bg-[var(--surface-2)] p-6 text-center">
-            <p className="text-sm text-[var(--muted-ink)] leading-relaxed">
-              اختار الدواء والنوع، اكتب الوزن، واضغط «احسب الجرعة».
-            </p>
-          </div>
-        ) : sourced && entry && product ? (
+        {sourced && calculated && entry && product ? (
           <div className="space-y-3">
             <div className="rounded-lg bg-[var(--brand)] p-5 text-white">
               <div className="text-[11px] text-white/70 mb-1">الكمية المطلوبة</div>
@@ -473,7 +467,7 @@ export function DoseCalculator() {
           </div>
         ) : (
           <div className="space-y-3">
-            {product && !sourced && (
+            {product && (
               <div className="space-y-2">
                 <p className="text-sm text-[var(--ink)] leading-relaxed">
                   {entry
@@ -512,7 +506,7 @@ export function DoseCalculator() {
             ) : (
               !product && (
                 <p className="text-sm text-[var(--muted-ink)] leading-relaxed">
-                  اكتب الجرعة والتركيز تحت، والنتيجة تظهر هنا.
+                  اختار الدواء والنوع، أو اكتب الجرعة والتركيز تحت، والنتيجة تظهر هنا.
                 </p>
               )
             )}
