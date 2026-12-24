@@ -1,6 +1,20 @@
-import { useEffect, useMemo, useState } from 'react';
-import { AlertCircle, Calculator, Info, Loader2, Pill, Search, ShieldQuestion, X } from 'lucide-react';
-import { DoseCalculator } from '@/components/DoseCalculator';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
+import {
+  AlertCircle,
+  Calculator,
+  ChevronDown,
+  Info,
+  Loader2,
+  Pill,
+  Search,
+  ShieldQuestion,
+  X,
+} from 'lucide-react';
+// الحاسبة بتتحمّل أول ما درجها يتفتح، مش مع فتح الصفحة: الصفحة تفضل خفيفة
+// لحد ما حد يطلب الحاسبة فعلاً.
+const DoseCalculator = lazy(() =>
+  import('@/components/DoseCalculator').then((m) => ({ default: m.DoseCalculator }))
+);
 import { Input } from '@/components/ui/input';
 import {
   Select,
@@ -37,6 +51,9 @@ export function Drugs() {
   const [query, setQuery] = useState('');
   const [form, setForm] = useState('all');
   const [visible, setVisible] = useState(PAGE_SIZE);
+  // الدرجين مقفولين في الأول، وكل واحد بيتفتح لوحده.
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -85,25 +102,41 @@ export function Drugs() {
 
       <section className="py-6">
         <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6 space-y-4">
-          {/* حاسبة الجرعة: قسم بعنوانه فوق البحث، وجزء من الصفحة نفسها. */}
-          <section aria-labelledby="dose-heading" className="space-y-3">
-            <div>
-              <h2
-                id="dose-heading"
-                className="text-lg font-bold text-[var(--ink)] flex items-center gap-2"
-              >
-                <Calculator className="w-5 h-5 text-[#49c48c]" />
-                حاسبة الجرعة
-              </h2>
-              <p className="mt-1 text-xs leading-relaxed text-[var(--muted-ink)]">
-                اكتب الوزن والجرعة والتركيز، والكمية المطلوبة تظهر على طول.
-              </p>
-            </div>
-            <DoseCalculator />
-          </section>
+          {/* درج حاسبة الجرعة: مقفول في الأول، وبيتفتح لوحده. */}
+          <Drawer
+            id="dose-panel"
+            title="حاسبة الجرعة"
+            hint="اكتب الوزن والجرعة والتركيز، والكمية المطلوبة تظهر على طول."
+            icon={<Calculator className="w-5 h-5 text-[#49c48c]" />}
+            open={calcOpen}
+            onToggle={() => setCalcOpen((v) => !v)}
+          >
+            <Suspense
+              fallback={
+                <div className="flex items-center justify-center gap-2 py-8 text-sm text-[var(--muted-ink)]">
+                  <Loader2 className="w-4 h-4 animate-spin" />
+                  بجيب الحاسبة…
+                </div>
+              }
+            >
+              <DoseCalculator />
+            </Suspense>
+          </Drawer>
 
-          {/* البحث والفلاتر */}
-          <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4 space-y-3">
+          {/* درج البحث: مقفول في الأول، ومستقل عن درج الحاسبة. */}
+          <Drawer
+            id="search-panel"
+            title="البحث في الأدوية"
+            hint={
+              index
+                ? `${index.items.length} منتج في القايمة، بالاسم التجاري أو بالمادة الفعالة`
+                : 'ابحث بالاسم التجاري أو بالمادة الفعالة'
+            }
+            icon={<Search className="w-5 h-5 text-[#49c48c]" />}
+            open={searchOpen}
+            onToggle={() => setSearchOpen((v) => !v)}
+          >
+          <div className="space-y-3">
             <div className="relative">
               <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 text-[var(--muted-ink)]" />
               <Input
@@ -205,6 +238,7 @@ export function Drugs() {
               شوف {Math.min(PAGE_SIZE, results.length - shown.length)} كمان
             </button>
           )}
+          </Drawer>
 
           {/* التنبيه والمصدر */}
           <div className="flex items-start gap-2 rounded-lg bg-[var(--tint)] p-3">
@@ -341,5 +375,59 @@ function DrugCard({
         </div>
       )}
     </div>
+  );
+}
+
+// درج: العنوان ثابت وبيفتح ويقفل المحتوى اللي جواه. نفس الشكل للحاسبة والبحث،
+// وكل درج بيتحكم في نفسه من برّه.
+function Drawer({
+  id,
+  title,
+  hint,
+  icon,
+  open,
+  onToggle,
+  children,
+}: {
+  id: string;
+  title: string;
+  hint?: string;
+  icon: React.ReactNode;
+  open: boolean;
+  onToggle: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="rounded-xl border border-[var(--line)] bg-[var(--surface)] overflow-hidden">
+      <h2>
+        <button
+          type="button"
+          onClick={onToggle}
+          aria-expanded={open}
+          aria-controls={id}
+          className="flex w-full items-center gap-3 px-4 py-3 text-start"
+        >
+          {icon}
+          <span className="flex-1">
+            <span className="block text-base font-bold text-[var(--ink)]">{title}</span>
+            {hint ? (
+              <span className="mt-0.5 block text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                {hint}
+              </span>
+            ) : null}
+          </span>
+          <ChevronDown
+            className={`w-5 h-5 shrink-0 text-[var(--muted-ink)] transition-transform ${
+              open ? 'rotate-180' : ''
+            }`}
+          />
+        </button>
+      </h2>
+      {open ? (
+        <div id={id} className="border-t border-[var(--line)] p-4">
+          {children}
+        </div>
+      ) : null}
+    </section>
   );
 }
