@@ -1,6 +1,6 @@
 // يقارن فهرسين مولّدين من scripts/added-index.mjs ويطلع نص إشعار واحد.
 // مفاتيح جديدة بس هي اللي بتتحسب؛ تعديل عنصر قديم أو كوميت بلا محتوى = مفيش إشعار.
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const [oldPath, newPath] = process.argv.slice(2);
 if (!oldPath || !newPath) {
@@ -19,17 +19,20 @@ const before = readIndex(oldPath);
 const after = readIndex(newPath);
 let added = [...after.keys()].filter((key) => !before.has(key));
 
-// سقف أمان للدفعة: لو الفرق طلع كبير مرة واحدة (بيحصل لما فهرس المحتوى
-// المتكومّت يكون قديم ويتولّد من جديد)، بنبعت أحدث عنصر واحد بس بدل ما
-// المشتركين يستقبلوا عشرين إشعار ورا بعض. الباقي بيتعامل كأنه اتشاف من
-// اللحظة دي، والإشعار اليومي العادي مش متأثر لأن دفعاته عنصر أو اتنين.
-const BURST_CAP = 3;
-if (added.length > BURST_CAP) {
-  const newest = added
-    .map((key) => ({ key, date: after.get(key) || '' }))
-    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.key < b.key ? 1 : -1))[0];
-  added = [newest.key];
-}
+// الأقدم الأول: الدفعة الكبيرة بتتوزّع على تشغيلات بدل ما تيجي ورا بعضها.
+added.sort((a, b) => {
+  const da = after.get(a) || '';
+  const db = after.get(b) || '';
+  if (da !== db) return da < db ? -1 : 1;
+  return a < b ? -1 : 1;
+});
+
+// سقف الدفعة: أقصى عدد عناصر في الإشعار الواحد، والباقي بيفضل مستني
+// للتشغيل اللي بعده (بنكتبه في ملف الحالة، فمش بيضيع ومش بيتكرر).
+const capAt = process.argv.indexOf('--cap');
+const CAP = capAt > -1 ? Math.max(1, Number(process.argv[capAt + 1]) || 3) : 3;
+const pending = added.slice(CAP);
+added = added.slice(0, CAP);
 
 const BASE = 'https://amrvetmed.github.io/vet-medical-cases/';
 
@@ -92,6 +95,21 @@ const payload = {
   url,
   tag: 'vetmed-new-content',
   added,
+  pending: pending.length,
 };
+
+// ملف الحالة: كل اللي في الفهرس الجديد ما عدا اللي لسه مستني، فالتشغيل اللي
+// بعده بيعتبره اتشاف ويبعت اللي فاضل بس.
+const stateAt = process.argv.indexOf('--state');
+if (stateAt > -1 && process.argv[stateAt + 1]) {
+  const waiting = new Set(pending);
+  const rows = [...after.keys()]
+    .filter((key) => !waiting.has(key))
+    .map((key) => `  "${key}": "${after.get(key) || ''}",`);
+  writeFileSync(
+    process.argv[stateAt + 1],
+    `export const addedIndex: Record<string, string> = {\n${rows.join('\n')}\n};\n`
+  );
+}
 
 console.log(JSON.stringify(payload, null, 2));
