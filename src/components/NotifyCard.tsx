@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Bell, BellRing, Loader2 } from 'lucide-react';
 import {
+  ensureSubscription,
   existingSubscription,
   isStandalone,
   pushSupported,
@@ -20,30 +21,75 @@ export function NotifyCard() {
   const [error, setError] = useState('');
   const [detail, setDetail] = useState<Detail>(null);
 
+  // القراءة مش ضغطة واحدة: الموبايل بيفتح التطبيق والسيرفس وركر لسه بيقوم،
+  // وفي اللحظة دي getSubscription() بترجّع null حتى لو الاشتراك موجود. بنحاول
+  // كذا مرة قبل ما نقول «مقفولة»، وبعد كده بنسترجع الاشتراك بهدوء لو الإذن
+  // متاح، عشان ما نطلبش من المستخدم يفعّل تاني حاجة متفعّلة أصلاً.
   useEffect(() => {
     let alive = true;
+
+    const readOnce = async (): Promise<PushSubscription | null> => {
+      try {
+        return await existingSubscription();
+      } catch {
+        return null;
+      }
+    };
+
+    const settle = async () => {
+      for (const delay of [0, 400, 1200, 2500]) {
+        if (delay) await new Promise((r) => window.setTimeout(r, delay));
+        if (!alive) return;
+        const sub = await readOnce();
+        if (!alive) return;
+        if (sub) {
+          // «مفعّلة» بتتقال بس لما يبقى فيه اشتراك حقيقي والإذن متاح. اشتراك
+          // قديم مع إذن مقفول مش تفعيل، وما ينفعش نعرضه على إنه شغال.
+          if (Notification.permission === 'granted') {
+            setStatus('on');
+            // اشتراك قائم: بنعيد تسجيله عندنا، عشان لو المخزن نضّف الجهاز يرجع تاني.
+            void storeSubscription(sub);
+          } else {
+            setStatus(Notification.permission === 'denied' ? 'denied' : 'off');
+          }
+          return;
+        }
+      }
+      const restored = await ensureSubscription();
+      if (!alive) return;
+      if (restored && Notification.permission === 'granted') {
+        setStatus('on');
+        void storeSubscription(restored);
+        return;
+      }
+      setStatus(Notification.permission === 'denied' ? 'denied' : 'off');
+    };
+
     (async () => {
       if (!pushSupported()) {
         if (!alive) return;
         setStatus(isStandalone() ? 'hidden' : 'need-install');
         return;
       }
-      try {
-        const sub = await existingSubscription();
-        if (!alive) return;
-        if (sub) {
-          setStatus('on');
-          // اشتراك قديم: بنعيد تسجيله عندنا، عشان لو المخزن نضّف الجهاز يرجع تاني.
-          void storeSubscription(sub);
-          return;
-        }
-        setStatus(Notification.permission === 'denied' ? 'denied' : 'off');
-      } catch {
-        if (alive) setStatus('off');
-      }
+      await settle();
     })();
+
+    // الرجوع للتطبيق من الخلفية: بنعيد القراءة من غير ما ننزّل الحالة من
+    // «مفعّلة» لـ«مقفولة»، لأن ده اللي كان بيحصل مع كل فتحة.
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible') return;
+      void (async () => {
+        const sub = await readOnce();
+        if (!alive || !sub || Notification.permission !== 'granted') return;
+        setStatus('on');
+        void storeSubscription(sub);
+      })();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+
     return () => {
       alive = false;
+      document.removeEventListener('visibilitychange', onVisible);
     };
   }, []);
 

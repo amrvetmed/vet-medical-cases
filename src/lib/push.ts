@@ -50,11 +50,50 @@ function keyBytes(base64: string): Uint8Array {
   return out;
 }
 
-export async function existingSubscription(): Promise<PushSubscription | null> {
+// التسجيل النشط. getRegistration() بترجّع التسجيل حتى لو الـ worker لسه مش
+// نشط، وفي الحالة دي getSubscription() بترجّع null وده اللي بيخلّي الصفحة تقول
+// «مقفولة» وهي متفعّلة. ready بترجّع بس لما يبقى فيه worker نشط، والوقت
+// الاحتياطي بيمنع الصفحة إنها تعلّق لو المتصفح اتأخر.
+const SW_READY_TIMEOUT_MS = 6000;
+
+async function activeRegistration(): Promise<ServiceWorkerRegistration | null> {
   if (!pushSupported()) return null;
-  const reg = await navigator.serviceWorker.getRegistration();
+  const timeout = new Promise<null>((resolve) => {
+    window.setTimeout(() => resolve(null), SW_READY_TIMEOUT_MS);
+  });
+  const reg = await Promise.race([navigator.serviceWorker.ready, timeout]);
+  if (reg) return reg;
+  return (await navigator.serviceWorker.getRegistration()) ?? null;
+}
+
+export async function existingSubscription(): Promise<PushSubscription | null> {
+  const reg = await activeRegistration();
+  if (!reg || !reg.active) return null;
+  try {
+    return await reg.pushManager.getSubscription();
+  } catch {
+    return null;
+  }
+}
+
+// استرجاع الاشتراك من غير ما نطلب من اللي قدامنا يفعّل تاني: لو الإذن متاح
+// أصلاً، المتصفح بيرجّع نفس الاشتراك الموجود، ولو مش موجود بيعمل واحد جديد من
+// غير أي طلب إذن. بتترجع null لو الإذن مش متاح، وساعتها الصفحة بتعرض «فعّل».
+export async function ensureSubscription(): Promise<PushSubscription | null> {
+  if (!pushSupported()) return null;
+  if (Notification.permission !== 'granted') return null;
+  const reg = await activeRegistration();
   if (!reg) return null;
-  return reg.pushManager.getSubscription();
+  try {
+    const existing = await reg.pushManager.getSubscription();
+    if (existing) return existing;
+    return await reg.pushManager.subscribe({
+      userVisibleOnly: true,
+      applicationServerKey: keyBytes(VAPID_PUBLIC_KEY) as unknown as BufferSource,
+    });
+  } catch {
+    return null;
+  }
 }
 
 // نتيجة محاولة الاشتراك. بنرجّع المرحلة اللي وقفت بالظبط بدل ما نرمي خطأ عام،
