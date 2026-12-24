@@ -5,21 +5,46 @@ import { Button } from '@/components/ui/button';
 import { ThemeToggle, ThemeRow } from '@/components/ThemeToggle';
 import { BackButton } from '@/components/BackButton';
 
-const navLinks = [
-  { path: '/', label: 'الرئيسية' },
-  { path: '/about', label: 'عن الموقع' },
-  { path: '/cases', label: 'الحالات البيطرية' },
-  { path: '/drugs', label: 'الأدوية' },
-  { path: '/articles', label: 'المقالات' },
-  { path: '/courses', label: 'الكورسات' },
-  { path: '/tips', label: 'نصائح من الفيلد' },
-  { path: '/categories', label: 'التصنيفات' },
-  { path: '/discussion', label: 'النقاش العام' },
-  { path: '/companies', label: 'الشركات' },
-  { path: '/jobs', label: 'الوظائف' },
-  { path: '/contact', label: 'تواصل معنا' },
-  { path: '/support', label: 'الدعم' },
+// القايمة مقسومة لمجموعات، وكل مجموعة بعنوانها الهادي. الترتيب هو نفسه من
+// فوق لتحت، اللي اتغير بس إن القايمة بقت بتتنفس بدل ما تبقى سطر ورا سطر.
+const menuSections: { label: string; links: { path: string; label: string }[] }[] = [
+  {
+    label: 'البداية',
+    links: [
+      { path: '/', label: 'الرئيسية' },
+      { path: '/about', label: 'عن الموقع' },
+    ],
+  },
+  {
+    label: 'المحتوى',
+    links: [
+      { path: '/cases', label: 'الحالات البيطرية' },
+      { path: '/drugs', label: 'الأدوية' },
+      { path: '/articles', label: 'المقالات' },
+      { path: '/courses', label: 'الكورسات' },
+      { path: '/tips', label: 'نصائح من الفيلد' },
+      { path: '/categories', label: 'التصنيفات' },
+    ],
+  },
+  {
+    label: 'المجتمع',
+    links: [
+      { path: '/discussion', label: 'النقاش العام' },
+      { path: '/companies', label: 'الشركات' },
+      { path: '/jobs', label: 'الوظائف' },
+    ],
+  },
+  {
+    label: 'المساعدة',
+    links: [
+      { path: '/contact', label: 'تواصل معنا' },
+      { path: '/support', label: 'الدعم' },
+    ],
+  },
 ];
+
+// شريط سطح المكتب بياخد نفس الصفحات بنفس الترتيب من نفس المصدر.
+const navLinks = menuSections.flatMap((section) => section.links);
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,6 +54,9 @@ export function Navigation() {
   // وبعد أول تمرير بيرجع أبيض بنص غامق زي باقي الموقع.
   // صفحات الكورس والدرس والنصائح بس هي اللي ليها هيدر غامق؛ صفحة الامتحان ملهاش هيدر غامق
   const heroPath = location.pathname.replace(/\/+$/, '');
+  // العناوين في الموقع بتخلص بـ / (كل صفحة في فولدر)، فالمقارنة بتتشال منها
+  // الشرطة الأخيرة عشان الصفحة الحالية تتعلم صح في القايمة.
+  const currentPath = heroPath || '/';
   const overDarkHero =
     /^\/tips(\/|$)/.test(heroPath) ||
     (/^\/courses\/[^/]+\/[^/]+(\/[^/]+)?$/.test(heroPath) && !/\/exam$/.test(heroPath));
@@ -94,7 +122,7 @@ export function Navigation() {
                 key={link.path}
                 to={link.path}
                 className={`px-4 py-2 text-sm font-medium rounded-lg transition-all duration-300 ${
-                  location.pathname === link.path
+                  currentPath === link.path
                     ? 'text-[var(--ink)] bg-[var(--tint)]'
                     : 'text-[var(--muted-ink)] hover:text-[var(--ink)] hover:bg-[var(--tint)]'
                 }`}
@@ -136,21 +164,51 @@ export function Navigation() {
           وراها ما تبانش وما تتلمسش وهي مفتوحة. */}
       {isOpen && (
         <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-contain bg-[var(--surface)] xl:hidden md:top-20">
-          <div className="space-y-1 px-4 pb-8 pt-3">
-            {navLinks.map((link) => (
-              <Link
-                key={link.path}
-                to={link.path}
-                className={`block rounded-lg px-4 py-3 text-sm font-medium transition-colors ${
-                  location.pathname === link.path
-                    ? 'text-[var(--ink)] bg-[var(--tint)] border-r-4 border-[#49c48c]'
-                    : 'text-[var(--muted-ink)] hover:text-[var(--ink)] hover:bg-[var(--page)]'
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <div className="pt-3">
+          <div className="px-3 pb-24 pt-1">
+            <nav aria-label="قائمة الموقع">
+              {menuSections.map((section, index) => (
+                <div
+                  key={section.label}
+                  className={
+                    index === 0
+                      ? 'pt-1'
+                      : 'mt-5 border-t border-[var(--line)] pt-4'
+                  }
+                >
+                  <p className="px-4 pb-1.5 text-[11px] font-semibold tracking-wide text-[var(--muted-ink)] opacity-70">
+                    {section.label}
+                  </p>
+                  <ul>
+                    {section.links.map((link) => {
+                      const active = currentPath === link.path;
+                      return (
+                        <li key={link.path}>
+                          <Link
+                            to={link.path}
+                            aria-current={active ? 'page' : undefined}
+                            className={`flex items-center rounded-xl px-4 py-3 text-[15px] leading-6 transition-colors ${
+                              active
+                                ? 'bg-[var(--tint)] font-medium text-[var(--ink)]'
+                                : 'font-normal text-[var(--muted-ink)] hover:bg-[var(--tint)] hover:text-[var(--ink)]'
+                            }`}
+                          >
+                            <span
+                              aria-hidden="true"
+                              className={`me-3 h-1.5 w-1.5 shrink-0 rounded-full ${
+                                active ? 'bg-[#49c48c]' : 'bg-transparent'
+                              }`}
+                            />
+                            {link.label}
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              ))}
+            </nav>
+
+            <div className="mt-6 border-t border-[var(--line)] pt-4">
               <Button
                 asChild
                 className="w-full bg-[#49c48c] hover:bg-[#3db37d] text-white"
@@ -158,7 +216,7 @@ export function Navigation() {
                 <Link to="/cases">استكشف الحالات</Link>
               </Button>
             </div>
-            <div className="pt-1">
+            <div className="pt-2">
               <ThemeRow />
             </div>
           </div>
