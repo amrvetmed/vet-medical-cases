@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { AlertCircle, AlertTriangle, ArrowRight, Building2, Loader2, Pill } from 'lucide-react';
+import { AlertCircle, AlertTriangle, ArrowRight, Building2, ClipboardList, Loader2, Pill } from 'lucide-react';
 import {
   companyKey,
   formLabel,
+  loadDrugDetails,
   loadDrugDoses,
   loadDrugIndex,
   suspectLabel,
+  type DrugDetailExtra,
   type DrugDose,
   type DrugIndex,
   type DrugProduct,
@@ -19,16 +21,23 @@ export function DrugDetail() {
   const { id } = useParams();
   const [index, setIndex] = useState<DrugIndex | null>(null);
   const [doses, setDoses] = useState<Record<string, DrugDose>>({});
+  // حقول سجل هيئة الدواء بتيجي من ملف لوحده بيتحمّل هنا بس.
+  const [details, setDetails] = useState<Record<string, DrugDetailExtra>>({});
   const [error, setError] = useState(false);
 
   useEffect(() => {
     let alive = true;
     (async () => {
       try {
-        const [idx, doseFile] = await Promise.all([loadDrugIndex(), loadDrugDoses()]);
+        const [idx, doseFile, extra] = await Promise.all([
+          loadDrugIndex(),
+          loadDrugDoses(),
+          loadDrugDetails(),
+        ]);
         if (!alive) return;
         setIndex(idx);
         setDoses(doseFile);
+        setDetails(extra);
       } catch {
         if (alive) setError(true);
       }
@@ -43,6 +52,7 @@ export function DrugDetail() {
     [index, id]
   );
   const dose = product ? doses[product.id] : undefined;
+  const extra = product ? details[product.id] : undefined;
   const source = product ? index?.sources.find((s) => s.id === product.src) : undefined;
 
   return (
@@ -198,6 +208,35 @@ export function DrugDetail() {
                 </dl>
               </div>
 
+              {extra && Object.keys(extra).length > 0 && (
+                <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
+                  <div className="flex items-center gap-1.5 mb-2">
+                    <ClipboardList className="w-3.5 h-3.5 text-[var(--accent-ink)]" />
+                    <span className="text-xs font-semibold text-[var(--ink)]">
+                      من صفحة المنتج في سجل هيئة الدواء
+                    </span>
+                  </div>
+                  <dl className="space-y-2.5 text-sm">
+                    {extra.sl && (
+                      <ExtraRow label="مدة الصلاحية" value={extra.sl} ltr />
+                    )}
+                    {extra.rt && <ExtraRow label="طريقة الاستخدام" value={extra.rt} ltr />}
+                    {extra.pk && <ExtraRow label="العبوة" value={extra.pk} ltr />}
+                    {extra.st && <ExtraRow label="شروط التخزين" value={extra.st} ltr />}
+                    {extra.ph && <ExtraRow label="الخواص الطبيعية" value={extra.ph} ltr />}
+                    {extra.sp && <ExtraRow label="الأنواع المستهدفة" value={extra.sp} ltr />}
+                    {extra.rg && <ExtraRow label="نوع التسجيل" value={extra.rg} ltr />}
+                    {extra.mk && <ExtraRow label="نوع التسويق" value={extra.mk} ltr />}
+                    {extra.ls && <ExtraRow label="حالة الترخيص" value={extra.ls} ltr />}
+                    {extra.ps && <ExtraRow label="حالة التسعير" value={extra.ps} ltr />}
+                  </dl>
+                  <p className="mt-2 text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                    الحقول دي من صفحة المنتج في السجل، مكتوبة زي ما السجل كتبها. اللي مش مكتوب
+                    هناك مش معروض هنا.
+                  </p>
+                </div>
+              )}
+
               {dose ? (
                 <div className="rounded-xl border border-[var(--line)] bg-[var(--surface-2)] p-4">
                   <div className="text-xs font-semibold text-[var(--ink)] mb-1">الجرعة</div>
@@ -236,6 +275,18 @@ export function DrugDetail() {
           )}
         </div>
       </section>
+    </div>
+  );
+}
+
+// سطر واحد من حقول السجل: التسمية عربي، والقيمة زي ما المصدر كتبها.
+function ExtraRow({ label, value, ltr }: { label: string; value: string; ltr?: boolean }) {
+  return (
+    <div>
+      <dt className="text-xs text-[var(--muted-ink)]">{label}</dt>
+      <dd className="text-[var(--ink)] leading-relaxed text-start" dir={ltr ? 'ltr' : undefined}>
+        {value}
+      </dd>
     </div>
   );
 }

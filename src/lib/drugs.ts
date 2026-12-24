@@ -178,6 +178,48 @@ export function productsOfCompany(items: DrugProduct[], makerIndex: number): Dru
   return items.filter((p) => p.mi === makerIndex);
 }
 
+// حقول زيادة من صفحة المنتج في سجل هيئة الدواء (مدة الصلاحية، طريقة
+// الاستخدام، العبوة، التخزين، الخواص، الأنواع المستهدفة، وحالات التسجيل
+// والتسعير). الملف ده بيتحمّل في صفحة المنتج بس، مش مع فهرس الأدوية، عشان
+// اللي بيفتح القايمة ما ينزّلوش.
+export interface DrugDetailExtra {
+  sl?: string;
+  rt?: string;
+  pk?: string;
+  st?: string;
+  ph?: string;
+  sp?: string;
+  rg?: string;
+  mk?: string;
+  ls?: string;
+  ps?: string;
+}
+
+interface RawDrugDetails {
+  s?: string[];
+  products?: Record<string, Record<string, number>>;
+}
+
+export async function loadDrugDetails(): Promise<Record<string, DrugDetailExtra>> {
+  try {
+    const raw = (await fetchJson(`${BASE}data/drug-details.json`)) as RawDrugDetails;
+    const strings = raw.s ?? [];
+    const out: Record<string, DrugDetailExtra> = {};
+    for (const [id, rec] of Object.entries(raw.products ?? {})) {
+      const fields: Record<string, string> = {};
+      for (const [key, at] of Object.entries(rec)) {
+        const value = strings[at];
+        if (value) fields[key] = value;
+      }
+      if (Object.keys(fields).length) out[id] = fields as DrugDetailExtra;
+    }
+    return out;
+  } catch {
+    // الملف لسه بيتجمع أو مش موجود: الصفحة بتشتغل من غير الحقول دي.
+    return {};
+  }
+}
+
 // ملف الجرعات اختياري: لو مش موجود أو فاضي، الصفحة بتعرض خانة فاضية
 // بتقول إن مفيش جرعة مسجلة، ومش بتفشل.
 export async function loadDrugDoses(): Promise<Record<string, DrugDose>> {
