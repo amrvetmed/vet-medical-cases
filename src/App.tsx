@@ -29,6 +29,8 @@ const Search = lazy(() => import('@/pages/Search').then((m) => ({ default: m.Sea
 const Signs = lazy(() => import('@/pages/Signs').then((m) => ({ default: m.Signs })));
 const Dose = lazy(() => import('@/pages/Dose').then((m) => ({ default: m.Dose })));
 const Drugs = lazy(() => import('@/pages/Drugs').then((m) => ({ default: m.Drugs })));
+const DrugDetail = lazy(() => import('@/pages/DrugDetail').then((m) => ({ default: m.DrugDetail })));
+const DrugCompany = lazy(() => import('@/pages/DrugCompany').then((m) => ({ default: m.DrugCompany })));
 const Saved = lazy(() => import('@/pages/Saved').then((m) => ({ default: m.Saved })));
 const Courses = lazy(() => import('@/pages/Courses').then((m) => ({ default: m.Courses })));
 const AnimalCourses = lazy(() => import('@/pages/AnimalCourses').then((m) => ({ default: m.AnimalCourses })));
@@ -87,6 +89,8 @@ function App() {
               <Route path="/signs" element={<Signs />} />
               <Route path="/dose" element={<Dose />} />
               <Route path="/drugs" element={<Drugs />} />
+              <Route path="/drugs/company/:key" element={<DrugCompany />} />
+              <Route path="/drugs/:id" element={<DrugDetail />} />
               <Route path="/saved" element={<Saved />} />
               <Route path="/tips" element={<Tips />} />
               <Route path="/tips/:slug" element={<TipDetail />} />

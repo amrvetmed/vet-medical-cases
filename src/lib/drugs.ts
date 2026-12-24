@@ -20,6 +20,8 @@ export interface DrugProduct {
   g: DrugIngredient[];
   f: string;
   m: string;
+  // رقم الشركة في قايمة المصدر: بيفرّق بين شركتين اسمهم بيتسلّج لنفس الشكل.
+  mi?: number;
   // مصدر الصف: القايمة القديمة أو سجل هيئة الدواء.
   src: "ecmi" | "eda";
   // التركيز في السجل مكسور (٠ جم/كجم أو فاضي). القيمة اللي معروضة هي اللي
@@ -117,11 +119,63 @@ export async function loadDrugIndex(): Promise<DrugIndex> {
       g: it.g.map((i) => ({ n: i.n, s: i.s ?? "" })),
       f: raw.forms[it.f]?.f ?? "",
       m: raw.makers[it.m] ?? "",
+      mi: it.m,
       src: it.src,
       ...(it.suspect ? { suspect: true, suspectReason: it.suspectReason ?? "missing" } : {}),
       ...(it.reg ? { reg: it.reg } : {}),
     })),
   };
+}
+
+// الشركات: مفتاح الشركة = اسمها مسلّج + رقمها في القايمة. الرقم لوحده مش كفاية
+// (بيتغيّر لو القايمة اتعادت)، والاسم لوحده مش كفاية كمان (١٨ شركة في القايمة
+// اسمهم بيتسلّج لنفس الشكل)، فالاتنين مع بعض بيدوا مفتاح ثابت ومش متكرر.
+export function companySlug(name: string): string {
+  return name
+    .trim()
+    .toLowerCase()
+    .replace(/[^\w\u0600-\u06FF]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+export function companyKey(name: string, makerIndex: number): string {
+  return `${companySlug(name)}-${makerIndex}`;
+}
+
+export type DrugCompany = { key: string; name: string; makerIndex: number; count: number };
+
+// قايمة الشركات بتتبني من المنتجات نفسها، فالأعداد دايمًا مطابقة للقايمة.
+export function listCompanies(items: DrugProduct[]): DrugCompany[] {
+  const map = new Map<number, DrugCompany>();
+  for (const p of items) {
+    const makerIndex = p.mi ?? -1;
+    if (makerIndex < 0) continue;
+    const found = map.get(makerIndex);
+    if (found) {
+      found.count += 1;
+    } else {
+      map.set(makerIndex, {
+        key: companyKey(p.m, makerIndex),
+        name: p.m,
+        makerIndex,
+        count: 1,
+      });
+    }
+  }
+  return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
+export function findCompanyByKey(items: DrugProduct[], key: string): DrugCompany | null {
+  const companies = listCompanies(items);
+  const exact = companies.find((c) => c.key === key);
+  if (exact) return exact;
+  // لو الرقم في العنوان اتغيّر مع تحديث القايمة، بندور بالاسم المسلّج.
+  const slug = key.replace(/-\d+$/, "");
+  return companies.find((c) => companySlug(c.name) === slug) ?? null;
+}
+
+export function productsOfCompany(items: DrugProduct[], makerIndex: number): DrugProduct[] {
+  return items.filter((p) => p.mi === makerIndex);
 }
 
 // ملف الجرعات اختياري: لو مش موجود أو فاضي، الصفحة بتعرض خانة فاضية
