@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AlertCircle, Info, Loader2, Pill, Search, ShieldQuestion, X } from 'lucide-react';
+import { AlertCircle, Calculator, Info, Loader2, Pill, Search, ShieldQuestion, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { Input } from '@/components/ui/input';
 import {
   Select,
@@ -78,6 +79,19 @@ export function Drugs() {
             ابحث باسم المنتج اللي شايفه على الرف أو بالمادة الفعالة، وتشوف المادة الفعالة بتركيزها
             والشكل الدوائي والشركة.
           </p>
+          {/* مدخل حاسبة الجرعة: من هنا بس، لأنها مش في القايمة. */}
+          <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
+            <Link
+              to="/dose"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#49c48c] px-4 py-2.5 text-sm font-semibold text-[#06302a] transition-colors hover:bg-[#3db37d]"
+            >
+              <Calculator className="w-4 h-4" />
+              حاسبة الجرعة
+            </Link>
+            <span className="text-[11px] leading-relaxed text-white/70">
+              تحسب الكمية اللي تتحقن أو تتشال من الوزن والجرعة والتركيز اللي بتكتبهم.
+            </span>
+          </div>
         </div>
       </section>
 
