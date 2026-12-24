@@ -16,7 +16,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { veterinaryCases, animalTypes, difficultyLevels, bodySystems } from '@/data/cases';
+import { veterinaryCases, difficultyLevels, bodySystems } from '@/data/cases';
+import { animalTypes } from '@/lib/animals';
 import { SIGN_CAVEAT, caseById, groupedTerms, termById, termCount } from '@/lib/signs';
 
 export function Cases() {

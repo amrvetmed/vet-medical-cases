@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AlertCircle, Calculator, Info, Loader2, Pill, Search, ShieldQuestion, X } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { DoseCalculator } from '@/components/DoseCalculator';
 import { Input } from '@/components/ui/input';
 import {
   Select,
@@ -79,24 +79,29 @@ export function Drugs() {
             ابحث باسم المنتج اللي شايفه على الرف أو بالمادة الفعالة، وتشوف المادة الفعالة بتركيزها
             والشكل الدوائي والشركة.
           </p>
-          {/* مدخل حاسبة الجرعة: من هنا بس، لأنها مش في القايمة. */}
-          <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
-            <Link
-              to="/dose"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#49c48c] px-4 py-2.5 text-sm font-semibold text-[#06302a] transition-colors hover:bg-[#3db37d]"
-            >
-              <Calculator className="w-4 h-4" />
-              حاسبة الجرعة
-            </Link>
-            <span className="text-[11px] leading-relaxed text-white/70">
-              تحسب الكمية اللي تتحقن أو تتشال من الوزن والجرعة والتركيز اللي بتكتبهم.
-            </span>
-          </div>
+
         </div>
       </section>
 
       <section className="py-6">
         <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6 space-y-4">
+          {/* حاسبة الجرعة: قسم بعنوانه فوق البحث، وجزء من الصفحة نفسها. */}
+          <section aria-labelledby="dose-heading" className="space-y-3">
+            <div>
+              <h2
+                id="dose-heading"
+                className="text-lg font-bold text-[var(--ink)] flex items-center gap-2"
+              >
+                <Calculator className="w-5 h-5 text-[#49c48c]" />
+                حاسبة الجرعة
+              </h2>
+              <p className="mt-1 text-xs leading-relaxed text-[var(--muted-ink)]">
+                اكتب الوزن والجرعة والتركيز، والكمية المطلوبة تظهر على طول.
+              </p>
+            </div>
+            <DoseCalculator />
+          </section>
+
           {/* البحث والفلاتر */}
           <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4 space-y-3">
             <div className="relative">

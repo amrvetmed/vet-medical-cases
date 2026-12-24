@@ -5,7 +5,8 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 
 // استورد بياناتك هنا
-import { veterinaryCases, animalTypes, bodySystems, categories, difficultyLevels } from '@/data/cases';
+import { veterinaryCases, bodySystems, categories, difficultyLevels } from '@/data/cases';
+import { animalTypes } from '@/lib/animals';
 
 
 const countBy = (pick: (c: (typeof veterinaryCases)[number]) => boolean) => veterinaryCases.filter(pick).length;
