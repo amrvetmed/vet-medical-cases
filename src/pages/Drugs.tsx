@@ -139,7 +139,7 @@ export function Drugs() {
           <Drawer
             id="dose-panel"
             title="حاسبة الجرعة"
-            hint="اختار الدواء والنوع، اكتب الوزن، واضغط احسب."
+            hint="اكتب الوزن والجرعة والتركيز، والكمية المطلوبة تظهر على طول."
             icon={<Calculator className="w-5 h-5 text-[#49c48c]" />}
             open={calcOpen}
             onToggle={() => setCalcOpen((v) => !v)}

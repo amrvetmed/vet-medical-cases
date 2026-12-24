@@ -4,7 +4,7 @@ const CACHE = 'vetmed-' + VERSION;
 // بيانات الأدوية بتتحفظ في كاش لوحده مش بيتمسح مع كل نشر، عشان اللي فتح صفحة
 // الأدوية مرة يفضل معاه نسخة تشتغل من غير نت.
 const DATA_CACHE = 'vetmed-data-v1';
-const DATA_PATHS = ['/data/drugs-index.json', '/data/drug-doses.json', '/data/dose-rates.json'];
+const DATA_PATHS = ['/data/drugs-index.json', '/data/drug-doses.json'];
 // حقول السجل: ملف لكل حرف، وبيتكاشف أول ما منتج من الحرف ده يتفتح.
 const DATA_PREFIXES = ['/data/drug-details/'];
 const PRECACHE = __PRECACHE__;
