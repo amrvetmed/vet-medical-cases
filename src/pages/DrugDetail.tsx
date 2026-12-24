@@ -4,7 +4,7 @@ import { AlertCircle, AlertTriangle, ArrowRight, Building2, ClipboardList, Loade
 import {
   companyKey,
   formLabel,
-  loadDrugDetails,
+  loadDrugDetailExtra,
   loadDrugDoses,
   loadDrugIndex,
   suspectLabel,
@@ -21,23 +21,18 @@ export function DrugDetail() {
   const { id } = useParams();
   const [index, setIndex] = useState<DrugIndex | null>(null);
   const [doses, setDoses] = useState<Record<string, DrugDose>>({});
-  // حقول سجل هيئة الدواء بتيجي من ملف لوحده بيتحمّل هنا بس.
-  const [details, setDetails] = useState<Record<string, DrugDetailExtra>>({});
+  // حقول سجل هيئة الدواء: ملف الحرف اللي المنتج تابع له، بيتحمّل هنا بس.
+  const [extra, setExtra] = useState<DrugDetailExtra | undefined>(undefined);
   const [error, setError] = useState(false);
 
   useEffect(() => {
     let alive = true;
     (async () => {
       try {
-        const [idx, doseFile, extra] = await Promise.all([
-          loadDrugIndex(),
-          loadDrugDoses(),
-          loadDrugDetails(),
-        ]);
+        const [idx, doseFile] = await Promise.all([loadDrugIndex(), loadDrugDoses()]);
         if (!alive) return;
         setIndex(idx);
         setDoses(doseFile);
-        setDetails(extra);
       } catch {
         if (alive) setError(true);
       }
@@ -47,12 +42,27 @@ export function DrugDetail() {
     };
   }, []);
 
+  useEffect(() => {
+    let alive = true;
+    setExtra(undefined);
+    if (!id) return;
+    loadDrugDetailExtra(id)
+      .then((fields) => {
+        if (alive) setExtra(fields);
+      })
+      .catch(() => {
+        /* مفيش حقول للسجل لهذا المنتج: الكارت مش بيظهر */
+      });
+    return () => {
+      alive = false;
+    };
+  }, [id]);
+
   const product: DrugProduct | undefined = useMemo(
     () => index?.items.find((p) => p.id === id),
     [index, id]
   );
   const dose = product ? doses[product.id] : undefined;
-  const extra = product ? details[product.id] : undefined;
   const source = product ? index?.sources.find((s) => s.id === product.src) : undefined;
 
   return (

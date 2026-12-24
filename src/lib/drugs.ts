@@ -200,24 +200,40 @@ interface RawDrugDetails {
   products?: Record<string, Record<string, number>>;
 }
 
-export async function loadDrugDetails(): Promise<Record<string, DrugDetailExtra>> {
-  try {
-    const raw = (await fetchJson(`${BASE}data/drug-details.json`)) as RawDrugDetails;
-    const strings = raw.s ?? [];
-    const out: Record<string, DrugDetailExtra> = {};
-    for (const [id, rec] of Object.entries(raw.products ?? {})) {
-      const fields: Record<string, string> = {};
-      for (const [key, at] of Object.entries(rec)) {
-        const value = strings[at];
-        if (value) fields[key] = value;
-      }
-      if (Object.keys(fields).length) out[id] = fields as DrugDetailExtra;
-    }
-    return out;
-  } catch {
-    // الملف لسه بيتجمع أو مش موجود: الصفحة بتشتغل من غير الحقول دي.
-    return {};
+// حقول السجل مقسومة ملف لكل حرف من أول حرف في رقم المنتج: صفحة المنتج
+// بتجيب ملف الحرف بتاعها بس (حوالي ٢٠ كيلو مضغوط) بدل ما تجيب الكتالوج كله.
+// كل حرف بيتحفظ في الذاكرة بعد أول تحميل، فالتنقل بين منتجات نفس الحرف مش
+// بيعمل طلب تاني. ولو الملف مش موجود، الصفحة بتشتغل من غيره.
+const detailLetters = new Map<string, Promise<RawDrugDetails | null>>();
+
+function detailLetter(id: string): string {
+  const first = (id || "").charAt(0).toLowerCase();
+  return first >= "a" && first <= "z" ? first : "_";
+}
+
+function loadDetailLetter(letter: string): Promise<RawDrugDetails | null> {
+  let pending = detailLetters.get(letter);
+  if (!pending) {
+    pending = fetchJson(`${BASE}data/drug-details/${letter}.json`)
+      .then((raw) => raw as RawDrugDetails)
+      .catch(() => null);
+    detailLetters.set(letter, pending);
   }
+  return pending;
+}
+
+export async function loadDrugDetailExtra(id: string): Promise<DrugDetailExtra | undefined> {
+  if (!id) return undefined;
+  const raw = await loadDetailLetter(detailLetter(id));
+  const rec = raw?.products?.[id];
+  if (!rec) return undefined;
+  const strings = raw?.s ?? [];
+  const fields: Record<string, string> = {};
+  for (const [key, at] of Object.entries(rec)) {
+    const value = strings[at];
+    if (value) fields[key] = value;
+  }
+  return Object.keys(fields).length ? (fields as DrugDetailExtra) : undefined;
 }
 
 // ملف الجرعات اختياري: لو مش موجود أو فاضي، الصفحة بتعرض خانة فاضية

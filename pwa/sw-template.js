@@ -5,6 +5,8 @@ const CACHE = 'vetmed-' + VERSION;
 // الأدوية مرة يفضل معاه نسخة تشتغل من غير نت.
 const DATA_CACHE = 'vetmed-data-v1';
 const DATA_PATHS = ['/data/drugs-index.json', '/data/drug-doses.json'];
+// حقول السجل: ملف لكل حرف، وبيتكاشف أول ما منتج من الحرف ده يتفتح.
+const DATA_PREFIXES = ['/data/drug-details/'];
 const PRECACHE = __PRECACHE__;
 const SHELL = '__SHELL__';
 const OFFLINE = '__OFFLINE__';
@@ -90,7 +92,7 @@ self.addEventListener('fetch', (event) => {
   // بيانات الأدوية: بتتحفظ أول مرة تنجح فيها، وبعد كده بتتقدم من الكاش على طول
   // وبتتحدّث في الخلفية أول ما النت يشتغل. مش في PRECACHE عن قصد: مش كل زائر
   // بيفتح صفحة الأدوية، فمحدش يدفع حجمها في التثبيت على الفاضي.
-  if (DATA_PATHS.some((p) => url.pathname.endsWith(p))) {
+  if (DATA_PATHS.some((p) => url.pathname.endsWith(p)) || DATA_PREFIXES.some((p) => url.pathname.includes(p))) {
     event.respondWith((async () => {
       const cache = await caches.open(DATA_CACHE);
       const cached = await cache.match(req);
