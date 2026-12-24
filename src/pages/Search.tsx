@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useMemo } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Search as SearchIcon, Stethoscope, FileText, GraduationCap, X } from 'lucide-react';
 import { veterinaryCases } from '@/data/cases';
 import { articles } from '@/data/articles';
@@ -61,7 +61,16 @@ const typeLabel = { case: 'حالة', article: 'مقال', lesson: 'درس' } as
 const TypeIcon = { case: Stethoscope, article: FileText, lesson: GraduationCap } as const;
 
 export function Search() {
-  const [query, setQuery] = useState('');
+  // كلمة البحث في العنوان نفسه: لما حد يفتح حالة من النتايج ويرجع، بيلاقي
+  // نفس البحث زي ما سابه بالظبط، مش صفحة فاضية.
+  const [params, setParams] = useSearchParams();
+  const query = params.get('q') ?? '';
+  const setQuery = (value: string) => {
+    const next = new URLSearchParams(params);
+    if (value) next.set('q', value);
+    else next.delete('q');
+    setParams(next, { replace: true });
+  };
   const terms = useMemo(() => normalize(query).split(' ').filter(Boolean), [query]);
   const results = useMemo(() => {
     if (terms.length === 0) return [];

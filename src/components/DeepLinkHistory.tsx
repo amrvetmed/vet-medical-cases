@@ -6,7 +6,7 @@ import { parentPath } from '@/lib/history-nav';
 // الرئيسية)، مفيش صفحة قبلها في تاريخ التطبيق، فزرار الرجوع بتاع أندرويد
 // بيقفل التطبيق. هنا بنحط صفحة القسم قبلها في التاريخ، فالرجوع بيرجّع للقسم.
 export function DeepLinkHistory() {
-  const { pathname } = useLocation();
+  const { pathname, search, hash } = useLocation();
   const done = useRef(false);
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export function DeepLinkHistory() {
     const parent = parentPath(pathname);
     if (parent === pathname) return;
     const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-    const current = `${base}${pathname === '/' ? '/' : pathname.replace(/\/$/, '') + '/'}`;
+    const current = `${base}${pathname === '/' ? '/' : pathname.replace(/\/$/, '') + '/'}${search}${hash}`;
     const parentUrl = `${base}${parent === '/' ? '/' : parent + '/'}`;
     try {
       const state = (window.history.state ?? {}) as Record<string, unknown>;
@@ -26,7 +26,7 @@ export function DeepLinkHistory() {
     } catch {
       /* لو المتصفح رفض، زرار الرجوع في الهيدر لسه شغال بخطة الأب */
     }
-  }, [pathname]);
+  }, [pathname, search, hash]);
 
   return null;
 }
