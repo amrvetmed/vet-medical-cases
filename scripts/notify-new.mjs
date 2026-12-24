@@ -17,7 +17,19 @@ function readIndex(file) {
 
 const before = readIndex(oldPath);
 const after = readIndex(newPath);
-const added = [...after.keys()].filter((key) => !before.has(key));
+let added = [...after.keys()].filter((key) => !before.has(key));
+
+// سقف أمان للدفعة: لو الفرق طلع كبير مرة واحدة (بيحصل لما فهرس المحتوى
+// المتكومّت يكون قديم ويتولّد من جديد)، بنبعت أحدث عنصر واحد بس بدل ما
+// المشتركين يستقبلوا عشرين إشعار ورا بعض. الباقي بيتعامل كأنه اتشاف من
+// اللحظة دي، والإشعار اليومي العادي مش متأثر لأن دفعاته عنصر أو اتنين.
+const BURST_CAP = 3;
+if (added.length > BURST_CAP) {
+  const newest = added
+    .map((key) => ({ key, date: after.get(key) || '' }))
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.key < b.key ? 1 : -1))[0];
+  added = [newest.key];
+}
 
 const BASE = 'https://amrvetmed.github.io/vet-medical-cases/';
 
