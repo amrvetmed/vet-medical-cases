@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Calendar, User, Stethoscope, Activity, Pill, Lightbulb, BookOpen, AlertCircle, ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -12,10 +12,14 @@ import { LazyMount } from '@/components/LazyMount';
 import { ContentFigure } from '@/components/ContentFigure';
 import { SaveButton } from '@/components/SaveButton';
 import { ShareButton } from '@/components/ShareButton';
+import { CaseSteps } from '@/components/CaseSteps';
 
 export function CaseDetail() {
   const { id } = useParams<{ id: string }>();
   const caseItem = veterinaryCases.find((c) => c.id === id);
+  // القراءة الكاملة هي الافتراضي: كتير بيفتحوا الحالة يقرأوها، والخطوة
+  // بخطوة اختيار بيتقفل ويترجع تاني في نفس الصفحة.
+  const [mode, setMode] = useState<'full' | 'steps'>('full');
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -160,6 +164,38 @@ export function CaseDetail() {
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Main Content */}
             <div className="lg:col-span-2 space-y-6">
+              {/* اختيار طريقة القراءة */}
+              <div className="flex items-center gap-2 rounded-xl border border-[var(--line)] bg-[var(--surface)] p-1.5">
+                <button
+                  type="button"
+                  onClick={() => setMode('full')}
+                  aria-pressed={mode === 'full'}
+                  className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+                    mode === 'full'
+                      ? 'bg-[#06474a] text-white'
+                      : 'text-[var(--muted-ink)] hover:text-[var(--ink)]'
+                  }`}
+                >
+                  قراءة كاملة
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setMode('steps')}
+                  aria-pressed={mode === 'steps'}
+                  className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+                    mode === 'steps'
+                      ? 'bg-[#06474a] text-white'
+                      : 'text-[var(--muted-ink)] hover:text-[var(--ink)]'
+                  }`}
+                >
+                  خطوة بخطوة
+                </button>
+              </div>
+
+              {mode === 'steps' ? (
+                <CaseSteps caseItem={caseItem} onFull={() => setMode('full')} />
+              ) : (
+                <>
               {/* Case Image */}
               {caseItem.images.length > 0 && (
                 <Card className="reveal overflow-hidden border-0 shadow-lg">
@@ -373,6 +409,9 @@ export function CaseDetail() {
                   <Comments caseId={caseItem.id} />
                 </LazyMount>
               </div>
+
+                </>
+              )}
             </div>
 
             {/* Sidebar */}
