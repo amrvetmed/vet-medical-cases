@@ -9,9 +9,10 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "added:index": "node scripts/added-index.mjs",
-    "prebuild": "node scripts/added-index.mjs && node scripts/signs-index.mjs",
+    "prebuild": "node scripts/added-index.mjs && node scripts/signs-index.mjs && node scripts/drugs-index.mjs",
     "indexnow": "node scripts/indexnow.mjs",
-    "signs:index": "node scripts/signs-index.mjs"
+    "signs:index": "node scripts/signs-index.mjs",
+    "drugs:index": "node scripts/drugs-index.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

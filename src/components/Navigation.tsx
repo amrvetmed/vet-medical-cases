@@ -9,6 +9,7 @@ const navLinks = [
   { path: '/', label: 'الرئيسية' },
   { path: '/about', label: 'عن الموقع' },
   { path: '/cases', label: 'الحالات البيطرية' },
+  { path: '/drugs', label: 'الأدوية' },
   { path: '/articles', label: 'المقالات' },
   { path: '/courses', label: 'الكورسات' },
   { path: '/tips', label: 'نصائح من الفيلد' },

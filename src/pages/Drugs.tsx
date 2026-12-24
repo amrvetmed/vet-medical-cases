@@ -1,0 +1,326 @@
+import { useEffect, useMemo, useState } from 'react';
+import { AlertCircle, Info, Loader2, Pill, Search, ShieldQuestion, X } from 'lucide-react';
+import { Input } from '@/components/ui/input';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select';
+import {
+  formLabel,
+  loadDrugDoses,
+  loadDrugIndex,
+  matchProducts,
+  type DrugDose,
+  type DrugIndex,
+  type DrugProduct,
+} from '@/lib/drugs';
+
+// صفحة الأدوية: بحث بالاسم التجاري أو بالمادة الفعالة في قايمة منتجات
+// بيطرية مصرية منشورة. الصفحة دي مش بتقترح جرعات: كل منتج معروض بتركيبه
+// وشكله وشركته، وخانة الجرعة فاضية ومكتوب فيها إن مفيش جرعة مسجلة، إلا لو
+// مصدر منشور بينص عليها — وساعتها بتظهر مع سطر المصدر.
+// الفهرس (٩٤٣ منتج) بيتحمّل وقت فتح الصفحة دي بس، ومش جزء من أي صفحة تانية.
+
+const PAGE_SIZE = 24;
+
+// البحث بالحروف العربية بيلاقي بس اللي متسجل بالعربي، وده بيبان في الرسالة.
+const hasArabic = (text: string) => /[\u0600-\u06FF]/.test(text);
+
+export function Drugs() {
+  const [index, setIndex] = useState<DrugIndex | null>(null);
+  const [doses, setDoses] = useState<Record<string, DrugDose>>({});
+  const [error, setError] = useState(false);
+  const [query, setQuery] = useState('');
+  const [form, setForm] = useState('all');
+  const [visible, setVisible] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const [idx, doseFile] = await Promise.all([loadDrugIndex(), loadDrugDoses()]);
+        if (!alive) return;
+        setIndex(idx);
+        setDoses(doseFile);
+      } catch {
+        if (alive) setError(true);
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    setVisible(PAGE_SIZE);
+  }, [query, form]);
+
+  const results = useMemo(() => {
+    if (!index) return [];
+    return matchProducts(index.items, query, form);
+  }, [index, query, form]);
+
+  const shown = results.slice(0, visible);
+  const hasQuery = query.trim().length > 0 || (form !== 'all' && form !== '');
+
+  return (
+    <div className="min-h-screen pt-20 pb-24">
+      <section className="bg-[var(--brand)] text-white py-8">
+        <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6">
+          <h1 className="text-2xl md:text-3xl font-bold mb-2 flex items-center gap-2">
+            <Pill className="w-6 h-6" />
+            الأدوية البيطرية
+          </h1>
+          <p className="text-sm text-white/80 leading-relaxed">
+            ابحث باسم المنتج اللي شايفه على الرف أو بالمادة الفعالة، وتشوف المادة الفعالة بتركيزها
+            والشكل الدوائي والشركة.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-6">
+        <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6 space-y-4">
+          {/* البحث والفلاتر */}
+          <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4 space-y-3">
+            <div className="relative">
+              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 text-[var(--muted-ink)]" />
+              <Input
+                placeholder="اسم المنتج أو المادة الفعالة"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                className="pr-10 pl-9 border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
+                aria-label="ابحث باسم المنتج أو المادة الفعالة"
+              />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery('')}
+                  aria-label="امسح البحث"
+                  className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full p-1 text-[var(--muted-ink)] hover:text-[var(--ink)]"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+
+            <Select value={form} onValueChange={setForm}>
+              <SelectTrigger className="w-full border-[var(--line)]">
+                <SelectValue placeholder="كل الأشكال" />
+              </SelectTrigger>
+              <SelectContent className="max-h-[60vh]">
+                <SelectItem value="all">كل الأشكال</SelectItem>
+                {index?.forms.map((f) => (
+                  <SelectItem key={f.f} value={f.f}>
+                    {f.ar || f.f} ({f.n})
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+
+            {index && (
+              <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-ink)]">
+                <span>{hasQuery ? `${results.length} منتج مطابق` : `${index.items.length} منتج`}</span>
+                {hasQuery && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setQuery('');
+                      setForm('all');
+                    }}
+                    className="underline decoration-dotted"
+                  >
+                    امسح البحث
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
+
+          {error && (
+            <div className="flex items-start gap-2 rounded-lg border border-[var(--line)] bg-[var(--surface)] p-4">
+              <AlertCircle className="w-4 h-4 text-red-600 mt-0.5 shrink-0" />
+              <div className="text-sm text-[var(--ink)]">
+                مش قادر أجيب قايمة الأدوية دلوقتي. جرّب تحديث الصفحة.
+              </div>
+            </div>
+          )}
+
+          {!index && !error && (
+            <div className="flex items-center justify-center gap-2 py-10 text-sm text-[var(--muted-ink)]">
+              <Loader2 className="w-4 h-4 animate-spin" />
+              بجيب قايمة الأدوية…
+            </div>
+          )}
+
+          {/* النتايج */}
+          {index && shown.length === 0 && (
+            <div className="rounded-xl border border-dashed border-[var(--line)] bg-[var(--surface-2)] p-6 text-center space-y-2">
+              <p className="text-sm text-[var(--ink)]">مفيش منتج بالاسم ده في القايمة.</p>
+              <p className="text-xs text-[var(--muted-ink)] leading-relaxed">
+                جرّب اسم أقصر، أو اكتب المادة الفعالة بدل الاسم التجاري، أو شيل فلتر الشكل.
+              </p>
+              {hasArabic(query) && (
+                <p className="text-xs text-[var(--muted-ink)] leading-relaxed">
+                  أسماء المنتجات والمواد الفعالة في القايمة مكتوبة بالإنجليزي زي ما المصدر نشرها،
+                  فالبحث بالحروف العربية مش بيلاقي حاجة إلا لو الاسم نفسه متسجل بالعربي.
+                </p>
+              )}
+            </div>
+          )}
+
+          <div className="space-y-3">
+            {shown.map((p) => (
+              <DrugCard key={p.id} product={p} dose={doses[p.id]} forms={index?.forms ?? []} />
+            ))}
+          </div>
+
+          {index && results.length > shown.length && (
+            <button
+              type="button"
+              onClick={() => setVisible((v) => v + PAGE_SIZE)}
+              className="w-full rounded-lg border border-[var(--line)] bg-[var(--surface)] py-3 text-sm font-medium text-[var(--ink)]"
+            >
+              شوف {Math.min(PAGE_SIZE, results.length - shown.length)} كمان
+            </button>
+          )}
+
+          {/* التنبيه والمصدر */}
+          <div className="flex items-start gap-2 rounded-lg bg-[var(--tint)] p-3">
+            <Info className="w-4 h-4 text-[var(--accent-ink)] mt-0.5 shrink-0" />
+            <p className="text-[11px] leading-relaxed text-[var(--accent-ink)]">
+              دي معلومات منتجات مش وصفة طبية: التركيب والشكل والشركة زي ما المصدر كتبهم، والجرعات
+              بتظهر بس لما مصدر منشور ينص عليها.
+            </p>
+          </div>
+
+          {index && (
+            <div className="rounded-lg border border-[var(--line)] bg-[var(--surface-2)] p-3 space-y-1.5">
+              <p className="text-[11px] font-semibold text-[var(--ink)] flex items-center gap-1.5">
+                <ShieldQuestion className="w-3.5 h-3.5" />
+                مصدر البيانات
+              </p>
+              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                {index.source.name}: جدول عام من {index.counts.rowsInSource} صف، عرضنا منه{' '}
+                {index.counts.products} منتج. المصدر ده جهة صناعية، مش سجل رسمي، ومكتوب من غير
+                تاريخ، فمفيش هنا أي دلالة على اعتماد أو تسجيل رسمي.{' '}
+                <a
+                  className="underline decoration-dotted"
+                  href={index.source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  صفحة المصدر
+                </a>
+                . البيانات زي ما المصدر كتبها، ومن غير أي تعديل على الأسماء أو التركيزات.
+              </p>
+              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                الجرعات مساحة منفصلة: مفيش أي منتج هنا معاه جرعة لحد دلوقتي، وخانة الجرعة بتفضل
+                ظاهرة وفاضية لحد ما تتضاف بخط المصدر بتاعها.
+              </p>
+              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                التحقق من سجل هيئة الدواء المصرية لسه ما تمّش: السجل بيسأل كود صورة لكل منتج،
+                وجرّبت مرتين على منتج واحد فرجع «No Data Found» من غير ما أتأكد إن ده غياب حقيقي
+                ولا إعداد بحث ناقص، فمفيش هنا أي تأكيد على إن المنتج مسجّل.
+              </p>
+            </div>
+          )}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function DrugCard({
+  product,
+  dose,
+  forms,
+}: {
+  product: DrugProduct;
+  dose?: DrugDose;
+  forms: { f: string; ar: string; n: number }[];
+}) {
+  return (
+    <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
+      <div className="flex items-start justify-between gap-2">
+        <h2 className="text-base font-bold text-[var(--ink)] leading-snug" dir="ltr">
+          {product.t}
+        </h2>
+      </div>
+
+      <dl className="mt-2 space-y-1 text-xs">
+        <div className="flex gap-1.5">
+          <dt className="shrink-0 text-[var(--muted-ink)]">المادة الفعالة:</dt>
+          <dd className="text-[var(--ink)]" dir="ltr">
+            {product.g.map((i, idx) => (
+              <span key={`${product.id}-${idx}`}>
+                {i.n}
+                {i.s ? ` ${i.s}` : ''}
+                {idx < product.g.length - 1 ? ' + ' : ''}
+              </span>
+            ))}
+          </dd>
+        </div>
+        <div className="flex gap-1.5">
+          <dt className="shrink-0 text-[var(--muted-ink)]">الشكل:</dt>
+          <dd className="text-[var(--ink)]">
+            {formLabel(forms, product.f)}
+            {formLabel(forms, product.f) !== product.f && (
+              <span className="block text-[11px] text-[var(--muted-ink)]" dir="ltr">
+                {product.f}
+              </span>
+            )}
+          </dd>
+        </div>
+        <div className="flex gap-1.5">
+          <dt className="shrink-0 text-[var(--muted-ink)]">الشركة:</dt>
+          <dd className="text-[var(--ink)]" dir="ltr">
+            {product.m}
+          </dd>
+        </div>
+      </dl>
+
+      {dose ? (
+        <div className="mt-3 rounded-lg border border-[var(--line)] bg-[var(--surface-2)] p-2.5">
+          <div className="text-[11px] font-semibold text-[var(--ink)] mb-0.5">الجرعة</div>
+          <p className="text-xs text-[var(--ink)] leading-relaxed">{dose.text}</p>
+          {(dose.source?.title || dose.source?.url || dose.source?.caseId) && (
+            <p className="mt-1 text-[11px] text-[var(--muted-ink)]">
+              المصدر:{' '}
+              {dose.source?.url ? (
+                <a
+                  className="underline decoration-dotted"
+                  href={dose.source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {dose.source?.title || dose.source.url}
+                </a>
+              ) : (
+                dose.source?.title
+              )}
+              {dose.source?.caseId && (
+                <>
+                  {' '}
+                  ·{' '}
+                  <a className="underline decoration-dotted" href={`/cases/${dose.source.caseId}`}>
+                    الحالة {dose.source.caseId}
+                  </a>
+                </>
+              )}
+            </p>
+          )}
+        </div>
+      ) : (
+        <div className="mt-3 rounded-lg border border-dashed border-[var(--line)] bg-[var(--surface-2)] p-2.5">
+          <div className="text-[11px] font-semibold text-[var(--muted-ink)]">الجرعة</div>
+          <p className="text-[11px] text-[var(--muted-ink)] leading-relaxed">
+            مفيش جرعة مسجلة من مصدر منشور للمنتج ده.
+          </p>
+        </div>
+      )}
+    </div>
+  );
+}
