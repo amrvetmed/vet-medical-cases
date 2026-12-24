@@ -6,6 +6,7 @@ import { BottomNav } from '@/components/BottomNav';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { DeepLinkHistory } from '@/components/DeepLinkHistory';
 import { VisitCounter } from '@/components/VisitCounter';
+import { ChunkErrorBoundary } from '@/components/ChunkErrorBoundary';
 
 // كل صفحة في ملف لوحدها وبتتحمّل وقت ما تفتحها بس. ده بيخلّي أول فتحة على
 // الموبايل أخف بكتير: زائر الصفحة الرئيسية مش بينزّل نص كل الحالات ولا دروس
@@ -61,7 +62,8 @@ function App() {
       <div className="min-h-screen bg-[var(--surface)] flex flex-col">
         <Navigation />
         <main className="flex-1 pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0">
-          <Suspense fallback={<PageLoading />}>
+          <ChunkErrorBoundary>
+            <Suspense fallback={<PageLoading />}>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
@@ -89,7 +91,8 @@ function App() {
               <Route path="/tips" element={<Tips />} />
               <Route path="/tips/:slug" element={<TipDetail />} />
             </Routes>
-          </Suspense>
+            </Suspense>
+          </ChunkErrorBoundary>
         </main>
         <Footer />
         <BottomNav />

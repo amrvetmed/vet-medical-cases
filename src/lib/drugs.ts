@@ -90,10 +90,25 @@ export interface DrugDoseFile {
 
 const BASE = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
+// الشبكة الأول، والنسخة المحفوظة بديل. كده أي رد بايظ ما يثبتش على الجهاز
+// للأبد زي ما كان بيحصل مع force-cache، والأوفلاين بيفضل شغال من نفس النسخة
+// اللي الـ service worker حفظها.
+async function fetchJson(url: string): Promise<unknown> {
+  try {
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error(`http ${res.status}`);
+    return await res.json();
+  } catch (error) {
+    if (typeof caches !== "undefined") {
+      const hit = await caches.match(url);
+      if (hit) return await hit.json();
+    }
+    throw error;
+  }
+}
+
 export async function loadDrugIndex(): Promise<DrugIndex> {
-  const res = await fetch(`${BASE}data/drugs-index.json`, { cache: "force-cache" });
-  if (!res.ok) throw new Error(`drugs index ${res.status}`);
-  const raw = (await res.json()) as RawDrugIndex;
+  const raw = (await fetchJson(`${BASE}data/drugs-index.json`)) as RawDrugIndex;
   return {
     ...raw,
     items: raw.items.map((it) => ({
@@ -113,9 +128,7 @@ export async function loadDrugIndex(): Promise<DrugIndex> {
 // بتقول إن مفيش جرعة مسجلة، ومش بتفشل.
 export async function loadDrugDoses(): Promise<Record<string, DrugDose>> {
   try {
-    const res = await fetch(`${BASE}data/drug-doses.json`, { cache: "no-cache" });
-    if (!res.ok) return {};
-    const data = (await res.json()) as DrugDoseFile;
+    const data = (await fetchJson(`${BASE}data/drug-doses.json`)) as DrugDoseFile;
     return data.doses ?? {};
   } catch {
     return {};
