@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Rabbit spine in cross section: an extradural mass in the canal compressing the spinal cord</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 600 160 C 760 160 880 280 880 400 C 880 520 760 640 600 640 C 440 640 320 520 320 400 C 320 280 440 160 600 160 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9"/>
+  <circle cx="600" cy="400" r="110" fill="#ffffff" stroke="#06474a" stroke-width="8"/>
+  <circle cx="600" cy="400" r="62" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <path d="M 640 300 C 720 320 760 370 770 420 C 780 470 750 510 700 520" fill="#b4232a" fill-opacity="0.75" stroke="#06474a" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M 540 360 C 570 340 600 336 630 344" fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round"/>
+</svg>

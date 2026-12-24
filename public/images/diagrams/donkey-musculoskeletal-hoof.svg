@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Donkey hoof in section: an abscess cavity under the sole running to the collateral groove</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 300 240 L 900 240 C 940 240 960 280 950 330 L 900 620 C 890 680 850 700 800 700 L 400 700 C 350 700 310 680 300 620 L 250 330 C 240 280 260 240 300 240 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 330 560 C 500 520 700 520 870 560 L 880 640 C 700 660 500 660 320 640 Z" fill="#d6e7df" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="600" cy="440" rx="120" ry="62" fill="#e6f3ec" stroke="#06474a" stroke-width="8"/>
+  <path d="M 600 502 C 600 560 600 600 600 640" fill="none" stroke="#b4232a" stroke-width="14" stroke-linecap="round" stroke-dasharray="26 18"/>
+  <g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 540 420 C 566 402 578 384 560 372 C 542 360 524 374 538 390 C 552 406 578 396 596 376"/>
+  </g>
+</svg>

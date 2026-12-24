@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Donkey penis after partial phallectomy and retroversion: the stoma sits behind the prepuce</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 200 420 C 380 380 620 380 800 420 L 800 560 C 620 600 380 600 200 560 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 800 420 C 880 430 940 460 960 500 C 980 540 960 570 920 578" fill="#e6f3ec" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <ellipse cx="920" cy="500" rx="46" ry="70" fill="#ffffff" stroke="#b4232a" stroke-width="9"/>
+  <g fill="none" stroke="#06474a" stroke-width="7" opacity="0.45">
+    <path d="M 300 400 L 300 580"/>
+    <path d="M 420 390 L 420 592"/>
+    <path d="M 540 386 L 540 596"/>
+    <path d="M 660 388 L 660 594"/>
+  </g>
+  <path d="M 380 470 C 480 452 560 470 640 486" fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round"/>
+</svg>

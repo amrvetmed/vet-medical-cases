@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Donkey heart with yew poisoning: conduction blocked, right ventricle dilated and myocardium haemorrhagic</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 600 150 C 420 150 320 280 320 420 C 320 580 450 690 600 700 C 750 690 880 580 880 420 C 880 280 780 150 600 150 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 600 180 L 600 660" fill="none" stroke="#06474a" stroke-width="9" opacity="0.5"/>
+  <ellipse cx="470" cy="430" rx="90" ry="140" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <ellipse cx="730" cy="430" rx="112" ry="168" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <g fill="#b4232a" fill-opacity="0.75">
+    <circle cx="700" cy="360" r="16"/>
+    <circle cx="760" cy="470" r="14"/>
+    <circle cx="690" cy="540" r="12"/>
+  </g>
+  <path d="M 560 300 L 640 300 L 640 330 L 560 330 Z" fill="#49c48c" fill-opacity="0.6" stroke="#06474a" stroke-width="6"/>
+  <path d="M 600 240 L 600 290" fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round"/>
+</svg>
