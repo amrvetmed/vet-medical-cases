@@ -1936,6 +1936,666 @@
      "explanation": "Botanical examination under stereomicroscopy, light microscopy and scanning electron microscopy identified the plant material."
     }
    ]
+  },
+  {
+   "id": "4",
+   "diagnosis": "Renal and extra-renal dioctophymosis (Dioctophyme renale)",
+   "distractors": [
+    "Renal carcinoma",
+    "Canine leptospirosis",
+    "Urolithiasis"
+   ],
+   "questions": [
+    {
+     "prompt": "How were the findings discovered?",
+     "options": [
+      "Incidentally, in an asymptomatic rescued dog",
+      "After acute renal failure",
+      "On necropsy after sudden death",
+      "During surgery for a bladder stone"
+     ],
+     "answer": 0,
+     "explanation": "The infection was found incidentally in an asymptomatic rescued dog."
+    },
+    {
+     "prompt": "Which kidney held the adult worm?",
+     "options": [
+      "The right kidney",
+      "The left kidney",
+      "Both kidneys",
+      "Neither, it was in the bladder"
+     ],
+     "answer": 0,
+     "explanation": "An adult Dioctophyme renale was found in the right kidney."
+    },
+    {
+     "prompt": "What else was found in the abdominal cavity?",
+     "options": [
+      "Free nematodes",
+      "A ruptured bladder",
+      "Multiple stones",
+      "A large mass on the liver"
+     ],
+     "answer": 0,
+     "explanation": "Free nematodes were present in the abdominal cavity alongside the renal infection."
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "diagnosis": "Volumetric muscle loss of the right forelimb",
+   "distractors": [
+    "Osteomyelitis of the radius",
+    "Radial nerve paralysis",
+    "Compartment syndrome without tissue loss"
+   ],
+   "questions": [
+    {
+     "prompt": "Which limb was injured?",
+     "options": [
+      "The right forelimb",
+      "The left forelimb",
+      "The right hindlimb",
+      "The left hindlimb"
+     ],
+     "answer": 0,
+     "explanation": "The dog had extensive multi-muscle defects of the right forelimb after severe trauma."
+    },
+    {
+     "prompt": "What was implanted to fill the dead space?",
+     "options": [
+      "A gold nanoparticle-bioactive glass-alginate-cellulose composite",
+      "A bone graft",
+      "A synthetic mesh alone",
+      "Autologous fat"
+     ],
+     "answer": 0,
+     "explanation": "A gold nanoparticle-bioactive glass-alginate-cellulose composite was implanted to fill the dead space."
+    },
+    {
+     "prompt": "What covered the defect with the implant?",
+     "options": [
+      "A transpositional flap",
+      "A free skin graft",
+      "A synthetic skin substitute",
+      "Primary closure"
+     ],
+     "answer": 0,
+     "explanation": "The reconstruction used a transpositional flap with the composite implanted to fill the defect."
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "diagnosis": "Fungal endophthalmitis and dermatitis from Curvularia pseudobrachyspora",
+   "distractors": [
+    "Bacterial conjunctivitis",
+    "Ocular squamous cell carcinoma",
+    "Dermatophytosis"
+   ],
+   "questions": [
+    {
+     "prompt": "Which eye was worse affected?",
+     "options": [
+      "The right eye",
+      "The left eye",
+      "Both equally",
+      "Neither"
+     ],
+     "answer": 0,
+     "explanation": "The dog had bilateral blepharospasm and conjunctivitis, worst in the right eye, with intense scleral injection."
+    },
+    {
+     "prompt": "Which fungus was identified?",
+     "options": [
+      "Curvularia pseudobrachyspora",
+      "Aspergillus terreus",
+      "Candida albicans",
+      "Microsporum canis"
+     ],
+     "answer": 0,
+     "explanation": "The infection was caused by Curvularia pseudobrachyspora."
+    },
+    {
+     "prompt": "What did histopathology of the enucleated eye show?",
+     "options": [
+      "Severe pyogranulomatous endophthalmitis",
+      "An adenocarcinoma",
+      "Normal tissue",
+      "A bacterial abscess only"
+     ],
+     "answer": 0,
+     "explanation": "Histopathology of the enucleated eye showed severe pyogranulomatous endophthalmitis."
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "diagnosis": "Myxomatous mitral valve disease with severe mitral regurgitation",
+   "distractors": [
+    "Dilated cardiomyopathy",
+    "Pericardial effusion",
+    "Aortic stenosis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many dogs were in the report?",
+     "options": [
+      "Three",
+      "Two",
+      "Five",
+      "Ten"
+     ],
+     "answer": 0,
+     "explanation": "The report covers three dogs with severe mitral regurgitation."
+    },
+    {
+     "prompt": "Which ACVIM stage were the dogs in?",
+     "options": [
+      "Stage C or D",
+      "Stage A",
+      "Stage B1",
+      "Stage B2"
+     ],
+     "answer": 0,
+     "explanation": "The dogs had myxomatous mitral valve disease in ACVIM stage C or D."
+    },
+    {
+     "prompt": "What was the sleeping respiratory rate in the first dog?",
+     "options": [
+      "Above 35 breaths per minute",
+      "Above 20 breaths per minute",
+      "Above 50 breaths per minute",
+      "Above 15 breaths per minute"
+     ],
+     "answer": 0,
+     "explanation": "The first dog had a raised sleeping respiratory rate above 35 breaths per minute and was coughing."
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "diagnosis": "Canine hepatozoonosis",
+   "distractors": [
+    "Babesiosis",
+    "Ehrlichiosis",
+    "Leishmaniasis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many dogs were affected?",
+     "options": [
+      "15",
+      "5",
+      "30",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "Neutrophils in all 15 dogs carried the inclusions."
+    },
+    {
+     "prompt": "What did the neutrophils carry?",
+     "options": [
+      "Intracytoplasmic pale elliptical structures about 11 by 5 micrometres",
+      "Round basophilic inclusions",
+      "Bacteria",
+      "Fungal hyphae"
+     ],
+     "answer": 0,
+     "explanation": "On Diff-Quik smears the neutrophils carried intracytoplasmic pale elliptical structures of about 11 by 5 micrometres, consistent with Hepatozoon gamonts."
+    },
+    {
+     "prompt": "Which sign did every dog have?",
+     "options": [
+      "Fever",
+      "Jaundice",
+      "Bloody diarrhoea",
+      "Seizures"
+     ],
+     "answer": 0,
+     "explanation": "Fever was present in every dog, with mucous membranes normal to pale and a raised respiratory rate."
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "diagnosis": "Acute haemorrhagic diarrhoea with Brachyspira hyodysenteriae",
+   "distractors": [
+    "Canine parvovirus enteritis",
+    "Haemorrhagic gastroenteritis of unknown cause",
+    "Intussusception"
+   ],
+   "questions": [
+    {
+     "prompt": "What did the faeces look like?",
+     "options": [
+      "Completely liquid with fresh blood and mucus with a fibrinous texture",
+      "Formed but pale",
+      "Black and tarry",
+      "Watery without blood"
+     ],
+     "answer": 0,
+     "explanation": "The dog passed completely liquid faeces containing fresh blood and mucus with a fibrinous texture, consistent with colonic diarrhoea."
+    },
+    {
+     "prompt": "What was the Ct value for Brachyspira hyodysenteriae?",
+     "options": [
+      "27.19",
+      "30.77",
+      "31.14",
+      "33.07"
+     ],
+     "answer": 0,
+     "explanation": "Real-time PCR on a rectal sample detected Brachyspira hyodysenteriae with a Ct of 27.19."
+    },
+    {
+     "prompt": "Which other agents were detected as well?",
+     "options": [
+      "Campylobacter coli, Campylobacter jejuni, canine astrovirus and Cystoisospora",
+      "Parvovirus and coronavirus",
+      "Salmonella and Shigella",
+      "Giardia and Trichuris"
+     ],
+     "answer": 0,
+     "explanation": "The same PCR detected Campylobacter coli at 30.77, Campylobacter jejuni at 31.14, canine astrovirus at 33.07 and Cystoisospora."
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "diagnosis": "Focal syringohydromyelia at T13 after a spinal arachnoid diverticulum",
+   "distractors": [
+    "Intervertebral disc extrusion",
+    "Fibrocartilaginous embolism",
+    "Spinal lymphoma"
+   ],
+   "questions": [
+    {
+     "prompt": "Which sign did the cat have?",
+     "options": [
+      "Pelvic limb paresis",
+      "Forelimb lameness",
+      "Head tilt",
+      "Seizures"
+     ],
+     "answer": 0,
+     "explanation": "The cat presented with pelvic limb paresis."
+    },
+    {
+     "prompt": "Which sign was seen on the earlier CT myelography?",
+     "options": [
+      "A teardrop sign",
+      "A contrast-enhancing mass",
+      "Vertebral lysis",
+      "Disc mineralisation"
+     ],
+     "answer": 0,
+     "explanation": "Earlier CT myelography showed a teardrop sign consistent with a spinal arachnoid diverticulum."
+    },
+    {
+     "prompt": "At which vertebra was the lesion?",
+     "options": [
+      "T13",
+      "L1",
+      "C2",
+      "T3"
+     ],
+     "answer": 0,
+     "explanation": "A focal syringohydromyelia developed at T13, at the site of the earlier diverticulum."
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "diagnosis": "Cutaneous histoplasmosis (Histoplasma capsulatum)",
+   "distractors": [
+    "Sporotrichosis",
+    "Feline eosinophilic granuloma",
+    "Cutaneous lymphoma"
+   ],
+   "questions": [
+    {
+     "prompt": "How many cats were in the cluster?",
+     "options": [
+      "Three",
+      "Two",
+      "Five",
+      "Ten"
+     ],
+     "answer": 0,
+     "explanation": "The report describes a cluster of autochthonous cases in three cats."
+    },
+    {
+     "prompt": "Which tests confirmed the diagnosis in all three cats?",
+     "options": [
+      "Histopathology and immunohistochemistry",
+      "Cytology alone",
+      "Fungal culture",
+      "Serology"
+     ],
+     "answer": 0,
+     "explanation": "Cutaneous histoplasmosis was confirmed by histopathology and immunohistochemistry in all three cats."
+    },
+    {
+     "prompt": "What did the lesions look like?",
+     "options": [
+      "Ulcerative or erosive skin lesions",
+      "Nodules with draining tracts only",
+      "Alopecia with scaling",
+      "Pustules on the pinnae"
+     ],
+     "answer": 0,
+     "explanation": "The cats had ulcerative or erosive skin lesions, first assessed by cytology."
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "diagnosis": "Full-thickness skin necrosis with secondary infection after a subcutaneous fluid bolus",
+   "distractors": [
+    "Thermal burn",
+    "Feline injection-site sarcoma",
+    "Necrotising fasciitis from a bite"
+   ],
+   "questions": [
+    {
+     "prompt": "How much of the body surface was affected?",
+     "options": [
+      "About 12 to 15 percent",
+      "About 2 to 5 percent",
+      "About 30 percent",
+      "About 50 percent"
+     ],
+     "answer": 0,
+     "explanation": "There was extensive skin sloughing over the dorsolateral trunk, about 12 to 15 percent of body surface area."
+    },
+    {
+     "prompt": "What did the defect develop after?",
+     "options": [
+      "A large single subcutaneous fluid bolus",
+      "A thermal burn",
+      "A dog bite",
+      "A road traffic accident"
+     ],
+     "answer": 0,
+     "explanation": "The necrosis developed after a large single subcutaneous fluid bolus."
+    },
+    {
+     "prompt": "What was used to manage the defect?",
+     "options": [
+      "Xenogeneic bovine amnion",
+      "A free skin graft from the cat",
+      "A synthetic mesh",
+      "Primary closure"
+     ],
+     "answer": 0,
+     "explanation": "The large skin defect was managed with xenogeneic bovine amnion."
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "diagnosis": "Feline panleukopenia",
+   "distractors": [
+    "Feline herpesvirus rhinitis",
+    "Feline calicivirus infection",
+    "Feline infectious peritonitis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many cats were affected?",
+     "options": [
+      "Two",
+      "One",
+      "Three",
+      "Five"
+     ],
+     "answer": 0,
+     "explanation": "Anorexia, lethargy and dehydration were seen in both cats."
+    },
+    {
+     "prompt": "Which test was positive in both cats?",
+     "options": [
+      "The feline panleukopenia antigen test",
+      "The FeLV antigen test",
+      "The FIV antibody test",
+      "Coronavirus PCR"
+     ],
+     "answer": 0,
+     "explanation": "The feline panleukopenia antigen test was positive in both cats."
+    },
+    {
+     "prompt": "Which respiratory sign was recorded?",
+     "options": [
+      "Sneezing with mucous to mucopurulent nasal discharge",
+      "Coughing with haemoptysis",
+      "Exercise intolerance",
+      "Inspiratory stridor"
+     ],
+     "answer": 0,
+     "explanation": "Both cats sneezed and had mucous to mucopurulent nasal discharge."
+    }
+   ]
+  },
+  {
+   "id": "54",
+   "diagnosis": "Chronic intestinal pseudo-obstruction secondary to intestinal leiomyositis",
+   "distractors": [
+    "Intestinal foreign body obstruction",
+    "Megacolon from pelvic canal narrowing",
+    "Intestinal lymphoma"
+   ],
+   "questions": [
+    {
+     "prompt": "What was found at laparotomy?",
+     "options": [
+      "The intestine from mid-jejunum to caecum was severely distended and impacted with hard faeces",
+      "A foreign body in the ileum",
+      "An intussusception",
+      "A mesenteric mass"
+     ],
+     "answer": 0,
+     "explanation": "At laparotomy the intestine from mid-jejunum to caecum was severely distended and impacted with hard faeces."
+    },
+    {
+     "prompt": "What did histopathology of the ileo-caeco-colic junction show?",
+     "options": [
+      "Both muscle layers infiltrated by lymphocytes, plasma cells and macrophages and replaced by fibrous tissue",
+      "Adenocarcinoma",
+      "Fungal granulomas",
+      "Normal smooth muscle"
+     ],
+     "answer": 0,
+     "explanation": "Both layers of the muscularis propria were extensively infiltrated by lymphocytes, plasma cells and macrophages and progressively replaced by fibrous tissue, with the myenteric plexuses preserved."
+    },
+    {
+     "prompt": "What was the systolic blood pressure?",
+     "options": [
+      "63 mmHg",
+      "130 mmHg",
+      "90 mmHg",
+      "45 mmHg"
+     ],
+     "answer": 0,
+     "explanation": "The cat had a systolic blood pressure of 63 mmHg."
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "diagnosis": "Meningoencephalitis from Escherichia coli O161 in neonatal calves",
+   "distractors": [
+    "Bovine herpesvirus 1 meningoencephalitis",
+    "Salmonella Dublin septicaemia",
+    "Listeriosis"
+   ],
+   "questions": [
+    {
+     "prompt": "Which serotype was identified?",
+     "options": [
+      "O161",
+      "O157",
+      "O26",
+      "O111"
+     ],
+     "answer": 0,
+     "explanation": "Five Escherichia coli isolates from the brain and liver of two dead calves were serotyped as the rare O161."
+    },
+    {
+     "prompt": "How many calves died?",
+     "options": [
+      "Two",
+      "Five",
+      "One",
+      "Six"
+     ],
+     "answer": 0,
+     "explanation": "The isolates came from the brain and liver of two dead calves."
+    },
+    {
+     "prompt": "Which virulence factor did all the isolates carry?",
+     "options": [
+      "The K99 fimbria",
+      "Shiga toxin 2",
+      "Intimin only",
+      "CNF1"
+     ],
+     "answer": 0,
+     "explanation": "All the isolates carried the K99 fimbria."
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "diagnosis": "Lumpy skin disease virus infection with multisystemic vasculitis",
+   "distractors": [
+    "Bovine herpesvirus 1 infection",
+    "Bluetongue",
+    "Pseudocowpox"
+   ],
+   "questions": [
+    {
+     "prompt": "How many calves were affected?",
+     "options": [
+      "Six",
+      "Two",
+      "Ten",
+      "Four"
+     ],
+     "answer": 0,
+     "explanation": "Skin nodules from all six calves were positive for lumpy skin disease virus."
+    },
+    {
+     "prompt": "Which gene did the TaqMan qPCR target?",
+     "options": [
+      "P32",
+      "GPCR",
+      "ORF103",
+      "L1R"
+     ],
+     "answer": 0,
+     "explanation": "The TaqMan qPCR targeted the P32 gene, with Ct values at or below 35."
+    },
+    {
+     "prompt": "What was the recorded fever range?",
+     "options": [
+      "Between 103 and 106 degrees Fahrenheit",
+      "Between 100 and 101 degrees Fahrenheit",
+      "Between 107 and 108 degrees Fahrenheit",
+      "Below 100 degrees Fahrenheit"
+     ],
+     "answer": 0,
+     "explanation": "The calves had high fever between 103 and 106 degrees Fahrenheit."
+    }
+   ]
+  },
+  {
+   "id": "56",
+   "diagnosis": "Hydronephrosis from intrarenal ureteral obstruction",
+   "distractors": [
+    "A simple renal cyst",
+    "Bladder urolithiasis",
+    "Renal lymphoma"
+   ],
+   "questions": [
+    {
+     "prompt": "How large was the mass?",
+     "options": [
+      "About 26 by 20 cm",
+      "About 6 by 2 cm",
+      "About 40 by 30 cm",
+      "About 12 by 10 cm"
+     ],
+     "answer": 0,
+     "explanation": "Ultrasound showed a single mass about 26 by 20 cm in the right abdomen."
+    },
+    {
+     "prompt": "How did the flanks look?",
+     "options": [
+      "Distended with a pear-shaped appearance",
+      "Sunken",
+      "Swollen on the left side only",
+      "Normal"
+     ],
+     "answer": 0,
+     "explanation": "Both lower flanks were distended with a pear-shaped appearance."
+    },
+    {
+     "prompt": "Which imaging showed the cystic structure next to the right kidney?",
+     "options": [
+      "Contrast CT",
+      "Radiography",
+      "Ultrasound only",
+      "MRI"
+     ],
+     "answer": 0,
+     "explanation": "Contrast CT showed a cystic structure next to the right kidney."
+    }
+   ]
+  },
+  {
+   "id": "57",
+   "diagnosis": "Discospondylitis with vertebral osteomyelitis",
+   "distractors": [
+    "Vertebral fracture",
+    "Spinal abscess from a bite wound",
+    "Caprine arthritis-encephalitis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many goats were tetraparetic?",
+     "options": [
+      "Three",
+      "Two",
+      "Five",
+      "One"
+     ],
+     "answer": 0,
+     "explanation": "Three goats were tetraparetic and two were paraparetic."
+    },
+    {
+     "prompt": "How many were paraparetic?",
+     "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 0,
+     "explanation": "Two of the five goats were paraparetic."
+    },
+    {
+     "prompt": "What did CT show?",
+     "options": [
+      "Osteolysis of opposing endplates with disc involvement and cord compression",
+      "A normal vertebral column",
+      "A single vertebral fracture with no disc change",
+      "Disc mineralisation only"
+     ],
+     "answer": 0,
+     "explanation": "CT showed aggressive vertebral lesions: osteolysis of opposing endplates, disc involvement, compressive fractures and soft-tissue masses compressing the cord."
+    }
+   ]
   }
  ]
 }
