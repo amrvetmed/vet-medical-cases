@@ -3,7 +3,6 @@ import {
   Calculator,
   Check,
   Copy,
-  Info,
   Pill,
   RotateCcw,
   Scale,
@@ -413,14 +412,6 @@ export function Dose() {
             )}
           </div>
 
-          {/* التنبيه */}
-          <div className="flex items-start gap-2 rounded-lg bg-[var(--tint)] p-3">
-            <Info className="w-4 h-4 text-[var(--accent-ink)] mt-0.5 shrink-0" />
-            <p className="text-[11px] leading-relaxed text-[var(--accent-ink)]">
-              الصفحة دي بتحسب على الأرقام اللي بتكتبها: مفيش فيها أدوية ولا جرعات مقترحة. الجرعة
-              نفسها لازم تيجي من مصدر منشور ومراجَع، والقرار العلاجي للطبيب المسؤول.
-            </p>
-          </div>
         </div>
       </section>
     </div>
