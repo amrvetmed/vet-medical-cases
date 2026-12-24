@@ -16,13 +16,37 @@
         } catch (e) {}
       })();
     </script>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-P4RGJ7R8');</script>
-    <!-- End Google Tag Manager -->
+    <!-- Google Tag Manager: بيتحمّل بعد ما الصفحة تخلص، مش في أول تحميل. -->
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return;
+          loaded = true;
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+          var first = document.getElementsByTagName('script')[0];
+          var tag = document.createElement('script');
+          tag.async = true;
+          tag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P4RGJ7R8';
+          first.parentNode.insertBefore(tag, first);
+        }
+        window.addEventListener('load', function () {
+          // أول لمسة أو أول تمرير، أو عشر ثواني لو مفيش تفاعل. الزيارة السريعة
+          // متدفعش ولا كيلوبايت للتحليلات.
+          var fired = false;
+          function go() {
+            if (fired) return;
+            fired = true;
+            load();
+          }
+          ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach(function (ev) {
+            window.addEventListener(ev, go, { once: true, passive: true });
+          });
+          setTimeout(go, 10000);
+        });
+      })();
+    </script>
     <meta name="description" content="VetMed - منصة تعليمية بيطرية تنشر حالات سريرية حقيقية للطلاب والخريجين، مع بروتوكول العلاج كما ورد في المصدر الأصلي ورابطه." />
     <meta name="keywords" content="طب بيطري, تعليم بيطري, حالات بيطرية, كلية الطب البيطري, بيطرة, حيوانات, قطط, كلاب" />
     <meta name="author" content="VetMed" />

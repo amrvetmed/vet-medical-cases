@@ -210,12 +210,15 @@ function pwaFiles(): Plugin {
       const iconFiles = existsSync(path.join(dist, "icons"))
         ? readdirSync(path.join(dist, "icons")).filter((f) => f.endsWith(".png")).map((f) => `icons/${f}`)
         : []
+      // التثبيت بيكاشف القشرة بس: صفحة البداية والملفات اللي بتشغلها (entry +
+      // react + icons + CSS) وصفحة الأوفلاين والمانيفست والأيقونات. صفحات
+      // المحتوى بتتكاشف أول ما حد يفتحها، مش كلها مع التثبيت.
       const precache = [
         BASE,
         `${BASE}index.html`,
         `${BASE}offline.html`,
         `${BASE}manifest.webmanifest`,
-        ...new Set([...assetRefs.map((a) => (a.startsWith("/") ? a : `${BASE}${a.replace(/^\.\//, "")}`)), ...assetFiles.map((f) => `${BASE}${f}`)]),
+        ...new Set(assetRefs.map((a) => (a.startsWith("/") ? a : `${BASE}${a.replace(/^\.\//, "")}`))),
         ...iconFiles.map((f) => `${BASE}${f}`),
       ]
       // النسخة بتتغير لو أي ملف في الكاش اتغير حجمه، مش بس اسم الـ bundle.
@@ -742,7 +745,9 @@ export default defineConfig({
           if (id.includes("node_modules")) {
             if (/[\\/]node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/.test(id)) return "vendor-react"
             if (id.includes("lucide-react")) return "vendor-icons"
-            if (id.includes("firebase") || id.includes("@firebase")) return "vendor-firebase"
+            // firebase مش بيتحط في قطعة مشتركة عن قصد: لو بقى قطعة لوحده، أي قطعة
+            // تانية (زي select) بقت بتحتاجه، فكان بينزل مع صفحات مش محتاجاه.
+            // سايبه مع القطعة اللي بتعمله import وقت الحاجة بس.
             // باقي المكتبات بتتقسم لوحدها مع الصفحات اللي بتستخدمها، مش كلها في
             // ملف واحد بينزل مع أي صفحة.
           }
