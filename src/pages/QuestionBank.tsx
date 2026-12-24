@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -42,8 +42,17 @@ export function QuestionBank() {
   // الصفحة اتعملها reload قبل كده ميتكررش في الطابور مرتين.
   const [lastWrong, setLastWrong] = useState(false);
 
-  // استرجاع جلسة محفوظة عند فتح الصفحة
+  // عند فتح الصفحة: لينك إشعار (?species=&system=&q=) بيبدأ النوع من اللينك
+  // وبيلغي أي جلسة قديمة عشان يفتح على السؤال المطلوب، وغير كده بنكمّل جلسة
+  // محفوظة لو فيه.
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const sp = params.get('species');
+    if (sp && BANK_SPECIES.some((x) => x.slug === sp)) {
+      clearSession();
+      setSpecies(sp);
+      return;
+    }
     const saved = loadSession();
     if (saved) {
       setSpecies(saved.species);
@@ -67,6 +76,19 @@ export function QuestionBank() {
 
   const systems: BankSystem[] = file?.systems ?? [];
 
+  // لينك من الإشعار: /bank/?species=cattle&system=digestive&q=cbq5
+  const deepStart = useRef(false);
+  useEffect(() => {
+    if (!file || deepStart.current) return;
+    const params = new URLSearchParams(window.location.search);
+    const sp = params.get('species');
+    const sys = params.get('system');
+    if (!sp || sp !== file.species || !sys) return;
+    if (!file.systems.some((x) => x.key === sys)) return;
+    deepStart.current = true;
+    start(sys, params.get('q') ?? undefined);
+  }, [file]);
+
   const questionsById = useMemo(() => {
     const map = new Map<string, BankQuestion>();
     for (const sys of systems) for (const q of sys.questions) map.set(q.id, q);
@@ -89,15 +111,20 @@ export function QuestionBank() {
     };
   }, [current?.id]);
 
-  const start = (systemKey: string) => {
+  const start = (systemKey: string, focusId?: string) => {
     if (!file) return;
     const sys = file.systems.find((s) => s.key === systemKey);
     if (!sys) return;
+    // لينك إشعار اليوم: السؤال المطلوب بيبدأ بيه، والباقي بعده.
+    const ids = sys.questions.map((q) => q.id);
+    const ordered = focusId && ids.includes(focusId)
+      ? [focusId, ...ids.filter((x) => x !== focusId)]
+      : ids;
     const s: BankSession = {
       species: file.species,
       seed: newSeed(),
       system: systemKey,
-      queue: sys.questions.map((q) => q.id),
+      queue: ordered,
       index: 0,
       wrong: [],
       correct: [],
