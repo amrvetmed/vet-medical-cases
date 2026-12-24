@@ -232,6 +232,14 @@ function pwaFiles(): Plugin {
         String(bytes)
       ).toLowerCase()
 
+      // data-build بيتغيّر مع كل نشر، عشان شريط الخطأ اللي في index.html يقول
+      // أي نسخة الجهاز شغّال عليها لما حد يبعت صورة المشكلة.
+      writeFileSync(
+        path.join(dist, "index.html"),
+        shell.replace('data-build="pwa-build-marker"', `data-build="${version}"`),
+        "utf-8",
+      )
+
       const manifest = {
         name: "VetMed — التعليم البيطري",
         short_name: "VetMed",
