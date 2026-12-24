@@ -61,8 +61,13 @@ interface ChallengeFile {
 const SPECIES: { slug: string; ar: string }[] = [
   { slug: 'cattle', ar: 'الأبقار والجاموس' },
   { slug: 'horses', ar: 'الخيول' },
+  { slug: 'donkeys', ar: 'الحمير' },
   { slug: 'sheep-goats', ar: 'الأغنام والماعز' },
+  { slug: 'camels', ar: 'الجمال' },
   { slug: 'pets', ar: 'الكلاب والقطط' },
+  { slug: 'poultry', ar: 'الدواجن' },
+  { slug: 'rabbits', ar: 'الأرانب' },
+  { slug: 'wildlife', ar: 'الحياة البرية' },
 ];
 
 const POSITION_KEY = 'vetmed-challenge-position-v1';

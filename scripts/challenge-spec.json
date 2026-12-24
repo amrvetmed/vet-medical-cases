@@ -1276,6 +1276,666 @@
      "explanation": "Fractional shortening was 34.6 percent."
     }
    ]
+  },
+  {
+   "id": "8",
+   "diagnosis": "True uterus didelphys with two cervices",
+   "distractors": [
+    "Uterus unicornis",
+    "Cervical aplasia",
+    "Persistent hymen"
+   ],
+   "questions": [
+    {
+     "prompt": "How was the anomaly found?",
+     "options": [
+      "After slaughter",
+      "On rectal palpation at breeding",
+      "During a caesarean section",
+      "On ultrasonography for infertility"
+     ],
+     "answer": 0,
+     "explanation": "No clinical signs were seen: the anomaly was found after slaughter."
+    },
+    {
+     "prompt": "What did the genital tract show?",
+     "options": [
+      "Two cervices and two separate uterine bodies",
+      "One cervix with two horns",
+      "A single horn and one ovary",
+      "Segmental aplasia of the cervix"
+     ],
+     "answer": 0,
+     "explanation": "The tract was completely divided, with two cervices and two separate uterine bodies, and the rest of the tract otherwise normal."
+    },
+    {
+     "prompt": "What was the camel's reproductive history?",
+     "options": [
+      "A previous normal pregnancy",
+      "Repeated abortion",
+      "She had never been mated",
+      "Years of treated infertility"
+     ],
+     "answer": 0,
+     "explanation": "The she-camel had a history of a previous normal pregnancy."
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "diagnosis": "Abdominal fat necrosis",
+   "distractors": [
+    "Abdominal lipoma",
+    "Peritonitis",
+    "Intestinal obstruction"
+   ],
+   "questions": [
+    {
+     "prompt": "How long had weakness and weight loss lasted?",
+     "options": [
+      "Ten months",
+      "Ten days",
+      "Two years",
+      "Three weeks"
+     ],
+     "answer": 0,
+     "explanation": "The camel had weakness and progressive weight loss over ten months."
+    },
+    {
+     "prompt": "Which imaging guided the biopsy?",
+     "options": [
+      "Transabdominal ultrasonography",
+      "Computed tomography",
+      "Radiography",
+      "Laparoscopy"
+     ],
+     "answer": 0,
+     "explanation": "Transabdominal ultrasonography identified the abdominal masses and guided sampling of a representative biopsy."
+    },
+    {
+     "prompt": "How was the diagnosis confirmed?",
+     "options": [
+      "Histopathology",
+      "Bacterial culture",
+      "Blood biochemistry alone",
+      "Exploratory surgery"
+     ],
+     "answer": 0,
+     "explanation": "The diagnosis was confirmed by histopathology of the biopsy."
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "diagnosis": "Cervical ectopia cordis",
+   "distractors": [
+    "Pericardial hernia",
+    "Thoracic wall trauma",
+    "Pentalogy of Fallot"
+   ],
+   "questions": [
+    {
+     "prompt": "Where did the heart protrude?",
+     "options": [
+      "At the most ventral point of the cervical region",
+      "Through the umbilicus",
+      "Through a lumbar defect",
+      "Into the abdominal cavity"
+     ],
+     "answer": 0,
+     "explanation": "The heart was completely displaced outside the thoracic cavity and protruded at the most ventral point of the cervical region."
+    },
+    {
+     "prompt": "How old was the camel?",
+     "options": [
+      "Neonatal",
+      "One year old",
+      "Adult",
+      "Six months old"
+     ],
+     "answer": 0,
+     "explanation": "The case is cervical ectopia cordis in a neonatal camel."
+    },
+    {
+     "prompt": "Which defect let the heart out of the chest?",
+     "options": [
+      "A defect in the ventral body wall",
+      "A ruptured diaphragm",
+      "A fractured sternum",
+      "An open chest wound"
+     ],
+     "answer": 0,
+     "explanation": "The heart lay outside the thoracic cavity through a defect in the ventral body wall."
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "diagnosis": "Zoonotic sarcoptic scabies (Sarcoptes scabiei)",
+   "distractors": [
+    "Dermatophilosis",
+    "Ringworm from Trichophyton",
+    "Demodicosis"
+   ],
+   "questions": [
+    {
+     "prompt": "How thick were the crusts?",
+     "options": [
+      "About one centimetre",
+      "About one millimetre",
+      "About five centimetres",
+      "About half a centimetre"
+     ],
+     "answer": 0,
+     "explanation": "The camels had crusts about one centimetre thick with severely thickened skin on the ears, nostrils, neck and lower limbs."
+    },
+    {
+     "prompt": "Which parasite was found in the skin scrapings?",
+     "options": [
+      "Sarcoptes scabiei",
+      "Demodex cameli",
+      "Psoroptes ovis",
+      "Chorioptes bovis"
+     ],
+     "answer": 0,
+     "explanation": "Deep skin scrapings produced large numbers of Sarcoptes scabiei mites of all stages."
+    },
+    {
+     "prompt": "How long did the mites take to appear in the scrapings?",
+     "options": [
+      "Within an hour",
+      "Within 24 hours",
+      "Within three days",
+      "Within a week"
+     ],
+     "answer": 0,
+     "explanation": "Scrapings kept on filter paper at 38 degrees Celsius showed mites of all stages within an hour."
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "diagnosis": "Nutritional muscular dystrophy in camel calves",
+   "distractors": [
+    "Botulism",
+    "Pasteurellosis",
+    "Polioencephalomalacia"
+   ],
+   "questions": [
+    {
+     "prompt": "How many calves on the farm were weak?",
+     "options": [
+      "All 12",
+      "5",
+      "7",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "All 12 dromedary camel calves on the farm were weak."
+    },
+    {
+     "prompt": "How many of them were recumbent?",
+     "options": [
+      "Five",
+      "Seven",
+      "Twelve",
+      "Three"
+     ],
+     "answer": 0,
+     "explanation": "Seven had stiffness and muscle weakness and five were recumbent."
+    },
+    {
+     "prompt": "What did the cardiac muscle show on histology?",
+     "options": [
+      "Degeneration and necrosis of the fibres with loss of cross striation",
+      "Fat infiltration only",
+      "Bacterial colonies",
+      "Normal myocardium"
+     ],
+     "answer": 0,
+     "explanation": "Cardiac muscle showed degeneration and necrosis of the fibres with loss of cross striation and hypereosinophilia."
+    }
+   ]
+  },
+  {
+   "id": "48",
+   "diagnosis": "Intracranial fungal granuloma",
+   "distractors": [
+    "Bacterial brain abscess",
+    "Listeriosis",
+    "Cerebrocortical necrosis"
+   ],
+   "questions": [
+    {
+     "prompt": "How large was the mass in the skull?",
+     "options": [
+      "About 7 cm",
+      "About 2 cm",
+      "About 12 cm",
+      "About 4 cm"
+     ],
+     "answer": 0,
+     "explanation": "Opening the skull showed a well-circumscribed beige mass about 7 cm across in the cranial calvaria."
+    },
+    {
+     "prompt": "Which sign did the camel show?",
+     "options": [
+      "Compulsive walking and head pressing",
+      "Blindness with nystagmus only",
+      "Hind limb paralysis",
+      "Seizures only"
+     ],
+     "answer": 0,
+     "explanation": "The camel walked compulsively, collided repeatedly with objects, pressed its head and had torticollis."
+    },
+    {
+     "prompt": "What did the cerebrospinal fluid show?",
+     "options": [
+      "Raised protein with lymphocytes and lytic macrophages",
+      "Normal fluid",
+      "Neutrophilic pleocytosis with bacteria",
+      "Red blood cells only"
+     ],
+     "answer": 0,
+     "explanation": "Postmortem cerebrospinal fluid had raised protein with lymphocytes and lytic macrophages."
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "diagnosis": "Avian influenza A H9N2",
+   "distractors": [
+    "Newcastle disease",
+    "Infectious bronchitis",
+    "Fowl adenovirus infection"
+   ],
+   "questions": [
+    {
+     "prompt": "Which lineage did the haemagglutinin gene belong to?",
+     "options": [
+      "G5.5",
+      "G1",
+      "H9.4",
+      "Y280"
+     ],
+     "answer": 0,
+     "explanation": "Phylogenetic analysis of the haemagglutinin gene placed the virus in lineage G5.5."
+    },
+    {
+     "prompt": "Which tissues were pooled for testing?",
+     "options": [
+      "Trachea and lung",
+      "Liver and spleen",
+      "Kidney and brain",
+      "Intestine and caecal tonsils"
+     ],
+     "answer": 0,
+     "explanation": "Pooled trachea and lung were positive for the virus."
+    },
+    {
+     "prompt": "Which subtype was found?",
+     "options": [
+      "H9N2",
+      "H5N1",
+      "H7N3",
+      "H9N1"
+     ],
+     "answer": 0,
+     "explanation": "The virus was avian influenza A of subtype H9N2."
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "diagnosis": "Fowl adenovirus FAV-E (serotype 8b) outbreak",
+   "distractors": [
+    "Avian influenza H9N2",
+    "Newcastle disease",
+    "Ammonium chloride toxicity"
+   ],
+   "questions": [
+    {
+     "prompt": "What was the mortality over the seven-day course?",
+     "options": [
+      "Between 25 and 50 percent",
+      "Between 2 and 5 percent",
+      "Between 60 and 75 percent",
+      "Under 1 percent"
+     ],
+     "answer": 0,
+     "explanation": "Mortality ran between 25 and 50 percent over the seven-day course in the affected flocks."
+    },
+    {
+     "prompt": "Which serotype was identified?",
+     "options": [
+      "8b",
+      "4",
+      "11",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": "The outbreak was caused by fowl adenovirus FAV-E, serotype 8b."
+    },
+    {
+     "prompt": "Which sign was recorded?",
+     "options": [
+      "Yellowish diarrhoea",
+      "Nervous signs with torticollis",
+      "Swollen head only",
+      "Sudden death with no other signs"
+     ],
+     "answer": 0,
+     "explanation": "The flocks showed loss of appetite, ruffled feathers and yellowish diarrhoea."
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "diagnosis": "Ammonium chloride toxicity",
+   "distractors": [
+    "Infectious bronchitis",
+    "Water deprivation",
+    "Coccidiosis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many birds died in total?",
+     "options": [
+      "138",
+      "56",
+      "35",
+      "11"
+     ],
+     "answer": 0,
+     "explanation": "Deaths of 11, 11, 25, 35 and 56 birds over five days came to 138 in total."
+    },
+    {
+     "prompt": "What share of the flock was that?",
+     "options": [
+      "2.76 percent",
+      "27.6 percent",
+      "0.28 percent",
+      "12.7 percent"
+     ],
+     "answer": 0,
+     "explanation": "The 138 deaths were 2.76 percent of the flock."
+    },
+    {
+     "prompt": "Which acid-base and electrolyte change was found?",
+     "options": [
+      "Metabolic acidosis with hyperchloraemia and depleted bicarbonate",
+      "Metabolic alkalosis with hypochloraemia",
+      "Respiratory alkalosis",
+      "Normal blood gases"
+     ],
+     "answer": 0,
+     "explanation": "There was metabolic acidosis with hyperchloraemia and depleted bicarbonate, with hepatic and renal damage."
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "diagnosis": "Recombinant myxoma virus (ha-MYXV)",
+   "distractors": [
+    "Rabbit haemorrhagic disease virus",
+    "Pasteurellosis",
+    "Ectromelia virus"
+   ],
+   "questions": [
+    {
+     "prompt": "Which signs were present?",
+     "options": [
+      "Marked facial oedema with mucopurulent blepharoconjunctivitis",
+      "Bloody nasal discharge only",
+      "Hind limb paralysis",
+      "Head tilt"
+     ],
+     "answer": 0,
+     "explanation": "The rabbits had marked facial oedema, severe mucopurulent blepharoconjunctivitis and respiratory involvement."
+    },
+    {
+     "prompt": "Which strain did the Algerian sequence sit closest to?",
+     "options": [
+      "MYXV Toledo strain",
+      "MYXV Lausanne strain",
+      "MYXV California strain",
+      "MYXV Uriarra strain"
+     ],
+     "answer": 0,
+     "explanation": "The Algerian sequence sat phylogenetically with the MYXV Toledo strain."
+    },
+    {
+     "prompt": "How close was the nucleotide identity to that strain?",
+     "options": [
+      "More than 99.9 percent",
+      "About 90 percent",
+      "About 95 percent",
+      "About 85 percent"
+     ],
+     "answer": 0,
+     "explanation": "The sequence showed more than 99.9 percent nucleotide identity to the MYXV Toledo strain."
+    }
+   ]
+  },
+  {
+   "id": "61",
+   "diagnosis": "Poorly differentiated malignant mesenchymal neoplasm in the vertebral canal",
+   "distractors": [
+    "Intervertebral disc extrusion",
+    "Vertebral osteomyelitis",
+    "Spinal lymphoma"
+   ],
+   "questions": [
+    {
+     "prompt": "At which vertebra was the mass centred?",
+     "options": [
+      "T11",
+      "L1",
+      "C6",
+      "T3"
+     ],
+     "answer": 0,
+     "explanation": "CT of the spine showed a mass centred in the vertebral canal at T11."
+    },
+    {
+     "prompt": "How much of the canal did it compress?",
+     "options": [
+      "More than 50 percent",
+      "About 20 percent",
+      "About 30 percent",
+      "Less than 10 percent"
+     ],
+     "answer": 0,
+     "explanation": "The mass compressed more than 50 percent of the canal."
+    },
+    {
+     "prompt": "Which signs did the rabbit show?",
+     "options": [
+      "Non-ambulatory paraparesis with proprioceptive ataxia",
+      "Torticollis and head tilt",
+      "Forelimb lameness only",
+      "Seizures"
+     ],
+     "answer": 0,
+     "explanation": "The rabbit had non-ambulatory paraparesis with proprioceptive ataxia and reduced postural reactions in both hind limbs."
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "diagnosis": "Systemic Acanthamoeba T17 infection",
+   "distractors": [
+    "Toxoplasmosis",
+    "Cutaneous leishmaniasis",
+    "Dermatophytosis"
+   ],
+   "questions": [
+    {
+     "prompt": "Which animal was affected?",
+     "options": [
+      "A free-ranging two-toed sloth",
+      "A captive three-toed sloth",
+      "A free-ranging armadillo",
+      "A captive anteater"
+     ],
+     "answer": 0,
+     "explanation": "The case is a systemic Acanthamoeba T17 infection in a free-ranging two-toed sloth."
+    },
+    {
+     "prompt": "Which organs held trophozoites and cysts?",
+     "options": [
+      "Lungs, liver, eye, heart, spleen and stomach",
+      "The skin only",
+      "The brain only",
+      "The kidneys and bladder"
+     ],
+     "answer": 0,
+     "explanation": "Intralesional trophozoites and cysts were found in the lungs, liver, eye, heart, spleen and stomach."
+    },
+    {
+     "prompt": "How long had antimicrobial treatment been given without response?",
+     "options": [
+      "A month",
+      "A week",
+      "Three days",
+      "Six months"
+     ],
+     "answer": 0,
+     "explanation": "There was no response to a month of systemic and topical antimicrobials."
+    }
+   ]
+  },
+  {
+   "id": "58",
+   "diagnosis": "Hoof abscess associated with Strongylus vulgaris",
+   "distractors": [
+    "Laminitis",
+    "White line disease",
+    "Fracture of the distal phalanx"
+   ],
+   "questions": [
+    {
+     "prompt": "What lameness grade was recorded?",
+     "options": [
+      "5 out of 5",
+      "2 out of 5",
+      "3 out of 5",
+      "1 out of 5"
+     ],
+     "answer": 0,
+     "explanation": "The donkey had lameness grade 5 out of 5 on the right forelimb."
+    },
+    {
+     "prompt": "How much pus drained from the abscess?",
+     "options": [
+      "About 3 ml",
+      "About 30 ml",
+      "About 1 ml",
+      "About 10 ml"
+     ],
+     "answer": 0,
+     "explanation": "About a centimetre of sole horn was removed and roughly 3 ml of pus drained from the abscess."
+    },
+    {
+     "prompt": "Which limb was affected?",
+     "options": [
+      "The right forelimb",
+      "The left forelimb",
+      "The right hindlimb",
+      "The left hindlimb"
+     ],
+     "answer": 0,
+     "explanation": "The right forelimb was the lame limb, with a warm hoof and strong digital pulses."
+    }
+   ]
+  },
+  {
+   "id": "59",
+   "diagnosis": "Severe preputial and penile laceration treated by partial phallectomy and penile retroversion",
+   "distractors": [
+    "Paraphimosis from paralysis",
+    "Urethral calculi",
+    "Preputial prolapse"
+   ],
+   "questions": [
+    {
+     "prompt": "What was the injury?",
+     "options": [
+      "A severe ventrocaudal abdominal laceration involving the prepuce and penis",
+      "A simple skin wound on the flank",
+      "A fracture of the pelvis",
+      "A rectal tear"
+     ],
+     "answer": 0,
+     "explanation": "The donkey had a severe ventrocaudal abdominal laceration involving the prepuce and penis, with oedema and cyanotic discoloration of the free part."
+    },
+    {
+     "prompt": "What was ruptured?",
+     "options": [
+      "The preputial laminae",
+      "The urethra only",
+      "The bladder",
+      "The corpus cavernosum"
+     ],
+     "answer": 0,
+     "explanation": "Examination established full-thickness injury to the prepuce and penis with rupture of the preputial laminae."
+    },
+    {
+     "prompt": "Which procedure was performed?",
+     "options": [
+      "Partial phallectomy with penile retroversion",
+      "Complete castration",
+      "Urethrostomy only",
+      "Primary suture without surgery"
+     ],
+     "answer": 0,
+     "explanation": "The surgical approach was partial phallectomy with penile retroversion."
+    }
+   ]
+  },
+  {
+   "id": "60",
+   "diagnosis": "European yew (Taxus baccata) intoxication",
+   "distractors": [
+    "Nitrate poisoning",
+    "Botulism",
+    "Oleander poisoning"
+   ],
+   "questions": [
+    {
+     "prompt": "How were the donkeys found?",
+     "options": [
+      "Both dead with no signs observed beforehand",
+      "One recumbent and one convulsing",
+      "Both with severe diarrhoea",
+      "Both with colic"
+     ],
+     "answer": 0,
+     "explanation": "Both animals were found dead with no signs observed beforehand."
+    },
+    {
+     "prompt": "Which plant was identified in the gastric contents?",
+     "options": [
+      "European yew (Taxus baccata)",
+      "Oleander",
+      "Ragwort",
+      "Bracken"
+     ],
+     "answer": 0,
+     "explanation": "Examination of the gastric contents identified partially digested needles and twigs matching European yew."
+    },
+    {
+     "prompt": "Which methods identified the plant material?",
+     "options": [
+      "Stereomicroscopy, light microscopy and scanning electron microscopy",
+      "PCR",
+      "A toxicological blood assay",
+      "Bacterial culture"
+     ],
+     "answer": 0,
+     "explanation": "Botanical examination under stereomicroscopy, light microscopy and scanning electron microscopy identified the plant material."
+    }
+   ]
   }
  ]
 }

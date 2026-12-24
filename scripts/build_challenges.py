@@ -27,6 +27,11 @@ SPECIES_OF_TYPE = {
     'goat': 'sheep-goats',
     'dog': 'pets',
     'cat': 'pets',
+    'camel': 'camels',
+    'bird': 'poultry',
+    'rabbit': 'rabbits',
+    'exotic': 'wildlife',
+    'other': 'donkeys',
 }
 
 SPECIES_AR = {
@@ -34,6 +39,11 @@ SPECIES_AR = {
     'horses': 'الخيول',
     'sheep-goats': 'الأغنام والماعز',
     'pets': 'الكلاب والقطط',
+    'camels': 'الجمال',
+    'poultry': 'الدواجن',
+    'rabbits': 'الأرانب',
+    'wildlife': 'الحياة البرية',
+    'donkeys': 'الحمير',
 }
 
 
