@@ -36,8 +36,9 @@ import {
 } from '@/lib/dose';
 
 // حاسبة الجرعة: الصفحة دي بتاخد الوزن والحيوان، وبعدين الجرعة (مجم/كجم)
-// والتركيز (مجم/مل) أو قوة القرص (مجم/قرص)، وبتطلع الكمية المطلوبة بالحساب
-// ظاهر خطوة بخطوة. مفيش هنا أي دواء ولا أي جرعة جاهزة: كل رقم طبي بيدخله
+// والتركيز (مجم/مل) أو قوة القرص (مجم/قرص)، وبتطلع الكمية المطلوبة على طول.
+// مفيش خطوات ولا حسابات وسيطة معروضة: النتيجة بس ومعاها ملاحظة التقريب لو
+// التقريب غيّر الرقم. مفيش هنا أي دواء ولا أي جرعة جاهزة: كل رقم طبي بيدخله
 // اللي بيستخدم الصفحة، والصفحة بتحسب بس.
 export function Dose() {
   const [species, setSpecies] = useState('');
@@ -131,8 +132,7 @@ export function Dose() {
             حاسبة الجرعة
           </h1>
           <p className="text-sm text-white/80 leading-relaxed">
-            اكتب الوزن والجرعة والتركيز، والصفحة تحسب الكمية المطلوبة وتوري الحساب كله خطوة
-            بخطوة، مش النتيجة بس.
+            اكتب الوزن والجرعة والتركيز، والكمية المطلوبة تظهر على طول.
           </p>
         </div>
       </section>
@@ -364,63 +364,25 @@ export function Dose() {
             </div>
           </div>
 
-          {/* الحساب */}
+          {/* النتيجة */}
           <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-4">
-            <h2 className="text-sm font-bold text-[var(--ink)] mb-1">الحساب خطوة بخطوة</h2>
-            <p className="text-[11px] text-[var(--muted-ink)] mb-4 leading-relaxed">
-              أربع خطوات: الوزن بالكيلوجرام، الجرعة الكلية بالمجم، الحجم أو عدد الأقراص، والتقريب.
-            </p>
+            <h2 className="text-sm font-bold text-[var(--ink)] mb-3">النتيجة</h2>
 
             {result ? (
               <div className="space-y-3">
-                {result.steps.map((step) => (
-                  <div
-                    key={step.n}
-                    className="rounded-lg border border-[var(--line)] bg-[var(--surface-2)] p-3"
-                  >
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--tint)] text-[11px] font-bold text-[var(--accent-ink)] tabular-nums">
-                        {step.n}
-                      </span>
-                      <span className="text-xs font-semibold text-[var(--ink)]">{step.label}</span>
-                    </div>
-                    <p
-                      dir="ltr"
-                      className="flex flex-wrap items-baseline gap-x-1 gap-y-1 text-left text-sm text-[var(--ink)] leading-relaxed"
-                    >
-                      {step.tokens.map((token, i) => (
-                        <span
-                          key={`${step.n}-${i}`}
-                          className={
-                            /^[×÷=+−-]$/.test(token)
-                              ? 'text-[var(--muted-ink)]'
-                              : /^\d/.test(token)
-                                ? 'font-semibold tabular-nums'
-                                : 'tabular-nums'
-                          }
-                        >
-                          {token}
-                        </span>
-                      ))}
-                    </p>
-                    {step.note && (
-                      <p className="mt-1.5 text-[11px] text-[var(--muted-ink)]">{step.note}</p>
-                    )}
-                  </div>
-                ))}
-
-                <div className="rounded-lg bg-[var(--brand)] p-4 text-white">
-                  <div className="text-[11px] text-white/70 mb-1">النتيجة</div>
+                <div className="rounded-lg bg-[var(--brand)] p-5 text-white">
+                  <div className="text-[11px] text-white/70 mb-1">الكمية المطلوبة</div>
                   <div className="flex items-baseline gap-2">
-                    <span className="text-3xl font-bold tabular-nums">
+                    <span className="text-4xl font-bold tabular-nums">
                       {formatNumber(result.rounded)}
                     </span>
                     <span className="text-sm text-white/80">{result.unit}</span>
                   </div>
-                  <p className="mt-2 text-[11px] text-white/70 leading-relaxed">
-                    الرقم ده ناتج الخطوات الأربعة اللي فوق: {formatNumber(result.totalMg)} مجم على
-                    وزن {formatNumber(result.weightKg)} كجم.
-                  </p>
+                  {result.roundNote && (
+                    <p className="mt-2 text-[11px] text-white/70 leading-relaxed">
+                      {result.roundNote}
+                    </p>
+                  )}
                 </div>
 
                 <div className="flex items-center gap-2">
@@ -431,7 +393,7 @@ export function Dose() {
                     className="border-[var(--line)] text-[var(--ink)]"
                   >
                     {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
-                    {copied ? 'اتنسخ' : 'انسخ الحساب'}
+                    {copied ? 'اتنسخ' : 'انسخ النتيجة'}
                   </Button>
                   {!species && (
                     <span className="text-[11px] text-[var(--muted-ink)]">
@@ -444,8 +406,8 @@ export function Dose() {
               <div className="rounded-lg border border-dashed border-[var(--line)] bg-[var(--surface-2)] p-6 text-center">
                 <p className="text-sm text-[var(--muted-ink)] leading-relaxed">
                   {form === 'liquid'
-                    ? 'اكتب الوزن والجرعة وتركيز المحلول، والحساب هيظهر هنا خطوة بخطوة.'
-                    : 'اكتب الوزن والجرعة وقوة القرص، والحساب هيظهر هنا خطوة بخطوة.'}
+                    ? 'اكتب الوزن والجرعة وتركيز المحلول، والنتيجة تظهر هنا على طول.'
+                    : 'اكتب الوزن والجرعة وقوة القرص، والنتيجة تظهر هنا على طول.'}
                 </p>
               </div>
             )}

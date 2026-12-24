@@ -72,18 +72,6 @@ export interface DoseInput {
   roundStep: number;
 }
 
-export interface DoseStep {
-  n: number;
-  label: string;
-  // المعادلة بتتخزن كأجزاء مرتّبة (رقم، وحدة، علامة) بدل نص واحد: العربي
-  // والإنجليزي في سطر واحد بيتقلبوا مع بعض لو الاتجاه اتساب للعرض، والترتيب
-  // هنا هو اللي بيضمن إن «5 مجم/كجم» تفضل مقروءة بنفس الترتيب في أي مكان.
-  tokens: string[];
-  formula: string;
-  result: string;
-  note?: string;
-}
-
 export interface DoseResult {
   weightKg: number;
   totalMg: number;
@@ -91,7 +79,8 @@ export interface DoseResult {
   rounded: number;
   unit: string;
   roundStep: number;
-  steps: DoseStep[];
+  // ملاحظة التقريب سطر واحد بيظهر مع النتيجة نفسها، مش حسابات وسيطة.
+  roundNote: string;
 }
 
 export function computeDose(input: DoseInput): DoseResult | null {
@@ -113,80 +102,15 @@ export function computeDose(input: DoseInput): DoseResult | null {
   const roundedToZero = rounded === 0 && exact > 0;
   if (roundedToZero) rounded = exact;
 
-  const weightTokens =
-    weightUnit === 'kg'
-      ? [formatNumber(weight), 'كجم']
-      : [formatNumber(weight), unitInfo.label, '×', unitInfo.factor, '=', formatNumber(weightKg), 'كجم'];
+  // ملاحظة التقريب: بتظهر مع النتيجة على طول. لو التقريب مش بيغيّر الرقم
+  // مفيش ملاحظة أصلاً، ولو بيطلّع صفر بنسيب الرقم ونقول السبب بصراحة.
+  const roundNote = roundedToZero
+    ? `أصغر خطوة تقريب في الاختيار كانت ${formatStep(step)} ${unit}، والتقريب عليها كان بيطلّع صفر، فسايبين الرقم زي ما طلع من القسمة.`
+    : Math.abs(rounded - exact) > 1e-9
+      ? `اتقرّب لأقرب ${formatStep(step)} ${unit}، والناتج قبل التقريب ${formatNumber(exact, 4)} ${unit}.`
+      : '';
 
-  const steps: DoseStep[] = [
-    {
-      n: 1,
-      label: 'الوزن بالكيلوجرام',
-      tokens: weightTokens,
-      formula: weightTokens.join(' '),
-      result: `${formatNumber(weightKg)} كجم`,
-      note: weightUnit === 'kg' ? 'الوزن داخل بالكيلوجرام أصلاً، مفيش تحويل' : undefined,
-    },
-    {
-      n: 2,
-      label: 'الجرعة الكلية',
-      tokens: [
-        formatNumber(dosePerKg),
-        'مجم/كجم',
-        '×',
-        formatNumber(weightKg),
-        'كجم',
-        '=',
-        formatNumber(totalMg),
-        'مجم',
-      ],
-      formula: `${formatNumber(dosePerKg)} مجم/كجم × ${formatNumber(weightKg)} كجم = ${formatNumber(totalMg)} مجم`,
-      result: `${formatNumber(totalMg)} مجم`,
-    },
-    {
-      n: 3,
-      label: form === 'liquid' ? 'الحجم المطلوب' : 'عدد الأقراص',
-      tokens:
-        form === 'liquid'
-          ? [formatNumber(totalMg), 'مجم', '÷', formatNumber(concentration), 'مجم/مل', '=', formatNumber(exact), 'مل']
-          : [
-              formatNumber(totalMg),
-              'مجم',
-              '÷',
-              formatNumber(tabletStrength),
-              'مجم/قرص',
-              '=',
-              formatNumber(exact),
-              'قرص',
-            ],
-      formula:
-        form === 'liquid'
-          ? `${formatNumber(totalMg)} مجم ÷ ${formatNumber(concentration)} مجم/مل = ${formatNumber(exact)} مل`
-          : `${formatNumber(totalMg)} مجم ÷ ${formatNumber(tabletStrength)} مجم/قرص = ${formatNumber(exact)} قرص`,
-      result: `${formatNumber(exact)} ${unit}`,
-    },
-    {
-      n: 4,
-      label: 'التقريب',
-      tokens: roundedToZero
-        ? [formatNumber(exact), unit, 'أصغر من', formatStep(step), unit, 'فمفيش تقريب']
-        : [formatNumber(exact), unit, 'لأقرب', formatStep(step), '=', formatNumber(rounded), unit],
-      formula: roundedToZero
-        ? `${formatNumber(exact)} ${unit} أصغر من خطوة ${formatStep(step)} ${unit}، فمفيش تقريب: ${formatNumber(rounded)} ${unit}`
-        : `${formatNumber(exact)} ${unit} لأقرب ${formatStep(step)} = ${formatNumber(rounded)} ${unit}`,
-      result: `${formatNumber(rounded)} ${unit}`,
-      note: roundedToZero
-        ? `أصغر خطوة تقريب في الاختيار كانت ${formatStep(step)} ${unit}، والتقريب عليها كان بيطلّع صفر، فسايبين الرقم زي ما طلع من القسمة.`
-        : Math.abs(rounded - exact) > 1e-9
-          ? `الرقم اتقرّب من ${formatNumber(exact, 4)} لـ ${formatNumber(rounded)}، والفرق ${formatNumber(
-              Math.abs(rounded - exact),
-              4
-            )} ${unit}`
-          : 'الرقم زي ما هو، مفيش تغيير من التقريب',
-    },
-  ];
-
-  return { weightKg, totalMg, exact, rounded, unit, roundStep: step, steps };
+  return { weightKg, totalMg, exact, rounded, unit, roundStep: step, roundNote };
 }
 
 export function doseSummaryText(
@@ -206,11 +130,8 @@ export function doseSummaryText(
     `الجرعة: ${formatNumber(input.dosePerKg)} مجم/كجم`,
     `الشكل: ${formLine}`,
     '',
-    'الحساب:',
-    ...result.steps.map((s) => `${s.n}. ${s.label}: ${s.formula}`),
-    '',
-    `النتيجة: ${formatNumber(result.rounded)} ${result.unit}`,
-    'الحساب رياضة على الأرقام اللي فوق، مش توصية علاجية.',
+    `الكمية المطلوبة: ${formatNumber(result.rounded)} ${result.unit}`,
+    'الرقم رياضة على الأرقام اللي فوق، مش توصية علاجية.',
   ];
   return lines.join('\n');
 }
