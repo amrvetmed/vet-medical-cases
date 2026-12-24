@@ -1,0 +1,1281 @@
+{
+ "_readme": "تحديات الحالات: لكل حالة على الموقع، التشخيص الصح بصيغة قصيرة، وثلاث بدائل، وأسئلة إنجليزي من نص الحالة نفسه. الملف ده مصدر البناء (scripts/build_challenges.py) وبيتقرا مع src/data/cases.json. مفيش سؤال هنا من غير ما يكون جوابه مكتوب في الحالة.",
+ "cases": [
+  {
+   "id": "1",
+   "diagnosis": "Salmonella Typhimurium epididymo-orchitis",
+   "distractors": [
+    "Brucella abortus orchitis",
+    "Traumatic scrotal haematoma",
+    "Caseous lymphadenitis of the scrotum"
+   ],
+   "questions": [
+    {
+     "prompt": "The fever in this bull had not responded to which treatment given over the previous fifteen days?",
+     "options": [
+      "Oxytetracycline and flunixin meglumine",
+      "Penicillin and streptomycin",
+      "Florfenicol",
+      "Sulphadimidine"
+     ],
+     "answer": 0,
+     "explanation": "The history states the fever did not respond to oxytetracycline and flunixin meglumine given over the previous 15 days."
+    },
+    {
+     "prompt": "Which organism was recovered from the testis, epididymis and spleen?",
+     "options": [
+      "Salmonella enterica serovar Typhimurium",
+      "Brucella abortus",
+      "Trueperella pyogenes",
+      "Histophilus somni"
+     ],
+     "answer": 0,
+     "explanation": "Salmonella Typhimurium was recovered from the testis, epididymis and spleen."
+    },
+    {
+     "prompt": "Which virulence genes did the isolate carry?",
+     "options": [
+      "stn, avrA and sopB",
+      "stx1, stx2 and eae",
+      "spvB, spvC and virA",
+      "hlyA, prfA and actA"
+     ],
+     "answer": 0,
+     "explanation": "The report states the isolate carried the virulence genes stn, avrA and sopB."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "diagnosis": "Stump pyometra",
+   "distractors": [
+    "Ovarian remnant syndrome",
+    "Vaginal hyperplasia",
+    "Sertoli cell tumour"
+   ],
+   "questions": [
+    {
+     "prompt": "The dog had been on long-term treatment with which drug before presentation?",
+     "options": [
+      "Tamoxifen",
+      "Methimazole",
+      "Prednisolone",
+      "Ciclosporin"
+     ],
+     "answer": 0,
+     "explanation": "The stump pyometra developed during long-term tamoxifen treatment for sclerosing encapsulating peritonitis."
+    },
+    {
+     "prompt": "What did surgery and hormone testing together show?",
+     "options": [
+      "No ovarian remnant tissue",
+      "A functional ovarian remnant",
+      "Bilateral ovarian tumours",
+      "A uterine stump tumour"
+     ],
+     "answer": 0,
+     "explanation": "No ovarian remnant tissue was identified at surgery, and the hormonal testing and histopathology agreed with that finding."
+    },
+    {
+     "prompt": "Which hormone tests were used to support the absence of ovarian tissue?",
+     "options": [
+      "Anti-Müllerian hormone, progesterone and oestradiol",
+      "Total T4 and TSH",
+      "Cortisol and ACTH",
+      "Bile acids and ammonia"
+     ],
+     "answer": 0,
+     "explanation": "Anti-Müllerian hormone, progesterone and oestradiol testing together with histopathology showed no ovarian tissue."
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "diagnosis": "Cerebral hydatidosis",
+   "distractors": [
+    "Coenurosis (gid)",
+    "Listerial encephalitis",
+    "Pregnancy toxaemia"
+   ],
+   "questions": [
+    {
+     "prompt": "Which set of signs did the lamb show?",
+     "options": [
+      "Anorexia, head tilt, circling, a bilateral positive menace response and stupor",
+      "Blindness with normal mentation",
+      "Head pressing and paddling only",
+      "Nystagmus with facial paralysis"
+     ],
+     "answer": 0,
+     "explanation": "The case lists anorexia, head tilt, circling, bilateral positive menace response and stupor."
+    },
+    {
+     "prompt": "How was the diagnosis confirmed?",
+     "options": [
+      "Parasitology and histopathology after slaughter",
+      "CT scan of the brain",
+      "Serology for Echinococcus",
+      "Cerebrospinal fluid analysis"
+     ],
+     "answer": 0,
+     "explanation": "The lamb was slaughtered and the diagnosis was made by routine parasitology and histopathology."
+    },
+    {
+     "prompt": "The isolate was classified as which strain on phylogenetic analysis?",
+     "options": [
+      "G1",
+      "G6",
+      "G7",
+      "G10"
+     ],
+     "answer": 0,
+     "explanation": "The isolate was classified as a G1 strain, with high homology to G1 strains from Iran and Iraq."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "diagnosis": "Volvulus of the ascending colon",
+   "distractors": [
+    "Pedunculated lipoma strangulation",
+    "Epiploic foramen entrapment",
+    "Gastric dilation and rupture"
+   ],
+   "questions": [
+    {
+     "prompt": "What did rectal palpation find?",
+     "options": [
+      "A dilated large intestine",
+      "A tight band of small intestine",
+      "An empty rectum",
+      "A mass in the pelvic canal"
+     ],
+     "answer": 0,
+     "explanation": "Dilated large intestine was palpated per rectum."
+    },
+    {
+     "prompt": "What did the exploratory laparotomy reveal?",
+     "options": [
+      "Complete volvulus of the ascending colon with mesenteric anomalies",
+      "A pedunculated lipoma",
+      "An epiploic foramen entrapment",
+      "A small colon impaction"
+     ],
+     "answer": 0,
+     "explanation": "The laparotomy found a complete volvulus of the ascending colon with multiple mesenteric abnormalities."
+    },
+    {
+     "prompt": "What did post-mortem examination add?",
+     "options": [
+      "Haemoperitoneum and perforation of the bowel wall",
+      "A ruptured bladder",
+      "Gastric rupture",
+      "A liver abscess"
+     ],
+     "answer": 0,
+     "explanation": "Post-mortem examination found haemoperitoneum and perforation of the bowel wall."
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "diagnosis": "Abomasal ulceration with omental bursitis",
+   "distractors": [
+    "Traumatic reticuloperitonitis",
+    "Abomasal displacement",
+    "Intestinal obstruction"
+   ],
+   "questions": [
+    {
+     "prompt": "How many female buffaloes were included in this report?",
+     "options": [
+      "Twenty",
+      "Five",
+      "Twelve",
+      "Fifty"
+     ],
+     "answer": 0,
+     "explanation": "The history states that twenty female buffaloes were admitted between March 2016 and August 2018."
+    },
+    {
+     "prompt": "Which examination separated omental bursitis from local peritonitis?",
+     "options": [
+      "Abdominal ultrasonography",
+      "Radiography of the abdomen",
+      "Exploratory laparotomy",
+      "Faecal culture"
+     ],
+     "answer": 0,
+     "explanation": "The diagnosis section states that abdominal ultrasonography separated the two sequelae of abomasal ulceration."
+    },
+    {
+     "prompt": "Which sign was recorded in these buffaloes?",
+     "options": [
+      "Mild abdominal distension",
+      "Bloody diarrhoea",
+      "Jaundice",
+      "Fever above 41 C"
+     ],
+     "answer": 0,
+     "explanation": "The listed signs are intermittent appetite, progressive weight loss, mild abdominal distension, chronic toxaemia and dehydration."
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "diagnosis": "Caseous lymphadenitis (Corynebacterium pseudotuberculosis)",
+   "distractors": [
+    "Bovine tuberculosis",
+    "Actinobacillosis (wooden tongue)",
+    "Lymphosarcoma"
+   ],
+   "questions": [
+    {
+     "prompt": "How many cows were affected in the herd of 500?",
+     "options": [
+      "55",
+      "11",
+      "110",
+      "500"
+     ],
+     "answer": 0,
+     "explanation": "The history states 55 cows were affected, about 11 percent of the herd."
+    },
+    {
+     "prompt": "How was the diagnosis confirmed?",
+     "options": [
+      "Bacterial culture and PCR for Corynebacterium pseudotuberculosis",
+      "Serology of the whole herd",
+      "Histopathology only",
+      "Milk culture"
+     ],
+     "answer": 0,
+     "explanation": "The diagnosis was confirmed by bacterial culture and PCR for Corynebacterium pseudotuberculosis."
+    },
+    {
+     "prompt": "Which control measures were used in the herd?",
+     "options": [
+      "Isolation and culling, disinfection of the premises, and an autogenous vaccine",
+      "Vaccination only",
+      "Antibiotic treatment of the whole herd",
+      "No measures were taken"
+     ],
+     "answer": 0,
+     "explanation": "The report lists isolation and culling of affected animals, disinfection, and an autogenous vaccine."
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "diagnosis": "Suppurative meningoencephalitis from chronic otitis (Pseudomonas aeruginosa)",
+   "distractors": [
+    "Listerial encephalitis",
+    "Otitis media alone",
+    "Brain abscess from Trueperella pyogenes"
+   ],
+   "questions": [
+    {
+     "prompt": "Which reflexes were absent on neurological examination?",
+     "options": [
+      "The left eyelid reflex and the left auricular motor reflex",
+      "The right patellar reflex",
+      "Both menace responses",
+      "The withdrawal reflex of the hind limbs"
+     ],
+     "answer": 0,
+     "explanation": "The examination showed absence of the left eyelid and left auricular motor reflexes."
+    },
+    {
+     "prompt": "Which organism was cultured from the central nervous system lesions, the meninges and the inner ear?",
+     "options": [
+      "Pseudomonas aeruginosa",
+      "Escherichia coli",
+      "Trueperella pyogenes",
+      "Staphylococcus aureus"
+     ],
+     "answer": 0,
+     "explanation": "Pure cultures of Pseudomonas aeruginosa were obtained from the suppurative CNS lesions, the meninges and the inner ear."
+    },
+    {
+     "prompt": "How did the infection reach the brain?",
+     "options": [
+      "By direct extension from chronic otitis media and interna",
+      "By haematogenous spread from the lung",
+      "By direct extension from the eye",
+      "Along the optic nerve"
+     ],
+     "answer": 0,
+     "explanation": "The diagnosis states the meningoencephalitis spread directly from chronic otitis media and interna."
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "diagnosis": "Rib and sternal osteomyelitis with endocarditis valvularis thromboticans",
+   "distractors": [
+    "Traumatic reticuloperitonitis",
+    "Bovine respiratory disease",
+    "Septic arthritis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many cows were studied?",
+     "options": [
+      "Five",
+      "Three",
+      "Ten",
+      "Two"
+     ],
+     "answer": 0,
+     "explanation": "Five German Holstein cows, median age 5.5 years, were referred to the clinic."
+    },
+    {
+     "prompt": "Where were the swellings found?",
+     "options": [
+      "On the ribs or the sternum, mostly ribs 8 to 10",
+      "On the mandible",
+      "On the limbs",
+      "On the udder"
+     ],
+     "answer": 0,
+     "explanation": "Round to oval swellings with no skin change were found on the ribs or the sternum, mostly on ribs 8 to 10."
+    },
+    {
+     "prompt": "Which examination identified the endocarditis?",
+     "options": [
+      "Echocardiography",
+      "Radiography of the thorax",
+      "Computed tomography",
+      "Ultrasonography of the abdomen"
+     ],
+     "answer": 0,
+     "explanation": "Ultrasonography of the chest wall and echocardiography identified endocarditis valvularis thromboticans in all five cows."
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "diagnosis": "Obstructive urolithiasis in buffalo calves",
+   "distractors": [
+    "Acute ruminal acidosis",
+    "Cystitis",
+    "Renal failure from nephritis"
+   ],
+   "questions": [
+    {
+     "prompt": "How many buffalo calves were included in the report?",
+     "options": [
+      "Seventy-seven",
+      "Thirty-two",
+      "Forty-five",
+      "Ten"
+     ],
+     "answer": 0,
+     "explanation": "Seventy-seven non-castrated male buffalo calves aged 3 to 10 months were brought to the clinic."
+    },
+    {
+     "prompt": "How many calves had a ruptured bladder?",
+     "options": [
+      "45",
+      "32",
+      "77",
+      "20"
+     ],
+     "answer": 0,
+     "explanation": "Clinical and ultrasonographic examination separated 32 calves with an intact bladder from 45 with a ruptured bladder."
+    },
+    {
+     "prompt": "What confirmed uroperitoneum in the ruptured cases?",
+     "options": [
+      "Free anechoic fluid in the abdomen on ultrasonography",
+      "Radiography of the abdomen",
+      "Urinalysis",
+      "Exploratory laparotomy"
+     ],
+     "answer": 0,
+     "explanation": "Free anechoic fluid in the abdomen confirmed uroperitoneum in the 45 calves with a ruptured bladder."
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "diagnosis": "Ocular squamous cell carcinoma",
+   "distractors": [
+    "Ocular melanoma",
+    "Infectious bovine keratoconjunctivitis",
+    "Squamous papilloma of the eyelid"
+   ],
+   "questions": [
+    {
+     "prompt": "Which eye was affected in this buffalo?",
+     "options": [
+      "The right eye",
+      "The left eye",
+      "Both eyes",
+      "Neither eye, the mass was on the ear"
+     ],
+     "answer": 0,
+     "explanation": "The buffalo was examined with a pink mass and mucoid secretion in the right eye."
+    },
+    {
+     "prompt": "What did cytology from the mass suggest?",
+     "options": [
+      "Squamous cell carcinoma",
+      "Melanoma",
+      "Lymphoma",
+      "Mast cell tumour"
+     ],
+     "answer": 0,
+     "explanation": "Cytology from imprints and fine-needle aspiration showed neoplastic cells suggestive of squamous cell carcinoma."
+    },
+    {
+     "prompt": "How was the diagnosis confirmed?",
+     "options": [
+      "Histopathology of four excised fragments",
+      "Cytology alone",
+      "Bacterial culture",
+      "PCR on the mass"
+     ],
+     "answer": 0,
+     "explanation": "Histopathology of four excised fragments showed squamous epithelial cells proliferating in an invasive pattern."
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "diagnosis": "Trueperella pyogenes acute pneumonia",
+   "distractors": [
+    "Bovine respiratory syncytial virus pneumonia",
+    "Mycoplasma bovis pneumonia",
+    "Pasteurella multocida pneumonia"
+   ],
+   "questions": [
+    {
+     "prompt": "How many calves were affected?",
+     "options": [
+      "Four",
+      "Two",
+      "Six",
+      "Ten"
+     ],
+     "answer": 0,
+     "explanation": "Four Korean native calves were seen with severe respiratory distress."
+    },
+    {
+     "prompt": "Which organism grew from lung tissue in all four calves?",
+     "options": [
+      "Trueperella pyogenes",
+      "Mannheimia haemolytica",
+      "Pasteurella multocida",
+      "Histophilus somni"
+     ],
+     "answer": 0,
+     "explanation": "Lung tissue from all four calves grew white, smooth, glistening colonies identified as Trueperella pyogenes."
+    },
+    {
+     "prompt": "Which test confirmed the organism in every calf?",
+     "options": [
+      "PCR on lung tissue",
+      "Serology",
+      "Blood culture",
+      "Tracheal wash culture"
+     ],
+     "answer": 0,
+     "explanation": "PCR on lung tissue confirmed T. pyogenes in every calf."
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "diagnosis": "Facial and systemic mucormycosis (Lichtheimia corymbifera)",
+   "distractors": [
+    "Actinomycosis of the mandible",
+    "Nasal adenocarcinoma",
+    "Caseous lymphadenitis"
+   ],
+   "questions": [
+    {
+     "prompt": "Which fungus was identified by PCR on tissue from the face?",
+     "options": [
+      "Lichtheimia corymbifera",
+      "Aspergillus fumigatus",
+      "Candida albicans",
+      "Rhizopus microsporus"
+     ],
+     "answer": 0,
+     "explanation": "PCR on tissue from the face identified Lichtheimia corymbifera."
+    },
+    {
+     "prompt": "What did histopathology show?",
+     "options": [
+      "Wide ribbon-like, mostly aseptate fungal hyphae with large areas of necrosis",
+      "Gram-positive cocci in chains",
+      "Acid-fast bacilli",
+      "Eosinophilic cytoplasmic inclusion bodies"
+     ],
+     "answer": 0,
+     "explanation": "Histopathology showed large areas of necrosis with wide ribbon-like, mostly aseptate fungal hyphae consistent with zygomycetes."
+    },
+    {
+     "prompt": "Which sign was recorded in this goat?",
+     "options": [
+      "Almost no airflow from the right nasal passage",
+      "Bilateral blindness",
+      "Bloody diarrhoea",
+      "Jaundice"
+     ],
+     "answer": 0,
+     "explanation": "The listed signs include almost no airflow from the right nasal passage and a draining tract through the skin and hard palate."
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "diagnosis": "Orf virus infection with atypical coronary band lesions",
+   "distractors": [
+    "Foot-and-mouth disease",
+    "Contagious ecthyma of the lips only",
+    "Bacterial foot rot"
+   ],
+   "questions": [
+    {
+     "prompt": "Where were the lesions?",
+     "options": [
+      "Around the coronary bands of all four limbs",
+      "On the lips and mouth only",
+      "On the udder",
+      "Inside the mouth"
+     ],
+     "answer": 0,
+     "explanation": "The sheep had extensive proliferative lesions around the coronary bands of all four limbs rather than the usual lip and mouth."
+    },
+    {
+     "prompt": "What did histology show?",
+     "options": [
+      "Vacuolation and swelling of keratinocytes with eosinophilic cytoplasmic inclusion bodies",
+      "Fungal hyphae invading the epidermis",
+      "Intranuclear inclusion bodies in neurons",
+      "Caseous necrosis with giant cells"
+     ],
+     "answer": 0,
+     "explanation": "Histology showed vacuolation and swelling of keratinocytes in the stratum spinosum with eosinophilic cytoplasmic inclusion bodies."
+    },
+    {
+     "prompt": "How long had the lesions been present?",
+     "options": [
+      "Months without remission",
+      "Two days",
+      "One week",
+      "Exactly one year"
+     ],
+     "answer": 0,
+     "explanation": "The case describes non-resolving lesions with no remission over months."
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "diagnosis": "Coxiella burnetii infection (Q fever)",
+   "distractors": [
+    "Brucella ovis infection",
+    "Chlamydial abortion",
+    "Border disease"
+   ],
+   "questions": [
+    {
+     "prompt": "What proportion of one flock aborted?",
+     "options": [
+      "13.8 percent",
+      "1 percent",
+      "50 percent",
+      "3 percent"
+     ],
+     "answer": 0,
+     "explanation": "Abortions ran from early to late gestation and reached 13.8 percent of one flock and 1 percent of the other."
+    },
+    {
+     "prompt": "What did aborted ewes do immediately after aborting?",
+     "options": [
+      "Showed oestrus and sought the ram",
+      "Became recumbent",
+      "Stopped eating for a week",
+      "Developed nervous signs"
+     ],
+     "answer": 0,
+     "explanation": "Aborted ewes showed oestrus and sought the ram immediately after aborting."
+    },
+    {
+     "prompt": "Which method screened for ten abortifacient pathogens at once?",
+     "options": [
+      "A multiplex real-time PCR with high-resolution melt analysis",
+      "Bacterial culture",
+      "ELISA serology",
+      "Histopathology"
+     ],
+     "answer": 0,
+     "explanation": "A multiplex real-time PCR with high-resolution melt analysis screened vaginal and preputial swabs for ten abortifacient pathogens at once."
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "diagnosis": "Hepatic coccidiosis (Eimeria ninakohlyakimovae)",
+   "distractors": [
+    "Haemonchosis",
+    "Abomasal displacement",
+    "Ruminal acidosis"
+   ],
+   "questions": [
+    {
+     "prompt": "What was the oocyst count per gram of faeces?",
+     "options": [
+      "66,800",
+      "4,600",
+      "6,680",
+      "660"
+     ],
+     "answer": 0,
+     "explanation": "McMaster examination gave 66,800 oocysts per gram and 4,600 nematode eggs per gram."
+    },
+    {
+     "prompt": "What was found in the abomasum at necropsy?",
+     "options": [
+      "It was displaced to the right and markedly distended with watery contents",
+      "It was ruptured",
+      "It contained a trichobezoar",
+      "It showed multiple ulcers"
+     ],
+     "answer": 0,
+     "explanation": "At necropsy the abomasum was displaced to the right and markedly distended with watery contents."
+    },
+    {
+     "prompt": "How was the faecal examination performed?",
+     "options": [
+      "McMaster technique",
+      "Direct smear only",
+      "Faecal culture",
+      "Sedimentation only"
+     ],
+     "answer": 0,
+     "explanation": "Faecal examination by McMaster gave the oocyst and nematode egg counts."
+    }
+   ]
+  },
+  {
+   "id": "47",
+   "diagnosis": "Chronic proliferative rhinitis from Salmonella enterica subsp. diarizonae",
+   "distractors": [
+    "Oestrus ovis nasal bots",
+    "Nasal adenocarcinoma",
+    "Mycoplasma ovipneumoniae pneumonia"
+   ],
+   "questions": [
+    {
+     "prompt": "What did nasal swabs grow on XLD and MacConkey agar?",
+     "options": [
+      "Salmonella-like colonies",
+      "Pasteurella multocida",
+      "Escherichia coli",
+      "Staphylococcus aureus"
+     ],
+     "answer": 0,
+     "explanation": "Nasal swabs grew Salmonella-like colonies on XLD and MacConkey agar."
+    },
+    {
+     "prompt": "Which serovar was it?",
+     "options": [
+      "Salmonella enterica subsp. diarizonae serovar 61:k:1,5,(7)",
+      "Salmonella Enteritidis",
+      "Salmonella Typhimurium",
+      "Salmonella Dublin"
+     ],
+     "answer": 0,
+     "explanation": "The isolate was serotyped as Salmonella enterica subsp. diarizonae serovar 61:k:1,5,(7) and confirmed by PCR."
+    },
+    {
+     "prompt": "Which sign was persistent?",
+     "options": [
+      "Bilateral seromucous nasal discharge with stertorous breathing",
+      "Bloody diarrhoea",
+      "Lameness in all four limbs",
+      "Abortion"
+     ],
+     "answer": 0,
+     "explanation": "The sheep had persistent bilateral seromucous nasal discharge and progressively stertorous breathing."
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "diagnosis": "Brucella infection (ovine epididymitis)",
+   "distractors": [
+    "Toxoplasma abortion",
+    "Campylobacter fetus abortion",
+    "Border disease virus"
+   ],
+   "questions": [
+    {
+     "prompt": "What was found on pasture?",
+     "options": [
+      "Two stillborn lambs",
+      "Two mid-gestation aborted foetuses",
+      "A single mummified lamb",
+      "Three weak lambs"
+     ],
+     "answer": 0,
+     "explanation": "Two stillborn lambs were found on pasture with no history of a rise in abortions or stillbirths in the flock."
+    },
+    {
+     "prompt": "How was Brucella antigen detected in the aspirated amniotic fluid?",
+     "options": [
+      "Immunohistochemistry",
+      "ELISA",
+      "Bacterial culture",
+      "PCR"
+     ],
+     "answer": 0,
+     "explanation": "Brucella antigen was found by immunohistochemistry in the aspirated amniotic fluid in both lambs' airways."
+    },
+    {
+     "prompt": "From which organs was Brucella cultured in both lambs?",
+     "options": [
+      "Stomach, liver and lung",
+      "Kidney and spleen",
+      "Brain and spinal cord",
+      "Intestine and mesenteric lymph nodes"
+     ],
+     "answer": 0,
+     "explanation": "Brucella was cultured from stomach, liver and lung of both lambs."
+    }
+   ]
+  },
+  {
+   "id": "55",
+   "diagnosis": "Ventricular septal defect",
+   "distractors": [
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot"
+   ],
+   "questions": [
+    {
+     "prompt": "How large was the defect?",
+     "options": [
+      "About 10 mm",
+      "About 2 mm",
+      "About 25 mm",
+      "About 5 mm"
+     ],
+     "answer": 0,
+     "explanation": "Echocardiography showed a defect about 10 mm across between the ventricles."
+    },
+    {
+     "prompt": "What was the maximum shunt velocity?",
+     "options": [
+      "1.6 metres per second",
+      "0.6 metres per second",
+      "3.2 metres per second",
+      "2.4 metres per second"
+     ],
+     "answer": 0,
+     "explanation": "There was a left-to-right shunt at a maximum velocity of 1.6 metres per second."
+    },
+    {
+     "prompt": "Which echocardiographic view showed the defect?",
+     "options": [
+      "The five-chamber view",
+      "The four-chamber view",
+      "The short-axis view",
+      "The parasternal long-axis view"
+     ],
+     "answer": 0,
+     "explanation": "Echocardiography in a five-chamber view showed the defect in the supraventricular region behind the aortic valve."
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "diagnosis": "Ocular histoplasmosis (Histoplasma capsulatum)",
+   "distractors": [
+    "Equine recurrent uveitis",
+    "Squamous cell carcinoma of the third eyelid",
+    "Bacterial conjunctivitis"
+   ],
+   "questions": [
+    {
+     "prompt": "Which organism caused the ocular disease?",
+     "options": [
+      "Histoplasma capsulatum",
+      "Aspergillus fumigatus",
+      "Cryptococcus neoformans",
+      "Blastomyces dermatitidis"
+     ],
+     "answer": 0,
+     "explanation": "The diagnosis was Histoplasma capsulatum infection of the eye, confirmed by cytology and two PCR tests."
+    },
+    {
+     "prompt": "Which group did sequencing place the Iranian isolate with?",
+     "options": [
+      "The Hc var. farciminosum group",
+      "The Hc var. capsulatum group",
+      "The Hc var. duboisii group",
+      "It did not group with any known variety"
+     ],
+     "answer": 0,
+     "explanation": "Sequencing and phylogenetic analysis placed the Iranian isolate with the Hc var. farciminosum group."
+    },
+    {
+     "prompt": "Which ocular signs were recorded?",
+     "options": [
+      "Pustular lesions with ocular discharge",
+      "Blindness with a fixed dilated pupil",
+      "Corneal perforation",
+      "Lens luxation"
+     ],
+     "answer": 0,
+     "explanation": "The horse had pustular lesions and ocular discharge, with findings consistent with fungal infection."
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "diagnosis": "Seminoma and leiomyoma in the same testis",
+   "distractors": [
+    "Testicular teratoma",
+    "Equine infectious anaemia",
+    "Hydrocele of the scrotum"
+   ],
+   "questions": [
+    {
+     "prompt": "Which testicle was enlarged?",
+     "options": [
+      "The right",
+      "The left",
+      "Both equally",
+      "Neither"
+     ],
+     "answer": 0,
+     "explanation": "The right testicle was markedly enlarged and firm while the left looked normal."
+    },
+    {
+     "prompt": "How wide were the masses in the right testis?",
+     "options": [
+      "14 cm in total",
+      "4 cm in total",
+      "24 cm in total",
+      "7 cm in total"
+     ],
+     "answer": 0,
+     "explanation": "The right testis held multiple firm lobulated masses occupying about the caudal two-thirds of the parenchyma, 14 cm across in total."
+    },
+    {
+     "prompt": "What two tumours did histopathology find?",
+     "options": [
+      "Seminoma and leiomyoma",
+      "Sertoli cell tumour and seminoma",
+      "Leydig cell tumour and fibroma",
+      "Teratoma and seminoma"
+     ],
+     "answer": 0,
+     "explanation": "Histopathology after bilateral orchiectomy showed a seminoma coexisting with a leiomyoma."
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "diagnosis": "Prepubic tendon rupture with uterine herniation",
+   "distractors": [
+    "Ventral abdominal hernia",
+    "Hydrops allantois",
+    "Twin pregnancy with uterine torsion"
+   ],
+   "questions": [
+    {
+     "prompt": "What grade was the ventral oedema?",
+     "options": [
+      "Grade 3 out of 4",
+      "Grade 1 out of 4",
+      "Grade 2 out of 4",
+      "Grade 4 out of 4"
+     ],
+     "answer": 0,
+     "explanation": "There was grade 3 out of 4 ventral oedema running from the mammary region past the umbilicus."
+    },
+    {
+     "prompt": "Which conditions were excluded before the diagnosis was reached?",
+     "options": [
+      "Hydrops allantois, ventral hernia and twin pregnancy",
+      "Uterine torsion and ruptured bladder",
+      "Peritonitis and hypocalcaemia",
+      "Placentitis and twin pregnancy"
+     ],
+     "answer": 0,
+     "explanation": "Hydrops allantois, ventral hernia and twin pregnancy were excluded before prepubic tendon rupture with uterine herniation was diagnosed."
+    },
+    {
+     "prompt": "Which examinations led to the diagnosis?",
+     "options": [
+      "The clinical picture, rectal palpation and transabdominal ultrasound",
+      "Radiography and blood work",
+      "Laparoscopy",
+      "Rectal palpation alone"
+     ],
+     "answer": 0,
+     "explanation": "The diagnosis came from the clinical picture, rectal palpation and transabdominal ultrasound."
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "diagnosis": "Intratracheal leiomyosarcoma",
+   "distractors": [
+    "Equine asthma (recurrent airway obstruction)",
+    "Tracheal collapse",
+    "Laryngeal hemiplegia"
+   ],
+   "questions": [
+    {
+     "prompt": "How old was the pony mare?",
+     "options": [
+      "13 years",
+      "3 years",
+      "23 years",
+      "8 years"
+     ],
+     "answer": 0,
+     "explanation": "The case is an intratracheal leiomyosarcoma in a 13-year-old German Riding Pony mare."
+    },
+    {
+     "prompt": "What did histopathology of the excised mass show?",
+     "options": [
+      "A non-encapsulated, infiltrative spindle cell tumour in irregular bundles",
+      "A well-encapsulated benign adenoma",
+      "Squamous cell carcinoma",
+      "Lymphoma"
+     ],
+     "answer": 0,
+     "explanation": "Histopathology showed a non-encapsulated, infiltrative tumour of spindle cells in irregular bundles within abundant eosinophilic matrix."
+    },
+    {
+     "prompt": "Which signs did the mare show?",
+     "options": [
+      "Sudden episodes of loud inspiratory and expiratory noise with respiratory distress",
+      "Chronic cough with fever",
+      "Epistaxis after exercise only",
+      "Weight loss with diarrhoea"
+     ],
+     "answer": 0,
+     "explanation": "The mare had sudden episodes of loud inspiratory and expiratory noise, then respiratory distress with flared nostrils and marked abdominal effort."
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "diagnosis": "Chylopericardium with chylothorax and mesothelioma",
+   "distractors": [
+    "Pericardial effusion from haemangiosarcoma",
+    "Congestive heart failure from dilated cardiomyopathy",
+    "Bacterial pericarditis"
+   ],
+   "questions": [
+    {
+     "prompt": "What accumulated around the heart?",
+     "options": [
+      "Milky chyle",
+      "Clear transudate",
+      "Blood",
+      "Purulent exudate"
+     ],
+     "answer": 0,
+     "explanation": "The dog had accumulation of milky chyle around the heart."
+    },
+    {
+     "prompt": "Which veins were thrombosed?",
+     "options": [
+      "Both brachiocephalic veins",
+      "Both jugular veins",
+      "The caudal vena cava",
+      "The pulmonary arteries"
+     ],
+     "answer": 0,
+     "explanation": "Thrombosis of both brachiocephalic veins was present alongside the effusions."
+    },
+    {
+     "prompt": "Which tumour was found as well?",
+     "options": [
+      "Mesothelioma",
+      "Haemangiosarcoma",
+      "Lymphoma",
+      "Chemodectoma"
+     ],
+     "answer": 0,
+     "explanation": "The dog had chylopericardium alongside chylothorax, bilateral brachiocephalic vein thrombosis and mesothelioma."
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "diagnosis": "Diabetes mellitus with spontaneous remission and relapse",
+   "distractors": [
+    "Diabetic ketoacidosis",
+    "Hyperadrenocorticism",
+    "Diabetes insipidus"
+   ],
+   "questions": [
+    {
+     "prompt": "Which reversible triggers were not identified?",
+     "options": [
+      "Dioestrus or pregnancy",
+      "Obesity or pancreatitis",
+      "Steroid treatment",
+      "Infection"
+     ],
+     "answer": 0,
+     "explanation": "No reversible trigger such as dioestrus or pregnancy was identified, which the authors note is what makes remission unusual."
+    },
+    {
+     "prompt": "Which signs were present for two weeks?",
+     "options": [
+      "Polydipsia and periuria",
+      "Vomiting and diarrhoea",
+      "Coughing and sneezing",
+      "Seizures"
+     ],
+     "answer": 0,
+     "explanation": "Polydipsia and periuria had been present for two weeks."
+    },
+    {
+     "prompt": "What did spot glucose checks show as the insulin dose was reduced?",
+     "options": [
+      "Euglycaemia or hypoglycaemia",
+      "Persistent marked hyperglycaemia",
+      "No change at all",
+      "Readings that could not be taken"
+     ],
+     "answer": 0,
+     "explanation": "Spot glucose checks showed euglycaemia or hypoglycaemia as the insulin dose was reduced."
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "diagnosis": "Primary tracheal leiomyoma",
+   "distractors": [
+    "Tracheal collapse",
+    "Laryngeal paralysis",
+    "Tracheal osteochondroma"
+   ],
+   "questions": [
+    {
+     "prompt": "How much of the airway did the mass obstruct?",
+     "options": [
+      "About 90 percent",
+      "About 40 percent",
+      "About 60 percent",
+      "About 20 percent"
+     ],
+     "answer": 0,
+     "explanation": "Bronchoscopy showed an intraluminal mass causing about 90 percent obstruction."
+    },
+    {
+     "prompt": "Between which tracheal rings did the mass run on CT?",
+     "options": [
+      "From the ninth to the fifteenth",
+      "From the second to the fifth",
+      "From the twentieth to the thirtieth",
+      "From the fifth to the eighth"
+     ],
+     "answer": 0,
+     "explanation": "Computed tomography showed the mass running from the ninth to the fifteenth tracheal ring."
+    },
+    {
+     "prompt": "Which sign did the dog show?",
+     "options": [
+      "Inspiratory dyspnoea with cyanotic episodes",
+      "Coughing blood",
+      "Regurgitation after meals",
+      "Hind limb weakness"
+     ],
+     "answer": 0,
+     "explanation": "The dog had inspiratory dyspnoea, tachypnoea and cyanotic episodes."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "diagnosis": "Traumatic entero-cystocele",
+   "distractors": [
+    "Inguinal hernia",
+    "Urethral obstruction from a plug",
+    "Ruptured bladder"
+   ],
+   "questions": [
+    {
+     "prompt": "How large was the abdominal wall defect?",
+     "options": [
+      "3 cm",
+      "1 cm",
+      "6 cm",
+      "10 cm"
+     ],
+     "answer": 0,
+     "explanation": "The bladder and a loop of intestine herniated through a 3 cm defect in the caudal abdominal wall."
+    },
+    {
+     "prompt": "Which organs herniated?",
+     "options": [
+      "The urinary bladder and a loop of intestine",
+      "The liver and spleen",
+      "A loop of intestine only",
+      "The uterus and bladder"
+     ],
+     "answer": 0,
+     "explanation": "An entero-cystocele is herniation of the urinary bladder and a loop of intestine."
+    },
+    {
+     "prompt": "Where did the herniated organs lie?",
+     "options": [
+      "Extra-abdominally in the left femoral area",
+      "Inside the scrotum",
+      "In the thoracic cavity",
+      "In the right inguinal canal"
+     ],
+     "answer": 0,
+     "explanation": "Both organs lay extra-abdominally in the left femoral area."
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "diagnosis": "Methimazole-induced agranulocytosis and anaemia",
+   "distractors": [
+    "Feline leukaemia virus infection",
+    "Aplastic anaemia from oestrogen",
+    "Immune-mediated haemolytic anaemia"
+   ],
+   "questions": [
+    {
+     "prompt": "How long had the cat been on methimazole?",
+     "options": [
+      "Forty days",
+      "Four days",
+      "Fourteen days",
+      "Four months"
+     ],
+     "answer": 0,
+     "explanation": "The cat had been treated with methimazole for hyperthyroidism for forty days."
+    },
+    {
+     "prompt": "Which blood abnormality was found?",
+     "options": [
+      "Severe non-regenerative anaemia with severe neutropenia",
+      "Thrombocytosis",
+      "Marked eosinophilia",
+      "Polycythaemia"
+     ],
+     "answer": 0,
+     "explanation": "The cat had severe non-regenerative anaemia and leukopenia with severe neutropenia and low basophil and eosinophil numbers."
+    },
+    {
+     "prompt": "What happened after the drug was withdrawn?",
+     "options": [
+      "White cell numbers returned completely to normal and red cell numbers rose markedly",
+      "The values stayed low",
+      "The cat needed weekly transfusions",
+      "The values kept falling"
+     ],
+     "answer": 0,
+     "explanation": "White blood cell numbers returned completely to normal and red blood cell numbers rose markedly after the drug was withdrawn."
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "diagnosis": "Slipped capital femoral epiphysis",
+   "distractors": [
+    "Hip dysplasia",
+    "Femoral head fracture",
+    "Legg-Calve-Perthes disease"
+   ],
+   "questions": [
+    {
+     "prompt": "Which breed were the two cats?",
+     "options": [
+      "Maine Coon",
+      "Persian",
+      "Siamese",
+      "British Shorthair"
+     ],
+     "answer": 0,
+     "explanation": "The report covers two neutered male Maine Coon cats."
+    },
+    {
+     "prompt": "What grade of lameness was recorded?",
+     "options": [
+      "Grade 2",
+      "Grade 1",
+      "Grade 3",
+      "Grade 4"
+     ],
+     "answer": 0,
+     "explanation": "Both cats had grade 2 lameness with bilateral pelvic limb muscle atrophy."
+    },
+    {
+     "prompt": "What was absent from the history?",
+     "options": [
+      "Trauma",
+      "Lameness",
+      "Muscle atrophy",
+      "Pain on manipulation"
+     ],
+     "answer": 0,
+     "explanation": "The cats had pelvic limb lameness with no reported history of trauma."
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "diagnosis": "Patent ductus arteriosus",
+   "distractors": [
+    "Ventricular septal defect",
+    "Mitral valve dysplasia",
+    "Aortic stenosis"
+   ],
+   "questions": [
+    {
+     "prompt": "What was the respiratory rate?",
+     "options": [
+      "Above 45 breaths per minute",
+      "Above 25 breaths per minute",
+      "Above 65 breaths per minute",
+      "Above 35 breaths per minute"
+     ],
+     "answer": 0,
+     "explanation": "The cat had tachypnoea with a respiratory rate above 45 breaths per minute while bright and alert."
+    },
+    {
+     "prompt": "What was LVIDd?",
+     "options": [
+      "31.8 mm",
+      "20.8 mm",
+      "13.8 mm",
+      "41.8 mm"
+     ],
+     "answer": 0,
+     "explanation": "LVIDd was 31.8 mm with LVIDs 20.8 mm."
+    },
+    {
+     "prompt": "What was the fractional shortening?",
+     "options": [
+      "34.6 percent",
+      "43.6 percent",
+      "24.6 percent",
+      "54.6 percent"
+     ],
+     "answer": 0,
+     "explanation": "Fractional shortening was 34.6 percent."
+    }
+   ]
+  }
+ ]
+}

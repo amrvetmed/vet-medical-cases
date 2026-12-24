@@ -41,15 +41,13 @@ function dayNumber(dateStr) {
   return Math.floor(Date.UTC(y, m - 1, d) / 86400000);
 }
 
-function loadQuestions() {
-  const dir = join(ROOT, 'public', 'data', 'questions');
+function loadChallenges() {
+  const dir = join(ROOT, 'public', 'data', 'challenges');
   const out = [];
   for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
     const data = JSON.parse(readFileSync(join(dir, file), 'utf8'));
-    for (const system of data.systems) {
-      for (const q of system.questions) {
-        out.push({ ...q, species: data.species, speciesAr: data.speciesAr, systemKey: system.key, systemAr: system.ar });
-      }
+    for (const ch of data.challenges) {
+      out.push({ ...ch, speciesAr: data.speciesAr });
     }
   }
   out.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
@@ -68,31 +66,21 @@ function main() {
   );
   const date = args.date || cairoDate();
   const n = dayNumber(date);
-  const questions = loadQuestions();
-  const cases = loadCases();
-  // يوم سؤال ويوم حالة بالتبادل.
-  const isQuestion = args.kind ? args.kind === 'question' : n % 2 === 0;
-
-  let payload;
-  if (isQuestion && questions.length) {
-    const q = questions[(n * 7 + hash32(date)) % questions.length];
-    payload = {
-      count: 1,
-      title: 'سؤال اليوم',
-      body: `${q.prompt} — ${q.speciesAr} · ${q.systemAr}`,
-      url: `${BASE}bank/?species=${encodeURIComponent(q.species)}&system=${encodeURIComponent(q.systemKey)}&q=${encodeURIComponent(q.id)}`,
-      tag: 'vetmed-daily-question',
-    };
-  } else {
-    const c = cases[(n * 5 + hash32(date)) % cases.length];
-    payload = {
-      count: 1,
-      title: 'حالة اليوم',
-      body: `${c.titleEn || c.title} — ${c.animalTypeAr || ''}`.trim(),
-      url: `${BASE}cases/${c.id}/`,
-      tag: 'vetmed-daily-case',
-    };
+  // إشعار اليوم بيفتح تحدي حالة: الحالة من غير تشخيص، واللي بيقرأ يقول
+  // التشخيص، وبعدها الشرح خطوة خطوة وأسئلة على نفس الحالة.
+  const challenges = loadChallenges();
+  if (!challenges.length) {
+    console.log(JSON.stringify({ date, count: 0 }, null, 2));
+    return;
   }
+  const ch = challenges[(n + hash32(date)) % challenges.length];
+  const payload = {
+    count: 1,
+    title: 'تحدي حالة اليوم',
+    body: `${ch.titleAr} — ${ch.speciesAr}. التشخيص إيه؟`,
+    url: `${BASE}cards/?species=${encodeURIComponent(ch.species)}&case=${encodeURIComponent(ch.id)}`,
+    tag: 'vetmed-daily-case',
+  };
 
   console.log(JSON.stringify({ date, ...payload }, null, 2));
 }

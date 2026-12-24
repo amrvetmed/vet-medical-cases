@@ -6,7 +6,7 @@ const CACHE = 'vetmed-' + VERSION;
 const DATA_CACHE = 'vetmed-data-v1';
 const DATA_PATHS = ['/data/drugs-index.json', '/data/drug-doses.json'];
 // حقول السجل: ملف لكل حرف، وبيتكاشف أول ما منتج من الحرف ده يتفتح.
-const DATA_PREFIXES = ['/data/drug-details/', '/data/questions/'];
+const DATA_PREFIXES = ['/data/drug-details/', '/data/questions/', '/data/challenges/'];
 const PRECACHE = __PRECACHE__;
 const SHELL = '__SHELL__';
 const OFFLINE = '__OFFLINE__';
