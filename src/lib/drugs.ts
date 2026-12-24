@@ -1,11 +1,18 @@
 // بيانات الأدوية: الفهرس بيتحمّل وقت ما حد يفتح صفحة /drugs بس، والجرعات
 // بتيجي من ملف تاني لوحده (public/data/drug-doses.json) عشان تتضاف من غير
 // ما الفهرس أو الكود يتلمسوا.
+//
+// الفهرس فيه مصدرين: القايمة القديمة (ECMI) وسجل هيئة الدواء المصرية (EDA).
+// الملف اللي بيتحمّل مضغوط شوية (الشركات والأشكال بأرقام)، وبيتفك هنا مرة
+// واحدة عند التحميل، فباقي الصفحة بتشتغل على الشكل العادي ده.
 
 export interface DrugIngredient {
   n: string;
   s: string;
 }
+
+// سبب إن التركيز اللي المصدر كتبه مش سليم. الصفحة هي اللي بتكتب النص.
+export type DrugSuspectReason = "zero" | "missing" | "implausible";
 
 export interface DrugProduct {
   id: string;
@@ -13,6 +20,15 @@ export interface DrugProduct {
   g: DrugIngredient[];
   f: string;
   m: string;
+  // مصدر الصف: القايمة القديمة أو سجل هيئة الدواء.
+  src: "ecmi" | "eda";
+  // التركيز في السجل مكسور (٠ جم/كجم أو فاضي). القيمة اللي معروضة هي اللي
+  // المصدر كتبها بالحرف، مش تصحيح.
+  suspect?: boolean;
+  suspectReason?: DrugSuspectReason;
+  // التركيب اللي سجل هيئة الدواء بيكتبه، لما يختلف عن التركيب اللي عندنا
+  // للمنتج نفسه. بيتعرض جنب التركيب الأول، مش بدله.
+  reg?: string;
 }
 
 export interface DrugForm {
@@ -21,13 +37,43 @@ export interface DrugForm {
   n: number;
 }
 
+export interface DrugSource {
+  id: "ecmi" | "eda";
+  name: string;
+  url: string;
+  note: string;
+  rows: number | null;
+  products: number;
+}
+
 export interface DrugIndex {
   generated: string;
-  source: { name: string; url: string; note: string };
-  counts: { rowsInSource: number; products: number };
+  sources: DrugSource[];
+  counts: {
+    products: number;
+    bySource: Record<string, number>;
+    suspectStrength: number;
+  };
   forms: DrugForm[];
   makers: string[];
   items: DrugProduct[];
+}
+
+// الشكل اللي في الملف: الشركة والشكل الدوائي أرقام في makers وforms.
+interface RawDrugItem {
+  id: string;
+  t: string;
+  g: { n: string; s?: string }[];
+  f: number;
+  m: number;
+  src: "ecmi" | "eda";
+  suspect?: boolean;
+  suspectReason?: DrugSuspectReason;
+  reg?: string;
+}
+
+interface RawDrugIndex extends Omit<DrugIndex, "items"> {
+  items: RawDrugItem[];
 }
 
 // الجرعة بتيجي هنا لما مصدر منشور ينص عليها، ومعاها سطر المصدر.
@@ -47,7 +93,20 @@ const BASE = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 export async function loadDrugIndex(): Promise<DrugIndex> {
   const res = await fetch(`${BASE}data/drugs-index.json`, { cache: "force-cache" });
   if (!res.ok) throw new Error(`drugs index ${res.status}`);
-  return (await res.json()) as DrugIndex;
+  const raw = (await res.json()) as RawDrugIndex;
+  return {
+    ...raw,
+    items: raw.items.map((it) => ({
+      id: it.id,
+      t: it.t,
+      g: it.g.map((i) => ({ n: i.n, s: i.s ?? "" })),
+      f: raw.forms[it.f]?.f ?? "",
+      m: raw.makers[it.m] ?? "",
+      src: it.src,
+      ...(it.suspect ? { suspect: true, suspectReason: it.suspectReason ?? "missing" } : {}),
+      ...(it.reg ? { reg: it.reg } : {}),
+    })),
+  };
 }
 
 // ملف الجرعات اختياري: لو مش موجود أو فاضي، الصفحة بتعرض خانة فاضية
@@ -84,8 +143,16 @@ export function normalize(text: string): string {
     .trim();
 }
 
+// القايمة بقت ٥٦٠٠+ منتج، فمفتاح البحث بيتحسب مرة واحدة لكل منتج وبيتخزن،
+// بدل ما يتحسب من الأول مع كل حرف بيكتبه المستخدم.
+const keyCache = new WeakMap<DrugProduct, string>();
+
 export function searchKey(p: DrugProduct): string {
-  return normalize(`${p.t} ${p.g.map((i) => i.n).join(" ")}`);
+  const cached = keyCache.get(p);
+  if (cached !== undefined) return cached;
+  const key = normalize(`${p.t} ${p.g.map((i) => i.n).join(" ")}`);
+  keyCache.set(p, key);
+  return key;
 }
 
 export function matchProducts(items: DrugProduct[], query: string, form: string): DrugProduct[] {
@@ -100,4 +167,11 @@ export function matchProducts(items: DrugProduct[], query: string, form: string)
 
 export function formLabel(forms: DrugForm[], form: string): string {
   return forms.find((x) => x.f === form)?.ar || form;
+}
+
+// نص سبب التركيز المكسور، زي ما السجل كتبه بالحرف.
+export function suspectLabel(reason?: DrugSuspectReason): string {
+  if (reason === "zero") return "السجل مكتوب فيه تركيز صفر";
+  if (reason === "implausible") return "التركيز بالوحدات في السجل مش منطقي";
+  return "مفيش تركيز رقمي في السجل";
 }

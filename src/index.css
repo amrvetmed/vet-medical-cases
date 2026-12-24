@@ -385,6 +385,8 @@
   --danger-bg: #fdf0f0;
   --danger-line: #f3c2c2;
   --warn-bg: #fff8e1;
+  --warn-ink: #8a5a12;
+  --warn-line: #ecd9a6;
   --ok-ink: #14532d;
   --figure-bg: #ffffff;
   color-scheme: light;
@@ -408,6 +410,8 @@
   --danger-bg: #33191a;
   --danger-line: #6b2b2b;
   --warn-bg: #332b16;
+  --warn-ink: #f2cf8a;
+  --warn-line: #5a4a26;
   --ok-ink: #9ee6b8;
   --figure-bg: #f3f7f5;
   color-scheme: dark;

@@ -1,6 +1,7 @@
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import {
   AlertCircle,
+  AlertTriangle,
   Calculator,
   ChevronDown,
   Info,
@@ -28,6 +29,7 @@ import {
   loadDrugDoses,
   loadDrugIndex,
   matchProducts,
+  suspectLabel,
   type DrugDose,
   type DrugIndex,
   type DrugProduct,
@@ -37,7 +39,8 @@ import {
 // بيطرية مصرية منشورة. الصفحة دي مش بتقترح جرعات: كل منتج معروض بتركيبه
 // وشكله وشركته، وخانة الجرعة فاضية ومكتوب فيها إن مفيش جرعة مسجلة، إلا لو
 // مصدر منشور بينص عليها — وساعتها بتظهر مع سطر المصدر.
-// الفهرس (٩٤٣ منتج) بيتحمّل وقت فتح الصفحة دي بس، ومش جزء من أي صفحة تانية.
+// الفهرس (القايمة القديمة + سجل هيئة الدواء) بيتحمّل وقت فتح الصفحة دي بس،
+// ومش جزء من أي صفحة تانية.
 
 const PAGE_SIZE = 24;
 
@@ -256,27 +259,43 @@ export function Drugs() {
                 مصدر البيانات
               </p>
               <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
-                {index.source.name}: جدول عام من {index.counts.rowsInSource} صف، عرضنا منه{' '}
-                {index.counts.products} منتج. المصدر ده جهة صناعية، مش سجل رسمي، ومكتوب من غير
-                تاريخ، فمفيش هنا أي دلالة على اعتماد أو تسجيل رسمي.{' '}
-                <a
-                  className="underline decoration-dotted"
-                  href={index.source.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  صفحة المصدر
-                </a>
-                . البيانات زي ما المصدر كتبها، ومن غير أي تعديل على الأسماء أو التركيزات.
+                القايمة دي من مصدرين، وكل حاجة فيها مكتوبة زي ما المصدر كتبها من غير أي تعديل على
+                الأسماء ولا التركيزات:
+              </p>
+              {index.sources.map((s) => (
+                <p key={s.id} className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                  <span className="font-semibold text-[var(--ink)]">{s.name}</span>: {s.products}{' '}
+                  منتج
+                  {s.rows ? ` من جدول ${s.rows} صف` : ''}. {s.note}{' '}
+                  <a
+                    className="underline decoration-dotted"
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    صفحة المصدر
+                  </a>
+                  .
+                </p>
+              ))}
+              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                المنتجات اللي كانت على الموقع فضلت زي ما هي، وسجل هيئة الدواء اتضاف عليها. اللي
+                اتشال بس هو المتكرر: نفس الاسم التجاري ونفس الشركة. الاسم اللي مختلف بيفضل منتج
+                تاني حتى لو نفس المادة الفعالة.
+              </p>
+              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                السجل صفحة بحث عامة، مفيهاش خانة بتقول المنتج مقبول ولا موقوف، فوجود المنتج هنا
+                معناه إنه مكتوب في السجل، مش تأكيد على حاجة تانية، ومفيش هنا أي دلالة على اعتماد
+                أو توصية.
+              </p>
+              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                {index.counts.suspectStrength} منتج من اللي في السجل خانة التركيز فيهم مكسورة
+                (٠ جم/كجم، أو فاضية). القيمة معروضة زي ما السجل كتبها ومعلَّم عليها «تركيز غير
+                موثّق»، ومفيش أي رقم اتخمّن أو اتصلّح.
               </p>
               <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
                 الجرعات مساحة منفصلة: مفيش أي منتج هنا معاه جرعة لحد دلوقتي، وخانة الجرعة بتفضل
                 ظاهرة وفاضية لحد ما تتضاف بخط المصدر بتاعها.
-              </p>
-              <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
-                التحقق من سجل هيئة الدواء المصرية لسه ما تمّش: السجل بيسأل كود صورة لكل منتج،
-                وجرّبت مرتين على منتج واحد فرجع «No Data Found» من غير ما أتأكد إن ده غياب حقيقي
-                ولا إعداد بحث ناقص، فمفيش هنا أي تأكيد على إن المنتج مسجّل.
               </p>
             </div>
           )}
@@ -301,6 +320,9 @@ function DrugCard({
         <h2 className="text-base font-bold text-[var(--ink)] leading-snug" dir="ltr">
           {product.t}
         </h2>
+        <span className="shrink-0 rounded-full border border-[var(--line)] bg-[var(--surface-2)] px-2 py-0.5 text-[10px] text-[var(--muted-ink)]">
+          {product.src === 'eda' ? 'سجل هيئة الدواء' : 'قايمة ECMI'}
+        </span>
       </div>
 
       <dl className="mt-2 space-y-1 text-xs">
@@ -316,6 +338,15 @@ function DrugCard({
             ))}
           </dd>
         </div>
+        {product.suspect && (
+          <div className="flex items-start gap-1.5 rounded-lg border border-[var(--warn-line)] bg-[var(--warn-bg)] px-2 py-1.5">
+            <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[var(--warn-ink)]" />
+            <p className="text-[11px] leading-relaxed text-[var(--warn-ink)]">
+              تركيز غير موثّق: {suspectLabel(product.suspectReason)}. اللي مكتوب فوق هو اللي السجل
+              كتبه بالحرف، من غير تصحيح.
+            </p>
+          </div>
+        )}
         <div className="flex gap-1.5">
           <dt className="shrink-0 text-[var(--muted-ink)]">الشكل:</dt>
           <dd className="text-[var(--ink)]">
@@ -334,6 +365,15 @@ function DrugCard({
           </dd>
         </div>
       </dl>
+
+      {product.reg && (
+        <p className="mt-2 text-[11px] leading-relaxed text-[var(--muted-ink)]">
+          سجل هيئة الدواء بيكتب التركيب:{' '}
+          <span className="text-[var(--ink)]" dir="ltr">
+            {product.reg}
+          </span>
+        </p>
+      )}
 
       {dose ? (
         <div className="mt-3 rounded-lg border border-[var(--line)] bg-[var(--surface-2)] p-2.5">
