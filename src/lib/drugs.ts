@@ -222,9 +222,17 @@ export function searchKey(p: DrugProduct): string {
   return key;
 }
 
-export function matchProducts(items: DrugProduct[], query: string, form: string): DrugProduct[] {
+// الفلترة بفلتر الشكل وبفلتر الشركة (رقم الشركة في القايمة)، والبحث الحر
+// فوقهم. company = null معناها كل الشركات.
+export function matchProducts(
+  items: DrugProduct[],
+  query: string,
+  form: string,
+  company: number | null = null
+): DrugProduct[] {
   const terms = normalize(query).split(" ").filter(Boolean);
   return items.filter((p) => {
+    if (company !== null && p.mi !== company) return false;
     if (form && form !== "all" && p.f !== form) return false;
     if (!terms.length) return true;
     const key = searchKey(p);

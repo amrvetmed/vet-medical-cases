@@ -11,7 +11,6 @@ import {
   ShieldQuestion,
   X,
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
 // الحاسبة بتتحمّل أول ما درجها يتفتح، مش مع فتح الصفحة: الصفحة تفضل خفيفة
 // لحد ما حد يطلب الحاسبة فعلاً.
 const DoseCalculator = lazy(() =>
@@ -59,7 +58,9 @@ export function Drugs() {
   // الدرجين مقفولين في الأول، وكل واحد بيتفتح لوحده.
   const [calcOpen, setCalcOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [companiesOpen, setCompaniesOpen] = useState(false);
+  // فلتر الشركة: 'all' معناها كل الشركات، وغير كده مفتاح الشركة المختارة.
+  const [companyKey, setCompanyKey] = useState('all');
+  const [companyPickerOpen, setCompanyPickerOpen] = useState(false);
   const [companyQuery, setCompanyQuery] = useState('');
 
   useEffect(() => {
@@ -84,23 +85,37 @@ export function Drugs() {
 
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [query, form]);
-
-  const results = useMemo(() => {
-    if (!index) return [];
-    return matchProducts(index.items, query, form);
-  }, [index, query, form]);
-
-  const shown = results.slice(0, visible);
+  }, [query, form, companyKey]);
 
   // الشركات بتيجي من نفس المنتجات المحمّلة، مفيش تحميل زيادة.
   const companies = useMemo(() => (index ? listCompanies(index.items) : []), [index]);
+  const selectedCompany = useMemo(
+    () => companies.find((c) => c.key === companyKey) ?? null,
+    [companies, companyKey]
+  );
   const shownCompanies = useMemo(() => {
     const q = companyQuery.trim().toLowerCase();
     if (!q) return companies;
     return companies.filter((c) => c.name.toLowerCase().includes(q));
   }, [companies, companyQuery]);
-  const hasQuery = query.trim().length > 0 || (form !== 'all' && form !== '');
+
+  const results = useMemo(() => {
+    if (!index) return [];
+    return matchProducts(index.items, query, form, selectedCompany?.makerIndex ?? null);
+  }, [index, query, form, selectedCompany]);
+
+  const shown = results.slice(0, visible);
+
+  const formFiltered = form !== 'all' && form !== '';
+  const hasQuery = query.trim().length > 0 || formFiltered || selectedCompany !== null;
+
+  const clearFilters = () => {
+    setQuery('');
+    setForm('all');
+    setCompanyKey('all');
+    setCompanyQuery('');
+    setCompanyPickerOpen(false);
+  };
 
   return (
     <div className="min-h-screen pt-20 pb-24">
@@ -147,7 +162,7 @@ export function Drugs() {
             title="البحث في الأدوية"
             hint={
               index
-                ? `${index.items.length} منتج في القايمة، بالاسم التجاري أو بالمادة الفعالة`
+                ? `${index.items.length} منتج في القايمة، ${companies.length} شركة. ابحث بالاسم أو بالمادة الفعالة، واضغط على الشركة تحصر البحث فيها`
                 : 'ابحث بالاسم التجاري أو بالمادة الفعالة'
             }
             icon={<Search className="w-5 h-5 text-[#49c48c]" />}
@@ -190,19 +205,118 @@ export function Drugs() {
               </SelectContent>
             </Select>
 
+            {/* فلتر الشركة: جوّا البحث نفسه، جنب فلتر الشكل. تختار شركة،
+                والبحث والنتايج والعدد كلهم يتحصروا عليها، و× بترجّع الكل. */}
+            <div className="flex items-center gap-1 rounded-lg border border-[var(--line)] bg-[var(--surface)] px-1">
+              <button
+                type="button"
+                onClick={() => setCompanyPickerOpen((v) => !v)}
+                aria-expanded={companyPickerOpen}
+                aria-controls="company-filter"
+                className="flex flex-1 items-center gap-2 px-2 py-2.5 text-sm"
+              >
+                <Building2 className="w-4 h-4 shrink-0 text-[#49c48c]" />
+                <span
+                  className={`flex-1 text-start ${selectedCompany ? 'text-[var(--ink)]' : 'text-[var(--muted-ink)]'}`}
+                  dir={selectedCompany ? 'ltr' : undefined}
+                >
+                  {selectedCompany ? selectedCompany.name : 'كل الشركات'}
+                </span>
+                <ChevronDown
+                  className={`w-4 h-4 shrink-0 text-[var(--muted-ink)] transition-transform ${
+                    companyPickerOpen ? 'rotate-180' : ''
+                  }`}
+                />
+              </button>
+              {selectedCompany && (
+                <button
+                  type="button"
+                  onClick={() => setCompanyKey('all')}
+                  aria-label="شيل فلتر الشركة"
+                  className="rounded-full p-1.5 text-[var(--muted-ink)] hover:text-[var(--ink)]"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+
+            {companyPickerOpen && (
+              <div
+                id="company-filter"
+                className="space-y-2 rounded-lg border border-[var(--line)] bg-[var(--surface-2)] p-2"
+              >
+                <div className="relative">
+                  <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--muted-ink)]" />
+                  <Input
+                    placeholder="ابحث باسم الشركة"
+                    value={companyQuery}
+                    onChange={(e) => setCompanyQuery(e.target.value)}
+                    className="pr-9 border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
+                    aria-label="ابحث باسم الشركة"
+                  />
+                </div>
+                <p className="text-[11px] text-[var(--muted-ink)]">
+                  {companyQuery.trim()
+                    ? `${shownCompanies.length} شركة مطابقة`
+                    : `${companies.length} شركة`}
+                </p>
+                <ul className="max-h-[45vh] space-y-1 overflow-y-auto">
+                  <li>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setCompanyKey('all');
+                        setCompanyPickerOpen(false);
+                      }}
+                      className={`flex w-full items-center justify-between gap-2 rounded-lg px-2 py-2 text-sm hover:bg-[var(--tint)] ${
+                        selectedCompany ? 'text-[var(--ink)]' : 'font-semibold text-[#1f7a55]'
+                      }`}
+                    >
+                      <span>كل الشركات</span>
+                      {index && <span className="text-[11px] text-[var(--muted-ink)]">{index.items.length}</span>}
+                    </button>
+                  </li>
+                  {shownCompanies.slice(0, 60).map((c) => (
+                    <li key={c.key}>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setCompanyKey(c.key);
+                          setCompanyPickerOpen(false);
+                        }}
+                        className={`flex w-full items-center justify-between gap-2 rounded-lg px-2 py-2 text-sm hover:bg-[var(--tint)] ${
+                          companyKey === c.key ? 'font-semibold text-[#1f7a55]' : 'text-[var(--ink)]'
+                        }`}
+                      >
+                        <span dir="ltr" className="truncate text-start">
+                          {c.name}
+                        </span>
+                        <span className="shrink-0 text-[11px] text-[var(--muted-ink)]">{c.count}</span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+                {shownCompanies.length > 60 && (
+                  <p className="text-[11px] text-[var(--muted-ink)]">
+                    بتشوف أول ٦٠ شركة. اكتب حرفين من الاسم توصل أسرع.
+                  </p>
+                )}
+              </div>
+            )}
+
             {index && (
               <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-ink)]">
-                <span>{hasQuery ? `${results.length} منتج مطابق` : `${index.items.length} منتج`}</span>
+                <span>
+                  {query.trim() ? `${results.length} منتج مطابق` : `${results.length} منتج`}
+                  {selectedCompany ? ` في ${selectedCompany.name}` : ''}
+                </span>
                 {hasQuery && (
                   <button
                     type="button"
-                    onClick={() => {
-                      setQuery('');
-                      setForm('all');
-                    }}
-                    className="underline decoration-dotted"
+                    onClick={clearFilters}
+                    className="rounded-full border border-[var(--line)] px-2.5 py-1 text-[11px] text-[var(--ink)]"
                   >
-                    امسح البحث
+                    امسح الفلاتر
                   </button>
                 )}
               </div>
@@ -232,7 +346,8 @@ export function Drugs() {
             <div className="rounded-xl border border-dashed border-[var(--line)] bg-[var(--surface-2)] p-6 text-center space-y-2">
               <p className="text-sm text-[var(--ink)]">مفيش منتج بالاسم ده في القايمة.</p>
               <p className="text-xs text-[var(--muted-ink)] leading-relaxed">
-                جرّب اسم أقصر، أو اكتب المادة الفعالة بدل الاسم التجاري، أو شيل فلتر الشكل.
+                جرّب اسم أقصر، أو اكتب المادة الفعالة بدل الاسم التجاري، أو شيل فلتر الشكل
+                أو فلتر الشركة.
               </p>
               {hasArabic(query) && (
                 <p className="text-xs text-[var(--muted-ink)] leading-relaxed">
@@ -258,56 +373,6 @@ export function Drugs() {
               شوف {Math.min(PAGE_SIZE, results.length - shown.length)} كمان
             </button>
           )}
-          </Drawer>
-
-          {/* درج الشركات: تختار شركة وتشوف منتجاتها، والبحث جوّاها. */}
-          <Drawer
-            id="companies-panel"
-            title="الشركات"
-            hint={
-              index ? `${companies.length} شركة في القايمة، اختار واحدة تشوف منتجاتها` : 'اختار شركة'
-            }
-            icon={<Building2 className="w-5 h-5 text-[#49c48c]" />}
-            open={companiesOpen}
-            onToggle={() => setCompaniesOpen((v) => !v)}
-          >
-            <div className="space-y-3">
-              <div className="relative">
-                <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 text-[var(--muted-ink)]" />
-                <Input
-                  placeholder="ابحث باسم الشركة"
-                  value={companyQuery}
-                  onChange={(e) => setCompanyQuery(e.target.value)}
-                  className="pr-10 border-[var(--line)] focus:border-[#49c48c] focus:ring-[#49c48c]"
-                  aria-label="ابحث باسم الشركة"
-                />
-              </div>
-              <p className="text-xs text-[var(--muted-ink)]">
-                {companyQuery.trim() ? `${shownCompanies.length} شركة مطابقة` : `${companies.length} شركة`}
-              </p>
-              <ul className="max-h-[60vh] space-y-1 overflow-y-auto">
-                {shownCompanies.slice(0, 60).map((c) => (
-                  <li key={c.key}>
-                    <Link
-                      to={`/drugs/company/${c.key}`}
-                      className="flex items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-sm text-[var(--ink)] hover:bg-[var(--tint)]"
-                    >
-                      <span dir="ltr" className="text-start">
-                        {c.name}
-                      </span>
-                      <span className="shrink-0 text-[11px] text-[var(--muted-ink)]">
-                        {c.count}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              {shownCompanies.length > 60 && (
-                <p className="text-[11px] text-[var(--muted-ink)]">
-                  بتشوف أول ٦٠ شركة. اكتب حرفين من الاسم توصل أسرع.
-                </p>
-              )}
-            </div>
           </Drawer>
 
           {/* التنبيه والمصدر */}
