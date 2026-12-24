@@ -10,6 +10,13 @@ on:
   # 12:00 و16:00 و20:00 بتوقيت القاهرة (10:00 و14:00 و18:00 UTC).
   # كل تشغيل بيقرا فهرس متولّد من جديد، وبيبعت اللي نزل من آخر تشغيل بس،
   # وبسقف صغير عشان اليوم اللي فيه كذا عنصر ما ينزلش كدفعة إشعارات واحدة.
+  # النشر هو المشغّل الأساسي: أي نشر على main بيشغّل الإشعار، وده اللي
+  # بيشتغل فعلاً على الريبو ده. الكرون فاضل كاحتياطي لو جيت هب صحّى
+  # المجدول. الاتنين بيقروا نفس الحالة ونفس السقف، فاللي يسبق يبعت والتاني
+  # بيلاقي مفيش جديد.
+  workflow_run:
+    workflows: ["Deploy to GitHub Pages"]
+    types: [completed]
   schedule:
     - cron: '0 10,14,18 * * *'
   # التشغيل اليدوي: بيسأل عن المشتركين وبيبعت إشعار تجريبي.
@@ -36,12 +43,18 @@ concurrency:
 
 jobs:
   notify:
-    if: github.event_name == 'schedule'
+    if: >-
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.workflow_run.head_sha || github.ref }}
           fetch-depth: 0
 
       - name: Setup Node
@@ -215,12 +228,25 @@ jobs:
           git checkout -- src/data/added-index.ts
           git checkout -q -f "$HEAD_SHA"
 
+      - name: Restore the last notified index
+        id: state
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/notify-state.ts
+          key: notify-state-${{ github.run_id }}-catchup
+          restore-keys: notify-state-
+
       - name: Work out what is new
+        id: diff
         run: |
-          node scripts/notify-new.mjs /tmp/old-index.ts /tmp/new-index.ts > /tmp/payload.json
+          node scripts/notify-new.mjs /tmp/old-index.ts /tmp/new-index.ts --cap 3 --state /tmp/notify-state.ts > /tmp/payload.json
           cat /tmp/payload.json
+          COUNT=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/payload.json','utf8')).count)")
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          echo "new content: $COUNT"
 
       - name: Send the notification
+        if: steps.diff.outputs.count != '0'
         env:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
@@ -232,6 +258,17 @@ jobs:
           npm i web-push@3 > /dev/null
           cp "$GITHUB_WORKSPACE/scripts/send-push.mjs" /tmp/pushsend/
           node /tmp/pushsend/send-push.mjs
+
+      - name: Keep the state file present
+        if: always()
+        run: touch /tmp/notify-state.ts
+
+      - name: Remember what was notified
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/notify-state.ts
+          key: notify-state-${{ github.run_id }}-catchup
 
   # حذف اشتراك واحد بالمعرّف، بالإيد بس.
   drop:
