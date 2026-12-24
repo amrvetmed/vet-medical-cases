@@ -1,6 +1,10 @@
 /* Service worker: بيكاشف الأصول، بيشتغل أوفلاين، وبيتحدّث مع كل نشر جديد. */
 const VERSION = '__VERSION__';
 const CACHE = 'vetmed-' + VERSION;
+// بيانات الأدوية بتتحفظ في كاش لوحده مش بيتمسح مع كل نشر، عشان اللي فتح صفحة
+// الأدوية مرة يفضل معاه نسخة تشتغل من غير نت.
+const DATA_CACHE = 'vetmed-data-v1';
+const DATA_PATHS = ['/data/drugs-index.json', '/data/drug-doses.json'];
 const PRECACHE = __PRECACHE__;
 const SHELL = '__SHELL__';
 const OFFLINE = '__OFFLINE__';
@@ -17,7 +21,9 @@ self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(
-      keys.filter((k) => k.startsWith('vetmed-') && k !== CACHE).map((k) => caches.delete(k)),
+      keys
+        .filter((k) => k.startsWith('vetmed-') && k !== CACHE && k !== DATA_CACHE)
+        .map((k) => caches.delete(k)),
     );
     await self.clients.claim();
   })());
@@ -80,6 +86,28 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // GTM, Firebase, Web3Forms
+
+  // بيانات الأدوية: بتتحفظ أول مرة تنجح فيها، وبعد كده بتتقدم من الكاش على طول
+  // وبتتحدّث في الخلفية أول ما النت يشتغل. مش في PRECACHE عن قصد: مش كل زائر
+  // بيفتح صفحة الأدوية، فمحدش يدفع حجمها في التثبيت على الفاضي.
+  if (DATA_PATHS.some((p) => url.pathname.endsWith(p))) {
+    event.respondWith((async () => {
+      const cache = await caches.open(DATA_CACHE);
+      const cached = await cache.match(req);
+      // no-cache عشان التحديث يسأل الشبكة فعلاً بدل ما ياخد نسخة قديمة من كاش المتصفح.
+      const refresh = fetch(new Request(req, { cache: 'no-cache' }))
+        .then((res) => {
+          if (res && res.ok) cache.put(req, res.clone());
+          return res;
+        })
+        .catch(() => null);
+      event.waitUntil(refresh);
+      if (cached) return cached;
+      const fresh = await refresh;
+      return fresh || Response.error();
+    })());
+    return;
+  }
 
   if (req.mode === 'navigate') {
     event.respondWith((async () => {

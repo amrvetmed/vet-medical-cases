@@ -51,6 +51,8 @@ export function Drugs() {
   const [index, setIndex] = useState<DrugIndex | null>(null);
   const [doses, setDoses] = useState<Record<string, DrugDose>>({});
   const [error, setError] = useState(false);
+  // فشل التحميل ومفيش نت: رسالة مختلفة، عشان الفاضي ما يبقاش شكله إن الدوا مش موجود.
+  const [offline, setOffline] = useState(false);
   const [query, setQuery] = useState('');
   const [form, setForm] = useState('all');
   const [visible, setVisible] = useState(PAGE_SIZE);
@@ -67,7 +69,10 @@ export function Drugs() {
         setIndex(idx);
         setDoses(doseFile);
       } catch {
-        if (alive) setError(true);
+        if (alive) {
+          setError(true);
+          setOffline(typeof navigator !== 'undefined' && navigator.onLine === false);
+        }
       }
     })();
     return () => {
@@ -197,8 +202,10 @@ export function Drugs() {
           {error && (
             <div className="flex items-start gap-2 rounded-lg border border-[var(--line)] bg-[var(--surface)] p-4">
               <AlertCircle className="w-4 h-4 text-red-600 mt-0.5 shrink-0" />
-              <div className="text-sm text-[var(--ink)]">
-                مش قادر أجيب قايمة الأدوية دلوقتي. جرّب تحديث الصفحة.
+              <div className="text-sm leading-relaxed text-[var(--ink)]">
+                {offline
+                  ? 'قايمة الأدوية مش محفوظة على الموبايل، ومفيش نت دلوقتي. افتح الصفحة مرة واحدة والنت شغال، وبعد كده البحث هيشتغل من غير نت.'
+                  : 'مش قادر أجيب قايمة الأدوية دلوقتي. جرّب تحديث الصفحة.'}
               </div>
             </div>
           )}
