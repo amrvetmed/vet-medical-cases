@@ -5,7 +5,6 @@ const quickLinks = [
   { path: '/', label: 'الرئيسية' },
   { path: '/about', label: 'عن الموقع' },
   { path: '/cases', label: 'الحالات البيطرية' },
-  { path: '/signs', label: 'بحث بالعَرَض' },
   { path: '/articles', label: 'المقالات' },
   { path: '/courses', label: 'الكورسات' },
   { path: '/categories', label: 'التصنيفات' },

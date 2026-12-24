@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
-import { Search, Filter, ChevronLeft, Stethoscope } from 'lucide-react';
+import { useEffect, useMemo } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { Search, Filter, ChevronLeft, Stethoscope, X } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { NewBadge } from '@/components/NewBadge';
 import { isNew } from '@/lib/new-content';
@@ -10,18 +10,37 @@ import { Input } from '@/components/ui/input';
 import {
   Select,
   SelectContent,
+  SelectGroup,
   SelectItem,
+  SelectLabel,
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
 import { veterinaryCases, animalTypes, difficultyLevels, bodySystems } from '@/data/cases';
+import { SIGN_CAVEAT, caseById, groupedTerms, termById, termCount } from '@/lib/signs';
 
 export function Cases() {
-  const [searchQuery, setSearchQuery] = useState('');
-  const [selectedAnimal, setSelectedAnimal] = useState('all');
-  const [selectedDifficulty, setSelectedDifficulty] = useState('all');
-  const [selectedSystem, setSelectedSystem] = useState('all');
-  const [filteredCases, setFilteredCases] = useState(veterinaryCases);
+  // الفلاتر عايشة في العنوان نفسه (‎?animal=cattle&system=...‎) مش في حالة
+  // الصفحة بس: كده الرجوع من حالة لدول تاني بيرجّع نفس القايمة المفلترة.
+  const [params, setParams] = useSearchParams();
+  const searchQuery = params.get('q') ?? '';
+  const selectedAnimal = params.get('animal') ?? 'all';
+  const selectedDifficulty = params.get('level') ?? 'all';
+  const selectedSystem = params.get('system') ?? 'all';
+  const selectedSign = params.get('sign') ?? '';
+  const signTerm = selectedSign ? termById(selectedSign) : undefined;
+  const signGroups = useMemo(() => groupedTerms(), []);
+  const setFilter = (key: string, value: string) => {
+    const next = new URLSearchParams(params);
+    if (!value || value === 'all') next.delete(key);
+    else next.set(key, value);
+    setParams(next, { replace: true });
+  };
+  const setSearchQuery = (value: string) => setFilter('q', value);
+  const setSelectedAnimal = (value: string) => setFilter('animal', value);
+  const setSelectedDifficulty = (value: string) => setFilter('level', value);
+  const setSelectedSystem = (value: string) => setFilter('system', value);
+  const setSelectedSign = (value: string) => setFilter('sign', value);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -42,7 +61,7 @@ export function Cases() {
     return () => observer.disconnect();
   }, []);
 
-  useEffect(() => {
+  const filteredCases = useMemo(() => {
     let filtered = veterinaryCases;
 
     const q = searchQuery.trim().toLowerCase();
@@ -79,8 +98,20 @@ export function Cases() {
       filtered = filtered.filter((caseItem) => caseItem.systemEn === selectedSystem);
     }
 
-    setFilteredCases(filtered);
-  }, [searchQuery, selectedAnimal, selectedDifficulty, selectedSystem]);
+    if (selectedSign) {
+      // فلتر العَرَض: الحالات اللي نصها بيسجّل العَرَض ده بس، واللي بدأت بيه
+      // فوق اللي ذكرته في الآخر.
+      const weight = (id: string) => {
+        const c = caseById(id);
+        const i = c ? c.signs.findIndex((line) => line.k.includes(selectedSign)) : -1;
+        return i < 0 ? 0 : i === 0 ? 3 : i < 3 ? 2 : 1;
+      };
+      filtered = filtered.filter((caseItem) => weight(caseItem.id) > 0);
+      filtered = [...filtered].sort((a, b) => weight(b.id) - weight(a.id));
+    }
+
+    return filtered;
+  }, [searchQuery, selectedAnimal, selectedDifficulty, selectedSystem, selectedSign]);
 
   const getDifficultyColor = (difficulty: string) => {
     switch (difficulty) {
@@ -171,6 +202,29 @@ export function Cases() {
                 </SelectContent>
               </Select>
 
+              <Select
+                value={selectedSign || 'all'}
+                onValueChange={(value) => setSelectedSign(value === 'all' ? '' : value)}
+              >
+                <SelectTrigger className="w-full sm:w-[170px] border-[var(--line)]">
+                  <Stethoscope className="w-4 h-4 ml-2" />
+                  <SelectValue placeholder="العَرَض" />
+                </SelectTrigger>
+                <SelectContent className="max-h-[60vh]">
+                  <SelectItem value="all">كل الأعراض</SelectItem>
+                  {signGroups.map(({ group, terms }) => (
+                    <SelectGroup key={group.id}>
+                      <SelectLabel>{group.ar}</SelectLabel>
+                      {terms.map((t) => (
+                        <SelectItem key={t.id} value={t.id}>
+                          {t.ar} ({termCount(t.id)})
+                        </SelectItem>
+                      ))}
+                    </SelectGroup>
+                  ))}
+                </SelectContent>
+              </Select>
+
               <Select value={selectedDifficulty} onValueChange={setSelectedDifficulty}>
                 <SelectTrigger className="w-full sm:w-[140px] border-[var(--line)]">
                   <SelectValue placeholder="المستوى" />
@@ -184,15 +238,14 @@ export function Cases() {
                 </SelectContent>
               </Select>
 
-              {(searchQuery || selectedAnimal !== 'all' || selectedDifficulty !== 'all' || selectedSystem !== 'all') && (
+              {(searchQuery ||
+                selectedAnimal !== 'all' ||
+                selectedDifficulty !== 'all' ||
+                selectedSystem !== 'all' ||
+                selectedSign) && (
                 <Button
                   variant="outline"
-                  onClick={() => {
-                    setSearchQuery('');
-                    setSelectedAnimal('all');
-                    setSelectedDifficulty('all');
-                    setSelectedSystem('all');
-                  }}
+                  onClick={() => setParams(new URLSearchParams(), { replace: true })}
                   className="border-[var(--line)] text-[var(--muted-ink)]"
                 >
                   إعادة ضبط
@@ -202,9 +255,29 @@ export function Cases() {
           </div>
 
           {/* Results Count */}
-          <div className="mt-4 text-sm text-[var(--muted-ink)]">
-            تم العثور على {filteredCases.length} حالة
+          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-[var(--muted-ink)]">
+            {signTerm ? (
+              <>
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--tint)] px-3 py-1 font-medium text-[var(--ink)]">
+                  العَرَض: {signTerm.ar}
+                  <button
+                    type="button"
+                    onClick={() => setSelectedSign('')}
+                    aria-label="امسح فلتر العَرَض"
+                    className="text-[var(--muted-ink)] hover:text-[var(--ink)]"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                </span>
+                <span>{filteredCases.length} حالة فيها العَرَض ده</span>
+              </>
+            ) : (
+              <span>تم العثور على {filteredCases.length} حالة</span>
+            )}
           </div>
+          {signTerm && (
+            <p className="mt-2 text-[11px] leading-relaxed text-[var(--accent-ink)]">{SIGN_CAVEAT}</p>
+          )}
         </div>
       </section>
 
@@ -285,11 +358,35 @@ export function Cases() {
                 <Search className="w-12 h-12 text-[#49c48c]" />
               </div>
               <h3 className="text-xl font-semibold text-[var(--ink)] mb-2">
-                لا توجد نتائج
+                {signTerm ? 'مفيش حالة بالعَرَض ده مع الفلاتر دي' : 'لا توجد نتائج'}
               </h3>
               <p className="text-[var(--muted-ink)]">
-                لم نجد أي حالات تطابق معايير البحث. جرب تعديل الفلاتر.
+                {signTerm
+                  ? `مفيش حالة منشورة نصها بيسجّل «${signTerm.ar}» مع باقي الفلاتر. جرّب تمسح باقي الفلاتر، أو تشوف عَرَض تاني.`
+                  : 'لم نجد أي حالات تطابق معايير البحث. جرب تعديل الفلاتر.'}
               </p>
+              {signTerm && (
+                <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                  <Button
+                    variant="outline"
+                    onClick={() => {
+                      const next = new URLSearchParams();
+                      next.set('sign', selectedSign);
+                      setParams(next, { replace: true });
+                    }}
+                    className="border-[var(--line)]"
+                  >
+                    امسح باقي الفلاتر
+                  </Button>
+                  <Button
+                    variant="ghost"
+                    onClick={() => setParams(new URLSearchParams(), { replace: true })}
+                    className="text-[var(--muted-ink)]"
+                  >
+                    امسح العَرَض
+                  </Button>
+                </div>
+              )}
             </div>
           )}
         </div>
