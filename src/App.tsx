@@ -26,6 +26,7 @@ const Jobs = lazy(() => import('@/pages/Jobs').then((m) => ({ default: m.Jobs })
 const Discussion = lazy(() => import('@/pages/Discussion').then((m) => ({ default: m.Discussion })));
 const Search = lazy(() => import('@/pages/Search').then((m) => ({ default: m.Search })));
 const Signs = lazy(() => import('@/pages/Signs').then((m) => ({ default: m.Signs })));
+const Dose = lazy(() => import('@/pages/Dose').then((m) => ({ default: m.Dose })));
 const Saved = lazy(() => import('@/pages/Saved').then((m) => ({ default: m.Saved })));
 const Courses = lazy(() => import('@/pages/Courses').then((m) => ({ default: m.Courses })));
 const AnimalCourses = lazy(() => import('@/pages/AnimalCourses').then((m) => ({ default: m.AnimalCourses })));
@@ -81,6 +82,7 @@ function App() {
               <Route path="/discussion" element={<Discussion />} />
               <Route path="/search" element={<Search />} />
               <Route path="/signs" element={<Signs />} />
+              <Route path="/dose" element={<Dose />} />
               <Route path="/saved" element={<Saved />} />
               <Route path="/tips" element={<Tips />} />
               <Route path="/tips/:slug" element={<TipDetail />} />
