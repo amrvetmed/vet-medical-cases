@@ -10,6 +10,7 @@ import { CALF_EXAM, CALF_EXAM_SALT } from '../data/calf-exam';
 import type { ExamQuestion } from '../data/exam-types';
 import { getAnimal, getCourse } from '@/data/courses-index';
 import { clearExamAnswers, loadExam, saveExam, type ExamAnswer } from '@/lib/exam-store';
+import { newSeed, seededOrder } from '@/lib/shuffle';
 
 /**
  * One exam for the whole course.
@@ -68,6 +69,15 @@ export function CourseExam() {
     return valid;
   });
   const [best, setBest] = useState(() => loadExam(course).best);
+  // ترتيب الاختيارات لكل سؤال في المحاولة دي. البذرة محفوظة مع إجابات
+  // المحاولة، فالترتيب ما بيتغيرش لو الصفحة اتعملها reload أو الشاشة قفلت.
+  const [seed, setSeed] = useState(() => {
+    const rec = loadExam(course);
+    if (rec.seed) return rec.seed;
+    const fresh = newSeed();
+    saveExam(course, { answers: rec.answers, best: rec.best, seed: fresh });
+    return fresh;
+  });
   const [busy, setBusy] = useState<string | null>(null);
   const [showScore, setShowScore] = useState(false);
 
@@ -88,15 +98,17 @@ export function CourseExam() {
     if (answered === questions.length && (!best || score > best.score)) {
       const nextBest = { score, total: questions.length, at: Date.now() };
       setBest(nextBest);
-      saveExam(course, { answers, best: nextBest });
+      saveExam(course, { answers, best: nextBest, seed });
     }
   };
 
   const restart = () => {
     if (!window.confirm('تحب تمسح الإجابات اللي جاوبتها وتبدأ الامتحان من الأول؟')) return;
+    const fresh = newSeed();
     setAnswers({});
     setShowScore(false);
-    clearExamAnswers(course);
+    setSeed(fresh);
+    clearExamAnswers(course, fresh);
   };
 
   const pick = async (id: string, index: number) => {
@@ -110,7 +122,7 @@ export function CourseExam() {
     const correct = hashes.findIndex((h) => h === question.answerHash);
     setAnswers((prev) => {
       const next = { ...prev, [id]: { picked: index, correct } };
-      saveExam(course, { answers: next, best });
+      saveExam(course, { answers: next, best, seed });
       return next;
     });
     setBusy(null);
@@ -155,13 +167,16 @@ export function CourseExam() {
       <ol className="space-y-8" dir="ltr">
         {questions.map((q, qi) => {
           const state = answers[q.id];
+          // الترتيب اللي بيتعرض بيه: القيمة هي رقم الاختيار الأصلي.
+          const order = seededOrder(seed, q.id, q.options.length);
           return (
             <li key={q.id} className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-5" dir="ltr">
               <p className="mb-4 text-base font-semibold text-[var(--ink)]" dir="ltr">
                 {qi + 1}. {q.prompt}
               </p>
               <ul className="space-y-2">
-                {q.options.map((option, oi) => {
+                {order.map((oi, shown) => {
+                  const option = q.options[oi];
                   const isPicked = state?.picked === oi;
                   const isCorrect = state && state.correct === oi;
                   const locked = Boolean(state);
@@ -184,7 +199,7 @@ export function CourseExam() {
                         ].join(' ')}
                       >
                         <span className="me-2 font-mono text-xs text-[var(--muted-ink)]">
-                          {String.fromCharCode(65 + oi)}.
+                          {String.fromCharCode(65 + shown)}.
                         </span>
                         {option}
                         {locked && isCorrect && <span className="ms-2 text-xs">correct</span>}

@@ -28,6 +28,7 @@ const Discussion = lazy(() => import('@/pages/Discussion').then((m) => ({ defaul
 const Search = lazy(() => import('@/pages/Search').then((m) => ({ default: m.Search })));
 const Signs = lazy(() => import('@/pages/Signs').then((m) => ({ default: m.Signs })));
 const Dose = lazy(() => import('@/pages/Dose').then((m) => ({ default: m.Dose })));
+const QuestionBank = lazy(() => import('@/pages/QuestionBank').then((m) => ({ default: m.QuestionBank })));
 const Drugs = lazy(() => import('@/pages/Drugs').then((m) => ({ default: m.Drugs })));
 const DrugDetail = lazy(() => import('@/pages/DrugDetail').then((m) => ({ default: m.DrugDetail })));
 const DrugCompany = lazy(() => import('@/pages/DrugCompany').then((m) => ({ default: m.DrugCompany })));
@@ -72,6 +73,7 @@ function App() {
               <Route path="/cases" element={<Cases />} />
               <Route path="/cases/:id" element={<CaseDetail />} />
               <Route path="/courses" element={<Courses />} />
+              <Route path="/bank" element={<QuestionBank />} />
               <Route path="/courses/:animal" element={<AnimalCourses />} />
               <Route path="/courses/:animal/:course" element={<CourseLessons />} />
               <Route path="/courses/:animal/:course/:lesson" element={<LessonDetail />} />

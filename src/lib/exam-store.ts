@@ -5,6 +5,9 @@ export type ExamAnswer = { picked: number; correct: number };
 export type ExamRecord = {
   answers: Record<string, ExamAnswer>;
   best?: { score: number; total: number; at: number };
+  // بذرة ترتيب الاختيارات لهذه المحاولة: ثابتة طول المحاولة، وبتتغير لما
+  // الطالب يبدأ من جديد.
+  seed?: string;
 };
 
 const KEY = 'vetmed:exam:v1';
@@ -33,7 +36,7 @@ function writeAll(store: Store) {
 export function loadExam(courseSlug: string): ExamRecord {
   const rec = readAll()[courseSlug];
   if (!rec || typeof rec !== 'object' || typeof rec.answers !== 'object') return { answers: {} };
-  return { answers: { ...rec.answers }, best: rec.best };
+  return { answers: { ...rec.answers }, best: rec.best, seed: rec.seed };
 }
 
 export function saveExam(courseSlug: string, rec: ExamRecord) {
@@ -42,9 +45,9 @@ export function saveExam(courseSlug: string, rec: ExamRecord) {
   writeAll(store);
 }
 
-export function clearExamAnswers(courseSlug: string) {
+export function clearExamAnswers(courseSlug: string, seed?: string) {
   const store = readAll();
   const prev = store[courseSlug];
-  store[courseSlug] = { answers: {}, best: prev?.best };
+  store[courseSlug] = { answers: {}, best: prev?.best, seed };
   writeAll(store);
 }

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "sbq1",
+    "species": "sheep-goats",
+    "system": "nervous",
+    "course": "sheep-diseases",
+    "lesson": "scrapie",
+    "prompt": "Scrapie of sheep and goats is caused by:",
+    "options": ["Prions", "Rickettsia", "Clostridium novyi type B", "Eimeria spp."],
+    "answer": 0,
+    "explanation": "Scrapie is a prion disease that gives nervous signs. There is no treatment and no vaccine, and every affected animal dies."
+  },
+  {
+    "id": "sbq2",
+    "species": "sheep-goats",
+    "system": "nervous",
+    "course": "sheep-diseases",
+    "lesson": "scrapie",
+    "prompt": "Which finding after death confirms scrapie?",
+    "options": [
+      "Spongy change in the brain (spongiform encephalopathy)",
+      "An enlarged spleen",
+      "A caseous abscess in a superficial lymph node",
+      "Fluid around the heart"
+    ],
+    "answer": 0,
+    "explanation": "Diagnosis rests on one thing: after the animal dies, the brain shows spongiform encephalopathy."
+  },
+  {
+    "id": "sbq3",
+    "species": "sheep-goats",
+    "system": "respiratory",
+    "course": "sheep-diseases",
+    "lesson": "oestrus-ovis",
+    "prompt": "The larvae of Oestrus ovis in the sheep are found in:",
+    "options": ["The nasal sinuses", "The rumen", "The liver", "The abomasum"],
+    "answer": 0,
+    "explanation": "The larva drops as L1 and develops to L2 in the nasal sinus, where it stays about five or six months and cuts the mucosa."
+  },
+  {
+    "id": "sbq4",
+    "species": "sheep-goats",
+    "system": "respiratory",
+    "course": "sheep-diseases",
+    "lesson": "oestrus-ovis",
+    "prompt": "A sheep with nasal bots typically shows:",
+    "options": [
+      "Mucopurulent nasal discharge and sneezing, with no rise in temperature",
+      "High fever with circling",
+      "Bloody diarrhoea",
+      "Lameness of one limb"
+    ],
+    "answer": 0,
+    "explanation": "Rhinitis, sneezing, coughing and mucopurulent discharge, and there is no fever. Circling belongs to listeriosis, not to Oestrus ovis."
+  },
+  {
+    "id": "sbq5",
+    "species": "sheep-goats",
+    "system": "systemic",
+    "course": "sheep-diseases",
+    "lesson": "hemorrhagic-septicemia",
+    "prompt": "Haemorrhagic septicaemia of sheep and goats is mainly caused by:",
+    "options": ["Mannheimia haemolytica", "Pasteurella multocida type A", "Clostridium novyi type A", "Corynebacterium pseudotuberculosis"],
+    "answer": 0,
+    "explanation": "In sheep and goats the shipping fever picture is based on Mannheimia haemolytica; in cattle it is Pasteurella multocida and Mannheimia types A and D."
+  },
+  {
+    "id": "sbq6",
+    "species": "sheep-goats",
+    "system": "systemic",
+    "course": "sheep-diseases",
+    "lesson": "hemorrhagic-septicemia",
+    "prompt": "Which treatment is given to animals on arrival at the farm as prevention, protecting for up to seventy days?",
+    "options": ["Macrolides such as Draxxin and Tulathromycin", "Penicillin", "Ivermectin", "Sulphadimidine alone"],
+    "answer": 0,
+    "explanation": "The macrolides were made for the receiving period and protect up to seventy days, so they are given as soon as the animals arrive."
+  },
+  {
+    "id": "sbq7",
+    "species": "sheep-goats",
+    "system": "systemic",
+    "course": "sheep-diseases",
+    "lesson": "clostridium-novyi",
+    "prompt": "Big head disease of sheep is caused by:",
+    "options": ["Clostridium novyi type A", "Clostridium novyi type B", "Clostridium novyi type D", "Clostridium chauvoei"],
+    "answer": 0,
+    "explanation": "Type A gives big head disease, type B gives black disease, and type D gives bacillary haemoglobinuria."
+  },
+  {
+    "id": "sbq8",
+    "species": "sheep-goats",
+    "system": "systemic",
+    "course": "sheep-diseases",
+    "lesson": "clostridium-novyi",
+    "prompt": "Black disease, or infectious necrotic hepatitis, is caused by:",
+    "options": ["Clostridium novyi type B", "Clostridium novyi type A", "Clostridium novyi type D", "Clostridium perfringens type D"],
+    "answer": 0,
+    "explanation": "Type B is the cause. The name follows the congested subcutaneous vessels, and the disease reaches the liver along the track of Fasciola, which carries spores from the intestine."
+  },
+  {
+    "id": "sbq9",
+    "species": "sheep-goats",
+    "system": "digestive",
+    "course": "sheep-diseases",
+    "lesson": "braxy",
+    "prompt": "Braxy follows eating frosted grass because:",
+    "options": [
+      "The gastritis it causes lets Clostridium septicum produce its toxin",
+      "The grass carries a virus",
+      "Frost causes liver necrosis directly",
+      "Frost blocks the nasal passages"
+    ],
+    "answer": 0,
+    "explanation": "The gastritis from frosted grass improves the growth conditions of Clostridium septicum, which then produces toxin and inflames the abomasum."
+  },
+  {
+    "id": "sbq10",
+    "species": "sheep-goats",
+    "system": "digestive",
+    "course": "sheep-diseases",
+    "lesson": "braxy",
+    "prompt": "The abomasal lesion of braxy is the same lesion seen in:",
+    "options": ["Enterotoxaemia (haemorrhagic enteritis)", "Scrapie", "Caseous lymphadenitis", "Oestrus ovis infestation"],
+    "answer": 0,
+    "explanation": "The same haemorrhagic enteritis lesion appears in enterotoxaemia, in lamb dysentery, in struck and in pulpy kidney."
+  }
+]
