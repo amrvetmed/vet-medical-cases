@@ -47,6 +47,12 @@ SPECIES_AR = {
 }
 
 
+# حالات مكررة: نفس الحالة اتنشرت مرتين على الموقع، فبتتغطى مرة واحدة.
+DUPLICATE_CASES = {
+    '49': '30',  # نفس تفشي فيروس الأدينو FAV-E في ليبيا
+}
+
+
 def sentences(text, limit=4, max_chars=260):
     """أول جمل الحالة، زي ما هي، من غير أي تعديل على الكلام."""
     if not text:
@@ -142,7 +148,11 @@ def main():
     # كل حالة منشورة على الموقع لازم يكون لها تحدي. السطور اللي تحت بتطبع
     # الحالات اللي لسه من غير تحدي، عشان أي دفعة جديدة تبان على طول.
     have = {c['id'] for c in spec['cases']}
-    missing = [c for c in cases.values() if str(c['id']) not in have]
+    missing = [c for c in cases.values() if str(c['id']) not in have and str(c['id']) not in DUPLICATE_CASES]
+    dupes = [c for c in cases.values() if str(c['id']) in DUPLICATE_CASES]
+    if dupes:
+        print('duplicates of an already covered case, skipped: %s' % ', '.join(
+            '%s (same as %s)' % (c['id'], DUPLICATE_CASES[str(c['id'])]) for c in dupes))
     if missing:
         print('cases without a challenge (%d):' % len(missing))
         for c in missing:
