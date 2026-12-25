@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Horse heart in section: dilated left atrium with ventricular arrhythmia shown on the trace below</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 600 130 C 430 130 330 250 330 400 C 330 560 460 660 600 680 C 740 660 870 560 870 400 C 870 250 770 130 600 130 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <ellipse cx="450" cy="290" rx="105" ry="78" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <ellipse cx="750" cy="290" rx="75" ry="60" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <ellipse cx="470" cy="470" rx="100" ry="120" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <ellipse cx="730" cy="470" rx="90" ry="110" fill="#f0f9f4" stroke="#06474a" stroke-width="7"/>
+  <path d="M 200 740 L 320 740 L 340 700 L 360 780 L 380 720 L 400 740 L 520 740 L 540 690 L 560 790 L 580 730 L 600 740 L 720 740 L 740 700 L 760 780 L 780 720 L 800 740 L 1000 740" fill="none" stroke="#b4232a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

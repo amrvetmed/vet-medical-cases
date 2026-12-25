@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Calf heart: vegetations on the mitral valve and left atrial wall, with fungal hyphae in the vegetation</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <path d="M 600 140 C 440 140 340 260 340 400 C 340 550 460 650 600 670 C 740 650 860 550 860 400 C 860 260 760 140 600 140 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 600 170 L 600 400" fill="none" stroke="#06474a" stroke-width="8" opacity="0.5"/>
+  <ellipse cx="480" cy="330" rx="100" ry="72" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <ellipse cx="720" cy="330" rx="100" ry="72" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <path d="M 440 410 C 520 380 560 400 600 400 C 640 400 680 380 760 410" fill="none" stroke="#06474a" stroke-width="10"/>
+  <g fill="#b4232a" fill-opacity="0.85">
+    <circle cx="520" cy="408" r="15"/>
+    <circle cx="570" cy="400" r="12"/>
+    <circle cx="660" cy="402" r="13"/>
+  </g>
+  <path d="M 620 250 C 660 220 700 250 690 290 C 682 322 640 330 620 300" fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round"/>
+  <g fill="none" stroke="#49c48c" stroke-width="7" stroke-linecap="round" opacity="0.8">
+    <path d="M 640 270 L 660 258"/>
+    <path d="M 650 290 L 676 288"/>
+  </g>
+</svg>
