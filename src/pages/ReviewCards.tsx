@@ -276,7 +276,10 @@ export function ReviewCards() {
                 <Stethoscope className="w-3.5 h-3.5" />
                 {challenge.animalAr}
               </div>
-              <h1 className="text-lg font-bold text-[var(--ink)] leading-snug">{challenge.titleAr}</h1>
+              {/* عنوان الحالة كتير بيبقى فيه التشخيص نفسه، فبيظهر بعد الإجابة بس. */}
+              {stage !== 'case' && (
+                <h1 className="text-lg font-bold text-[var(--ink)] leading-snug">{challenge.titleAr}</h1>
+              )}
 
               <div>
                 <p className="text-[11px] font-semibold text-[#2f7d5b] dark:text-[#49c48c] mb-1">التاريخ المرضي</p>
@@ -509,7 +512,8 @@ export function ReviewCards() {
               <BookOpen className="w-3.5 h-3.5" />
               الحالة كاملة على الموقع
             </Link>
-            {challenge.source?.journal && (
+            {/* عنوان المصدر كمان بيكشف التشخيص، فبيبان بعد الإجابة. */}
+            {stage !== 'case' && challenge.source?.journal && (
               <span dir="ltr">
                 {challenge.source.title ? `${challenge.source.title} · ` : ''}
                 {[challenge.source.journal, challenge.source.year].filter(Boolean).join(', ')}
