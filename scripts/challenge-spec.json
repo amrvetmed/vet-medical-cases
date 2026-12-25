@@ -2596,6 +2596,138 @@
      "explanation": "CT showed aggressive vertebral lesions: osteolysis of opposing endplates, disc involvement, compressive fractures and soft-tissue masses compressing the cord."
     }
    ]
+  },
+  {
+   "id": "62",
+   "diagnosis": "Shamonda virus encephalomyelitis",
+   "distractors": [
+    "Equine herpesvirus 1 myeloencephalopathy",
+    "West Nile virus encephalitis",
+    "Equine protozoal myeloencephalitis"
+   ],
+   "questions": [
+    {
+     "prompt": "Which test detected the virus?",
+     "options": [
+      "RT-qPCR on pooled brain tissue",
+      "Virus isolation on cell culture",
+      "Serum neutralisation",
+      "Immunohistochemistry on skin"
+     ],
+     "answer": 0,
+     "explanation": "Shamonda virus was detected by RT-qPCR in pooled brain tissue from both horses."
+    },
+    {
+     "prompt": "What did histology of the brainstem show?",
+     "options": [
+      "Multifocal severe subacute lymphohistiocytic perivasculitis",
+      "Purulent meningitis",
+      "Normal brainstem tissue",
+      "Fungal granulomas"
+     ],
+     "answer": 0,
+     "explanation": "Histology of the brainstem in both horses showed multifocal severe subacute lymphohistiocytic perivasculitis with expanded Virchow-Robin spaces, glial nodules and neuronophagia."
+    },
+    {
+     "prompt": "How many horses were affected?",
+     "options": [
+      "Two",
+      "Four",
+      "One",
+      "Six"
+     ],
+     "answer": 0,
+     "explanation": "The report covers two mares with neurological signs in Germany."
+    }
+   ]
+  },
+  {
+   "id": "63",
+   "diagnosis": "Sustained ventricular arrhythmia treated with oral sotalol",
+   "distractors": [
+    "Atrial fibrillation",
+    "Second-degree atrioventricular block",
+    "Ventricular septal defect"
+   ],
+   "questions": [
+    {
+     "prompt": "How many horses were treated?",
+     "options": [
+      "Four",
+      "Two",
+      "Six",
+      "Three"
+     ],
+     "answer": 0,
+     "explanation": "Continuous ECG monitoring documented sustained ventricular arrhythmia in all four horses."
+    },
+    {
+     "prompt": "What dose was used in the first two horses?",
+     "options": [
+      "2 mg/kg every 12 hours",
+      "1 mg/kg every 24 hours",
+      "4 mg/kg every 12 hours",
+      "0.5 mg/kg every 12 hours"
+     ],
+     "answer": 0,
+     "explanation": "Oral sotalol was given at 2 mg/kg every 12 hours in the first two horses, and at 1 mg/kg initially in the two treated elsewhere."
+    },
+    {
+     "prompt": "How quickly was the arrhythmia suppressed in the first mare?",
+     "options": [
+      "Within about two hours of the first dose",
+      "Within 24 hours",
+      "After three days",
+      "It did not respond"
+     ],
+     "answer": 0,
+     "explanation": "Ventricular arrhythmia was suppressed within about two hours of the first dose, leaving atrial fibrillation with only a handful of ventricular events per hour."
+    }
+   ]
+  },
+  {
+   "id": "64",
+   "diagnosis": "Verrucous endocarditis of the mitral valve caused by Aspergillus fumigatus",
+   "distractors": [
+    "Bacterial valvular endocarditis",
+    "Pericarditis from bovine respiratory disease",
+    "Viral myocarditis"
+   ],
+   "questions": [
+    {
+     "prompt": "From what age was the heart murmur heard?",
+     "options": [
+      "About 20 days of age",
+      "At birth",
+      "About 60 days of age",
+      "About six months of age"
+     ],
+     "answer": 0,
+     "explanation": "Poor vitality, fever, tachypnoea and a heart murmur were seen from about 20 days of age."
+    },
+    {
+     "prompt": "How large were the vegetations on the mitral valve?",
+     "options": [
+      "3 to 10 mm",
+      "1 to 2 mm",
+      "20 to 30 mm",
+      "10 to 15 mm"
+     ],
+     "answer": 0,
+     "explanation": "At necropsy there were yellowish-white verrucous vegetations 3 to 10 mm across on the mitral valve and the left atrial endocardium."
+    },
+    {
+     "prompt": "Which fungus was identified?",
+     "options": [
+      "Aspergillus fumigatus",
+      "Candida albicans",
+      "Cryptococcus neoformans",
+      "Mucor circinelloides"
+     ],
+     "answer": 0,
+     "explanation": "The vegetations held septate hyphae branching dichotomously, positive on Aspergillus immunohistochemistry, and the case is Aspergillus fumigatus endocarditis."
+    }
+   ]
   }
  ]
 }

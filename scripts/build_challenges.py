@@ -138,6 +138,17 @@ def main():
         open(os.path.join(OUT_DIR, species + '.json'), 'wb').write(raw)
         total += len(items)
         print('%-12s %2d challenges, %6d bytes' % (species, len(items), len(raw)))
+
+    # كل حالة منشورة على الموقع لازم يكون لها تحدي. السطور اللي تحت بتطبع
+    # الحالات اللي لسه من غير تحدي، عشان أي دفعة جديدة تبان على طول.
+    have = {c['id'] for c in spec['cases']}
+    missing = [c for c in cases.values() if str(c['id']) not in have]
+    if missing:
+        print('cases without a challenge (%d):' % len(missing))
+        for c in missing:
+            print('  %s  %s  %s' % (c['id'], c.get('animalType'), (c.get('titleEn') or '')[:70]))
+    else:
+        print('cases without a challenge: none')
     print('total challenges', total)
 
 
