@@ -63,11 +63,24 @@ export function Home() {
       >
         {/* Background Image with Overlay */}
         <div className="absolute inset-0">
-          <img
-            src={`${import.meta.env.BASE_URL}hero-vet.jpg`}
-            alt="Veterinary care"
-            className="w-full h-full object-cover"
-          />
+          {/* صورة الهيرو كانت 146 كيلوبايت JPEG بتنزل كاملة على الموبايل.
+              دلوقتي المتصفح بيختار أصغر مقاس WebP يكفيه (23/34/59 كيلوبايت)،
+              والـ JPEG القديم باقي كخطة بديلة للمتصفحات القديمة. */}
+          <picture className="block w-full h-full">
+            <source
+              type="image/webp"
+              sizes="100vw"
+              srcSet={`${import.meta.env.BASE_URL}hero-vet-540.webp 540w, ${import.meta.env.BASE_URL}hero-vet-720.webp 720w, ${import.meta.env.BASE_URL}hero-vet-1080.webp 1080w`}
+            />
+            <img
+              src={`${import.meta.env.BASE_URL}hero-vet.jpg`}
+              alt="Veterinary care"
+              width={1200}
+              height={1800}
+              fetchPriority="high"
+              className="w-full h-full object-cover"
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-l from-[#06474a]/90 via-[#06474a]/70 to-transparent" />
         </div>
 
