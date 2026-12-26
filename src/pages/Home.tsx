@@ -13,6 +13,7 @@ import { contentIndex } from 'virtual:content-index';
 import { fieldTips } from '@/data/tips';
 import { NewSinceStrip } from '@/components/NewSinceStrip';
 import { NotifyCard } from '@/components/NotifyCard';
+import { DailyChallengeCard } from '@/components/DailyChallengeCard';
 import { ContinueCard } from '@/components/ContinueCard';
 
 export function Home() {
@@ -157,6 +158,8 @@ export function Home() {
       <NewSinceStrip />
 
       {/* إشعارات المحتوى الجديد: الاشتراك بيتعمل هنا، والتسليم من GitHub Actions. */}
+      <DailyChallengeCard />
+
       <NotifyCard />
 
       {/* نصائح من الفيلد: مقتطفات من النصائح الحقيقية اللي وصلت، الأحدث الأول،

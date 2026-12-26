@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
+import { loadDailyChallenge, markPlayedToday, playedToday } from '@/lib/daily';
 import { newSeed, seededOrder } from '@/lib/shuffle';
 
 // تحدي الحالة: الحالة الأول من غير تشخيص، بعدها سؤال «التشخيص إيه؟» ومعاه
@@ -244,6 +245,20 @@ export function ReviewCards() {
     );
   }
 
+
+  // الإجابة على تحدي النهاردة (بما فيها «مش عارف») بتعلّم اليوم كإنه اتلعب،
+  // فإشعار الصبح ما يجيش تاني والكارت يختفي من الرئيسية.
+  const markPlayedIfToday = () => {
+    if (!file || !challenge) return;
+    if (playedToday()) return;
+    loadDailyChallenge().then((daily) => {
+      if (!daily) return;
+      if (daily.species === file.species && String(daily.id) === String(challenge.id)) {
+        markPlayedToday();
+      }
+    });
+  };
+
   const dxCorrect = picked !== null && challenge.options[picked] === challenge.diagnosis;
   const question = challenge.questions[questionIndex];
   const qCorrect = questionPick !== null && question && questionPick === question.answer;
@@ -318,6 +333,7 @@ export function ReviewCards() {
                         setPicked(oi);
                         setStage('reveal');
                         setRevealStep(0);
+                        markPlayedIfToday();
                       }}
                       className="w-full text-start rounded-lg border border-[var(--line)] px-3 py-2.5 text-sm text-[var(--ink)] hover:border-[#49c48c] transition-colors"
                     >
@@ -330,6 +346,7 @@ export function ReviewCards() {
                       setPicked(null);
                       setStage('reveal');
                       setRevealStep(0);
+                      markPlayedIfToday();
                     }}
                     className="w-full text-start rounded-lg border border-dashed border-[var(--line-strong)] px-3 py-2.5 text-sm text-[var(--muted-ink)] hover:border-[#49c48c] transition-colors"
                   >
