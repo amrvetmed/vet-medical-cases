@@ -20,6 +20,7 @@ const menuSections: { label: string; links: { path: string; label: string }[] }[
     links: [
       { path: '/cases', label: 'الحالات البيطرية' },
       { path: '/drugs', label: 'الأدوية' },
+      { path: '/values', label: 'القيم الطبيعية' },
       { path: '/articles', label: 'المقالات' },
       { path: '/courses', label: 'الكورسات' },
       { path: '/tips', label: 'نصائح من الفيلد' },
