@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Lymph node in section packed with uniform round neoplastic lymphocytes, with a chain of enlarged nodes along a lymphatic vessel</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <defs>
+    <clipPath id="node">
+      <path d="M 300 300 C 340 200 470 160 570 210 C 660 256 700 380 660 480 C 620 578 480 616 380 566 C 288 520 262 396 300 300 Z"/>
+    </clipPath>
+  </defs>
+  <!-- main lymph node -->
+  <path d="M 300 300 C 340 200 470 160 570 210 C 660 256 700 380 660 480 C 620 578 480 616 380 566 C 288 520 262 396 300 300 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- capsule and trabeculae -->
+  <g clip-path="url(#node)" fill="none" stroke="#49c48c" stroke-width="6" opacity="0.7">
+    <path d="M 640 400 C 560 386 500 330 470 260"/>
+    <path d="M 646 424 C 560 430 496 470 456 530"/>
+    <path d="M 590 300 C 548 306 512 330 490 366"/>
+  </g>
+  <!-- uniform neoplastic round cells -->
+  <g clip-path="url(#node)">
+    <g fill="#b4232a" fill-opacity="0.55">
+      <circle cx="380" cy="260" r="17"/><circle cx="428" cy="236" r="16"/><circle cx="478" cy="248" r="17"/>
+      <circle cx="528" cy="232" r="16"/><circle cx="576" cy="262" r="15"/><circle cx="352" cy="318" r="16"/>
+      <circle cx="404" cy="300" r="17"/><circle cx="456" cy="292" r="16"/><circle cx="510" cy="292" r="17"/>
+      <circle cx="562" cy="316" r="16"/><circle cx="606" cy="342" r="15"/><circle cx="344" cy="386" r="16"/>
+      <circle cx="396" cy="360" r="17"/><circle cx="448" cy="352" r="16"/><circle cx="500" cy="356" r="17"/>
+      <circle cx="552" cy="374" r="16"/><circle cx="596" cy="402" r="15"/><circle cx="356" cy="452" r="16"/>
+      <circle cx="408" cy="424" r="17"/><circle cx="460" cy="416" r="16"/><circle cx="512" cy="420" r="17"/>
+      <circle cx="560" cy="440" r="16"/><circle cx="596" cy="470" r="15"/><circle cx="384" cy="506" r="16"/>
+      <circle cx="436" cy="486" r="17"/><circle cx="488" cy="482" r="16"/><circle cx="538" cy="498" r="16"/>
+    </g>
+    <g fill="#06474a" fill-opacity="0.8">
+      <circle cx="380" cy="260" r="7"/><circle cx="428" cy="236" r="6"/><circle cx="478" cy="248" r="7"/>
+      <circle cx="528" cy="232" r="6"/><circle cx="576" cy="262" r="6"/><circle cx="352" cy="318" r="6"/>
+      <circle cx="404" cy="300" r="7"/><circle cx="456" cy="292" r="6"/><circle cx="510" cy="292" r="7"/>
+      <circle cx="562" cy="316" r="6"/><circle cx="606" cy="342" r="6"/><circle cx="344" cy="386" r="6"/>
+      <circle cx="396" cy="360" r="7"/><circle cx="448" cy="352" r="6"/><circle cx="500" cy="356" r="7"/>
+      <circle cx="552" cy="374" r="6"/><circle cx="596" cy="402" r="6"/><circle cx="356" cy="452" r="6"/>
+      <circle cx="408" cy="424" r="7"/><circle cx="460" cy="416" r="6"/><circle cx="512" cy="420" r="7"/>
+      <circle cx="560" cy="440" r="6"/><circle cx="596" cy="470" r="6"/><circle cx="384" cy="506" r="6"/>
+      <circle cx="436" cy="486" r="7"/><circle cx="488" cy="482" r="6"/><circle cx="538" cy="498" r="6"/>
+    </g>
+  </g>
+  <!-- lymphatic vessel and chain of enlarged nodes -->
+  <path d="M 690 470 C 780 500 880 470 980 400" fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="7">
+    <ellipse cx="760" cy="494" rx="52" ry="38"/>
+    <ellipse cx="880" cy="462" rx="58" ry="42"/>
+    <ellipse cx="996" cy="396" rx="50" ry="36"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.5">
+    <circle cx="748" cy="488" r="9"/><circle cx="772" cy="500" r="9"/>
+    <circle cx="866" cy="454" r="10"/><circle cx="892" cy="468" r="10"/>
+    <circle cx="986" cy="390" r="9"/><circle cx="1006" cy="400" r="8"/>
+  </g>
+</svg>

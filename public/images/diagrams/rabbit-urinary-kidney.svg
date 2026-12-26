@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Rabbit kidney in section with a thick fibrous capsule and a walled-off abscess replacing the cortex, next to a small normal kidney for comparison</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <defs>
+    <clipPath id="bigk">
+      <path d="M 380 210 C 500 176 660 214 706 316 C 752 420 706 552 590 596 C 470 642 352 592 314 486 C 276 382 296 244 380 210 Z"/>
+    </clipPath>
+    <clipPath id="abs">
+      <path d="M 470 322 C 546 288 632 316 646 380 C 662 452 604 512 526 508 C 448 504 410 440 428 380 C 438 348 452 332 470 322 Z"/>
+    </clipPath>
+  </defs>
+  <!-- enlarged kidney -->
+  <path d="M 380 210 C 500 176 660 214 706 316 C 752 420 706 552 590 596 C 470 642 352 592 314 486 C 276 382 296 244 380 210 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- thickened capsule and fibrosis -->
+  <g clip-path="url(#bigk)" fill="none" stroke="#d6e7df" stroke-width="22" opacity="0.95">
+    <path d="M 372 232 C 486 196 642 234 686 330 C 728 426 686 544 582 584 C 472 626 368 580 332 484 C 298 392 316 264 372 232 Z"/>
+  </g>
+  <g clip-path="url(#bigk)" fill="none" stroke="#06474a" stroke-width="5" stroke-dasharray="12 10" opacity="0.6">
+    <path d="M 372 232 C 486 196 642 234 686 330 C 728 426 686 544 582 584 C 472 626 368 580 332 484 C 298 392 316 264 372 232 Z"/>
+  </g>
+  <!-- remaining cortex and medulla -->
+  <g clip-path="url(#bigk)" fill="none" stroke="#49c48c" stroke-width="6" opacity="0.7">
+    <path d="M 356 300 C 402 262 470 250 520 262"/>
+    <path d="M 344 372 C 380 336 420 318 466 316"/>
+    <path d="M 350 462 C 372 512 420 552 480 566"/>
+    <path d="M 620 560 C 668 528 692 480 694 430"/>
+  </g>
+  <!-- abscess -->
+  <path d="M 470 322 C 546 288 632 316 646 380 C 662 452 604 512 526 508 C 448 504 410 440 428 380 C 438 348 452 332 470 322 Z" fill="#b4232a" fill-opacity="0.65" stroke="#06474a" stroke-width="7"/>
+  <g clip-path="url(#abs)">
+    <g fill="#ffffff" fill-opacity="0.85">
+      <circle cx="500" cy="372" r="12"/><circle cx="540" cy="356" r="10"/><circle cx="576" cy="382" r="11"/>
+      <circle cx="486" cy="428" r="10"/><circle cx="524" cy="446" r="12"/><circle cx="566" cy="434" r="10"/>
+      <circle cx="604" cy="404" r="9"/>
+    </g>
+    <g fill="#49c48c" fill-opacity="0.75">
+      <circle cx="512" cy="404" r="7"/><circle cx="552" cy="410" r="6"/><circle cx="590" cy="356" r="6"/>
+    </g>
+  </g>
+  <!-- ureter -->
+  <path d="M 588 592 C 610 640 646 668 690 682" fill="none" stroke="#49c48c" stroke-width="10" stroke-linecap="round"/>
+  <!-- normal kidney for comparison -->
+  <path d="M 880 300 C 936 276 996 296 1014 340 C 1032 386 1006 432 954 442 C 900 452 856 424 852 380 C 848 344 858 312 880 300 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8"/>
+  <g fill="none" stroke="#49c48c" stroke-width="5" opacity="0.8">
+    <path d="M 878 330 C 906 318 946 322 976 336"/>
+    <path d="M 872 384 C 906 396 950 396 990 384"/>
+  </g>
+  <path d="M 906 444 C 916 470 932 486 954 494" fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round"/>
+</svg>
