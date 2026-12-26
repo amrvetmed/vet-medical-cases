@@ -18,23 +18,14 @@ type Range = { name: string; unit: string; range: string };
 type Source = { id: string; title: string; publisher: string; url: string; url2?: string };
 type SpeciesBlock = { key: string; ar: string; en: string; sourceId: string; ranges: Range[] };
 type VitalsCell = { v: string; s: string } | null;
-type VitalsRow = {
-  ar: string;
-  en: string;
-  temp: VitalsCell;
-  hr: VitalsCell;
-  rr: VitalsCell;
-  rumen: VitalsCell;
-  mm: VitalsCell;
-  crt: VitalsCell;
-};
+type VitalsRow = { label: string; cell: VitalsCell };
 type RefDoc = {
   note: string;
   noteEn: string;
   sources: Source[];
   species: SpeciesBlock[];
   vitalSources: Source[];
-  vitals: { note: string; legend?: string; rows: VitalsRow[] };
+  vitals: { note: string; legend?: string; bySpecies: Record<string, VitalsRow[]> };
 };
 
 const PARAM_AR: Record<string, string> = {
@@ -172,11 +163,11 @@ export function NormalValues() {
   // حروف المصادر: كل مصدر بياخد حرف، وبيتكتب جنب الرقم اللي جاي منه.
   const vitalLetters = useMemo(() => {
     const map = new Map<string, string>();
-    const rows = doc?.vitals.rows ?? [];
     const order: string[] = [];
-    for (const r of rows) {
-      for (const c of [r.temp, r.hr, r.rr, r.rumen, r.mm, r.crt]) {
-        if (c && !order.includes(c.s)) order.push(c.s);
+    const groups = Object.values(doc?.vitals.bySpecies ?? {});
+    for (const rows of groups) {
+      for (const r of rows) {
+        if (r.cell && !order.includes(r.cell.s)) order.push(r.cell.s);
       }
     }
     order.forEach((id, i) => map.set(id, String.fromCharCode(97 + i)));
@@ -202,101 +193,9 @@ export function NormalValues() {
 
       <section className="py-6 space-y-4">
         <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6 space-y-4">
-          {/* العلامات الحيوية */}
-          {doc && (
-            <Card className="border border-[var(--line)]">
-              <CardContent className="p-4 sm:p-5 space-y-3">
-                <div className="flex items-center gap-2">
-                  <Activity className="w-4 h-4 text-[#2f7d5b] dark:text-[#49c48c]" />
-                  <h2 className="text-sm font-bold text-[var(--ink)]">العلامات الحيوية</h2>
-                </div>
-                <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">{doc.vitals.note}</p>
-
-                <div className="overflow-hidden rounded-lg border border-[var(--line)]">
-                  <table className="w-full table-fixed text-[11px]">
-                    <thead>
-                      <tr className="bg-[var(--surface-2,#f4f6f5)] text-[10px] text-[var(--muted-ink)]">
-                        <th className="w-[20%] px-1 py-2 text-start font-medium">النوع</th>
-                        <th className="w-[19%] px-1 py-2 text-start font-medium">حرارة °م</th>
-                        <th className="w-[15%] px-1 py-2 text-start font-medium">نبض/د</th>
-                        <th className="w-[15%] px-1 py-2 text-start font-medium">تنفس/د</th>
-                        <th className="w-[13%] px-1 py-2 text-start font-medium">كرش/د</th>
-                        <th className="w-[18%] px-1 py-2 text-start font-medium">أغشية · CRT</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {doc.vitals.rows.map((r) => (
-                        <tr key={r.en} className="border-t border-[var(--line)]">
-                          <td className="px-1 py-1.5 text-[11px] font-medium leading-tight text-[var(--ink)]">{r.ar}</td>
-                          {[r.temp, r.hr, r.rr, r.rumen].map((c, i) => (
-                            <td key={i} className="px-1 py-1.5 text-[var(--ink)]">
-                              {c ? (
-                                <span dir="ltr" className="inline-block tabular-nums leading-tight">
-                                  {c.v}
-                                  <sup className="ms-0.5 text-[8px] text-[var(--muted-ink)]">
-                                    {vitalLetters.get(c.s)}
-                                  </sup>
-                                </span>
-                              ) : (
-                                ''
-                              )}
-                            </td>
-                          ))}
-                          <td className="px-1 py-1.5 text-[10px] leading-tight text-[var(--ink)]">
-                            {r.mm && (
-                              <span className="block">
-                                {r.mm.v}
-                                <sup className="ms-0.5 text-[8px] text-[var(--muted-ink)]">
-                                  {vitalLetters.get(r.mm.s)}
-                                </sup>
-                              </span>
-                            )}
-                            {r.crt && (
-                              <span dir="ltr" className="block tabular-nums">
-                                {r.crt.v}
-                                <sup className="ms-0.5 text-[8px] text-[var(--muted-ink)]">
-                                  {vitalLetters.get(r.crt.s)}
-                                </sup>
-                              </span>
-                            )}
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-                {doc.vitals.legend && (
-                  <p className="text-[10px] leading-relaxed text-[var(--muted-ink)]">{doc.vitals.legend}</p>
-                )}
-
-                <ul className="space-y-1">
-                  {doc.vitalSources.map((src) => (
-                    <li key={src.id} className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
-                      <span className="font-semibold">{vitalLetters.get(src.id)})</span>{' '}
-                      <a
-                        href={src.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="underline hover:text-[var(--ink)]"
-                      >
-                        {src.title}
-                      </a>{' '}
-                      · {src.publisher}
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
-          )}
-
-          {/* المدى الطبيعي */}
+          {/* النوع، ثم العلامات الحيوية، ثم المدى الطبيعي — نوع واحد في المرة */}
           <Card className="border border-[var(--line)]">
             <CardContent className="p-4 sm:p-5 space-y-3">
-              <div className="flex items-center gap-2">
-                <FlaskConical className="w-4 h-4 text-[#2f7d5b] dark:text-[#49c48c]" />
-                <h2 className="text-sm font-bold text-[var(--ink)]">المدى الطبيعي</h2>
-              </div>
-
               <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
                 المدى الطبيعي بيختلف من معمل لمعمل حسب الجهاز وطريقة التحليل، فقارن النتيجة بمدى
                 المعمل اللي عمل التحليل نفسه.
@@ -325,49 +224,103 @@ export function NormalValues() {
                   </div>
 
                   {block && (
-                    <div className="space-y-2">
-                      <div className="overflow-hidden rounded-lg border border-[var(--line)]">
-                        <table className="w-full text-sm">
-                          <thead>
-                            <tr className="bg-[var(--surface-2,#f4f6f5)] text-[11px] text-[var(--muted-ink)]">
-                              <th className="px-3 py-2 text-start font-medium">التحليل</th>
-                              <th className="px-3 py-2 text-start font-medium">الوحدة</th>
-                              <th className="px-3 py-2 text-start font-medium">المدى</th>
-                            </tr>
-                          </thead>
-                          <tbody>
-                            {block.ranges.map((r) => (
-                              <tr key={r.name} className="border-t border-[var(--line)]">
-                                <td className="px-3 py-2 text-[var(--ink)]">
-                                  {PARAM_AR[r.name] ?? r.name}
-                                </td>
-                                <td className="px-3 py-2 text-[var(--muted-ink)]" dir="ltr">
-                                  {r.unit}
-                                </td>
-                                <td className="px-3 py-2 tabular-nums text-[var(--ink)]" dir="ltr">
-                                  {r.range}
-                                </td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
+                    <>
+                      {/* العلامات الحيوية للنوع المختار، سطر لكل علامة */}
+                      <div>
+                        <div className="mb-1.5 flex items-center gap-2">
+                          <Activity className="w-4 h-4 text-[#2f7d5b] dark:text-[#49c48c]" />
+                          <h2 className="text-sm font-bold text-[var(--ink)]">العلامات الحيوية</h2>
+                        </div>
+                        <div className="divide-y divide-[var(--line)] rounded-lg border border-[var(--line)]">
+                          {(doc.vitals.bySpecies[block.key] ?? []).map((row) => (
+                            <div key={row.label} className="flex items-baseline justify-between gap-3 px-3 py-2">
+                              <span className="text-[13px] text-[var(--muted-ink)]">{row.label}</span>
+                              <span className="text-sm font-medium text-[var(--ink)]">
+                                {row.cell ? (
+                                  <span dir="ltr" className="inline-block tabular-nums">
+                                    {row.cell.v}
+                                    <sup className="ms-0.5 text-[9px] font-normal text-[var(--muted-ink)]">
+                                      {vitalLetters.get(row.cell.s)}
+                                    </sup>
+                                  </span>
+                                ) : (
+                                  ''
+                                )}
+                              </span>
+                            </div>
+                          ))}
+                        </div>
+                        {doc.vitals.legend && (
+                          <p className="mt-1.5 text-[10px] leading-relaxed text-[var(--muted-ink)]">
+                            {doc.vitals.legend}
+                          </p>
+                        )}
                       </div>
 
-                      {source && (
-                        <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
-                          المصدر:{' '}
-                          <a
-                            href={source.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="underline hover:text-[var(--ink)]"
-                          >
-                            {source.title}
-                          </a>{' '}
-                          · {source.publisher}
-                        </p>
-                      )}
-                    </div>
+                      {/* المدى الطبيعي للنوع المختار */}
+                      <div>
+                        <div className="mb-1.5 flex items-center gap-2">
+                          <FlaskConical className="w-4 h-4 text-[#2f7d5b] dark:text-[#49c48c]" />
+                          <h2 className="text-sm font-bold text-[var(--ink)]">المدى الطبيعي</h2>
+                        </div>
+                        <div className="overflow-hidden rounded-lg border border-[var(--line)]">
+                          <table className="w-full text-sm">
+                            <thead>
+                              <tr className="bg-[var(--surface-2,#f4f6f5)] text-[11px] text-[var(--muted-ink)]">
+                                <th className="px-3 py-2 text-start font-medium">التحليل</th>
+                                <th className="px-3 py-2 text-start font-medium">الوحدة</th>
+                                <th className="px-3 py-2 text-start font-medium">المدى</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {block.ranges.map((r) => (
+                                <tr key={r.name} className="border-t border-[var(--line)]">
+                                  <td className="px-3 py-2 text-[var(--ink)]">{PARAM_AR[r.name] ?? r.name}</td>
+                                  <td className="px-3 py-2 text-[var(--muted-ink)]" dir="ltr">
+                                    {r.unit}
+                                  </td>
+                                  <td className="px-3 py-2 tabular-nums text-[var(--ink)]" dir="ltr">
+                                    {r.range}
+                                  </td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                      {/* المصادر: حروف العلامات الحيوية، ثم مصدر المدى */}
+                      <ul className="space-y-1">
+                        {doc.vitalSources.map((src) => (
+                          <li key={src.id} className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                            <span className="font-semibold">{vitalLetters.get(src.id)})</span>{' '}
+                            <a
+                              href={src.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="underline hover:text-[var(--ink)]"
+                            >
+                              {src.title}
+                            </a>{' '}
+                            · {src.publisher}
+                          </li>
+                        ))}
+                        {source && (
+                          <li className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                            المصدر:{' '}
+                            <a
+                              href={source.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="underline hover:text-[var(--ink)]"
+                            >
+                              {source.title}
+                            </a>{' '}
+                            · {source.publisher}
+                          </li>
+                        )}
+                      </ul>
+                    </>
                   )}
                 </>
               )}
