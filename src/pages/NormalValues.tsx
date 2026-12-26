@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeftRight, Droplets, FlaskConical, RotateCcw } from 'lucide-react';
+import { Activity, ArrowLeftRight, Droplets, FlaskConical, RotateCcw } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -17,7 +17,25 @@ const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 type Range = { name: string; unit: string; range: string };
 type Source = { id: string; title: string; publisher: string; url: string; url2?: string };
 type SpeciesBlock = { key: string; ar: string; en: string; sourceId: string; ranges: Range[] };
-type RefDoc = { note: string; noteEn: string; sources: Source[]; species: SpeciesBlock[] };
+type VitalsCell = { v: string; s: string } | null;
+type VitalsRow = {
+  ar: string;
+  en: string;
+  temp: VitalsCell;
+  hr: VitalsCell;
+  rr: VitalsCell;
+  rumen: VitalsCell;
+  mm: VitalsCell;
+  crt: VitalsCell;
+};
+type RefDoc = {
+  note: string;
+  noteEn: string;
+  sources: Source[];
+  species: SpeciesBlock[];
+  vitalSources: Source[];
+  vitals: { note: string; legend?: string; rows: VitalsRow[] };
+};
 
 const PARAM_AR: Record<string, string> = {
   PCV: 'حجم الخلايا المكدسة',
@@ -151,6 +169,20 @@ export function NormalValues() {
     return { mlPerDay, mlPerHour, dropsPerMin, total, h };
   }, [weight, rate, rateUnit, dropFactor, hours]);
 
+  // حروف المصادر: كل مصدر بياخد حرف، وبيتكتب جنب الرقم اللي جاي منه.
+  const vitalLetters = useMemo(() => {
+    const map = new Map<string, string>();
+    const rows = doc?.vitals.rows ?? [];
+    const order: string[] = [];
+    for (const r of rows) {
+      for (const c of [r.temp, r.hr, r.rr, r.rumen, r.mm, r.crt]) {
+        if (c && !order.includes(c.s)) order.push(c.s);
+      }
+    }
+    order.forEach((id, i) => map.set(id, String.fromCharCode(97 + i)));
+    return map;
+  }, [doc]);
+
   const block = doc?.species.find((s) => s.key === species);
   const source = doc?.sources.find((s) => s.id === block?.sourceId);
 
@@ -170,6 +202,93 @@ export function NormalValues() {
 
       <section className="py-6 space-y-4">
         <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6 space-y-4">
+          {/* العلامات الحيوية */}
+          {doc && (
+            <Card className="border border-[var(--line)]">
+              <CardContent className="p-4 sm:p-5 space-y-3">
+                <div className="flex items-center gap-2">
+                  <Activity className="w-4 h-4 text-[#2f7d5b] dark:text-[#49c48c]" />
+                  <h2 className="text-sm font-bold text-[var(--ink)]">العلامات الحيوية</h2>
+                </div>
+                <p className="text-[11px] leading-relaxed text-[var(--muted-ink)]">{doc.vitals.note}</p>
+
+                <div className="overflow-hidden rounded-lg border border-[var(--line)]">
+                  <table className="w-full table-fixed text-[11px]">
+                    <thead>
+                      <tr className="bg-[var(--surface-2,#f4f6f5)] text-[10px] text-[var(--muted-ink)]">
+                        <th className="w-[20%] px-1 py-2 text-start font-medium">النوع</th>
+                        <th className="w-[19%] px-1 py-2 text-start font-medium">حرارة °م</th>
+                        <th className="w-[15%] px-1 py-2 text-start font-medium">نبض/د</th>
+                        <th className="w-[15%] px-1 py-2 text-start font-medium">تنفس/د</th>
+                        <th className="w-[13%] px-1 py-2 text-start font-medium">كرش/د</th>
+                        <th className="w-[18%] px-1 py-2 text-start font-medium">أغشية · CRT</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {doc.vitals.rows.map((r) => (
+                        <tr key={r.en} className="border-t border-[var(--line)]">
+                          <td className="px-1 py-1.5 text-[11px] font-medium leading-tight text-[var(--ink)]">{r.ar}</td>
+                          {[r.temp, r.hr, r.rr, r.rumen].map((c, i) => (
+                            <td key={i} className="px-1 py-1.5 text-[var(--ink)]">
+                              {c ? (
+                                <span dir="ltr" className="inline-block tabular-nums leading-tight">
+                                  {c.v}
+                                  <sup className="ms-0.5 text-[8px] text-[var(--muted-ink)]">
+                                    {vitalLetters.get(c.s)}
+                                  </sup>
+                                </span>
+                              ) : (
+                                ''
+                              )}
+                            </td>
+                          ))}
+                          <td className="px-1 py-1.5 text-[10px] leading-tight text-[var(--ink)]">
+                            {r.mm && (
+                              <span className="block">
+                                {r.mm.v}
+                                <sup className="ms-0.5 text-[8px] text-[var(--muted-ink)]">
+                                  {vitalLetters.get(r.mm.s)}
+                                </sup>
+                              </span>
+                            )}
+                            {r.crt && (
+                              <span dir="ltr" className="block tabular-nums">
+                                {r.crt.v}
+                                <sup className="ms-0.5 text-[8px] text-[var(--muted-ink)]">
+                                  {vitalLetters.get(r.crt.s)}
+                                </sup>
+                              </span>
+                            )}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {doc.vitals.legend && (
+                  <p className="text-[10px] leading-relaxed text-[var(--muted-ink)]">{doc.vitals.legend}</p>
+                )}
+
+                <ul className="space-y-1">
+                  {doc.vitalSources.map((src) => (
+                    <li key={src.id} className="text-[11px] leading-relaxed text-[var(--muted-ink)]">
+                      <span className="font-semibold">{vitalLetters.get(src.id)})</span>{' '}
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-[var(--ink)]"
+                      >
+                        {src.title}
+                      </a>{' '}
+                      · {src.publisher}
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+          )}
+
           {/* المدى الطبيعي */}
           <Card className="border border-[var(--line)]">
             <CardContent className="p-4 sm:p-5 space-y-3">
