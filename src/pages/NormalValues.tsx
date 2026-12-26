@@ -163,7 +163,7 @@ export function NormalValues() {
   // حروف المصادر: كل مصدر بياخد حرف، وبيتكتب جنب الرقم اللي جاي منه.
   const vitalLetters = useMemo(() => {
     const map = new Map<string, string>();
-    const order: string[] = [];
+    const order: string[] = (doc?.vitalSources ?? []).map((src) => src.id);
     const groups = Object.values(doc?.vitals.bySpecies ?? {});
     for (const rows of groups) {
       for (const r of rows) {
