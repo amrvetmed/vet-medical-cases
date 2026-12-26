@@ -5,8 +5,11 @@ name: Daily notification
 # بتبعت نفس العنصر مش عنصر تاني.
 on:
   schedule:
-    # 06:00 UTC = 08:00 بتوقيت القاهرة (09:00 في التوقيت الصيفي).
-    - cron: '0 6 * * *'
+    # كل ساعة، والخطوة اللي تحت هي اللي بتقرر تبعت ولا لأ: مرة واحدة في اليوم
+    # بتوقيت القاهرة، وأول ما الساعة تعدّي 08:00. السبب إن مجدول جيت هب هنا
+    # بيتأخر ساعات (شوفنا تشغيل 08:00 بيوصل 14:12)، فبدل تشغيل واحد ممكن
+    # يضيع، بنسيب فرص كل ساعة والملف المحفوظ بيمنع التكرار.
+    - cron: '0 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -33,13 +36,70 @@ jobs:
         with:
           node-version: 22
 
+      - name: Restore the sent-today marker
+        id: state
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/daily-sent.txt
+          key: daily-sent-${{ github.run_id }}
+          restore-keys: daily-sent-
+
+      # الإشعار اليومي بيتبعت مرة واحدة بس في اليوم: أول تشغيل بعد 08:00
+      # بتوقيت القاهرة. أي تشغيل تاني في نفس اليوم بيخرج من هنا.
+      # أول تشغيل بعد ما بقى الكرون كل ساعة: ممكن يكون النهاردة اتبعت خلاص
+      # بتشغيل مجدول قبل كده، والملف المحفوظ لسه فاضي. بنسأل الـ API لو فيه
+      # تشغيل مجدول ناجح النهاردة، ولو موجود بنعلّم النهاردة كأنه اتبعت.
+      - name: Seed the marker from today's earlier run
+        if: steps.state.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node -e "
+            const { execSync } = require('child_process');
+            const fs = require('fs');
+            const cairoOf = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' })
+              .formatToParts(d).reduce((o, p) => (o[p.type] = p.value, o), {});
+            const today = cairoOf(new Date());
+            const todayKey = today.year + '-' + today.month + '-' + today.day;
+            let runs = [];
+            try {
+              runs = JSON.parse(execSync('curl -s -H \"Authorization: Bearer ' + process.env.GH_TOKEN + '\" \"https://api.github.com/repos/' + process.env.GITHUB_REPOSITORY + '/actions/workflows/daily.yml/runs?status=success&per_page=10\"').toString()).workflow_runs || [];
+            } catch (e) { console.log('could not read the run list:', e.message); }
+            const earlier = runs.find((r) => r.event === 'schedule' && (() => { const c = cairoOf(new Date(r.created_at)); return c.year + '-' + c.month + '-' + c.day === todayKey; })());
+            if (earlier) {
+              fs.writeFileSync('/tmp/daily-sent.txt', todayKey);
+              console.log('already sent today by run', earlier.id);
+            } else {
+              console.log('no earlier scheduled run today');
+            }
+          "
+
+      - name: Is it time to send today's notification?
+        id: gate
+        run: |
+          SHOULD=$(node -e "
+            const now = new Date();
+            const cairo = new Intl.DateTimeFormat('en-CA', {
+              timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false,
+            }).formatToParts(now).reduce((o, p) => (o[p.type] = p.value, o), {});
+            const today = cairo.year + '-' + cairo.month + '-' + cairo.day;
+            const hour = Number(cairo.hour);
+            let sent = '';
+            try { sent = require('fs').readFileSync('/tmp/daily-sent.txt', 'utf8').trim(); } catch (e) {}
+            const ok = hour >= 8 && sent !== today;
+            console.log('cairo', today, hour + ':00', 'sent_today:', sent === today, 'send:', ok);
+            console.log(ok ? 'true' : 'false');
+          " | tail -1)
+          echo "should_send=$SHOULD" >> "$GITHUB_OUTPUT"
+
       - name: Write today's payload
+        if: steps.gate.outputs.should_send == 'true'
         run: node scripts/daily-payload.mjs > /tmp/payload.json && cat /tmp/payload.json
 
       # تشغيل تجريبي: بيطبع اللي هيتشبع بالظبط ومش بيبعت لحد. الافتراضي في
       # التشغيل اليدوي إنه تجريبي، عشان محدش يبعت بالغلط لكل المشتركين.
       - name: Dry run, nothing is sent
-        if: github.event.inputs.dry_run == 'true'
+        if: github.event.inputs.dry_run == 'true' && steps.gate.outputs.should_send == 'true'
         run: |
           echo "DRY RUN: no notification sent."
           node -e "
@@ -51,7 +111,7 @@ jobs:
           "
 
       - name: Send the notification
-        if: github.event.inputs.dry_run != 'true'
+        if: github.event.inputs.dry_run != 'true' && steps.gate.outputs.should_send == 'true'
         env:
           VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
@@ -63,3 +123,24 @@ jobs:
           npm i web-push@3 > /dev/null
           cp "$GITHUB_WORKSPACE/scripts/send-push.mjs" /tmp/pushsend/
           node /tmp/pushsend/send-push.mjs
+
+      - name: Mark today as sent
+        if: github.event.inputs.dry_run != 'true' && steps.gate.outputs.should_send == 'true'
+        run: |
+          node -e "
+            const c = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' })
+              .formatToParts(new Date()).reduce((o, p) => (o[p.type] = p.value, o), {});
+            require('fs').writeFileSync('/tmp/daily-sent.txt', c.year + '-' + c.month + '-' + c.day);
+          "
+          cat /tmp/daily-sent.txt
+
+      - name: Keep the marker file present
+        if: always()
+        run: touch /tmp/daily-sent.txt
+
+      - name: Remember that today was sent
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/daily-sent.txt
+          key: daily-sent-${{ github.run_id }}
