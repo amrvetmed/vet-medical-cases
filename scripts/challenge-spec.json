@@ -2728,6 +2728,138 @@
      "explanation": "The vegetations held septate hyphae branching dichotomously, positive on Aspergillus immunohistochemistry, and the case is Aspergillus fumigatus endocarditis."
     }
    ]
+  },
+  {
+   "id": "65",
+   "diagnosis": "Multicentric T-cell lymphoma",
+   "distractors": [
+    "Strangles (Streptococcus equi infection)",
+    "Equine infectious anaemia",
+    "Purpura haemorrhagica"
+   ],
+   "questions": [
+    {
+     "prompt": "Which lymph node was aspirated?",
+     "options": [
+      "An enlarged mandibular lymph node",
+      "A popliteal lymph node",
+      "A mesenteric lymph node",
+      "A retropharyngeal lymph node"
+     ],
+     "answer": 0,
+     "explanation": "Fine needle aspiration of an enlarged mandibular lymph node showed pleomorphic cells of myeloid and lymphoblastic lineage."
+    },
+    {
+     "prompt": "How large were the nodules found at necropsy?",
+     "options": [
+      "0.5 to 8 cm",
+      "1 to 2 mm",
+      "10 to 20 cm",
+      "2 to 3 cm"
+     ],
+     "answer": 0,
+     "explanation": "There were white to brownish, partly encapsulated nodules 0.5 to 8 cm across on the serous surfaces of the oropharynx, trachea, pericardium, mesentery and gastrointestinal tract."
+    },
+    {
+     "prompt": "How long after the first clinical signs did the mare collapse?",
+     "options": [
+      "Twenty-four days",
+      "Ten days",
+      "Forty days",
+      "Three days"
+     ],
+     "answer": 0,
+     "explanation": "She collapsed on 24 September 2022, twenty-four days after the first clinical signs."
+    }
+   ]
+  },
+  {
+   "id": "66",
+   "diagnosis": "Traumatic reticulitis with abomasal impaction",
+   "distractors": [
+    "Simple indigestion from a high-grain diet",
+    "Left abomasal displacement",
+    "Ruminal acidosis"
+   ],
+   "questions": [
+    {
+     "prompt": "Where was the high-pitched ping heard?",
+     "options": [
+      "Over the left 1st to 3rd ribs",
+      "Over the right flank",
+      "Over the left paralumbar fossa",
+      "At the xiphoid"
+     ],
+     "answer": 0,
+     "explanation": "There was a high-pitched ping on auscultation and percussion over the left 1st to 3rd ribs."
+    },
+    {
+     "prompt": "What was the rumen pH?",
+     "options": [
+      "About 8.5",
+      "About 5.5",
+      "About 6.5",
+      "About 7.2"
+     ],
+     "answer": 0,
+     "explanation": "The blood work showed dehydration with low potassium, chloride and calcium, high creatinine and urea, and a rumen pH of about 8.5."
+    },
+    {
+     "prompt": "When was she ruminating and eating again after surgery?",
+     "options": [
+      "On the second day",
+      "On the fifth day",
+      "After a week",
+      "The same evening"
+     ],
+     "answer": 0,
+     "explanation": "She was ruminating and eating on the second day."
+    }
+   ]
+  },
+  {
+   "id": "67",
+   "diagnosis": "Renal parenchymal abscess from Encephalitozoon cuniculi and Escherichia coli",
+   "distractors": [
+    "A simple renal cyst",
+    "Renal adenocarcinoma",
+    "Urolithiasis"
+   ],
+   "questions": [
+    {
+     "prompt": "How large was the renal mass?",
+     "options": [
+      "4.25 x 3.26 cm",
+      "1.25 x 0.96 cm",
+      "8.5 x 6.2 cm",
+      "2.0 x 1.5 cm"
+     ],
+     "answer": 0,
+     "explanation": "Imaging showed a much enlarged right kidney with a mass 4.25 x 3.26 cm across that contained calcification."
+    },
+    {
+     "prompt": "Which two organisms were identified?",
+     "options": [
+      "Encephalitozoon cuniculi and Escherichia coli",
+      "Pasteurella multocida and Bordetella bronchiseptica",
+      "Staphylococcus aureus and Pseudomonas aeruginosa",
+      "Eimeria stiedae and Clostridium perfringens"
+     ],
+     "answer": 0,
+     "explanation": "Immunohistochemistry for Encephalitozoon cuniculi was positive alongside Escherichia coli in the abscess."
+    },
+    {
+     "prompt": "Which kidney was removed?",
+     "options": [
+      "The right",
+      "The left",
+      "Both",
+      "Neither, only a biopsy was taken"
+     ],
+     "answer": 0,
+     "explanation": "The right kidney was removed, and on section there was a firm yellowish mass in the parenchyma."
+    }
+   ]
   }
  ]
 }
