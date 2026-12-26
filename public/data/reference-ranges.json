@@ -1,0 +1,837 @@
+{
+ "note": "الأرقام دي من مراجع منشورة، وكل نوع مكتوب تحته مصدره. المدى الطبيعي بيختلف من معمل لمعمل حسب الجهاز والطريقة، فأي نتيجة لازم تتقارن بمدى المعمل اللي عمل التحليل نفسه.",
+ "noteEn": "Ranges are transcribed from the published sources named under each species block. Reference intervals differ between laboratories and analysers, so a result should be compared with the interval of the laboratory that ran it.",
+ "sources": [
+  {
+   "id": "merck",
+   "title": "Hematology Reference Ranges and Serum Biochemical Analysis Reference Ranges",
+   "publisher": "Merck Veterinary Manual (Susan E. Fielder, DVM, DACVP); reviewed Sept 2022, last updated Sept 2024",
+   "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/hematology-reference-ranges",
+   "url2": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/serum-biochemical-analysis-reference-ranges"
+  },
+  {
+   "id": "camel",
+   "title": "Haematological and biochemical blood reference values for Canary Island camels (Camelus dromedarius), an endangered dromedary species",
+   "publisher": "Saudi Journal of Biological Sciences 30(6):103677, 2023",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10196958/"
+  }
+ ],
+ "species": [
+  {
+   "key": "horse",
+   "ar": "الحصان",
+   "en": "Horse",
+   "sourceId": "merck",
+   "ranges": [
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "27–43"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "10.1–16.1"
+    },
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "6.0–10.4"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "117–256"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "5.6–12.1"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "2.9–8.5"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "1.2–5.1"
+    },
+    {
+     "name": "AST",
+     "unit": "U/L",
+     "range": "160–412"
+    },
+    {
+     "name": "GGT",
+     "unit": "U/L",
+     "range": "6–32"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0–3.2"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "10.2–13.4"
+    },
+    {
+     "name": "Chloride",
+     "unit": "mEq/L",
+     "range": "98–109"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "0.4–2.2"
+    },
+    {
+     "name": "Glucose",
+     "unit": "mg/dL",
+     "range": "62–134"
+    },
+    {
+     "name": "Magnesium",
+     "unit": "mg/dL",
+     "range": "1.4–2.3"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "1.5–4.7"
+    },
+    {
+     "name": "Potassium",
+     "unit": "mEq/L",
+     "range": "2.9–4.6"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "5.6–7.6"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.6–4.1"
+    },
+    {
+     "name": "Sodium",
+     "unit": "mEq/L",
+     "range": "128–142"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "11–27"
+    }
+   ]
+  },
+  {
+   "key": "cattle",
+   "ar": "الأبقار",
+   "en": "Cow",
+   "sourceId": "merck",
+   "ranges": [
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "24–46"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "8–15"
+    },
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "5.0–10.0"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "100–800"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "4.0–12.0"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "0.6–4.0"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "2.5–7.5"
+    },
+    {
+     "name": "AST",
+     "unit": "U/L",
+     "range": "60–125"
+    },
+    {
+     "name": "GGT",
+     "unit": "U/L",
+     "range": "6–17.4"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0–1.6"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "8.0–11.4"
+    },
+    {
+     "name": "Chloride",
+     "unit": "mEq/L",
+     "range": "99–107"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "0.5–2.2"
+    },
+    {
+     "name": "Glucose",
+     "unit": "mg/dL",
+     "range": "40–100"
+    },
+    {
+     "name": "Magnesium",
+     "unit": "mg/dL",
+     "range": "1.5–2.9"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "5.6–8.0"
+    },
+    {
+     "name": "Potassium",
+     "unit": "mEq/L",
+     "range": "3.6–4.9"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "6.7–7.5"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.5–3.8"
+    },
+    {
+     "name": "Sodium",
+     "unit": "mEq/L",
+     "range": "136–144"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "10–25"
+    }
+   ]
+  },
+  {
+   "key": "sheep",
+   "ar": "الأغنام",
+   "en": "Sheep",
+   "sourceId": "merck",
+   "ranges": [
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "27–45"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "9–15"
+    },
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "9–15"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "800–1,100"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "4–8"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "0.7–6.0"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "2–9"
+    },
+    {
+     "name": "Alk phos",
+     "unit": "U/L",
+     "range": "68–387"
+    },
+    {
+     "name": "AST",
+     "unit": "U/L",
+     "range": "60–280"
+    },
+    {
+     "name": "GGT",
+     "unit": "U/L",
+     "range": "20–52"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0.1–0.5"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "11.5–12.8"
+    },
+    {
+     "name": "Chloride",
+     "unit": "mEq/L",
+     "range": "95–103"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "1.2–1.9"
+    },
+    {
+     "name": "Glucose",
+     "unit": "mg/dL",
+     "range": "50–80"
+    },
+    {
+     "name": "Magnesium",
+     "unit": "mg/dL",
+     "range": "2.2–2.8"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "5.0–7.3"
+    },
+    {
+     "name": "Potassium",
+     "unit": "mEq/L",
+     "range": "3.9–5.4"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "6.0–7.9"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.4–3.0"
+    },
+    {
+     "name": "Sodium",
+     "unit": "mEq/L",
+     "range": "139–152"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "8–20"
+    }
+   ]
+  },
+  {
+   "key": "goat",
+   "ar": "الماعز",
+   "en": "Goat",
+   "sourceId": "merck",
+   "ranges": [
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "22–38"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "8–12"
+    },
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "8–18"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "300–600"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "4–13"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "1.0–7.2"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "2–9"
+    },
+    {
+     "name": "Alk phos",
+     "unit": "U/L",
+     "range": "93–387"
+    },
+    {
+     "name": "AST",
+     "unit": "U/L",
+     "range": "167–513"
+    },
+    {
+     "name": "GGT",
+     "unit": "U/L",
+     "range": "20–56"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0–0.1"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "8.9–11.7"
+    },
+    {
+     "name": "Chloride",
+     "unit": "mEq/L",
+     "range": "99–110.3"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "1.0–1.8"
+    },
+    {
+     "name": "Glucose",
+     "unit": "mg/dL",
+     "range": "50–75"
+    },
+    {
+     "name": "Magnesium",
+     "unit": "mg/dL",
+     "range": "2.8–3.6"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "4.2–9.1"
+    },
+    {
+     "name": "Potassium",
+     "unit": "mEq/L",
+     "range": "3.5–6.7"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "6.4–7.0"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.7–3.9"
+    },
+    {
+     "name": "Sodium",
+     "unit": "mEq/L",
+     "range": "142–155"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "10–20"
+    }
+   ]
+  },
+  {
+   "key": "dog",
+   "ar": "الكلاب",
+   "en": "Dog",
+   "sourceId": "merck",
+   "ranges": [
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "35–57"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "11.9–18.9"
+    },
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "4.95–7.87"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "211–621"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "5.0–14.1"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "2.9–12.0"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "0.4–2.9"
+    },
+    {
+     "name": "Alk phos",
+     "unit": "U/L",
+     "range": "1–114"
+    },
+    {
+     "name": "AST",
+     "unit": "U/L",
+     "range": "13–15"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0–0.3"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "9.1–11.7"
+    },
+    {
+     "name": "Chloride",
+     "unit": "mEq/L",
+     "range": "110–124"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "0.5–1.7"
+    },
+    {
+     "name": "Glucose",
+     "unit": "mg/dL",
+     "range": "76–119"
+    },
+    {
+     "name": "Magnesium",
+     "unit": "mg/dL",
+     "range": "1.6–2.4"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "2.9–5.3"
+    },
+    {
+     "name": "Potassium",
+     "unit": "mEq/L",
+     "range": "3.9–5.1"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "5.4–7.5"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.3–3.1"
+    },
+    {
+     "name": "Sodium",
+     "unit": "mEq/L",
+     "range": "142–152"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "8–28"
+    }
+   ]
+  },
+  {
+   "key": "cat",
+   "ar": "القطط",
+   "en": "Cat",
+   "sourceId": "merck",
+   "ranges": [
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "30–45"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "9.8–15.4"
+    },
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "5.0–10.0"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "300–800"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "5.5–19.5"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "2.5–12.5"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "1.5–7.0"
+    },
+    {
+     "name": "Alk phos",
+     "unit": "U/L",
+     "range": "0–45"
+    },
+    {
+     "name": "AST",
+     "unit": "U/L",
+     "range": "7–38"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0–0.1"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "8.7–11.7"
+    },
+    {
+     "name": "Chloride",
+     "unit": "mEq/L",
+     "range": "115–130"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "0.9–2.2"
+    },
+    {
+     "name": "Glucose",
+     "unit": "mg/dL",
+     "range": "60–120"
+    },
+    {
+     "name": "Magnesium",
+     "unit": "mg/dL",
+     "range": "1.7–2.6"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "3.0–6.1"
+    },
+    {
+     "name": "Potassium",
+     "unit": "mEq/L",
+     "range": "3.7–6.1"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "6.0–7.9"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.8–3.9"
+    },
+    {
+     "name": "Sodium",
+     "unit": "mEq/L",
+     "range": "146–156"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "19–34"
+    }
+   ]
+  },
+  {
+   "key": "camel",
+   "ar": "الجمال",
+   "en": "Camel",
+   "sourceId": "camel",
+   "ranges": [
+    {
+     "name": "RBCs",
+     "unit": "×10⁶/µL",
+     "range": "8.45–13.65"
+    },
+    {
+     "name": "Hgb",
+     "unit": "g/dL",
+     "range": "10.61–15.29"
+    },
+    {
+     "name": "PCV",
+     "unit": "%",
+     "range": "19.93–32.51"
+    },
+    {
+     "name": "MCV",
+     "unit": "fL",
+     "range": "17.05–30.60"
+    },
+    {
+     "name": "MCH",
+     "unit": "pg",
+     "range": "10.32–13.74"
+    },
+    {
+     "name": "MCHC",
+     "unit": "g/dL",
+     "range": "42.76–59.42"
+    },
+    {
+     "name": "WBCs",
+     "unit": "×10³/µL",
+     "range": "7.35–18.36"
+    },
+    {
+     "name": "Neutrophils (segmented)",
+     "unit": "×10³/µL",
+     "range": "3.78–10.39"
+    },
+    {
+     "name": "Lymphocytes",
+     "unit": "×10³/µL",
+     "range": "2.19–7.90"
+    },
+    {
+     "name": "Monocytes",
+     "unit": "×10³/µL",
+     "range": "0.31–1.09"
+    },
+    {
+     "name": "Eosinophils",
+     "unit": "×10³/µL",
+     "range": "0.19–1.04"
+    },
+    {
+     "name": "Platelets",
+     "unit": "×10³/µL",
+     "range": "129.1–454.5"
+    },
+    {
+     "name": "Creatinine",
+     "unit": "mg/dL",
+     "range": "0.90–2.10"
+    },
+    {
+     "name": "Urea nitrogen",
+     "unit": "mg/dL",
+     "range": "4.00–23.00"
+    },
+    {
+     "name": "Calcium",
+     "unit": "mg/dL",
+     "range": "8.20–9.92"
+    },
+    {
+     "name": "Phosphorus",
+     "unit": "mg/dL",
+     "range": "4.83–11.96"
+    },
+    {
+     "name": "Total protein",
+     "unit": "g/dL",
+     "range": "5.00–7.00"
+    },
+    {
+     "name": "Albumin",
+     "unit": "g/dL",
+     "range": "2.70–4.25"
+    },
+    {
+     "name": "Globulin",
+     "unit": "g/dL",
+     "range": "2.00–2.95"
+    },
+    {
+     "name": "ALT",
+     "unit": "U/L",
+     "range": "21.55–44.45"
+    },
+    {
+     "name": "Alk phos",
+     "unit": "U/L",
+     "range": "40.40–595.20"
+    },
+    {
+     "name": "GGT",
+     "unit": "U/L",
+     "range": "4.00–16.65"
+    },
+    {
+     "name": "Bilirubin",
+     "unit": "mg/dL",
+     "range": "0.10–0.60"
+    },
+    {
+     "name": "Cholesterol",
+     "unit": "mg/dL",
+     "range": "8.55–105.75"
+    }
+   ]
+  }
+ ]
+}
