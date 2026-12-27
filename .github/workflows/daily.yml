@@ -63,8 +63,9 @@ jobs:
             const now = cairoParts(new Date());
             const todayKey = now.year + '-' + now.month + '-' + now.day;
             let runs = [];
+            let apiOk = true;
             try { runs = api('/actions/workflows/daily.yml/runs?status=success&per_page=10').workflow_runs || []; }
-            catch (e) { console.log('could not read the run list:', e.message); }
+            catch (e) { apiOk = false; console.log('could not read the run list:', e.message); }
             // التشغيل اللي قبل 08:00 بتوقيت القاهرة مش بيبعت، فمش دليل إن النهاردة اتبعت.
             // بنعلّم النهاردة كأنه اتبعت بس لو تشغيل مجدول النهاردة بعد 08:00 خطوة
             // الإرسال فيه نجحت فعلًا.
@@ -80,11 +81,16 @@ jobs:
               const didSend = jobs.some((j) => (j.steps || []).some((st) => st.name === 'Send the notification' && st.conclusion === 'success'));
               if (didSend) { sentRun = r; break; }
             }
+            // الملف المحفوظ ممكن يكون فيه يوم غلط من تشغيل قديم، فالقرار هنا من سجل
+            // التشغيلات نفسه: لو مفيش تشغيل بعت النهاردة، الملف بيتفضى عشان البوابة تفتح.
             if (sentRun) {
               fs.writeFileSync('/tmp/daily-sent.txt', todayKey);
               console.log('already sent today by run', sentRun.id);
+            } else if (apiOk) {
+              fs.writeFileSync('/tmp/daily-sent.txt', '');
+              console.log('no scheduled run today has sent yet, marker cleared');
             } else {
-              console.log('no scheduled run today has sent yet');
+              console.log('run list not readable, leaving the marker as it is');
             }
           "
 
