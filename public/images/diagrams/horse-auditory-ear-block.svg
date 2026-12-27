@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Horse ear seen from behind: the auricular cartilage, the ear canal and the three nerve branches that supply the pinna, with the two injection points used to block them</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- pinna outline -->
+  <path d="M 470 640 C 420 520 420 360 470 240 C 500 168 560 150 596 196 C 626 236 620 300 604 356 C 590 404 588 470 596 540 C 604 610 590 664 546 676 C 512 686 486 672 470 640 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- cartilage ridges -->
+  <g fill="none" stroke="#49c48c" stroke-width="6" opacity="0.75">
+    <path d="M 500 600 C 470 500 472 370 508 268"/>
+    <path d="M 536 620 C 512 520 516 386 546 288"/>
+    <path d="M 566 636 C 552 544 556 414 578 320"/>
+  </g>
+  <!-- ear canal -->
+  <path d="M 596 540 C 650 556 690 592 706 640" fill="none" stroke="#06474a" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 596 540 C 650 556 690 592 706 640" fill="none" stroke="#e6f3ec" stroke-width="14" stroke-linecap="round"/>
+  <!-- nerve branches -->
+  <g fill="none" stroke="#b4232a" stroke-width="8" stroke-linecap="round" opacity="0.85">
+    <path d="M 300 700 C 360 660 420 620 486 596"/>
+    <path d="M 486 596 C 520 540 548 470 560 396"/>
+    <path d="M 486 596 C 520 560 560 520 600 500"/>
+    <path d="M 486 596 C 520 600 566 606 604 596"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.9">
+    <circle cx="560" cy="396" r="10"/>
+    <circle cx="600" cy="500" r="10"/>
+    <circle cx="604" cy="596" r="10"/>
+  </g>
+  <!-- injection point 1: great auricular nerve at the atlas wing -->
+  <circle cx="352" cy="676" r="30" fill="#ffffff" stroke="#06474a" stroke-width="8"/>
+  <circle cx="352" cy="676" r="12" fill="#49c48c"/>
+  <!-- injection point 2: caudal base of the ear -->
+  <circle cx="690" cy="600" r="30" fill="#ffffff" stroke="#06474a" stroke-width="8"/>
+  <circle cx="690" cy="600" r="12" fill="#49c48c"/>
+  <!-- local anaesthetic spread -->
+  <g fill="#49c48c" fill-opacity="0.18">
+    <circle cx="500" cy="590" r="90"/>
+    <circle cx="640" cy="560" r="70"/>
+  </g>
+  <!-- sarcoid on the medial pinna -->
+  <path d="M 528 330 C 556 300 596 306 608 340 C 620 376 592 404 560 398 C 528 392 512 358 528 330 Z" fill="#b4232a" fill-opacity="0.6" stroke="#06474a" stroke-width="6"/>
+</svg>
