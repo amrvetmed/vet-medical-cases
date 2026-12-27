@@ -57,20 +57,34 @@ jobs:
           node -e "
             const { execSync } = require('child_process');
             const fs = require('fs');
-            const cairoOf = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' })
+            const api = (path) => JSON.parse(execSync('curl -s -H \"Authorization: Bearer ' + process.env.GH_TOKEN + '\" \"https://api.github.com/repos/' + process.env.GITHUB_REPOSITORY + path + '\"').toString());
+            const cairoParts = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false })
               .formatToParts(d).reduce((o, p) => (o[p.type] = p.value, o), {});
-            const today = cairoOf(new Date());
-            const todayKey = today.year + '-' + today.month + '-' + today.day;
+            const now = cairoParts(new Date());
+            const todayKey = now.year + '-' + now.month + '-' + now.day;
             let runs = [];
-            try {
-              runs = JSON.parse(execSync('curl -s -H \"Authorization: Bearer ' + process.env.GH_TOKEN + '\" \"https://api.github.com/repos/' + process.env.GITHUB_REPOSITORY + '/actions/workflows/daily.yml/runs?status=success&per_page=10\"').toString()).workflow_runs || [];
-            } catch (e) { console.log('could not read the run list:', e.message); }
-            const earlier = runs.find((r) => r.event === 'schedule' && (() => { const c = cairoOf(new Date(r.created_at)); return c.year + '-' + c.month + '-' + c.day === todayKey; })());
-            if (earlier) {
+            try { runs = api('/actions/workflows/daily.yml/runs?status=success&per_page=10').workflow_runs || []; }
+            catch (e) { console.log('could not read the run list:', e.message); }
+            // التشغيل اللي قبل 08:00 بتوقيت القاهرة مش بيبعت، فمش دليل إن النهاردة اتبعت.
+            // بنعلّم النهاردة كأنه اتبعت بس لو تشغيل مجدول النهاردة بعد 08:00 خطوة
+            // الإرسال فيه نجحت فعلًا.
+            const candidates = runs.filter((r) => {
+              if (r.event !== 'schedule') return false;
+              const c = cairoParts(new Date(r.created_at));
+              return c.year + '-' + c.month + '-' + c.day === todayKey && Number(c.hour) >= 8;
+            });
+            let sentRun = null;
+            for (const r of candidates) {
+              let jobs = [];
+              try { jobs = api('/actions/runs/' + r.id + '/jobs').jobs || []; } catch (e) { continue; }
+              const didSend = jobs.some((j) => (j.steps || []).some((st) => st.name === 'Send the notification' && st.conclusion === 'success'));
+              if (didSend) { sentRun = r; break; }
+            }
+            if (sentRun) {
               fs.writeFileSync('/tmp/daily-sent.txt', todayKey);
-              console.log('already sent today by run', earlier.id);
+              console.log('already sent today by run', sentRun.id);
             } else {
-              console.log('no earlier scheduled run today');
+              console.log('no scheduled run today has sent yet');
             }
           "
 
