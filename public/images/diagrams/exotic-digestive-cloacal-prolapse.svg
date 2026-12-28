@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cloaca of a crocodile with a swollen prolapsed mass protruding, and two transverse sutures placed across the lateral margins of the vent to keep it reduced</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- vent opening -->
+  <path d="M 300 420 C 420 300 700 300 820 420 C 700 540 420 540 300 420 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- vent lips -->
+  <path d="M 300 420 C 420 360 700 360 820 420" fill="none" stroke="#06474a" stroke-width="7" opacity="0.5"/>
+  <!-- prolapsed mass -->
+  <path d="M 470 360 C 540 296 660 296 720 366 C 780 436 760 528 676 548 C 590 568 500 534 468 470 C 452 436 452 388 470 360 Z" fill="#b4232a" fill-opacity="0.55" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="none" stroke="#b4232a" stroke-width="6" opacity="0.75">
+    <path d="M 520 384 C 560 356 620 356 660 388"/>
+    <path d="M 502 448 C 556 414 640 414 692 452"/>
+    <path d="M 512 508 C 566 482 636 482 688 512"/>
+  </g>
+  <!-- oedema fluid beads -->
+  <g fill="#ffffff" fill-opacity="0.85">
+    <circle cx="556" cy="404" r="10"/>
+    <circle cx="634" cy="410" r="9"/>
+    <circle cx="596" cy="470" r="10"/>
+    <circle cx="540" cy="488" r="8"/>
+  </g>
+  <!-- transverse sutures across the lateral margins of the vent -->
+  <g stroke="#06474a" stroke-width="7" stroke-linecap="round">
+    <path d="M 352 400 L 440 386"/>
+    <path d="M 372 400 L 376 372"/>
+    <path d="M 352 448 L 440 462"/>
+    <path d="M 372 448 L 376 476"/>
+    <path d="M 680 386 L 768 400"/>
+    <path d="M 746 400 L 742 372"/>
+    <path d="M 680 462 L 768 448"/>
+    <path d="M 746 448 L 742 476"/>
+  </g>
+  <!-- body outline hint -->
+  <path d="M 180 420 C 200 300 300 240 420 236" fill="none" stroke="#49c48c" stroke-width="6" opacity="0.5"/>
+  <path d="M 940 420 C 920 300 820 240 700 236" fill="none" stroke="#49c48c" stroke-width="6" opacity="0.5"/>
+</svg>

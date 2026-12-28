@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Two hedgehog hind paws compared: a normal paw with five digits and a deformed paw with two digits, with a small radiograph panel showing the fused tarsal bones</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- normal paw -->
+  <path d="M 150 240 C 220 220 290 240 320 300 C 348 356 336 430 300 470 C 262 512 196 516 158 478 C 118 438 112 320 150 240 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <path d="M 176 246 L 186 150 L 216 150 L 222 250 Z"/>
+    <path d="M 232 240 L 250 146 L 280 150 L 278 250 Z"/>
+    <path d="M 288 256 L 320 176 L 348 190 L 330 272 Z"/>
+    <path d="M 322 306 L 372 246 L 394 268 L 348 330 Z"/>
+    <path d="M 320 372 L 388 336 L 402 362 L 336 400 Z"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.35">
+    <ellipse cx="200" cy="404" rx="26" ry="20"/>
+    <ellipse cx="262" cy="416" rx="24" ry="18"/>
+    <ellipse cx="308" cy="440" rx="20" ry="16"/>
+  </g>
+  <!-- deformed paw -->
+  <path d="M 660 240 C 730 220 800 240 830 300 C 858 356 846 430 810 470 C 772 512 706 516 668 478 C 628 438 622 320 660 240 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <path d="M 700 246 L 712 156 L 742 158 L 744 250 Z"/>
+    <path d="M 774 258 L 806 180 L 834 196 L 812 274 Z"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.35">
+    <ellipse cx="716" cy="404" rx="22" ry="17"/>
+  </g>
+  <!-- missing digits marked -->
+  <g fill="none" stroke="#b4232a" stroke-width="6" stroke-dasharray="10 10" opacity="0.75">
+    <path d="M 762 250 C 780 210 792 196 800 186"/>
+    <path d="M 746 286 C 772 262 792 252 810 248"/>
+    <path d="M 828 320 C 856 300 872 292 888 288"/>
+  </g>
+  <!-- radiograph panel -->
+  <rect x="880" y="120" width="260" height="330" rx="16" fill="#eef4f1" stroke="#06474a" stroke-width="8"/>
+  <g fill="#d6e7df" stroke="#06474a" stroke-width="5">
+    <path d="M 940 400 L 950 300 L 990 292 L 1000 400 Z"/>
+    <path d="M 1000 300 L 1060 288 L 1076 340 L 1006 356 Z"/>
+    <path d="M 1040 352 L 1100 336 L 1110 372 L 1048 388 Z"/>
+    <path d="M 966 292 L 972 220 L 1000 218 L 1002 290 Z"/>
+  </g>
+  <g fill="none" stroke="#b4232a" stroke-width="5" stroke-linecap="round">
+    <path d="M 1006 300 L 1016 288"/>
+    <path d="M 1030 306 L 1042 296"/>
+  </g>
+</svg>
