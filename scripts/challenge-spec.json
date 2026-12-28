@@ -2948,6 +2948,94 @@
           "explanation": "He recovered completely 75 minutes after sedation and was discharged after two hours of observation with no complications."
         }
       ]
+    },
+    {
+      "id": "70",
+      "diagnosis": "Congenital ectrodactyly of the right hind limb, an incidental finding",
+      "distractors": [
+        "Traumatic amputation of three digits",
+        "Osteomyelitis of the tarsal bones",
+        "A healed fracture with malunion"
+      ],
+      "questions": [
+        {
+          "prompt": "How many digits did the right hind limb have?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": 0,
+          "explanation": "The right hind limb carried a deformity: three digits were missing and there were two digital pads, with no scar or other sign of trauma."
+        },
+        {
+          "prompt": "Which tarsal bones were fused on the right limb?",
+          "options": [
+            "The fourth, third, second tarsal and central tarsal bones",
+            "The calcaneus and talus only",
+            "The first and second tarsal bones only",
+            "None, only the metatarsals were abnormal"
+          ],
+          "answer": 0,
+          "explanation": "Besides the missing digits, the right limb showed fusion of the fourth tarsal, third tarsal, second tarsal and central tarsal bones, all with abnormal shape, and the first tarsal bone absent or only residual."
+        },
+        {
+          "prompt": "Why was the hedgehog euthanised?",
+          "options": [
+            "Because of the open tibial fracture and necrotic soft tissue of the left leg",
+            "Because of the limb deformity itself",
+            "Because of an untreatable spinal injury",
+            "Because it could not be released as an exotic species"
+          ],
+          "answer": 0,
+          "explanation": "The animal was euthanised on welfare grounds because of the open tibial fracture and the necrotic soft tissue of the left leg; the limb deformity was an incidental finding."
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "diagnosis": "Cloacal prolapse, reduced and held with transverse sutures at the vent",
+      "distractors": [
+        "Rectal prolapse through a vent bite wound",
+        "Cloacal impaction with a foreign body",
+        "Prolapsed phallus"
+      ],
+      "questions": [
+        {
+          "prompt": "How large was the prolapsed mass?",
+          "options": [
+            "10.2 by 6.4 cm",
+            "6.4 by 4.2 cm",
+            "12 by 8 cm",
+            "5 by 3 cm"
+          ],
+          "answer": 0,
+          "explanation": "A prolapsed mass 10.2 by 6.4 cm protruded through the cloaca, swollen, inflamed, oedematous and reddened."
+        },
+        {
+          "prompt": "What was applied to shrink the oedema before the tissue was replaced?",
+          "options": [
+            "A concentrated sugar solution",
+            "Ice packs",
+            "Dilute iodine",
+            "Hydrogen peroxide"
+          ],
+          "answer": 0,
+          "explanation": "A concentrated sugar solution was applied to shrink the oedema, the tissue was replaced gently with a lubricated gloved finger and massaged back into position."
+        },
+        {
+          "prompt": "When were the sutures removed?",
+          "options": [
+            "After three weeks",
+            "After five days",
+            "After one week",
+            "After two months"
+          ],
+          "answer": 0,
+          "explanation": "The sutures were removed after three weeks, when the prolapse had healed completely, and the animal recovered fully."
+        }
+      ]
     }
   ]
 }
