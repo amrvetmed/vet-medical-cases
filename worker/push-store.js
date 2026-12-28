@@ -117,6 +117,69 @@ async function removeSubscriber(req, env) {
   return json({ ok: true });
 }
 
+
+// ===== الكرون اليومي =====
+// كلاودفلير بيشغّل الكرون بتوقيت UTC، والقاهرة +2 شتاءً و+3 في التوقيت الصيفي
+// (من آخر جمعة في أبريل للساعة 00:00 لحد آخر خميس في أكتوبر 24:00). عشان كده
+// بنشغّل الساعة 05:00 و06:00 UTC، ونسأل الساعة كام في القاهرة، واللي يطلع
+// 08:00 هو اللي بيطلب من الوركفلو يبعت: شتاءً 06:00 UTC، وصيفًا 05:00 UTC. الوركفلو نفسه هو اللي بيبعت، بمفاتيحه،
+// وبيمنع التكرار بالماركر بتاعه.
+const GH_OWNER = 'amrvetmed';
+const GH_REPO = 'vet-medical-cases';
+const GH_WORKFLOW = 'daily.yml';
+
+function lastWeekdayOfMonth(year, monthIndex, weekday) {
+  const d = new Date(Date.UTC(year, monthIndex + 1, 0));
+  while (d.getUTCDay() !== weekday) d.setUTCDate(d.getUTCDate() - 1);
+  return d;
+}
+
+function cairoOffsetHours(date) {
+  const y = date.getUTCFullYear();
+  const start = lastWeekdayOfMonth(y, 3, 5); // آخر جمعة في أبريل
+  start.setUTCHours(0, 0, 0, 0);
+  const end = lastWeekdayOfMonth(y, 9, 4); // آخر خميس في أكتوبر
+  end.setUTCHours(24, 0, 0, 0);
+  return date >= start && date < end ? 3 : 2;
+}
+
+function cairoNow(date) {
+  const shifted = new Date(date.getTime() + cairoOffsetHours(date) * 3600 * 1000);
+  return {
+    day: shifted.toISOString().slice(0, 10),
+    hour: shifted.getUTCHours(),
+  };
+}
+
+async function dispatchDaily(env, dryRun) {
+  if (!env.GH_DISPATCH_TOKEN) return { ok: false, error: 'no token' };
+  const res = await fetch(
+    'https://api.github.com/repos/' + GH_OWNER + '/' + GH_REPO + '/actions/workflows/' + GH_WORKFLOW + '/dispatches',
+    {
+      method: 'POST',
+      headers: {
+        Authorization: 'Bearer ' + env.GH_DISPATCH_TOKEN,
+        Accept: 'application/vnd.github+json',
+        'Content-Type': 'application/json',
+        'User-Agent': 'vetmed-push-cron',
+      },
+      body: JSON.stringify({ ref: 'main', inputs: { dry_run: dryRun ? 'true' : 'false' } }),
+    },
+  );
+  const text = await res.text();
+  return { ok: res.ok, status: res.status, body: text.slice(0, 200) };
+}
+
+async function runCron(env, now) {
+  const c = cairoNow(now);
+  if (c.hour !== 8) return { ok: true, skipped: 'hour ' + c.hour };
+  const last = await env.PUSH_KV.get('daily:dispatched');
+  if (last === c.day) return { ok: true, skipped: 'already ' + c.day };
+  const r = await dispatchDaily(env);
+  if (r.ok) await env.PUSH_KV.put('daily:dispatched', c.day);
+  return { ...r, day: c.day };
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -132,6 +195,21 @@ export default {
     if (url.pathname === '/subscribers' && req.method === 'GET') return listSubscribers(req, env);
     if (url.pathname === '/subscriber' && req.method === 'DELETE') return removeSubscriber(req, env);
     if (url.pathname === '/') return json({ ok: true, service: 'vetmed-push' }, 200, cors);
+    // اختبار يدوي لنفس المسار اللي الكرون بيمشيه، بمفتاح مستقل.
+    if (url.pathname === '/dispatch-daily' && req.method === 'POST') {
+      const key = (req.headers.get('Authorization') || '').replace(/^Bearer /, '').trim();
+      if (!env.DISPATCH_TEST_KEY || !timingSafeEqual(key, env.DISPATCH_TEST_KEY)) {
+        return json({ ok: false, error: 'auth' }, 401);
+      }
+      const forced = url.searchParams.get('force') === '1';
+      const dry = url.searchParams.get('dry') === '1';
+      const result = forced ? await dispatchDaily(env, dry) : await runCron(env, new Date());
+      return json(result, 200, cors);
+    }
     return json({ ok: false, error: 'not found' }, 404, cors);
+  },
+
+  async scheduled(event, env) {
+    await runCron(env, new Date(event.scheduledTime || Date.now()));
   },
 };

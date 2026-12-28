@@ -70,7 +70,8 @@ jobs:
             // بنعلّم النهاردة كأنه اتبعت بس لو تشغيل مجدول النهاردة بعد 08:00 خطوة
             // الإرسال فيه نجحت فعلًا.
             const candidates = runs.filter((r) => {
-              if (r.event !== 'schedule') return false;
+              // أي تشغيل النهاردة، مجدول أو يدوي، بيحسب: الإرسال اليدوي برضه إرسال.
+              if (r.event !== 'schedule' && r.event !== 'workflow_dispatch') return false;
               const c = cairoParts(new Date(r.created_at));
               return c.year + '-' + c.month + '-' + c.day === todayKey && Number(c.hour) >= 8;
             });
@@ -87,8 +88,7 @@ jobs:
               fs.writeFileSync('/tmp/daily-sent.txt', todayKey);
               console.log('already sent today by run', sentRun.id);
             } else if (apiOk) {
-              fs.writeFileSync('/tmp/daily-sent.txt', '');
-              console.log('no scheduled run today has sent yet, marker cleared');
+              console.log('no run today has sent yet');
             } else {
               console.log('run list not readable, leaving the marker as it is');
             }
