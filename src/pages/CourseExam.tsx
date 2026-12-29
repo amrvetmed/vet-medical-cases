@@ -102,6 +102,20 @@ export function CourseExam() {
     }
   };
 
+  // بعد ما يشوف نتيجته: يرجع بس الأسئلة اللي غلط فيها، والإجابات الصح تفضل
+  // زي ما هي. الطالب بيراجع غلطه بدل ما يعيد العشرين سؤال كلهم.
+  const retryMissed = () => {
+    const keep: Record<string, ExamAnswer> = {};
+    for (const [id, a] of Object.entries(answers)) {
+      if (a.picked === a.correct) keep[id] = a;
+    }
+    const fresh = newSeed();
+    setAnswers(keep);
+    setShowScore(false);
+    setSeed(fresh);
+    saveExam(course, { answers: keep, best, seed: fresh });
+  };
+
   const restart = () => {
     if (!window.confirm('تحب تمسح الإجابات اللي جاوبتها وتبدأ الامتحان من الأول؟')) return;
     const fresh = newSeed();
@@ -250,7 +264,14 @@ export function CourseExam() {
               <p className="mt-2 text-sm text-[var(--ok-ink)]">Nothing missed.</p>
             ) : (
               <>
-                <p className="mt-3 text-sm font-semibold text-[var(--danger-ink)]">Reread these lessons:</p>
+                <button
+                  type="button"
+                  onClick={retryMissed}
+                  className="mt-3 rounded-lg border border-[var(--danger-ink)] px-4 py-2 text-sm font-semibold text-[var(--danger-ink)]"
+                >
+                  Retry the {missed.length} I missed
+                </button>
+                <p className="mt-4 text-sm font-semibold text-[var(--danger-ink)]">Reread these lessons:</p>
                 <ul className="mt-2 space-y-1 text-sm text-[var(--ink)]">
                   {missed.map((q) => (
                     <li key={q.id}>
