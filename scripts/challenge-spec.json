@@ -3036,6 +3036,138 @@
           "explanation": "The sutures were removed after three weeks, when the prolapse had healed completely, and the animal recovered fully."
         }
       ]
+    },
+    {
+      "id": "72",
+      "diagnosis": "Type II open complete fracture of the third metatarsal, fixed with one lateral broad plate",
+      "distractors": [
+        "A third metatarsal stress fracture from race training",
+        "Suspensory desmitis with a splint bone fracture",
+        "Septic osteitis of the metatarsus after a puncture wound"
+      ],
+      "questions": [
+        {
+          "prompt": "How was the fracture fixed?",
+          "options": [
+            "A single 8-hole 4.5 mm broad dynamic compression plate on the lateral surface",
+            "Two plates at right angles on the dorsal and lateral surfaces",
+            "A full limb cast alone, without surgery",
+            "An intramedullary pin with cerclage wire"
+          ],
+          "answer": 0,
+          "explanation": "A single 8-hole 4.5 mm broad dynamic compression plate was fixed in compression with seven 4.5 mm cortical screws, four in the proximal fragment and three in the distal one, on the lateral surface of the bone."
+        },
+        {
+          "prompt": "Why was no lag screw used?",
+          "options": [
+            "Because the obliquity was slight",
+            "Because the distal fragment was too small",
+            "Because the fracture was open",
+            "Because the cast made it unnecessary"
+          ],
+          "answer": 0,
+          "explanation": "No lag screw was used because the obliquity was slight."
+        },
+        {
+          "prompt": "When was bone repair confirmed, and what happened to the implant?",
+          "options": [
+            "At three months, and the implant was removed after slight lameness and joint swelling",
+            "At six weeks, and the implant was left in place",
+            "At six months, and the limb was amputated",
+            "No repair was seen and the pony was euthanised"
+          ],
+          "answer": 0,
+          "explanation": "Bone repair was confirmed radiographically at three months. Because of slight lameness and swelling of the metatarsophalangeal joint the implant was removed, after which he recovered fully."
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "diagnosis": "Sharp reticular foreign body that travelled into the thorax, causing pneumomediastinum",
+      "distractors": [
+        "Traumatic reticuloperitonitis confined to the reticulum",
+        "Bovine respiratory disease with pleural effusion",
+        "Pericarditis with pericardial effusion"
+      ],
+      "questions": [
+        {
+          "prompt": "What did the radiograph show?",
+          "options": [
+            "A sharp metallic foreign body overlying the cardiac silhouette near its apex",
+            "A metallic foreign body lying in the reticulum",
+            "A diaphragmatic hernia with bowel in the thorax",
+            "A lung abscess in the caudal lobe"
+          ],
+          "answer": 0,
+          "explanation": "A left lateral radiograph of the thorax and cranial abdomen showed a sharp metallic foreign body in a vertical position overlying the cardiac silhouette near its apex."
+        },
+        {
+          "prompt": "Which findings indicated gas in the mediastinum?",
+          "options": [
+            "The tracheal walls outlined and the oesophagus separated from the trachea by a radiolucent line of gas",
+            "A gas cap in the rumen with free gas under the diaphragm",
+            "Air bronchograms in the caudal lung lobes",
+            "Gas within the pericardial sac"
+          ],
+          "answer": 0,
+          "explanation": "The walls of the trachea were outlined, the ventral wall of the oesophagus was separated from the dorsal wall of the trachea by a radiolucent line of gas, and the cranial mediastinal vessels were visible, all signs of gas in the mediastinum."
+        },
+        {
+          "prompt": "What was done for the cow?",
+          "options": [
+            "No treatment was possible and the owner was advised to send her for slaughter",
+            "Rumenotomy with magnet retrieval",
+            "Thoracotomy with removal of the foreign body",
+            "Antibiotics alone for four weeks"
+          ],
+          "answer": 0,
+          "explanation": "No treatment was possible in this case. The owner was advised to send the cow for slaughter."
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "diagnosis": "Atresia ani with hypospadias and penile aplasia, with congenital absence of the tail",
+      "distractors": [
+        "Rectal prolapse after diarrhoea",
+        "Urolithiasis with urethral obstruction",
+        "Imperforate hymen with urocolpos"
+      ],
+      "questions": [
+        {
+          "prompt": "Where was the urethral opening?",
+          "options": [
+            "Two centimetres below the anus, on the ventral surface",
+            "At the tip of the penis",
+            "At the umbilicus",
+            "Inside the rectum"
+          ],
+          "answer": 0,
+          "explanation": "The urethral opening was 2 cm below the anus, on the ventral surface."
+        },
+        {
+          "prompt": "How was the atresia ani corrected?",
+          "options": [
+            "A circular piece of anal skin was excised and the opening kept patent with interrupted sutures",
+            "The rectum was resected and anastomosed to the skin",
+            "A colostomy was performed",
+            "No surgery, only repeated enemas"
+          ],
+          "answer": 0,
+          "explanation": "Atresia ani was corrected by excising a circular piece of anal skin, which let the meconium out at once, and the opening was kept patent with interrupted sutures."
+        },
+        {
+          "prompt": "How did the kid recover?",
+          "options": [
+            "Uneventfully, with the wound healed by the seventh postoperative day",
+            "Uneventfully, with the wound healed by the third day",
+            "He needed a second surgery at two weeks",
+            "He was euthanised after the surgery"
+          ],
+          "answer": 0,
+          "explanation": "The kid made an uneventful recovery, with the wound healed by the seventh postoperative day."
+        }
+      ]
     }
   ]
 }
