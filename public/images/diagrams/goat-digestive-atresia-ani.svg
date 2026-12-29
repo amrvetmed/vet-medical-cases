@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Perineum of a newborn kid seen from behind: no tail, a closed anus with no opening, and the urethral opening below it on the ventral surface of an underdeveloped penis</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- hindquarters outline -->
+  <path d="M 260 200 C 400 150 700 150 840 200 C 900 240 920 340 900 440 C 880 560 800 660 700 700 C 600 740 460 740 360 700 C 260 660 200 560 190 440 C 175 340 200 240 260 200 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- hind limbs -->
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="7" stroke-linejoin="round">
+    <path d="M 300 560 C 270 640 262 700 276 760 L 386 760 C 392 690 396 630 392 570 Z"/>
+    <path d="M 720 570 C 716 630 720 690 726 760 L 836 760 C 850 700 842 640 812 560 Z"/>
+  </g>
+  <!-- perineal area -->
+  <ellipse cx="550" cy="440" rx="180" ry="150" fill="#ffffff" stroke="#06474a" stroke-width="7"/>
+  <!-- no tail: smooth croup -->
+  <path d="M 470 200 C 520 186 590 186 640 200" fill="none" stroke="#49c48c" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 452 232 C 520 214 600 214 668 232" fill="none" stroke="#49c48c" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <!-- closed anus (imperforate) -->
+  <ellipse cx="550" cy="356" rx="46" ry="34" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <path d="M 520 356 L 580 356" fill="none" stroke="#b4232a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 528 340 L 572 372" fill="none" stroke="#b4232a" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 572 340 L 528 372" fill="none" stroke="#b4232a" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- underdeveloped penis with urethral opening below the anus -->
+  <path d="M 550 400 C 566 420 570 452 560 486 C 552 512 536 520 522 512 C 508 504 506 480 514 458 C 522 436 534 416 550 400 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <circle cx="540" cy="424" r="12" fill="#b4232a" fill-opacity="0.8" stroke="#06474a" stroke-width="5"/>
+  <!-- bifid scrotum -->
+  <g fill="#f0f9f4" stroke="#06474a" stroke-width="6">
+    <ellipse cx="500" cy="546" rx="34" ry="26"/>
+    <ellipse cx="600" cy="546" rx="34" ry="26"/>
+  </g>
+  <!-- meconium path hint -->
+  <path d="M 550 322 L 550 300" fill="none" stroke="#49c48c" stroke-width="7" stroke-dasharray="10 8" opacity="0.7"/>
+</svg>

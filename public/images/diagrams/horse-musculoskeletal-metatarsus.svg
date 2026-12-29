@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Third metatarsal bone of a pony with an oblique fracture of the shaft, fixed with a single broad plate and seven screws on the lateral surface, inside a full limb cast</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- bone outline -->
+  <path d="M 520 130 C 580 120 620 130 640 160 C 660 190 656 230 640 260 C 620 300 618 340 622 400 C 626 470 624 520 630 560 C 636 600 660 630 660 660 C 660 700 620 720 580 718 C 540 716 510 694 510 656 C 510 624 534 598 540 560 C 546 516 542 470 546 400 C 550 340 548 300 528 260 C 512 228 510 186 528 158 C 536 142 528 134 520 130 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- fracture line -->
+  <path d="M 528 380 C 560 396 590 392 620 372" fill="none" stroke="#b4232a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 536 402 C 566 414 594 410 618 392" fill="none" stroke="#b4232a" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <!-- plate on the lateral surface -->
+  <rect x="640" y="250" width="46" height="330" rx="18" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <!-- screws -->
+  <g fill="#ffffff" stroke="#06474a" stroke-width="5">
+    <circle cx="663" cy="286" r="13"/>
+    <circle cx="663" cy="336" r="13"/>
+    <circle cx="663" cy="386" r="13"/>
+    <circle cx="663" cy="452" r="13"/>
+    <circle cx="663" cy="502" r="13"/>
+    <circle cx="663" cy="552" r="13"/>
+    <circle cx="663" cy="588" r="13"/>
+  </g>
+  <g stroke="#06474a" stroke-width="4" opacity="0.7">
+    <path d="M 663 286 L 690 286"/>
+    <path d="M 663 336 L 690 336"/>
+    <path d="M 663 386 L 690 386"/>
+    <path d="M 663 452 L 690 452"/>
+    <path d="M 663 502 L 690 502"/>
+    <path d="M 663 552 L 690 552"/>
+    <path d="M 663 588 L 690 588"/>
+  </g>
+  <!-- cast around the limb -->
+  <path d="M 440 200 C 420 320 420 470 440 600 C 452 680 480 730 520 740 L 700 740 C 740 728 762 680 772 600 C 790 470 790 320 772 200" fill="none" stroke="#49c48c" stroke-width="8" stroke-dasharray="18 14" opacity="0.8"/>
+  <!-- wound at the medial aspect -->
+  <path d="M 512 470 C 496 484 496 506 512 518" fill="none" stroke="#b4232a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="504" cy="494" r="10" fill="#b4232a" fill-opacity="0.6"/>
+</svg>
