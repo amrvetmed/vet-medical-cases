@@ -1,9 +1,11 @@
-// حمولة إشعار اليوم: سؤال واحد أو حالة واحدة، بتتغير كل يوم بشكل ثابت.
+// حمولة إشعار اليوم: حالة واحدة، بتتغير كل يوم بشكل ثابت.
 //
 // الاختيار مش عشوائي كل مرة: بيتحسب من تاريخ اليوم (بتوقيت القاهرة)، فلو
 // التشغيل اتعاد في نفس اليوم يطلع نفس العنصر، ومحدش بياخد إشعارين مختلفين
-// في يوم واحد. يوم سؤال ويوم حالة بالتبادل، والفهرس بيتحرك مع التاريخ عشان
-// ما يتكررش نفس العنصر قبل ما الدورة تخلص.
+// في يوم واحد. الاختيار من الحالات المصرية بس، في الأبقار والجاموس والخيول
+// والدواجن، وبالترتيب ده. مفيش حالة أجنبية في التحدي اليومي خالص: لو الحالات
+// المصرية خلصت بيتعاد منها بدل ما ينزل لحالة من بره. الفهرس بيتحرك مع التاريخ
+// يوم بيوم عشان الدورة تمشي على الكل قبل ما ترجع للأول.
 //
 // بيتكتب في /tmp/payload.json وscripts/send-push.mjs هي اللي بتبعتها.
 
@@ -26,13 +28,19 @@ function cairoDate(now = new Date()) {
   return `${get('year')}-${get('month')}-${get('day')}`;
 }
 
-function hash32(text) {
-  let h = 2166136261;
-  for (let i = 0; i < text.length; i++) {
-    h ^= text.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return h >>> 0;
+// الأنواع اللي بيتاخد منها التحدي اليومي، بالترتيب.
+const PRIORITY_SPECIES = ['cattle', 'buffalo', 'horse', 'bird'];
+
+function speciesRank(animalType) {
+  const i = PRIORITY_SPECIES.indexOf(animalType);
+  return i === -1 ? PRIORITY_SPECIES.length : i;
+}
+
+// الحالات المصرية في الأنواع دي بس، مرتبة: أبقار، جاموس، خيول، دواجن، وبعدين بالرقم.
+function dailyCases(cases) {
+  return cases
+    .filter((c) => c.origin === 'egypt' && PRIORITY_SPECIES.includes(c.animalType))
+    .sort((a, b) => speciesRank(a.animalType) - speciesRank(b.animalType) || Number(a.id) - Number(b.id));
 }
 
 // عدد الأيام من بداية السنة: بيدور مع التقويم ويثبت طول اليوم.
@@ -73,7 +81,16 @@ function main() {
     console.log(JSON.stringify({ date, count: 0 }, null, 2));
     return;
   }
-  const ch = challenges[(n + hash32(date)) % challenges.length];
+  const byIdChallenge = new Map(challenges.map((ch) => [String(ch.id), ch]));
+  const pool = dailyCases(loadCases())
+    .map((c) => byIdChallenge.get(String(c.id)))
+    .filter(Boolean);
+  if (!pool.length) {
+    // مفيش حالة مصرية في الأنواع دي: بنفشل بصوت عالي بدل ما ننزّل حالة أجنبية.
+    console.error('no Egyptian case with a challenge in cattle/buffalo/horse/poultry');
+    process.exit(1);
+  }
+  const ch = pool[((n % pool.length) + pool.length) % pool.length];
   const payload = {
     count: 1,
     title: 'تحدي حالة اليوم',
