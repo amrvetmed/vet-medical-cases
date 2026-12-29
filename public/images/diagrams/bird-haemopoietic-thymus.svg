@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Rooster with a large thymic mass on the left side of the neck, and a section of the mass showing keratin pearls of a squamous cell carcinoma, atypical lymphocytes and adipocytes</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- rooster body -->
+  <path d="M 300 420 C 360 360 460 340 560 356 C 640 368 700 400 720 440 C 742 486 720 540 660 562 C 590 588 480 584 400 556 C 330 532 280 480 300 420 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- neck -->
+  <path d="M 560 360 C 540 300 540 240 566 196 C 588 158 640 152 664 184 C 688 216 684 274 664 320 C 650 352 620 372 590 376" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- head and comb -->
+  <circle cx="620" cy="164" r="46" fill="#f0f9f4" stroke="#06474a" stroke-width="8"/>
+  <path d="M 600 120 C 606 96 618 92 626 108 C 634 92 648 94 650 116 C 662 108 672 118 668 132 C 682 130 686 144 672 150" fill="#b4232a" fill-opacity="0.75" stroke="#06474a" stroke-width="6"/>
+  <path d="M 660 176 L 700 184 L 660 196 Z" fill="#b4232a" fill-opacity="0.8" stroke="#06474a" stroke-width="5"/>
+  <!-- thymic mass on the left neck -->
+  <path d="M 486 300 C 512 258 570 258 592 296 C 616 338 600 386 560 400 C 516 414 476 372 478 336 C 478 320 480 308 486 300 Z" fill="#b4232a" fill-opacity="0.55" stroke="#06474a" stroke-width="8"/>
+  <!-- tail feathers -->
+  <g fill="none" stroke="#49c48c" stroke-width="9" stroke-linecap="round">
+    <path d="M 306 430 C 250 400 210 360 190 310"/>
+    <path d="M 300 470 C 240 456 196 430 168 396"/>
+    <path d="M 310 512 C 250 516 206 506 172 486"/>
+  </g>
+  <!-- legs -->
+  <path d="M 500 560 L 500 640 M 500 640 L 470 700 M 500 640 L 530 700" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 600 570 L 600 646 M 600 646 L 570 706 M 600 646 L 630 706" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+  <!-- histology panel -->
+  <circle cx="960" cy="300" r="150" fill="#f0f9f4" stroke="#06474a" stroke-width="8"/>
+  <!-- keratin pearls -->
+  <g fill="none" stroke="#b4232a" stroke-width="7">
+    <circle cx="908" cy="248" r="26"/>
+    <circle cx="908" cy="248" r="15"/>
+    <circle cx="1010" cy="300" r="22"/>
+    <circle cx="1010" cy="300" r="12"/>
+  </g>
+  <!-- lymphocytes -->
+  <g fill="#49c48c" fill-opacity="0.85">
+    <circle cx="960" cy="216" r="10"/>
+    <circle cx="1004" cy="246" r="9"/>
+    <circle cx="944" cy="330" r="10"/>
+    <circle cx="996" cy="360" r="9"/>
+    <circle cx="930" cy="382" r="9"/>
+  </g>
+  <!-- adipocytes -->
+  <g fill="#ffffff" stroke="#06474a" stroke-width="4" opacity="0.9">
+    <circle cx="1016" cy="398" r="14"/>
+    <circle cx="982" cy="410" r="12"/>
+    <circle cx="880" cy="330" r="13"/>
+  </g>
+</svg>

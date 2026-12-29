@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Reproductive tract of a buffalo heifer with a double cervix: two separate cervical canals, each opening into its own uterine horn</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- left horn -->
+  <path d="M 300 250 C 420 210 520 260 560 340 C 600 420 560 500 470 520 C 380 540 300 490 280 410 C 262 336 240 278 300 250 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- right horn -->
+  <path d="M 900 250 C 780 210 680 260 640 340 C 600 420 640 500 730 520 C 820 540 900 490 920 410 C 938 336 960 278 900 250 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- left cervix -->
+  <path d="M 470 520 C 500 560 500 600 470 636 L 430 636 C 402 600 402 560 430 520 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <!-- right cervix -->
+  <path d="M 730 520 C 760 560 760 600 730 636 L 690 636 C 662 600 662 560 690 520 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <!-- vaginal canals -->
+  <path d="M 450 636 C 500 700 540 730 600 738" fill="none" stroke="#06474a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 710 636 C 660 700 620 730 600 738" fill="none" stroke="#06474a" stroke-width="14" stroke-linecap="round"/>
+  <!-- no connection between the two cervices -->
+  <path d="M 520 570 C 560 586 640 586 680 570" fill="none" stroke="#b4232a" stroke-width="8" stroke-dasharray="14 12" opacity="0.8"/>
+  <path d="M 560 512 L 560 560" fill="none" stroke="#b4232a" stroke-width="6" opacity="0.6"/>
+  <path d="M 640 512 L 640 560" fill="none" stroke="#b4232a" stroke-width="6" opacity="0.6"/>
+  <!-- ovaries -->
+  <ellipse cx="300" cy="330" rx="46" ry="32" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <ellipse cx="900" cy="330" rx="46" ry="32" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <g fill="#b4232a" fill-opacity="0.55">
+    <circle cx="292" cy="326" r="10"/>
+    <circle cx="908" cy="334" r="10"/>
+  </g>
+  <!-- uterine body / vagina below -->
+  <path d="M 600 738 C 596 762 594 782 596 796" fill="none" stroke="#06474a" stroke-width="16" stroke-linecap="round"/>
+</svg>
