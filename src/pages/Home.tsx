@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
+import { EXAM_SECTION } from '@/lib/exam-section';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, Stethoscope, BookOpen, Users, Award, ChevronLeft, BookOpen as BookIcon, Lightbulb } from 'lucide-react';
+import { ArrowLeft, Stethoscope, BookOpen, Users, Award, ChevronLeft, BookOpen as BookIcon, Lightbulb, ClipboardCheck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -247,6 +248,12 @@ export function Home() {
                 description: 'كورسات مرتبة درس ورا درس، ومقالات من أحدث ما نُشر في الأدبيات البيطرية',
                 href: '/courses',
                 extra: { href: '/articles', label: 'المقالات' },
+              },
+              {
+                icon: ClipboardCheck,
+                title: EXAM_SECTION.label,
+                description: 'بنك أسئلة الكورسات وتحدي الحالة في صفحة واحدة',
+                href: EXAM_SECTION.path,
               },
               {
                 icon: Users,

@@ -36,6 +36,7 @@ const DrugDetail = lazy(() => import('@/pages/DrugDetail').then((m) => ({ defaul
 const DrugCompany = lazy(() => import('@/pages/DrugCompany').then((m) => ({ default: m.DrugCompany })));
 const Saved = lazy(() => import('@/pages/Saved').then((m) => ({ default: m.Saved })));
 const Courses = lazy(() => import('@/pages/Courses').then((m) => ({ default: m.Courses })));
+const ExamYourself = lazy(() => import('@/pages/ExamYourself').then((m) => ({ default: m.ExamYourself })));
 const AnimalCourses = lazy(() => import('@/pages/AnimalCourses').then((m) => ({ default: m.AnimalCourses })));
 const CourseLessons = lazy(() => import('@/pages/CourseLessons').then((m) => ({ default: m.CourseLessons })));
 const LessonDetail = lazy(() => import('@/pages/LessonDetail').then((m) => ({ default: m.LessonDetail })));
@@ -75,6 +76,7 @@ function App() {
               <Route path="/cases" element={<Cases />} />
               <Route path="/cases/:id" element={<CaseDetail />} />
               <Route path="/courses" element={<Courses />} />
+              <Route path="/exam" element={<ExamYourself />} />
               <Route path="/bank" element={<QuestionBank />} />
               <Route path="/cards" element={<ReviewCards />} />
               <Route path="/courses/:animal" element={<AnimalCourses />} />

@@ -4,6 +4,7 @@ import { Menu, X, Stethoscope } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ThemeToggle, ThemeRow } from '@/components/ThemeToggle';
 import { BackButton } from '@/components/BackButton';
+import { EXAM_SECTION } from '@/lib/exam-section';
 
 // القايمة مقسومة لمجموعات، وكل مجموعة بعنوانها الهادي. الترتيب هو نفسه من
 // فوق لتحت، اللي اتغير بس إن القايمة بقت بتتنفس بدل ما تبقى سطر ورا سطر.
@@ -23,6 +24,7 @@ const menuSections: { label: string; links: { path: string; label: string }[] }[
       { path: '/values', label: 'القيم الطبيعية' },
       { path: '/articles', label: 'المقالات' },
       { path: '/courses', label: 'الكورسات' },
+      { path: EXAM_SECTION.path, label: EXAM_SECTION.label },
       { path: '/tips', label: 'نصائح من الفيلد' },
       { path: '/categories', label: 'التصنيفات' },
     ],
