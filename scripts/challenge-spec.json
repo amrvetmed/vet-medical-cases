@@ -3168,6 +3168,358 @@
           "explanation": "The kid made an uneventful recovery, with the wound healed by the seventh postoperative day."
         }
       ]
+    },
+    {
+      "id": "75",
+      "diagnosis": "Uterus didelphys: two separate cervices, each opening into its own uterine horn",
+      "distractors": [
+        "A single cervix with a double external os",
+        "Segmental aplasia of one uterine horn",
+        "A persistent hymen with a double vagina"
+      ],
+      "questions": [
+        {
+          "prompt": "Where was the finding made?",
+          "options": [
+            "In a genital tract collected at the Mosul abattoir in Iraq",
+            "In a live heifer at a clinic in Mosul",
+            "In a buffalo cow after calving",
+            "On a farm during artificial insemination"
+          ],
+          "answer": 0,
+          "explanation": "The reproductive tract was collected during routine collection of genital tracts at the Mosul abattoir in Iraq and examined post mortem."
+        },
+        {
+          "prompt": "How did the two cervical canals relate to the uterine horns?",
+          "options": [
+            "Each opened separately into its own horn, with no connection between the canals",
+            "Both opened into the same horn",
+            "One canal ended blindly",
+            "They joined inside the cervix"
+          ],
+          "answer": 0,
+          "explanation": "Two cervical canals with no connection between them, each cervical canal opening separately into its own uterine horn."
+        },
+        {
+          "prompt": "Was any treatment given?",
+          "options": [
+            "None, it was a slaughterhouse specimen",
+            "Surgical resection of the septum",
+            "Hormonal treatment to restore fertility",
+            "Antibiotics after manual correction"
+          ],
+          "answer": 0,
+          "explanation": "None. The tract was a slaughterhouse specimen and no treatment was involved."
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "diagnosis": "Mixed thymic tumour: squamous cell thymic carcinoma with lymphoma and lipoma",
+      "distractors": [
+        "A thymoma of the epithelial type alone",
+        "Lymphoma of the cervical lymph nodes",
+        "A simple lipoma of the neck"
+      ],
+      "questions": [
+        {
+          "prompt": "Where was the mass?",
+          "options": [
+            "On the lateral left side of the neck, over the thymus",
+            "On the right side of the chest",
+            "Under the mandible",
+            "Inside the coelomic cavity"
+          ],
+          "answer": 0,
+          "explanation": "A 7 to 8 cm friable, freely movable mass was found on the lateral left side of the cervical region, over the site of the thymus."
+        },
+        {
+          "prompt": "How many tumour types did histology find in the mass?",
+          "options": [
+            "Three",
+            "One",
+            "Two",
+            "Four"
+          ],
+          "answer": 0,
+          "explanation": "Three tumour types were present: a squamous cell thymic carcinoma, a lymphoma of atypical pleomorphic lymphocytes, and a lipoma of irregular adipocytes."
+        },
+        {
+          "prompt": "How much did the excised mass weigh?",
+          "options": [
+            "176 g",
+            "76 g",
+            "276 g",
+            "1.76 kg"
+          ],
+          "answer": 0,
+          "explanation": "It was a pale to white, well circumscribed, encapsulated, friable nodular mass about 4 to 5 cm across and 176 g in weight."
+        }
+      ]
+    },
+    {
+      "id": "77",
+      "diagnosis": "Aspergillosis with granulomatous pneumonia and airsacculitis",
+      "distractors": [
+        "Newcastle disease with nervous signs",
+        "Infectious bronchitis",
+        "Mycoplasma gallisepticum infection"
+      ],
+      "questions": [
+        {
+          "prompt": "What mortality did the 42-day flock have?",
+          "options": [
+            "15,009 of 16,800 birds, 89 percent",
+            "9,500 of 15,000 birds, 63 percent",
+            "About 20 percent",
+            "About 45 percent"
+          ],
+          "answer": 0,
+          "explanation": "Mortality was 15,009 of 16,800 birds (89 percent) in the 42-day flock and 9,500 of 15,000 (63 percent) in the 30-day flock."
+        },
+        {
+          "prompt": "Which organ was most affected at necropsy?",
+          "options": [
+            "The lungs",
+            "The liver",
+            "The kidneys",
+            "The intestines"
+          ],
+          "answer": 0,
+          "explanation": "At necropsy the lungs were the organ most affected, with diffuse yellowish-white granulomas from miliary size up to nodules about 1 cm across."
+        },
+        {
+          "prompt": "Which organism was isolated from the lungs and air sacs?",
+          "options": [
+            "Aspergillus fumigatus",
+            "Escherichia coli",
+            "Pasteurella multocida",
+            "Salmonella Enteritidis"
+          ],
+          "answer": 0,
+          "explanation": "Aspergillus fumigatus was isolated from lungs and air sacs on Sabouraud dextrose agar with chloramphenicol after five to seven days."
+        }
+      ]
+    },
+    {
+      "id": "78",
+      "diagnosis": "Obstructive urolithiasis in buffalo calves, treated by tube cystostomy",
+      "distractors": [
+        "Uroperitoneum from a ruptured bladder alone",
+        "Acute ruminal acidosis",
+        "Clostridial enterotoxaemia"
+      ],
+      "questions": [
+        {
+          "prompt": "How many of the 77 calves were operated?",
+          "options": [
+            "74",
+            "77",
+            "45",
+            "32"
+          ],
+          "answer": 0,
+          "explanation": "Seventy-four calves in good enough condition were operated: all 32 with an intact bladder and 42 of the 45 with a ruptured bladder."
+        },
+        {
+          "prompt": "What was the recovery rate among the operated calves?",
+          "options": [
+            "71 of 74, 95.95 percent",
+            "60 of 74, 81 percent",
+            "74 of 77, 96 percent",
+            "32 of 45, 71 percent"
+          ],
+          "answer": 0,
+          "explanation": "Seventy-one of the 74 (95.95 percent) recovered without complications; three had complications, one a catheter failure and two digestive disorders."
+        },
+        {
+          "prompt": "Why were three calves not operated?",
+          "options": [
+            "They were recumbent with a ruptured bladder and poor condition",
+            "The owners refused surgery",
+            "They had already passed a stone",
+            "They were too young for surgery"
+          ],
+          "answer": 0,
+          "explanation": "The three recumbent calves with a ruptured bladder were not operated because of their condition."
+        }
+      ]
+    },
+    {
+      "id": "79",
+      "diagnosis": "Sex reversal: SRY-negative 64,XY disorder of sex development in a mare",
+      "distractors": [
+        "XX gonadal dysgenesis",
+        "Turner syndrome with a 63,X0 karyotype",
+        "A normal mare with poor oestrus detection"
+      ],
+      "questions": [
+        {
+          "prompt": "What karyotype did the mare have?",
+          "options": [
+            "64,XY",
+            "64,XX",
+            "63,X0",
+            "65,XXY"
+          ],
+          "answer": 0,
+          "explanation": "Karyotype was 2n = 64, XY on conventional Giemsa staining and on G-banding."
+        },
+        {
+          "prompt": "What did PCR show for the SRY gene?",
+          "options": [
+            "No SRY band",
+            "A strong SRY band",
+            "Two SRY bands",
+            "SRY present only on the Y chromosome"
+          ],
+          "answer": 0,
+          "explanation": "PCR showed no SRY band, and amelogenin was positive for both X (184 bp) and Y (160 bp)."
+        },
+        {
+          "prompt": "What did transrectal ultrasound show?",
+          "options": [
+            "A very small ovary with no follicle growth and absent uterine horns",
+            "A large cystic ovary with a normal uterus",
+            "Normal ovaries with a fluid-filled uterus",
+            "A uterine tumour"
+          ],
+          "answer": 0,
+          "explanation": "Transrectal ultrasound found a very small ovary with no follicle growth, and absent uterine horns."
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "diagnosis": "Adenocarcinoma of the nictitans gland",
+      "distractors": [
+        "Squamous cell carcinoma of the third eyelid",
+        "A squamous papilloma of the eye",
+        "Orbital lymphoma"
+      ],
+      "questions": [
+        {
+          "prompt": "How large was the mass on the third eyelid?",
+          "options": [
+            "5 cm",
+            "2 cm",
+            "10 cm",
+            "1 cm"
+          ],
+          "answer": 0,
+          "explanation": "A 5 cm mass was found on the third eyelid of the left eye, irregular and hard on palpation."
+        },
+        {
+          "prompt": "How was the cow prepared for surgery?",
+          "options": [
+            "Xylazine at 0.01 mg/kg intramuscularly, then 2 percent lignocaine infiltrated at the base of the mass",
+            "General anaesthesia with isoflurane",
+            "Standing sedation with detomidine",
+            "No anaesthesia, the mass was ligated"
+          ],
+          "answer": 0,
+          "explanation": "The cow was sedated with xylazine hydrochloride at 0.01 mg/kg intramuscularly, and 2 percent lignocaine hydrochloride was infiltrated at the base of the mass before it was excised surgically."
+        },
+        {
+          "prompt": "Which eye was affected?",
+          "options": [
+            "The left",
+            "The right",
+            "Both",
+            "Neither, the growth was on the ear"
+          ],
+          "answer": 0,
+          "explanation": "The cow was brought with a growth on the third eyelid of the left eye that had been increasing in size."
+        }
+      ]
+    },
+    {
+      "id": "81",
+      "diagnosis": "Myxoid liposarcoma of the right paralumbar fossa",
+      "distractors": [
+        "A lipoma of the flank",
+        "A fibrosarcoma of the abdominal wall",
+        "An abscess of the paralumbar fossa"
+      ],
+      "questions": [
+        {
+          "prompt": "How large was the mass?",
+          "options": [
+            "About 35 by 30 by 30 cm",
+            "About 15 by 10 by 10 cm",
+            "About 5 by 5 cm",
+            "About 50 by 40 by 40 cm"
+          ],
+          "answer": 0,
+          "explanation": "There was an elastic mass about 35 by 30 by 30 cm in the right paralumbar fossa."
+        },
+        {
+          "prompt": "Which marker was positive on immunohistochemistry?",
+          "options": [
+            "S-100",
+            "CD3",
+            "Pan-cytokeratin",
+            "Desmin"
+          ],
+          "answer": 0,
+          "explanation": "The cells reacted positively with S-100 antibody on immunohistochemistry."
+        },
+        {
+          "prompt": "What was the follow-up after surgery?",
+          "options": [
+            "No recurrence over two years",
+            "Recurrence after three months",
+            "The cow was euthanised at surgery",
+            "There was no follow-up"
+          ],
+          "answer": 0,
+          "explanation": "No recurrence was seen over two years of follow-up and the cow's general condition was good."
+        }
+      ]
+    },
+    {
+      "id": "82",
+      "diagnosis": "Ovarian cysts in crossbred cattle, treated by cyst type with GnRH, cloprostenol or HCG",
+      "distractors": [
+        "A granulosa cell tumour of the ovary",
+        "A persistent corpus luteum",
+        "Pyometra after a uterine infection"
+      ],
+      "questions": [
+        {
+          "prompt": "How many animals were in the series?",
+          "options": [
+            "54",
+            "77",
+            "30",
+            "17"
+          ],
+          "answer": 0,
+          "explanation": "Fifty-four crossbred cattle, 47 cows and 7 heifers, with ovarian cysts were reviewed retrospectively."
+        },
+        {
+          "prompt": "What was the treatment for follicular cysts?",
+          "options": [
+            "A GnRH analogue at 5 mL intravenously",
+            "Cloprostenol 500 micrograms intramuscularly",
+            "3000 IU of HCG intravenously",
+            "Progesterone sponges"
+          ],
+          "answer": 0,
+          "explanation": "Follicular cysts were treated with a GnRH analogue at 5 mL per animal intravenously."
+        },
+        {
+          "prompt": "How many luteal cysts responded to cloprostenol?",
+          "options": [
+            "10 of 12, 83.3 percent",
+            "9 of 12, 75 percent",
+            "8 of 12, 66.7 percent",
+            "12 of 12, 100 percent"
+          ],
+          "answer": 0,
+          "explanation": "Luteal cysts responded to cloprostenol in 10 of 12 animals (83.3 percent)."
+        }
+      ]
     }
   ]
 }
