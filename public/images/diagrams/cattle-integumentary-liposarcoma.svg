@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cow seen from the side with a large mass in the right paralumbar fossa, and a section of the tumour showing spindle cells in a myxoid stroma with thin-walled vessels</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- cow body -->
+  <path d="M 200 330 C 300 280 520 268 700 286 C 820 298 900 330 940 380 C 978 428 968 500 918 540 C 858 588 700 600 560 588 C 420 576 300 540 244 480 C 200 432 190 372 200 330 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- head -->
+  <path d="M 200 330 C 160 320 120 300 96 276 C 78 258 84 232 106 226 C 128 220 152 232 168 252 C 186 274 200 300 200 330 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8"/>
+  <!-- legs -->
+  <g stroke="#06474a" stroke-width="11" stroke-linecap="round">
+    <path d="M 360 560 L 352 700"/>
+    <path d="M 440 572 L 448 704"/>
+    <path d="M 780 578 L 772 706"/>
+    <path d="M 860 560 L 872 700"/>
+  </g>
+  <!-- tail -->
+  <path d="M 940 400 C 968 430 976 470 964 510" fill="none" stroke="#06474a" stroke-width="9" stroke-linecap="round"/>
+  <!-- the mass in the right paralumbar fossa -->
+  <ellipse cx="700" cy="400" rx="120" ry="104" fill="#b4232a" fill-opacity="0.55" stroke="#06474a" stroke-width="9"/>
+  <path d="M 620 360 C 660 330 720 330 762 366" fill="none" stroke="#06474a" stroke-width="6" opacity="0.6"/>
+  <path d="M 616 440 C 660 416 730 418 774 448" fill="none" stroke="#06474a" stroke-width="6" opacity="0.6"/>
+  <!-- histology panel -->
+  <circle cx="1010" cy="640" r="140" fill="#f0f9f4" stroke="#06474a" stroke-width="8"/>
+  <g fill="none" stroke="#49c48c" stroke-width="6" opacity="0.85">
+    <path d="M 920 620 C 960 590 1010 588 1050 614"/>
+    <path d="M 910 670 C 956 648 1010 650 1060 676"/>
+  </g>
+  <g stroke="#06474a" stroke-width="6" stroke-linecap="round">
+    <path d="M 950 606 L 968 626"/>
+    <path d="M 990 596 L 1006 620"/>
+    <path d="M 1030 610 L 1048 630"/>
+    <path d="M 956 660 L 976 678"/>
+    <path d="M 1000 656 L 1020 676"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.5">
+    <circle cx="940" cy="646" r="14"/>
+    <circle cx="1002" cy="628" r="12"/>
+    <circle cx="1044" cy="662" r="13"/>
+    <circle cx="972" cy="700" r="11"/>
+  </g>
+  <g fill="#ffffff" stroke="#06474a" stroke-width="4">
+    <circle cx="986" cy="676" r="12"/>
+    <circle cx="1024" cy="640" r="10"/>
+  </g>
+</svg>

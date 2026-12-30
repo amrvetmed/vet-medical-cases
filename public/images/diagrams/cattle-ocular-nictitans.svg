@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Left eye of a cow with a mass on the gland of the third eyelid, and a section of the tumour showing irregular glandular lobules with papillary projections</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- eye outline -->
+  <path d="M 200 400 C 300 300 520 300 620 400 C 520 500 300 500 200 400 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="10" stroke-linejoin="round"/>
+  <!-- globe -->
+  <circle cx="420" cy="400" r="110" fill="#e6f3ec" stroke="#06474a" stroke-width="9"/>
+  <circle cx="420" cy="400" r="52" fill="#06474a" opacity="0.75"/>
+  <circle cx="396" cy="378" r="14" fill="#ffffff" opacity="0.9"/>
+  <!-- third eyelid sweeping from the medial canthus -->
+  <path d="M 220 400 C 300 360 360 380 400 420 C 340 452 272 442 220 400 Z" fill="#d6e7df" stroke="#06474a" stroke-width="8"/>
+  <!-- mass at the base of the nictitans -->
+  <path d="M 300 352 C 340 320 396 326 414 366 C 432 408 400 442 356 434 C 314 426 288 384 300 352 Z" fill="#b4232a" fill-opacity="0.6" stroke="#06474a" stroke-width="8"/>
+  <g fill="none" stroke="#b4232a" stroke-width="5" opacity="0.8">
+    <path d="M 330 366 C 350 356 372 360 384 376"/>
+    <path d="M 326 396 C 348 388 372 392 386 406"/>
+  </g>
+  <!-- eyelashes -->
+  <g stroke="#06474a" stroke-width="6" stroke-linecap="round">
+    <path d="M 280 318 L 268 292"/>
+    <path d="M 340 306 L 334 278"/>
+    <path d="M 400 306 L 406 278"/>
+  </g>
+  <!-- histology panel -->
+  <circle cx="920" cy="400" r="170" fill="#f0f9f4" stroke="#06474a" stroke-width="9"/>
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="5">
+    <path d="M 850 330 C 890 306 930 314 936 350 C 942 386 906 404 872 392 C 840 380 832 350 850 330 Z"/>
+    <path d="M 960 350 C 1000 330 1036 344 1036 378 C 1036 412 1000 424 972 410 C 944 396 940 366 960 350 Z"/>
+    <path d="M 880 440 C 920 418 962 428 966 462 C 970 496 934 512 900 498 C 866 484 862 456 880 440 Z"/>
+    <path d="M 980 452 C 1014 436 1044 450 1042 480 C 1040 510 1006 520 982 506 C 958 492 962 464 980 452 Z"/>
+  </g>
+  <g fill="none" stroke="#b4232a" stroke-width="6" stroke-linecap="round">
+    <path d="M 878 340 C 890 336 900 342 902 352"/>
+    <path d="M 984 366 C 996 362 1006 368 1008 378"/>
+    <path d="M 906 456 C 918 452 928 458 930 468"/>
+  </g>
+  <g fill="#06474a" fill-opacity="0.6">
+    <circle cx="880" cy="410" r="6"/>
+    <circle cx="950" cy="320" r="6"/>
+    <circle cx="1010" cy="420" r="6"/>
+    <circle cx="940" cy="490" r="6"/>
+  </g>
+</svg>

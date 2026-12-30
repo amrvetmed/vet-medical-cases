@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Reproductive tract of a mare with sex reversal: a very small ovary with no follicles, absent uterine horns and a short tract ending at the cervix</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- expected tract outline (dashed, for comparison) -->
+  <g fill="none" stroke="#49c48c" stroke-width="6" stroke-dasharray="16 14" opacity="0.55">
+    <path d="M 300 260 C 420 240 520 320 560 400"/>
+    <path d="M 900 260 C 780 240 680 320 640 400"/>
+  </g>
+  <!-- small hypoplastic ovary -->
+  <ellipse cx="330" cy="300" rx="34" ry="24" fill="#d6e7df" stroke="#06474a" stroke-width="8"/>
+  <path d="M 360 316 C 430 350 470 390 500 430" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+  <!-- second ovary, also small -->
+  <ellipse cx="880" cy="300" rx="30" ry="22" fill="#d6e7df" stroke="#06474a" stroke-width="8"/>
+  <path d="M 852 316 C 800 350 760 390 720 430" fill="none" stroke="#06474a" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+  <!-- cervix and short vagina -->
+  <path d="M 540 430 C 580 470 620 470 660 430" fill="none" stroke="#06474a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 600 470 L 600 560" fill="none" stroke="#06474a" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="600" cy="580" rx="44" ry="26" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <!-- absent horns marked -->
+  <g fill="none" stroke="#b4232a" stroke-width="7" stroke-linecap="round" opacity="0.8">
+    <path d="M 430 268 L 470 244"/>
+    <path d="M 452 300 L 496 282"/>
+    <path d="M 770 268 L 730 244"/>
+    <path d="M 748 300 L 704 282"/>
+  </g>
+  <!-- karyotype hint: 64,XY -->
+  <g stroke="#06474a" stroke-width="7" stroke-linecap="round">
+    <path d="M 300 660 L 320 700"/>
+    <path d="M 340 660 L 320 700"/>
+    <path d="M 380 660 L 400 700"/>
+    <path d="M 420 660 L 400 700"/>
+    <path d="M 460 660 L 480 700"/>
+    <path d="M 500 660 L 480 700"/>
+  </g>
+  <path d="M 540 664 L 560 696" stroke="#b4232a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="600" cy="680" r="16" fill="none" stroke="#b4232a" stroke-width="6"/>
+  <path d="M 588 680 L 612 680" stroke="#b4232a" stroke-width="6"/>
+</svg>
