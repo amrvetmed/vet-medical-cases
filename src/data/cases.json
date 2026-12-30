@@ -3949,5 +3949,53 @@
     "sourceJournal": "Journal of Advanced Veterinary Research",
     "sourceYear": "2022",
     "sourceUrl": "https://www.advetresearch.com/index.php/AVR/article/view/899"
+  },
+  {
+    "id": "82",
+    "title": "أكياس المبيض في أبقار خلاسية: سلسلة من 54 حالة ونتائج العلاج",
+    "titleEn": "Ovarian cysts in crossbred cattle: a series of 54 cases and their treatment outcomes",
+    "animalType": "cattle",
+    "animalTypeAr": "أبقار",
+    "breed": "Crossbred cattle (mostly Jersey crosses)",
+    "age": "cows and heifers (parity recorded)",
+    "gender": "female",
+    "historyEn": "This is a published series, not a single animal: 54 crossbred cattle (47 cows and 7 heifers) with ovarian cysts, kept under one intensive system in the Kashmir valley over five years from 2007 to 2011, were reviewed retrospectively. Cysts were found by rectal palpation in animals presented for long anestrus, for repeat breeding, or during routine examination.",
+    "clinicalSignsEn": [
+      "Repeat breeding in 30 of 54 (55.6 percent), repeating from 3 to 30 times with an average of 6",
+      "Anestrus in 17 of 54 (31.5 percent), for 6 months to 2 years after calving with an average of 11.25 months",
+      "Cyst found only during routine examination in 7 of 54 (13 percent)",
+      "Among the repeat breeders: irregular cycles in 23.3 percent, nymphomania in 13.3 percent, short cycles of 10 to 15 days in 23.3 percent, long cycles of 23 to 30 days in 10 percent, normal cycles in the remaining 30 percent",
+      "Follicular cysts in 15 animals (27.8 percent), luteal cysts in 19 (35.2 percent), and 20 (37 percent) that rectal palpation could not classify",
+      "Right ovary affected more often than the left, with a mean of 1.17 cysts per animal and multiple cysts in 7 animals"
+    ],
+    "diagnosisEn": "Diagnosis was by rectal palpation, using the characteristics of each cyst type; where the cyst could not be classified the animals went into a third treatment group. The highest prevalence was in crossbred Jersey cattle, in the second lactation, and in summer.",
+    "treatmentProtocolEn": "Follicular cysts: a GnRH analogue at 5 mL per animal intravenously. Luteal cysts: cloprostenol 500 micrograms intramuscularly. Unclassified cysts: 3000 IU of HCG intravenously followed by 500 micrograms of cloprostenol nine days later. Animals returning to oestrus were inseminated with frozen semen of at least 50 percent post-thaw motility, and pregnancy was diagnosed per rectum 60 to 70 days later.",
+    "outcomeEn": "Follicular cysts responded to GnRH in 9 of 12 treated animals (75 percent), and luteal cysts responded to cloprostenol in 10 of 12 (83.3 percent). Where the cyst could not be classified, HCG followed by cloprostenol nine days later cured 8 of 12 (66.7 percent).",
+    "practicalTipsEn": "A cow that keeps coming back into heat, or one that stays quiet for months after calving, can be the same problem seen from two ends: an ovarian cyst. Palpate both ovaries, note which side and how many, and if you cannot tell a follicular from a luteal cyst on palpation, the HCG-then-prostaglandin route still cured two thirds of the unclassified cases here. Record what you gave, because the response is what tells you which cyst you were dealing with.",
+    "educationalNotesEn": "An ovarian cyst is an anovulatory follicular structure about 2.5 cm or more across that persists for 10 to 13 days or longer, and the absence of a corpus luteum is essential to the diagnosis. Reported incidence runs from 6.7 to 13.1 percent, and cystic cows carry longer calving-to-conception and calving intervals, which is where the economic loss comes from. Follicular cysts answer to GnRH or HCG and luteal cysts to prostaglandin, and the practical difficulty the authors ran into was that more than a third of the cysts could not be classified by rectal palpation at all.",
+    "images": [],
+    "heroImage": {
+      "src": "images/diagrams/cattle-reproductive-ovarian-cyst.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لمبيض بقرة طبيعي بجسم أصفر، ومبيض بيكر رقيق الجدار كبير، ومبيض بيكر سميك الجدار، مع الرحم أسفلها.",
+      "caption": "مبيض طبيعي، وكيس جريبي رقيق الجدار، وكيس أصفر سميك الجدار.",
+      "depictsSpecies": "cattle",
+      "depictsSystem": "Reproductive System"
+    },
+    "category": "أمراض تناسلية",
+    "categoryEn": "Reproductive disorders",
+    "system": "Reproductive System",
+    "systemEn": "Reproductive System",
+    "date": "2016",
+    "veterinarian": "Sher-e-Kashmir University of Agricultural Sciences and Technology, India",
+    "difficulty": "intermediate",
+    "origin": "international",
+    "sourceTitle": "Ovarian Cyst in Crossbred Cattle of Temperate Region- A Retrospective Study of 54 Cases",
+    "sourceAuthors": "Hiranya Kumar Bhattacharyya; Mujeeb-u-Rehman Fazili; Fayaz Ahmad Bhat",
+    "sourceJournal": "Journal of Advanced Veterinary Research",
+    "sourceYear": "2016",
+    "sourceUrl": "https://www.advetresearch.com/index.php/AVR/article/view/15"
   }
 ]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cow ovary with a large thin-walled follicular cyst and a second ovary with a thick-walled luteal cyst, alongside a normal ovary with a corpus luteum</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- normal ovary -->
+  <path d="M 190 300 C 250 270 320 300 330 360 C 340 424 288 470 232 456 C 178 442 150 386 162 340 C 168 316 178 306 190 300 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="246" cy="366" r="30" fill="#d6e7df" stroke="#06474a" stroke-width="6"/>
+  <g fill="#49c48c" fill-opacity="0.8">
+    <circle cx="206" cy="330" r="10"/>
+    <circle cx="286" cy="404" r="9"/>
+    <circle cx="228" cy="416" r="8"/>
+  </g>
+  <!-- follicular cyst -->
+  <path d="M 500 250 C 610 210 730 270 748 366 C 766 466 676 546 566 530 C 456 514 404 414 436 330 C 450 292 470 264 500 250 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="596" cy="370" r="110" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <path d="M 596 260 L 596 480" fill="none" stroke="#06474a" stroke-width="4" stroke-dasharray="12 10" opacity="0.5"/>
+  <path d="M 486 370 L 706 370" fill="none" stroke="#06474a" stroke-width="4" stroke-dasharray="12 10" opacity="0.5"/>
+  <!-- luteal cyst -->
+  <path d="M 880 290 C 950 262 1024 300 1036 366 C 1048 436 992 486 930 474 C 866 462 832 402 846 350 C 852 322 864 300 880 290 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="9"/>
+  <circle cx="940" cy="372" r="52" fill="#f0f9f4" stroke="#06474a" stroke-width="7"/>
+  <path d="M 890 372 C 908 336 972 336 990 372 C 972 408 908 408 890 372 Z" fill="#b4232a" fill-opacity="0.45" stroke="#06474a" stroke-width="6"/>
+  <!-- labels by shape only -->
+  <g stroke="#06474a" stroke-width="5" stroke-linecap="round" opacity="0.6">
+    <path d="M 330 366 L 430 366"/>
+    <path d="M 748 366 L 846 366"/>
+  </g>
+  <!-- uterus below -->
+  <path d="M 430 620 C 520 660 660 660 760 620" fill="none" stroke="#06474a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 520 660 C 520 700 528 730 540 750" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 660 660 C 660 700 654 730 644 750" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+</svg>
