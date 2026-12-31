@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cow uterus with twin fetuses and a tear in the wall of the right horn, with the fetal membranes bulging through the rupture into the abdomen</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- uterus body -->
+  <path d="M 560 430 C 600 400 640 400 680 430 C 720 462 716 520 676 546 C 636 572 588 566 560 532 C 534 500 532 458 560 430 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- left horn with a fetus -->
+  <path d="M 560 430 C 470 360 360 350 300 400 C 240 450 260 540 340 566 C 420 592 520 552 560 500" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 360 420 C 410 396 470 410 486 452 C 502 494 470 536 424 536 C 378 536 344 500 346 462 C 348 444 352 430 360 420 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <!-- right horn with a fetus and a rupture -->
+  <path d="M 680 430 C 760 366 860 352 920 402 C 980 452 962 542 884 570 C 806 598 720 560 680 506" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 800 424 C 850 400 906 416 920 458 C 934 500 902 540 856 538 C 810 536 780 500 784 462 C 786 444 792 432 800 424 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <!-- rupture in the right horn wall -->
+  <path d="M 892 448 C 926 462 944 492 938 520" fill="none" stroke="#b4232a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 906 430 C 944 452 966 492 956 528" fill="none" stroke="#b4232a" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+  <!-- membranes bulging through -->
+  <path d="M 930 500 C 986 512 1010 556 992 596 C 972 640 908 646 876 610 C 848 578 862 528 900 508" fill="#d6e7df" stroke="#06474a" stroke-width="7" opacity="0.9"/>
+  <g fill="none" stroke="#49c48c" stroke-width="5" opacity="0.7">
+    <path d="M 900 526 C 930 516 962 528 972 552"/>
+    <path d="M 890 566 C 920 556 952 566 966 588"/>
+  </g>
+  <!-- cervix below -->
+  <path d="M 600 566 L 600 660" fill="none" stroke="#06474a" stroke-width="20" stroke-linecap="round"/>
+</svg>

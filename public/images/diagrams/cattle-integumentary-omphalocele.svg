@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Abdomen of a newborn calf with loops of intestine protruding through a wide umbilical ring, covered by a thin amnion membrane</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- calf abdomen outline -->
+  <path d="M 260 240 C 420 190 700 190 860 246 C 940 276 960 400 930 500 C 898 606 760 668 580 668 C 400 668 262 606 232 500 C 202 396 196 286 260 240 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- umbilical ring -->
+  <ellipse cx="590" cy="470" rx="130" ry="96" fill="#ffffff" stroke="#06474a" stroke-width="9"/>
+  <!-- protruding bowel loops under a membrane -->
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="6">
+    <path d="M 520 420 C 560 396 610 402 626 436 C 642 470 616 500 580 500 C 544 500 512 470 514 442 C 514 432 516 426 520 420 Z"/>
+    <path d="M 600 452 C 640 430 686 440 696 474 C 706 508 676 534 640 530 C 604 526 580 496 584 470 C 586 460 592 456 600 452 Z"/>
+    <path d="M 520 500 C 556 484 596 494 604 524 C 612 554 584 576 552 570 C 520 564 500 536 506 514 C 508 506 514 502 520 500 Z"/>
+  </g>
+  <!-- amnion sheen -->
+  <ellipse cx="590" cy="474" rx="126" ry="92" fill="#49c48c" fill-opacity="0.12" stroke="#49c48c" stroke-width="5" stroke-dasharray="12 10"/>
+  <!-- contamination specks -->
+  <g fill="#b4232a" fill-opacity="0.5">
+    <circle cx="546" cy="440" r="6"/>
+    <circle cx="630" cy="470" r="5"/>
+    <circle cx="566" cy="512" r="5"/>
+  </g>
+  <!-- no cord attached -->
+  <path d="M 590 566 C 596 596 610 616 632 628" fill="none" stroke="#06474a" stroke-width="6" stroke-dasharray="10 10" opacity="0.6"/>
+</svg>

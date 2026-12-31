@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Mare after foaling with retained fetal membranes hanging from the vulva below the hocks, and the uterus with membranes still attached to the endometrium</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- hindquarters -->
+  <path d="M 220 260 C 340 200 560 200 680 260 C 760 300 780 420 740 520 C 700 620 560 660 420 656 C 300 652 210 600 190 500 C 172 412 176 300 220 260 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- tail -->
+  <path d="M 470 216 C 500 180 540 160 580 158" fill="none" stroke="#06474a" stroke-width="9" stroke-linecap="round"/>
+  <!-- vulva -->
+  <ellipse cx="640" cy="470" rx="42" ry="58" fill="#ffffff" stroke="#06474a" stroke-width="8"/>
+  <!-- membranes hanging out -->
+  <path d="M 636 522 C 632 596 636 664 646 720" fill="none" stroke="#b4232a" stroke-width="16" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 646 720 C 668 738 700 736 716 714 C 730 694 720 664 698 654 C 676 644 650 658 646 680" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <g fill="none" stroke="#b4232a" stroke-width="5" opacity="0.6">
+    <path d="M 652 676 C 668 668 686 672 694 686"/>
+    <path d="M 660 700 C 676 694 692 698 700 710"/>
+  </g>
+  <!-- uterus inset -->
+  <path d="M 880 300 C 960 270 1040 300 1056 366 C 1072 434 1014 490 946 484 C 878 478 838 420 846 366 C 850 330 860 310 880 300 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8"/>
+  <g fill="none" stroke="#b4232a" stroke-width="6" opacity="0.75">
+    <path d="M 880 330 C 920 314 980 318 1016 340"/>
+    <path d="M 872 380 C 916 362 984 366 1024 392"/>
+    <path d="M 884 432 C 924 416 976 418 1012 440"/>
+  </g>
+  <g fill="#49c48c" fill-opacity="0.7">
+    <circle cx="900" cy="356" r="8"/>
+    <circle cx="948" cy="352" r="7"/>
+    <circle cx="1000" cy="364" r="8"/>
+    <circle cx="912" cy="406" r="7"/>
+    <circle cx="968" cy="410" r="8"/>
+  </g>
+</svg>
