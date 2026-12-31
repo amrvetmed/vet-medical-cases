@@ -3520,6 +3520,182 @@
           "explanation": "Luteal cysts responded to cloprostenol in 10 of 12 animals (83.3 percent)."
         }
       ]
+    },
+    {
+      "id": "83",
+      "diagnosis": "Uterine rupture of the right horn with live twins, after a kick to the abdomen",
+      "distractors": [
+        "Uterine torsion with a dead fetus",
+        "Ruptured prepubic tendon",
+        "Hydroallantois"
+      ],
+      "questions": [
+        {
+          "prompt": "What was found at caesarean section?",
+          "options": [
+            "Two live fetuses free in the abdominal cavity inside their membranes, with a rupture in the right horn",
+            "One dead fetus in the uterus with a ruptured left horn",
+            "Two fetuses in the uterus with an intact uterine wall",
+            "A single fetus with a ruptured bladder"
+          ],
+          "answer": 0,
+          "explanation": "At caesarean section the fetal membranes were found free in the abdominal cavity with two live fetuses inside them, and the uterus had a rupture in the right horn."
+        },
+        {
+          "prompt": "What did the vaginal examination show?",
+          "options": [
+            "The cervix was completely closed",
+            "The cervix was fully dilated",
+            "The cervix was torn",
+            "The cervix could not be reached"
+          ],
+          "answer": 0,
+          "explanation": "The cervix was completely closed on vaginal examination, and there was no straining at all despite the dystocia."
+        },
+        {
+          "prompt": "What happened to the two calves?",
+          "options": [
+            "Both were alive when removed and were doing well later",
+            "Both were dead at removal",
+            "One was alive and one dead",
+            "They were not removed"
+          ],
+          "answer": 0,
+          "explanation": "Both calves were alive when removed, and the farm supervisor later reported that the twin calves were doing well."
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "diagnosis": "Omphalocele with intestinal evisceration, repaired by herniorrhaphy",
+      "distractors": [
+        "An umbilical hernia covered by skin",
+        "Intestinal atresia",
+        "A ruptured bladder with uroperitoneum"
+      ],
+      "questions": [
+        {
+          "prompt": "How wide was the umbilical ring opening?",
+          "options": [
+            "Between 1.75 and 2.5 cm",
+            "About 5 cm",
+            "Less than 0.5 cm",
+            "About 10 cm"
+          ],
+          "answer": 0,
+          "explanation": "The umbilical ring opening was between 1.75 and 2.5 cm, with no umbilical cord attached to the ring."
+        },
+        {
+          "prompt": "How was the bowel prepared before it was replaced?",
+          "options": [
+            "Flushed with lukewarm normal saline and lubricated with liquid paraffin",
+            "Washed with povidone iodine and left dry",
+            "Wrapped in gauze soaked in hydrogen peroxide",
+            "Nothing was done to it"
+          ],
+          "answer": 0,
+          "explanation": "The contaminated bowel was flushed with lukewarm normal saline, and the bowel was replaced after lubrication with liquid paraffin."
+        },
+        {
+          "prompt": "How did the calf do afterwards?",
+          "options": [
+            "He recovered and showed steady, progressive growth without complications",
+            "He required a second surgery",
+            "He developed an incisional hernia",
+            "He was euthanised"
+          ],
+          "answer": 0,
+          "explanation": "The calf recovered from surgery and went on to show steady, progressive growth without complications."
+        }
+      ]
+    },
+    {
+      "id": "85",
+      "diagnosis": "Retention of the fetal membranes 48 hours after foaling",
+      "distractors": [
+        "A uterine tear after foaling",
+        "Placental hydrops",
+        "Vaginal prolapse"
+      ],
+      "questions": [
+        {
+          "prompt": "How far did the membranes protrude from the vulva?",
+          "options": [
+            "10 to 15 cm, reaching below the hocks when she stood",
+            "About 2 cm",
+            "30 to 40 cm",
+            "They were not visible"
+          ],
+          "answer": 0,
+          "explanation": "Fetal membranes were protruding 10 to 15 cm from the vulva, reaching below the hocks when she stood."
+        },
+        {
+          "prompt": "Which antibiotic was given?",
+          "options": [
+            "Procaine penicillin G 5 million IU with 5 g dihydrostreptomycin daily for five days",
+            "Enrofloxacin for three days",
+            "Oxytetracycline once",
+            "Ceftiofur for ten days"
+          ],
+          "answer": 0,
+          "explanation": "Procaine penicillin G 5 million IU with 5 g dihydrostreptomycin was given intramuscularly daily for five days."
+        },
+        {
+          "prompt": "What was the uterus lavaged with two days later?",
+          "options": [
+            "3 litres of sterile normal saline with penicillin and dihydrostreptomycin per litre",
+            "3 litres of povidone iodine solution",
+            "1 litre of hydrogen peroxide",
+            "Nothing, the uterus was left alone"
+          ],
+          "answer": 0,
+          "explanation": "Two days later the uterus was lavaged with 3 litres of sterile normal saline containing 3 million IU procaine penicillin G and 3 g dihydrostreptomycin per litre."
+        }
+      ]
+    },
+    {
+      "id": "86",
+      "diagnosis": "Metallic foreign body that perforated the reticulum and lodged in the liver, an incidental finding at meat inspection",
+      "distractors": [
+        "Hepatic abscesses from Fusobacterium necrophorum",
+        "Fascioliasis of the bile ducts",
+        "A reticular abscess with no foreign body"
+      ],
+      "questions": [
+        {
+          "prompt": "How did the cow look before slaughter?",
+          "options": [
+            "Clinically healthy, with no signs at all",
+            "Chronically ill with weight loss",
+            "Showing signs of colic",
+            "Recumbent for days"
+          ],
+          "answer": 0,
+          "explanation": "The cow was clinically healthy before slaughter; the lesion was found during routine post-mortem meat inspection."
+        },
+        {
+          "prompt": "Where was the wire found at necropsy?",
+          "options": [
+            "Passing in and out of the reticulum wall, with the liver hardened and pale where it had penetrated",
+            "Lying free in the rumen",
+            "Inside the abomasum",
+            "In the lung"
+          ],
+          "answer": 0,
+          "explanation": "At necropsy a piece of metallic wire was found passing in and out of the reticulum wall, and the liver was hardened and pale around the point where the foreign body had penetrated."
+        },
+        {
+          "prompt": "What did histology of the liver lesion show?",
+          "options": [
+            "A foreign body granuloma with a necrotic centre, giant cells and a fibrous capsule",
+            "Adenocarcinoma",
+            "Fatty change only",
+            "Parasitic cysts"
+          ],
+          "answer": 0,
+          "explanation": "Histology showed a foreign body granuloma with a necrotic centre, foreign body giant cells and a fibrous capsule around it, with separate hepatic abscesses."
+        }
+      ]
     }
   ]
 }
