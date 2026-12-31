@@ -4136,5 +4136,51 @@
     "sourceJournal": "Iraqi Journal of Veterinary Sciences",
     "sourceYear": "2008",
     "sourceUrl": "https://www.vetmedmosul.com/article_5672.html"
+  },
+  {
+    "id": "86",
+    "title": "جسم معدني غريب مستقر في كبد بقرة سليمة ظاهرياً وُجد عند الفحص بعد الذبح",
+    "titleEn": "A metallic foreign body embedded in the liver of a clinically healthy cow, found at meat inspection",
+    "animalType": "cattle",
+    "animalTypeAr": "أبقار",
+    "breed": "Cow (breed not stated)",
+    "age": "2 years",
+    "gender": "female",
+    "historyEn": "A 2-year-old cow that was clinically healthy was slaughtered at the Mosul abattoir, and the carcass was examined at post-mortem meat inspection.",
+    "clinicalSignsEn": [
+      "No clinical signs: the cow was healthy before slaughter",
+      "At necropsy a piece of metallic wire was found passing in and out of the reticulum wall",
+      "The liver was hardened and pale around the point where the foreign body had penetrated",
+      "Several small abscesses in the liver, with creamy offensive pus in their centres"
+    ],
+    "diagnosisEn": "Metallic foreign body in the liver, found incidentally at meat inspection. The wire had perforated the reticulum wall and travelled medially towards the liver. Histology showed a foreign body granuloma with a necrotic centre infiltrated by macrophages, plasma cells, lymphocytes, epithelioid cells and foreign body giant cells, with a fibrous capsule around it, and separate hepatic abscesses with liquefactive necrosis infiltrated by neutrophils, macrophages and lymphocytes.",
+    "treatmentProtocolEn": "None. The finding was made after slaughter.",
+    "outcomeEn": "The cow was slaughtered as a healthy animal and the lesion was found during routine post-mortem inspection, so there was no clinical course to treat.",
+    "practicalTipsEn": "A cow can carry a piece of wire through the reticulum into the liver and show nothing at all, which is why meat inspection still finds these. In the live animal the same wire is what makes a cow flinch on the withers pinch or grunt, and by the time it reaches the liver the damage is already a tract of abscesses. That is the argument for magnets and for keeping wire out of feed and bedding.",
+    "educationalNotesEn": "Cattle take in foreign bodies more readily than small ruminants because they do not use their lips for prehension and eat chopped feed, and metallic objects such as wire or nails are the usual culprits. Traumatic reticulitis in adult dairy cattle is tied to management and to the way cattle eat, and the foreign body can pierce and infect the liver and spleen, which is what happened here: perforation of the reticulum with the wire ending up in the liver, producing abscesses and a granulomatous reaction around it.",
+    "images": [],
+    "heroImage": {
+      "src": "images/diagrams/cattle-digestive-reticulum.svg",
+      "kind": "diagram",
+      "width": 1200,
+      "height": 800,
+      "alt": "رسم توضيحي لشبكية بقرة اخترقها سلك معدني مع التصاقات بالحجاب الحاجز، وبجانبها معدة حقيقية متضخمة.",
+      "caption": "سلك مثبت في جدار الشبكية مع التصاق بالحجاب الحاجز.",
+      "depictsSpecies": "cattle",
+      "depictsSystem": "Digestive System"
+    },
+    "category": "أمراض الجهاز الهضمي",
+    "categoryEn": "Digestive disorders",
+    "system": "Digestive System",
+    "systemEn": "Digestive System",
+    "date": "2014",
+    "veterinarian": "University of Mosul, Iraq",
+    "difficulty": "intermediate",
+    "origin": "international",
+    "sourceTitle": "Metalic foreign body in the liver of cow: a case report",
+    "sourceAuthors": "H.Kh. Ismail; O.A. Abdullah",
+    "sourceJournal": "Iraqi Journal of Veterinary Sciences",
+    "sourceYear": "2014",
+    "sourceUrl": "https://www.vetmedmosul.com/article_117978.html"
   }
 ]
