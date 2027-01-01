@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Buffalo skin with sarcoptic mange: crusted thickened patches on the neck, head and legs, and a burrow in the epidermis with a mite and its eggs</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- buffalo body -->
+  <path d="M 240 330 C 340 270 560 258 740 280 C 860 294 940 330 976 384 C 1010 434 996 508 940 546 C 872 592 700 604 556 590 C 412 576 300 540 246 480 C 206 434 200 372 240 330 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- head -->
+  <path d="M 240 330 C 196 316 158 292 132 264 C 112 244 118 214 142 208 C 168 202 194 218 210 242 C 228 268 240 300 240 330 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8"/>
+  <!-- horns -->
+  <path d="M 196 222 C 176 186 186 152 214 138" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 250 236 C 268 198 296 180 324 182" fill="none" stroke="#06474a" stroke-width="10" stroke-linecap="round"/>
+  <!-- legs -->
+  <g stroke="#06474a" stroke-width="11" stroke-linecap="round">
+    <path d="M 400 570 L 392 706"/>
+    <path d="M 480 584 L 488 710"/>
+    <path d="M 800 580 L 792 708"/>
+    <path d="M 872 560 L 884 704"/>
+  </g>
+  <!-- mange lesions: crusts on head, neck, sacrum, legs, tail -->
+  <g fill="#b4232a" fill-opacity="0.45" stroke="#06474a" stroke-width="5">
+    <path d="M 176 258 C 206 246 232 258 238 282 C 244 306 222 322 198 314 C 174 306 160 278 176 258 Z"/>
+    <path d="M 300 336 C 344 322 380 340 384 368 C 388 396 356 414 322 404 C 288 394 272 356 300 336 Z"/>
+    <path d="M 700 300 C 742 288 776 306 778 332 C 780 358 750 374 718 364 C 686 354 674 318 700 300 Z"/>
+    <path d="M 880 470 C 914 460 940 476 940 498 C 940 520 916 532 890 524 C 864 516 856 486 880 470 Z"/>
+    <path d="M 404 620 C 432 610 456 624 456 644 C 456 664 434 674 412 668 C 390 662 382 636 404 620 Z"/>
+  </g>
+  <!-- crust cracks -->
+  <g fill="none" stroke="#06474a" stroke-width="4" opacity="0.6">
+    <path d="M 196 268 L 220 292"/>
+    <path d="M 320 350 L 350 376"/>
+    <path d="M 716 314 L 748 338"/>
+  </g>
+  <!-- skin section inset -->
+  <rect x="880" y="120" width="270" height="300" rx="18" fill="#eef4f1" stroke="#06474a" stroke-width="8"/>
+  <path d="M 900 180 C 960 168 1040 168 1120 180" fill="none" stroke="#06474a" stroke-width="10"/>
+  <path d="M 900 220 C 960 208 1040 208 1120 220" fill="none" stroke="#49c48c" stroke-width="6" opacity="0.8"/>
+  <path d="M 940 196 C 1000 196 1050 204 1086 220" fill="none" stroke="#b4232a" stroke-width="6" stroke-dasharray="12 8"/>
+  <g fill="#06474a">
+    <circle cx="1000" cy="204" r="9"/>
+    <circle cx="1014" cy="214" r="5"/>
+    <circle cx="1044" cy="212" r="6"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.7">
+    <ellipse cx="966" cy="212" rx="7" ry="5"/>
+    <ellipse cx="1066" cy="222" rx="7" ry="5"/>
+  </g>
+</svg>

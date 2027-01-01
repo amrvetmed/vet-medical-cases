@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cow cervix at term, partly open at two fingers, with misoprostol placed in the canal and the cervix fully dilated 45 minutes later</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- uterus body -->
+  <path d="M 220 250 C 340 200 560 200 680 254 C 760 292 780 420 720 500 C 660 580 500 600 380 560 C 260 520 200 430 200 340 C 200 300 206 268 220 250 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- cervix, partly open (left) -->
+  <path d="M 300 560 C 330 520 330 470 300 430 L 250 430 C 220 470 220 520 250 560 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="275" cy="495" rx="18" ry="34" fill="#ffffff" stroke="#06474a" stroke-width="6"/>
+  <!-- cervix, fully open (right) -->
+  <path d="M 620 560 C 650 516 650 466 620 424 L 560 424 C 528 466 528 516 560 560 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="590" cy="492" rx="42" ry="46" fill="#ffffff" stroke="#06474a" stroke-width="6"/>
+  <!-- calf inside, visible through the open cervix -->
+  <path d="M 548 470 C 570 448 606 452 618 480 C 630 508 610 528 584 524 C 558 520 538 494 548 470 Z" fill="#d6e7df" stroke="#06474a" stroke-width="5"/>
+  <!-- tablets in the canal -->
+  <g fill="#49c48c" fill-opacity="0.85" stroke="#06474a" stroke-width="4">
+    <circle cx="276" cy="484" r="8"/>
+    <circle cx="286" cy="500" r="8"/>
+    <circle cx="272" cy="512" r="8"/>
+  </g>
+  <!-- timeline arrows -->
+  <g stroke="#06474a" stroke-width="6" stroke-linecap="round" opacity="0.6">
+    <path d="M 360 492 L 470 492"/>
+  </g>
+  <path d="M 470 480 L 492 492 L 470 504 Z" fill="#06474a" opacity="0.6"/>
+  <!-- uterus wall vessels -->
+  <g fill="none" stroke="#b4232a" stroke-width="5" opacity="0.4">
+    <path d="M 300 300 C 400 270 560 270 660 306"/>
+    <path d="M 320 360 C 420 336 560 336 660 366"/>
+  </g>
+</svg>
