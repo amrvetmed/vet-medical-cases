@@ -3696,6 +3696,138 @@
           "explanation": "Histology showed a foreign body granuloma with a necrotic centre, foreign body giant cells and a fibrous capsule around it, with separate hepatic abscesses."
         }
       ]
+    },
+    {
+      "id": "87",
+      "diagnosis": "Sarcoptic mange in buffaloes, treated with ivermectin or cypermethrin",
+      "distractors": [
+        "Chorioptic mange",
+        "Dermatophilosis",
+        "Ringworm"
+      ],
+      "questions": [
+        {
+          "prompt": "Which mite was found on skin scraping?",
+          "options": [
+            "Sarcoptes scabiei var. bubalis",
+            "Demodex bovis",
+            "Psoroptes ovis",
+            "Chorioptes bovis"
+          ],
+          "answer": 0,
+          "explanation": "All 20 animals were confirmed infected with Sarcoptes scabiei var. bubalis, and skin scraping was positive in all 20."
+        },
+        {
+          "prompt": "What dose of ivermectin was used?",
+          "options": [
+            "0.02 mg/kg as a single subcutaneous dose",
+            "0.2 mg/kg orally for three days",
+            "0.05 mg/kg topically",
+            "1 mg/kg intramuscularly"
+          ],
+          "answer": 0,
+          "explanation": "Group one, 10 buffaloes, received ivermectin 0.02 mg/kg as a single subcutaneous dose."
+        },
+        {
+          "prompt": "Which group responded better?",
+          "options": [
+            "The ivermectin group",
+            "The cypermethrin group",
+            "Both were equal",
+            "Neither responded"
+          ],
+          "answer": 0,
+          "explanation": "The group treated with ivermectin responded better than the group treated with cypermethrin, judged on clinical signs and on mite numbers and viability in the skin scrapings."
+        }
+      ]
+    },
+    {
+      "id": "88",
+      "diagnosis": "Incomplete dilatation of the cervix causing dystocia, treated with misoprostol in the cervical canal",
+      "distractors": [
+        "Uterine torsion",
+        "Fetal oversize with a closed cervix",
+        "Cervical laceration after a previous calving"
+      ],
+      "questions": [
+        {
+          "prompt": "How dilated was the cervix on examination?",
+          "options": [
+            "About two fingers",
+            "Fully dilated",
+            "About 8 cm",
+            "It could not be reached"
+          ],
+          "answer": 0,
+          "explanation": "The cervix was dilated only about two fingers on vaginal examination, with fetal membranes intact."
+        },
+        {
+          "prompt": "How much misoprostol was placed in the cervical canal?",
+          "options": [
+            "1 mg, five tablets",
+            "0.2 mg, one tablet",
+            "5 mg, twenty-five tablets",
+            "2 mg, ten tablets"
+          ],
+          "answer": 0,
+          "explanation": "Under a lubricated obstetrical glove, 1 mg of misoprostol (five tablets) was placed in the partially dilated cervical canal."
+        },
+        {
+          "prompt": "How long did complete dilatation take?",
+          "options": [
+            "45 minutes",
+            "10 minutes",
+            "4 hours",
+            "24 hours"
+          ],
+          "answer": 0,
+          "explanation": "After 45 minutes the cervix was completely dilated and the fetal parts could be examined easily."
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "diagnosis": "Concurrent aflatoxicosis and caecal coccidiosis in broilers",
+      "distractors": [
+        "Infectious bursal disease",
+        "Necrotic enteritis",
+        "Newcastle disease"
+      ],
+      "questions": [
+        {
+          "prompt": "What mortality was reported at 35 days?",
+          "options": [
+            "26 percent",
+            "6 percent",
+            "60 percent",
+            "89 percent"
+          ],
+          "answer": 0,
+          "explanation": "At 35 days the farm reported 26 percent mortality with reduced feed intake and profuse bloody diarrhoea."
+        },
+        {
+          "prompt": "What was the aflatoxin level in the corn?",
+          "options": [
+            "1915 ppb",
+            "229 ppb",
+            "860 ppb",
+            "19 ppb"
+          ],
+          "answer": 0,
+          "explanation": "Feed aflatoxin levels by ELISA were corn 1915 ppb, soybean 229 ppb and mixed feed 860 ppb."
+        },
+        {
+          "prompt": "What were the two flocks fed?",
+          "options": [
+            "One commercial diet with 22 percent protein, with no added medication",
+            "Two different medicated starter diets",
+            "A home mix with added coccidiostat",
+            "Feed from two different suppliers"
+          ],
+          "answer": 0,
+          "explanation": "The two houses were fed from one day old to 56 days on a commercial diet with 22 percent protein, without added medication."
+        }
+      ]
     }
   ]
 }
