@@ -28,11 +28,21 @@ declare module 'virtual:content-index' {
     lessons: number;
   };
 
+  export type ContentIndexSearchHit = {
+    type: 'case' | 'article' | 'lesson';
+    id: string;
+    title: string;
+    meta: string;
+    href: string;
+    hay: string;
+  };
+
   export type ContentIndex = {
     counts: { cases: number; articles: number; lessons: number };
     latestCases: ContentIndexCase[];
     latestArticles: ContentIndexArticle[];
     animals: ContentIndexAnimal[];
+    searchHits: ContentIndexSearchHit[];
   };
 
   export const contentIndex: ContentIndex;

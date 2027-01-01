@@ -1,9 +1,9 @@
 import { useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Search as SearchIcon, Stethoscope, FileText, GraduationCap, X } from 'lucide-react';
-import { veterinaryCases } from '@/data/cases';
-import { articles } from '@/data/articles';
-import { animals, courses, lessons } from '@/data/courses';
+// الفهرس جاي من البناء (virtual:content-index): العناوين والملخصات بس،
+// مش نص كل الدروس زي الأول.
+import { contentIndex } from 'virtual:content-index';
 
 type Hit = {
   type: 'case' | 'article' | 'lesson';
@@ -26,36 +26,14 @@ function normalize(text: string): string {
     .trim();
 }
 
-const index: Hit[] = [
-  ...veterinaryCases.map((c) => ({
-    type: 'case' as const,
-    id: c.id,
-    title: c.title,
-    meta: `${c.animalTypeAr} · ${c.category}`,
-    href: `/cases/${c.id}`,
-    haystack: normalize(`${c.title} ${c.titleEn} ${c.animalTypeAr} ${c.category} ${c.systemAr ?? ''} ${c.diagnosisEn ?? ''}`),
-  })),
-  ...articles.map((a) => ({
-    type: 'article' as const,
-    id: a.id,
-    title: a.title,
-    meta: `${a.category} · مقال`,
-    href: `/articles/${a.id}`,
-    haystack: normalize(`${a.title} ${a.titleEn} ${a.excerpt} ${a.category}`),
-  })),
-  ...lessons.map((l) => {
-    const course = courses.find((c) => c.slug === l.courseSlug);
-    const animal = animals.find((a) => a.slug === course?.animalSlug);
-    return {
-      type: 'lesson' as const,
-      id: `${l.courseSlug}/${l.slug}`,
-      title: l.titleAr,
-      meta: `${animal?.nameAr ?? ''} · ${course?.titleAr ?? ''} · ${l.lectureAr}`,
-      href: `/courses/${animal?.slug}/${l.courseSlug}/${l.slug}`,
-      haystack: normalize(`${l.titleAr} ${l.titleEn ?? ''} ${l.summaryAr ?? ''} ${course?.titleAr ?? ''} ${animal?.nameAr ?? ''}`),
-    };
-  }),
-];
+const index: Hit[] = contentIndex.searchHits.map((hit) => ({
+  type: hit.type,
+  id: hit.id,
+  title: hit.title,
+  meta: hit.meta,
+  href: hit.href,
+  haystack: normalize(hit.hay),
+}));
 
 const typeLabel = { case: 'حالة', article: 'مقال', lesson: 'درس' } as const;
 const TypeIcon = { case: Stethoscope, article: FileText, lesson: GraduationCap } as const;
@@ -117,7 +95,7 @@ export function Search() {
         <div className="container-custom mx-auto max-w-3xl px-4 sm:px-6">
           {terms.length === 0 ? (
             <p className="text-sm text-[var(--muted-ink)]">
-              ابحث في {veterinaryCases.length} حالة و{articles.length} مقال و{lessons.length} درس. البحث بيشتغل من غير نت.
+              ابحث في {contentIndex.counts.cases} حالة و{contentIndex.counts.articles} مقال و{contentIndex.counts.lessons} درس. البحث بيشتغل من غير نت.
             </p>
           ) : results.length === 0 ? (
             <p className="text-sm text-[var(--muted-ink)]">مفيش نتائج لـ «{query}». جرّب كلمة أقصر أو بالإنجليزي.</p>

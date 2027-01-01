@@ -192,6 +192,39 @@ function contentIndex(): Plugin {
             }
           })
           .filter((a) => a.lessons > 0),
+        // فهرس البحث: نفس الحقول اللي صفحة البحث بتبني منها نتايجها، بس من غير
+        // نص الدروس الكامل. الصفحة كانت بتحمّل كل الكورسات (181 كيلوبايت) عشان
+        // تدوّر في العناوين، ودلوقتي بتاخد الفهرسه دي بس.
+        searchHits: [
+          ...veterinaryCases.map((c) => ({
+            type: "case",
+            id: c.id,
+            title: c.title,
+            meta: `${c.animalTypeAr} · ${c.category}`,
+            href: `/cases/${c.id}`,
+            hay: `${c.title} ${c.titleEn} ${c.animalTypeAr} ${c.category} ${c.diagnosisEn ?? ""}`,
+          })),
+          ...articles.map((a) => ({
+            type: "article",
+            id: a.id,
+            title: a.title,
+            meta: `${a.category} · مقال`,
+            href: `/articles/${a.id}`,
+            hay: `${a.title} ${a.titleEn} ${a.excerpt} ${a.category}`,
+          })),
+          ...lessons.map((l) => {
+            const course = courses.find((c) => c.slug === l.courseSlug)
+            const animal = animals.find((a) => a.slug === course?.animalSlug)
+            return {
+              type: "lesson",
+              id: `${l.courseSlug}/${l.slug}`,
+              title: l.titleAr,
+              meta: `${animal?.nameAr ?? ""} · ${course?.titleAr ?? ""} · ${l.lectureAr}`,
+              href: `/courses/${animal?.slug}/${l.courseSlug}/${l.slug}`,
+              hay: `${l.titleAr} ${l.titleEn ?? ""} ${l.summaryAr ?? ""} ${course?.titleAr ?? ""} ${animal?.nameAr ?? ""}`,
+            }
+          }),
+        ],
       }
       return `export const contentIndex = ${JSON.stringify(index)};\nexport default contentIndex;\n`
     },
