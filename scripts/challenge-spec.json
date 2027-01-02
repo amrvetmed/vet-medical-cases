@@ -3828,6 +3828,138 @@
           "explanation": "The two houses were fed from one day old to 56 days on a commercial diet with 22 percent protein, without added medication."
         }
       ]
+    },
+    {
+      "id": "90",
+      "diagnosis": "Ringwomb in an Awassi ewe, treated with misoprostol in the cervical canal",
+      "distractors": [
+        "Uterine torsion",
+        "Vaginal prolapse",
+        "Fetal oversize with a normal cervix"
+      ],
+      "questions": [
+        {
+          "prompt": "How dilated was the cervix on examination?",
+          "options": [
+            "About one finger",
+            "About two fingers",
+            "Fully dilated",
+            "About 5 cm"
+          ],
+          "answer": 0,
+          "explanation": "The cervix was dilated only about one finger on vaginal examination, with the fetal membranes already ruptured."
+        },
+        {
+          "prompt": "How was the misoprostol given?",
+          "options": [
+            "Two tablets, 400 micrograms in total, dissolved in 10 mL of saline and infused into the cervical canal",
+            "400 micrograms intramuscularly",
+            "200 micrograms by mouth",
+            "800 micrograms intravenously"
+          ],
+          "answer": 0,
+          "explanation": "Two tablets of misoprostol, 400 micrograms in total, were dissolved in 10 mL of normal saline and the solution was infused into the partially dilated cervical canal."
+        },
+        {
+          "prompt": "What was found after the first lamb was delivered?",
+          "options": [
+            "A second lamb, grossly enlarged by fetal anasarca, delivered by caesarean section",
+            "A second normal lamb delivered by traction",
+            "A retained placenta only",
+            "No second lamb"
+          ],
+          "answer": 0,
+          "explanation": "A second lamb was found, grossly enlarged by fetal anasarca, which was delivered by caesarean section."
+        }
+      ]
+    },
+    {
+      "id": "91",
+      "diagnosis": "Schistosomus reflexus in the calf, delivered by caesarean section",
+      "distractors": [
+        "A ruptured uterus with evisceration of the dam",
+        "Fetal anasarca",
+        "A mummified fetus"
+      ],
+      "questions": [
+        {
+          "prompt": "What did the protruding viscera turn out to be?",
+          "options": [
+            "The calf's own organs",
+            "The dam's intestines through a uterine tear",
+            "The dam's bladder",
+            "A prolapsed uterus"
+          ],
+          "answer": 0,
+          "explanation": "Visceral organs were protruding from the vulva, and the protruding viscera belonged to the calf, not the dam."
+        },
+        {
+          "prompt": "Why was caesarean section chosen over fetotomy?",
+          "options": [
+            "Because the head and limbs were directed towards the pelvic inlet, making fetotomy extremely difficult",
+            "Because the cow was too weak for fetotomy",
+            "Because the calf was still alive",
+            "Because the cervix was closed"
+          ],
+          "answer": 0,
+          "explanation": "Because the head and limbs are directed towards the pelvic inlet, fetotomy is extremely difficult and caesarean section is the safer route."
+        },
+        {
+          "prompt": "How long was the uterine incision?",
+          "options": [
+            "40 cm along the greater curvature",
+            "10 cm",
+            "20 cm",
+            "60 cm"
+          ],
+          "answer": 0,
+          "explanation": "A large 40 cm uterine incision was made along the greater curvature to avoid tearing the uterus during extraction."
+        }
+      ]
+    },
+    {
+      "id": "92",
+      "diagnosis": "Quadruplet pregnancy carried to a natural birth, with all four calves lost within a week",
+      "distractors": [
+        "A twin pregnancy with one mummified fetus",
+        "Hydrops allantois",
+        "A singleton birth with a retained placenta"
+      ],
+      "questions": [
+        {
+          "prompt": "How many calves were born, and of what sex?",
+          "options": [
+            "Four: one male and three females",
+            "Four: three males and one female",
+            "Three: all females",
+            "Two: one male and one female"
+          ],
+          "answer": 0,
+          "explanation": "Four calves were born alive, one male and three females."
+        },
+        {
+          "prompt": "When had all four calves died?",
+          "options": [
+            "By day 6",
+            "By day 2",
+            "By day 10",
+            "By three weeks"
+          ],
+          "answer": 0,
+          "explanation": "One calf died on day 3, another on day 4, and all four were dead by day 6."
+        },
+        {
+          "prompt": "What was the placenta like after calving?",
+          "options": [
+            "It passed completely, with no retention or haemorrhage",
+            "It was retained for three days",
+            "It was partially retained",
+            "It was not recorded"
+          ],
+          "answer": 0,
+          "explanation": "The placenta passed completely, with no retention or haemorrhage."
+        }
+      ]
     }
   ]
 }
