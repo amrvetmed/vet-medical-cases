@@ -139,6 +139,12 @@ const ROUTES: { path: string; title: string; description: string }[] = [
   },
 ]
 
+// مسارات قديمة لازم تفضل شغالة: كل واحد بيتكتب كصفحة فيها canonical للصفحة
+// الصح وتحويل فوري، ومش بتتحط في الـ sitemap.
+const CASE_REDIRECTS: Record<string, string> = {
+  "49": "30", // نسخة مكررة من نفس الحالة المنشورة
+}
+
 // نسخة صغيرة من المحتوى للصفحة الرئيسية: الأرقام وأحدث ٣ حالات وأحدث ٣
 // مقالات وقائمة الحيوانات. الصفحة الرئيسية مش محتاجة تحمّل كل دروس الكورسات
 // وكل نص الحالات عشان تعرض الأرقام، والفرق كبير على النت البطيء.
@@ -774,6 +780,28 @@ function seoFiles(): Plugin {
           withMeta(template, page),
           "utf-8",
         )
+      }
+      // صفحات التحويل: نفس القشرة، بس عنوانها وتلقائيها بيودّي على الصفحة الصح.
+      for (const [from, to] of Object.entries(CASE_REDIRECTS)) {
+        const target = veterinaryCases.find((c) => String(c.id) === to)
+        const targetUrl = routeUrl(`cases/${to}`)
+        const page: Page = {
+          dir: `cases/${from}`,
+          url: targetUrl,
+          title: target ? `${target.title} | VetMed` : `VetMed`,
+          description: target
+            ? `حالة سريرية منشورة: ${target.title} — ${target.animalTypeAr}، ${target.category}.`
+            : "VetMed — التعليم البيطري",
+          body: "الصفحة دي اتشالت لأنها كانت نسخة مكررة. بنوديك على الحالة الأصلية.",
+          links: target ? [{ url: targetUrl, label: target.title }] : [],
+        }
+        const html = withMeta(template, page).replace(
+          "</head>",
+          `  <meta http-equiv="refresh" content="0; url=${targetUrl}" />\n  </head>`,
+        )
+        const dir = path.join(dist, page.dir)
+        mkdirSync(dir, { recursive: true })
+        writeFileSync(path.join(dir, "index.html"), html, "utf-8")
       }
     },
   }

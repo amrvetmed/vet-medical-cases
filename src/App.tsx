@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { BottomNav } from '@/components/BottomNav';
@@ -74,6 +74,8 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
               <Route path="/cases" element={<Cases />} />
+              {/* الحالة 49 كانت نسخة مكررة من 30: المسار القديم بيحوّل عليه. */}
+              <Route path="/cases/49" element={<Navigate to="/cases/30" replace />} />
               <Route path="/cases/:id" element={<CaseDetail />} />
               <Route path="/courses" element={<Courses />} />
               <Route path="/exam" element={<ExamYourself />} />
