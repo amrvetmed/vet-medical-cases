@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Ringwomb in a ewe: the cervix open only a finger's width, misoprostol solution placed in the canal, and the same cervix fully open 25 minutes later with a lamb in anterior presentation</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- uterus of the ewe with two lambs -->
+  <path d="M 230 280 C 350 226 580 226 700 286 C 780 326 796 452 730 526 C 660 604 490 618 370 574 C 258 532 202 440 204 352 C 206 316 214 294 230 280 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <!-- lamb 1 -->
+  <path d="M 300 360 C 350 330 420 340 438 386 C 456 432 418 474 366 470 C 314 466 282 424 288 390 C 290 376 294 366 300 360 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="7"/>
+  <path d="M 330 400 C 340 380 366 374 380 388" fill="none" stroke="#06474a" stroke-width="5" opacity="0.6"/>
+  <!-- lamb 2 (anasarca) larger -->
+  <path d="M 500 336 C 574 300 664 318 686 374 C 708 432 660 486 596 482 C 530 478 486 428 494 384 C 496 366 498 348 500 336 Z" fill="#d6e7df" stroke="#06474a" stroke-width="7"/>
+  <g fill="none" stroke="#49c48c" stroke-width="5" opacity="0.7">
+    <path d="M 520 380 C 560 360 616 366 646 392"/>
+    <path d="M 520 424 C 562 406 618 412 650 438"/>
+  </g>
+  <!-- cervix: tight ring (left panel) -->
+  <path d="M 300 600 C 330 560 330 516 300 476 L 250 476 C 220 516 220 560 250 600 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="275" cy="538" rx="12" ry="26" fill="#ffffff" stroke="#06474a" stroke-width="6"/>
+  <g fill="#49c48c" fill-opacity="0.9">
+    <circle cx="276" cy="530" r="6"/>
+    <circle cx="282" cy="546" r="6"/>
+  </g>
+  <!-- cervix: open (right panel) -->
+  <path d="M 640 604 C 672 560 672 512 640 468 L 578 468 C 546 512 546 560 578 604 Z" fill="#e6f3ec" stroke="#06474a" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="609" cy="536" rx="38" ry="44" fill="#ffffff" stroke="#06474a" stroke-width="6"/>
+  <path d="M 572 520 C 592 498 626 502 638 528 C 650 554 630 572 606 568 C 582 564 564 542 572 520 Z" fill="#d6e7df" stroke="#06474a" stroke-width="5"/>
+  <!-- time arrow -->
+  <path d="M 350 536 L 460 536" stroke="#06474a" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 460 524 L 482 536 L 460 548 Z" fill="#06474a" opacity="0.6"/>
+</svg>

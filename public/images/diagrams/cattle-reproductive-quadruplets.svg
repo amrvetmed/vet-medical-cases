@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <title>Cow uterus carrying four small calves, with the four newborn calves of low birth weight on the ground beside it</title>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <!-- uterus with four fetuses -->
+  <path d="M 200 300 C 320 240 560 240 680 300 C 760 340 776 470 706 544 C 632 622 460 636 340 590 C 224 546 172 452 174 366 C 176 330 184 314 200 300 Z" fill="#f0f9f4" stroke="#06474a" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="#e6f3ec" stroke="#06474a" stroke-width="6">
+    <path d="M 250 360 C 292 336 342 344 356 380 C 370 418 340 448 300 444 C 260 440 234 406 240 380 C 242 370 246 364 250 360 Z"/>
+    <path d="M 388 336 C 434 312 486 320 500 358 C 514 396 482 426 440 422 C 398 418 372 384 378 358 C 380 348 384 340 388 336 Z"/>
+    <path d="M 500 420 C 546 396 598 404 612 442 C 626 480 594 510 552 506 C 510 502 484 468 490 442 C 492 432 496 424 500 420 Z"/>
+    <path d="M 350 470 C 396 446 448 454 462 492 C 476 530 444 560 402 556 C 360 552 334 518 340 492 C 342 482 346 474 350 470 Z"/>
+  </g>
+  <g fill="#06474a" fill-opacity="0.6">
+    <circle cx="272" cy="392" r="5"/>
+    <circle cx="410" cy="368" r="5"/>
+    <circle cx="522" cy="452" r="5"/>
+    <circle cx="372" cy="502" r="5"/>
+  </g>
+  <!-- cervix and vagina -->
+  <path d="M 430 592 L 430 660" fill="none" stroke="#06474a" stroke-width="18" stroke-linecap="round"/>
+  <!-- four newborn calves below -->
+  <g fill="#f0f9f4" stroke="#06474a" stroke-width="7">
+    <path d="M 720 470 C 762 448 806 456 818 490 C 830 524 800 550 762 546 C 724 542 700 512 706 490 C 708 480 714 474 720 470 Z"/>
+    <path d="M 850 470 C 892 448 936 456 948 490 C 960 524 930 550 892 546 C 854 542 830 512 836 490 C 838 480 844 474 850 470 Z"/>
+    <path d="M 720 570 C 762 548 806 556 818 590 C 830 624 800 650 762 646 C 724 642 700 612 706 590 C 708 580 714 574 720 570 Z"/>
+    <path d="M 850 570 C 892 548 936 556 948 590 C 960 624 930 650 892 646 C 854 642 830 612 836 590 C 838 580 844 574 850 570 Z"/>
+  </g>
+  <g fill="#b4232a" fill-opacity="0.5">
+    <circle cx="740" cy="508" r="6"/>
+    <circle cx="870" cy="508" r="6"/>
+    <circle cx="740" cy="608" r="6"/>
+    <circle cx="870" cy="608" r="6"/>
+  </g>
+</svg>
